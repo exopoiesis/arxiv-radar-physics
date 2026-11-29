@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">575 papers</span>
+  <span class="paper-count">572 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3446,23 +3446,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05881.html">DAE-HardNet: A Physics Constrained Neural Network Enforcing Differential-Algebraic Hard Constraints</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
 <td>Rahul Golder et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05881">2512.05881</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.18565.html">Learning Fluid-Structure Interaction with Physics-Informed Machine Learning and Immersed Boundary Methods</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Afrah Farea et al.</td>
-<td><a href="http://arxiv.org/abs/2505.18565">2505.18565</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03476.html">ATHENA: Agentic Team for Hierarchical Evolutionary Numerical Algorithms</a></div><div class="paper-tags"><a href="scientific-discovery-360d.html">scientific-discovery</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a> · <a href="sciml-360d.html">sciml</a></div></td>
-<td>Juan Diego Toscano et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03476">2512.03476</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04183.html">PINN vs LSTM: A Comparative Study for Steam Temperature Control in Heat Recovery Steam Generators</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Mojtaba Fanoodi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04183">2512.04183</a></td>
 </tr>
 </tbody></table>

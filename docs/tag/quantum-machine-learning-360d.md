@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">462 papers</span>
+  <span class="paper-count">459 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2768,23 +2768,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05475.html">PERM EQ x GRAPH EQ: Equivariant Neural Networks for Quantum Molecular Learning</a></div></td>
 <td>Saumya Biswas et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05475">2512.05475</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03696.html">Quantum Topological Graph Neural Networks for Detecting Complex Fraud Patterns</a></div></td>
-<td>Mohammad Doost et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03696">2512.03696</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03895.html">Parameter efficient hybrid spiking-quantum convolutional neural network with surrogate gradient and quantum data-reupload</a></div></td>
-<td>Luu Trong Nhan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03895">2512.03895</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05151.html">Quantum machine learning -- lecture notes</a></div></td>
-<td>Bojan Žunkovič</td>
-<td><a href="http://arxiv.org/abs/2512.05151">2512.05151</a></td>
 </tr>
 </tbody></table>

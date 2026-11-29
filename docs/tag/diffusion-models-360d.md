@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">540 papers</span>
+  <span class="paper-count">536 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3230,29 +3230,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05000.html">Reflection Removal through Efficient Adaptation of Diffusion Transformers</a></div></td>
 <td>Daniyar Zakarin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05000">2512.05000</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.01214.html">Diffusion Models Bridge Deep Learning and Physics in ENSO Forecasting</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Weifeng Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2511.01214">2511.01214</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03430.html">Label-Efficient Hyperspectral Image Classification via Spectral FiLM Modulation of Low-Level Pretrained Diffusion Features</a></div><div class="paper-tags"><a href="remote-sensing-360d.html">remote-sensing</a></div></td>
-<td>Yuzhen Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03430">2512.03430</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03451.html">GalaxyDiT: Efficient Video Generation with Guidance Alignment and Adaptive Proxy in Diffusion Transformers</a></div></td>
-<td>Zhiye Song et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03451">2512.03451</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03453.html">GeoVideo: Introducing Geometric Regularization into Video Generation Model</a></div></td>
-<td>Yunpeng Bai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03453">2512.03453</a></td>
 </tr>
 </tbody></table>

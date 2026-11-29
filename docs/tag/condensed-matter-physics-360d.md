@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>condensed-matter-physics — 360d</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">25 papers</span>
   <nav class="window-nav"><a href="condensed-matter-physics-7d.html">7d</a> <a href="condensed-matter-physics-30d.html">30d</a> <a href="condensed-matter-physics-90d.html">90d</a> <strong>360d</strong> <a href="condensed-matter-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -164,11 +164,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.26261.html">Why is topology hard to learn?</a></div></td>
 <td>D. O. Oriekhov et al.</td>
 <td><a href="http://arxiv.org/abs/2509.26261">2509.26261</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04024.html">Predicting parameters of a model cuprate superconductor using machine learning</a></div></td>
-<td>V. A. Ulitko et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04024">2512.04024</a></td>
 </tr>
 </tbody></table>

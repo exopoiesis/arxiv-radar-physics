@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">463 papers</span>
+  <span class="paper-count">458 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2762,35 +2762,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.17147.html">A lightweight detector for real-time detection of remote sensing images</a></div></td>
 <td>Qianyi Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2511.17147">2511.17147</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.23793.html">Pan-LUT: Efficient Pan-sharpening via Learnable Look-Up Tables</a></div></td>
-<td>Zhongnan Cai et al.</td>
-<td><a href="http://arxiv.org/abs/2503.23793">2503.23793</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12409.html">S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing</a></div></td>
-<td>Liang Lv et al.</td>
-<td><a href="http://arxiv.org/abs/2508.12409">2508.12409</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03430.html">Label-Efficient Hyperspectral Image Classification via Spectral FiLM Modulation of Low-Level Pretrained Diffusion Features</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a></div></td>
-<td>Yuzhen Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03430">2512.03430</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03640.html">MKSNet: Advanced Small Object Detection in Remote Sensing Imagery with Multi-Kernel and Dual Attention Mechanisms</a></div></td>
-<td>Jiahao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03640">2512.03640</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04314.html">DisentangleFormer: Spatial-Channel Decoupling for Multi-Channel Vision</a></div></td>
-<td>Jiashu Liao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04314">2512.04314</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">754 papers</span>
+  <span class="paper-count">752 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4526,17 +4526,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05297.html">CFO: Learning Continuous-Time PDE Dynamics via Flow-Matched Neural Operators</a></div></td>
 <td>Xianglong Hou et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05297">2512.05297</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.08765.html">One-shot acceleration of transient PDE solvers via online-learned preconditioners</a></div><div class="paper-tags"><a href="magnetohydrodynamics-360d.html">magnetohydrodynamics</a> · <a href="mhd-360d.html">mhd</a></div></td>
-<td>Mikhail Khodak et al.</td>
-<td><a href="http://arxiv.org/abs/2509.08765">2509.08765</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.08625.html">Cross-Field Interface-Aware Neural Operators for Multiphase Flow Simulation</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
-<td>Zhenzhong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2511.08625">2511.08625</a></td>
 </tr>
 </tbody></table>

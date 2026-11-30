@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">399 papers</span>
+  <span class="paper-count">401 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37078.html">Safety-Aware Bayesian Inference of Personalized Lane Keeping Controllers with Hardware-in-the-Loop Validation</a></div></td>
+<td>Beomchang Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37078">2611.37078</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35432.html">Morphology-resolved Bayesian inference of complex non-Kerr black hole shadows</a></div></td>
+<td>Wentao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35432">2611.35432</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35542.html">Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
+<td>Chikashi Shinagawa et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35542">2611.35542</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30032.html">Model-Assisted Probability of Detection Studies for Image-Based Human Inspection</a></div></td>
@@ -2402,11 +2420,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05566.html">Machine and Deep Learning Regression for Compact Object Equations of State</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a></div></td>
 <td>I. Stergakis et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05566">2512.05566</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13701.html">Blind Radio Mapping via Spatially Regularized Bayesian Trajectory Inference</a></div></td>
-<td>Zheng Xing et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13701">2512.13701</a></td>
 </tr>
 </tbody></table>

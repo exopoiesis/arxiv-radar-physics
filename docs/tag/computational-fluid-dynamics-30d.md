@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>computational-fluid-dynamics — 30d</h1>
-  <span class="paper-count">15 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="computational-fluid-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="computational-fluid-dynamics-90d.html">90d</a> <a href="computational-fluid-dynamics-360d.html">360d</a> <a href="computational-fluid-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35835.html">Inductive and learning biases of a geometry- and physics-encoded Fourier neural operator for turbulent airfoil flow prediction from sparse data</a></div></td>
+<td>Ada Sinha et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35835">2611.35835</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36651.html">Multifidelity Graph Neural Networks for 3D Flow Prediction in Aircraft Design Optimization</a></div><div class="paper-tags"><a href="cfd-30d.html">cfd</a> · <a href="rans-30d.html">rans</a> · <a href="scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
+<td>Mark Sperry et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36651">2611.36651</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17152.html">AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics</a></div><div class="paper-tags"><a href="cfd-30d.html">cfd</a></div></td>

@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37090.html">FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation</a></div></td>
+<td>Mingju Gao et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37090">2611.37090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35375.html">VideoCoS: When Do Executable World States Help Video Reasoning and Generation?</a></div></td>
+<td>Shoubin Yu et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35375">2611.35375</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28756.html">PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning</a></div></td>
 <td>Wonsik Shin et al.</td>
@@ -38,17 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31651.html">Anchoring VAE Fine-Tuning to Its Latent Diffusion Prior</a></div></td>
 <td>Rafael Bischof et al.</td>
 <td><a href="http://arxiv.org/abs/2611.31651">2611.31651</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29366.html">Scenario Compliant Indoor Pedestrian Trajectory Reconstruction from Partial Observation</a></div></td>
-<td>Qi Dang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29366">2611.29366</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29675.html">CrysLDM: Latent Diffusion Model for Crystal Material Generation</a></div></td>
-<td>Subhojyoti Khastagir et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29675">2611.29675</a></td>
 </tr>
 </tbody></table>

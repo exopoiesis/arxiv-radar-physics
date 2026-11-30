@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>weather-forecasting — 360d</h1>
-  <span class="paper-count">168 papers</span>
+  <span class="paper-count">166 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <a href="weather-forecasting-30d.html">30d</a> <a href="weather-forecasting-90d.html">90d</a> <strong>360d</strong> <a href="weather-forecasting-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1010,17 +1010,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.20024.html">Elucidated Rolling Diffusion Models for Probabilistic Forecasting of Complex Dynamics</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a></div></td>
 <td>Salva Rühling Cachay et al.</td>
 <td><a href="http://arxiv.org/abs/2506.20024">2506.20024</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23400.html">Solar flare forecasting with foundational transformer models across image, video, and time-series modalities</a></div></td>
-<td>S. Riggi et al.</td>
-<td><a href="http://arxiv.org/abs/2510.23400">2510.23400</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05323.html">Robustness Test for AI Forecasting of Hurricane Florence Using FourCastNetv2 and Random Perturbations of the Initial Condition</a></div></td>
-<td>Adam Lizerbram et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05323">2512.05323</a></td>
 </tr>
 </tbody></table>

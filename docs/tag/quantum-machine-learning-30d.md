@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 30d</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">26 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <strong>30d</strong> <a href="quantum-machine-learning-90d.html">90d</a> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,28 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37121.html">End-to-End Quantum Machine Learning for Thermoelectric Materials: Projected Features, Anchored Classifiers, and Real-Hardware Demonstration</a></div></td>
+<td>Pietro Asinari et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37121">2611.37121</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33806.html">QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference</a></div><div class="paper-tags"><a href="inductive-bias-30d.html">inductive-bias</a> · <a href="qml-30d.html">qml</a></div></td>
 <td>Yixiong Chen</td>
 <td><a href="http://arxiv.org/abs/2611.33806">2611.33806</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35093.html">How to train quantum models with a single shot per state</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
+<td>Alessandro Romancino et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35093">2611.35093</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35116.html">Learning quantum functions using tensor cross interpolation</a></div><div class="paper-tags"><a href="qml-30d.html">qml</a></div></td>
+<td>Seongwook Shin et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35116">2611.35116</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-24</td>

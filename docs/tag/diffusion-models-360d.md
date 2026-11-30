@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">536 papers</span>
+  <span class="paper-count">535 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37090.html">FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation</a></div></td>
+<td>Mingju Gao et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37090">2611.37090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35375.html">VideoCoS: When Do Executable World States Help Video Reasoning and Generation?</a></div></td>
+<td>Shoubin Yu et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35375">2611.35375</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28756.html">PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning</a></div></td>
@@ -3212,23 +3224,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.19852.html">Radial Attention: $O(n\log n)$ Sparse Attention with Energy Decay for Long Video Generation</a></div></td>
 <td>Xingyang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2506.19852">2506.19852</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.01030.html">Lotus-2: Advancing Geometric Dense Prediction with Powerful Image Generative Model</a></div></td>
-<td>Jing He et al.</td>
-<td><a href="http://arxiv.org/abs/2512.01030">2512.01030</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04385.html">STeP-Diff: Spatio-Temporal Physics-Informed Diffusion Models for Mobile Fine-Grained Pollution Forecasting</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
-<td>Nan Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04385">2512.04385</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05000.html">Reflection Removal through Efficient Adaptation of Diffusion Transformers</a></div></td>
-<td>Daniyar Zakarin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05000">2512.05000</a></td>
 </tr>
 </tbody></table>

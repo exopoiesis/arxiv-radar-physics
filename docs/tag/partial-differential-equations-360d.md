@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36755.html">Stability-Certified Imitation Learning for Boundary Control of Reaction--Diffusion PDEs</a></div></td>
+<td>Paulo Henrique Foganholo Biazetto et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36755">2611.36755</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35607.html">Don&#x27;t Handcraft, Learn: Generalizable Monitor Functions for Adaptive Mesh Movement via Variational Information Bottleneck</a></div></td>
+<td>Zhixiang Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35607">2611.35607</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33688.html">Two 3-Dimensional Coefficient Inverse Problems for Wave-like Equations With a Single Location of the Point Source</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
 <td>Michael V. Klibanov et al.</td>
@@ -4514,17 +4526,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11860.html">An Operator-Consistent Graph Neural Network for Learning Diffusion Dynamics on Irregular Meshes</a></div></td>
 <td>Yuelian Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11860">2512.11860</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04974.html">Efficient Generative Transformer Operators For Million-Point PDEs</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="neural-operators-360d.html">neural-operators</a></div></td>
-<td>Armand Kassaï Koupaï et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04974">2512.04974</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05297.html">CFO: Learning Continuous-Time PDE Dynamics via Flow-Matched Neural Operators</a></div></td>
-<td>Xianglong Hou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05297">2512.05297</a></td>
 </tr>
 </tbody></table>

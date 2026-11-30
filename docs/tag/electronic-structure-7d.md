@@ -22,9 +22,9 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2611.34694">2611.34694</a></td>
 </tr>
 <tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29349.html">Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides</a></div></td>
-<td>Rafael R. Del Grande et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29349">2611.29349</a></td>
+<td>2026-11-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35019.html">A Learned Atomic Bonding Scale beyond Electronegativity</a></div></td>
+<td>Jose M. Munoz et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35019">2611.35019</a></td>
 </tr>
 </tbody></table>

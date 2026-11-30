@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>sciml — 360d</h1>
-  <span class="paper-count">34 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="sciml-7d.html">7d</a> <a href="sciml-30d.html">30d</a> <a href="sciml-90d.html">90d</a> <strong>360d</strong> <a href="sciml-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37068.html">Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
+<td>Carl Julius Martensen et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37068">2611.37068</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18008.html">Sample-Efficient Control of Magnetoconvective Flows via Differentiable Simulation</a></div><div class="paper-tags"><a href="flow-control-360d.html">flow-control</a> · <a href="mhd-360d.html">mhd</a></div></td>

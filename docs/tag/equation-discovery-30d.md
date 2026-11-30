@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>equation-discovery — 30d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="equation-discovery-7d.html">7d</a> <strong>30d</strong> <a href="equation-discovery-90d.html">90d</a> <a href="equation-discovery-360d.html">360d</a> <a href="equation-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36301.html">Modeling the CMB Optical Depth from Reionization Physics: A Symbolic Regression Approach</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
+<td>Marek Detière-Venkatesh et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36301">2611.36301</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19779.html">Read Before You Fit: Text-Derived Constraints for Discovering Differential Equations from Noisy Biological Data</a></div></td>

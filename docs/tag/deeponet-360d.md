@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>deeponet — 360d</h1>
-  <span class="paper-count">152 papers</span>
+  <span class="paper-count">151 papers</span>
   <nav class="window-nav"><a href="deeponet-7d.html">7d</a> <a href="deeponet-30d.html">30d</a> <a href="deeponet-90d.html">90d</a> <strong>360d</strong> <a href="deeponet-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37001.html">Deterministic Operator Networks: Approximation Rates and Locally Conservative Operator Learning</a></div></td>
+<td>Young Ju Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37001">2611.37001</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34499.html">StePPO: Adaptive Step-Size Control for Initial-Value Problems Using Proximal Policy Optimisation</a></div></td>
@@ -914,17 +920,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00681.html">Alpha-VI DeepONet: A prior-robust variational Bayesian approach for enhancing DeepONets with uncertainty quantification</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Soban Nasir Lone et al.</td>
 <td><a href="http://arxiv.org/abs/2408.00681">2408.00681</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04385.html">STeP-Diff: Spatio-Temporal Physics-Informed Diffusion Models for Mobile Fine-Grained Pollution Forecasting</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a></div></td>
-<td>Nan Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04385">2512.04385</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04434.html">Predicting Time-Dependent Flow Over Complex Geometries Using Operator Networks</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a></div></td>
-<td>Ali Rabeh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04434">2512.04434</a></td>
 </tr>
 </tbody></table>

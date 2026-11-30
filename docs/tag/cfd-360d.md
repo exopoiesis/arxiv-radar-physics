@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>cfd — 360d</h1>
-  <span class="paper-count">207 papers</span>
+  <span class="paper-count">208 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <a href="cfd-30d.html">30d</a> <a href="cfd-90d.html">90d</a> <strong>360d</strong> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36651.html">Multifidelity Graph Neural Networks for 3D Flow Prediction in Aircraft Design Optimization</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a> · <a href="rans-360d.html">rans</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
+<td>Mark Sperry et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36651">2611.36651</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17152.html">AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a></div></td>
@@ -26,6 +32,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30341.html">FMSNO: Scaling Surface Neural Operators by Learned Flow Matching Reparametrisation</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
 <td>Vasilii Liamin et al.</td>
 <td><a href="http://arxiv.org/abs/2611.30341">2611.30341</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35018.html">Design under Throughput Scale-Up: Equations that Transfer the Pressure-Conversion Front to Untested Flow Rates in a Reactive Tesla-Valve Micromixer</a></div><div class="paper-tags"><a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
+<td>Patrick Souza Lima et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35018">2611.35018</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-20</td>
@@ -1250,11 +1262,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.01024.html">A data-driven framework to identify restenosis-prone regions in femoral arteries from geometric and inflow waveform parameters</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a> · <a href="rom-360d.html">rom</a></div></td>
 <td>Chotirawee Chatpattanasiri et al.</td>
 <td><a href="http://arxiv.org/abs/2512.01024">2512.01024</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04434.html">Predicting Time-Dependent Flow Over Complex Geometries Using Operator Networks</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
-<td>Ali Rabeh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04434">2512.04434</a></td>
 </tr>
 </tbody></table>

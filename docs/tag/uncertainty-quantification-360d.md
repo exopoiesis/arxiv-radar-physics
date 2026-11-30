@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">521 papers</span>
+  <span class="paper-count">518 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35398.html">Forecasting tipping times from data: extrapolation of critical transitions and uncertainty quantification</a></div></td>
+<td>Davide Papapicco et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35398">2611.35398</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33939.html">CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching</a></div></td>
@@ -3116,29 +3122,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05461.html">Knowing Your Uncertainty -- On the application of LLM in social sciences</a></div></td>
 <td>Bolun Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05461">2512.05461</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.22868.html">Constrained Gaussian Random Fields with Continuous Linear Boundary Restrictions for Physics-informed Modeling of States</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Yue Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2511.22868">2511.22868</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04528.html">Auto3R: Automated 3D Reconstruction and Scanning via Data-driven Uncertainty Quantification</a></div></td>
-<td>Chentao Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04528">2512.04528</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04840.html">aim-resolve: Automatic Identification and Modeling for Bayesian Radio Interferometric Imaging</a></div></td>
-<td>Richard Fuchs et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04840">2512.04840</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06031.html">Multi-resolution Physics-Aware Recurrent Convolutional Neural Network for Complex Flows</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a></div></td>
-<td>Xinlun Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06031">2512.06031</a></td>
 </tr>
 </tbody></table>

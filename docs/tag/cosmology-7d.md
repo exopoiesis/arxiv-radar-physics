@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36689.html">hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$α$ Forest Cosmology</a></div><div class="paper-tags"><a href="dark-matter-7d.html">dark-matter</a></div></td>
+<td>Ming-Feng Ho et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36689">2611.36689</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33419.html">Photometric Uncertainty Correction for Time-Domain Surveys: Vera C. Rubin Data Preview 2 Case Study</a></div></td>
 <td>Konstantin Malanchev et al.</td>
@@ -50,11 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31494.html">Learning to find cosmic filaments with graph neural networks</a></div></td>
 <td>Alexis Tastet et al.</td>
 <td><a href="http://arxiv.org/abs/2611.31494">2611.31494</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29597.html">Using fixed $w$ to reproduce evolving $w_0$-$w_a$ dark energy at the field level</a></div><div class="paper-tags"><a href="dark-energy-7d.html">dark-energy</a></div></td>
-<td>Yuxi Meng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29597">2611.29597</a></td>
 </tr>
 </tbody></table>

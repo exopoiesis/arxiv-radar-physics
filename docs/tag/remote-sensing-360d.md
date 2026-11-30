@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">458 papers</span>
+  <span class="paper-count">459 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35644.html">Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing</a></div></td>
+<td>Adam Ren et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35644">2611.35644</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36187.html">Predicting subsurface turbulence statistics from free-surface observations across flow regimes using a shallow neural network</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a></div></td>
+<td>Kristoffer S. Moen et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36187">2611.36187</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36614.html">LunarGloc: Direct Lunar Global Localization with Renderer in the Loop</a></div></td>
+<td>Chee-Kheng Chng et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36614">2611.36614</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34899.html">Enhancing Maritime Domain Awareness using Latent Space Representations</a></div></td>
@@ -2750,17 +2768,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.01183.html">SegAssess: Panoramic quality mapping for robust and transferable unsupervised segmentation assessment</a></div></td>
 <td>Bingnan Yang et al.</td>
 <td><a href="http://arxiv.org/abs/2509.01183">2509.01183</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.09080.html">BioAnalyst: A Foundation Model for Biodiversity</a></div></td>
-<td>Athanasios Trantas et al.</td>
-<td><a href="http://arxiv.org/abs/2507.09080">2507.09080</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.17147.html">A lightweight detector for real-time detection of remote sensing images</a></div></td>
-<td>Qianyi Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2511.17147">2511.17147</a></td>
 </tr>
 </tbody></table>

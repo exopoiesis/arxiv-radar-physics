@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">642 papers</span>
+  <span class="paper-count">640 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36920.html">Bi-fidelity Design of Nonlinear Dynamical Systems Under Uncertainty Using Neural Networks</a></div></td>
+<td>Maryam Maghazeh et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36920">2611.36920</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33849.html">Data-driven framework for invariant manifold identification in multiscale systems</a></div></td>
@@ -3848,23 +3854,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06134.html">Physics-Informed Neural Koopman Machine for Interpretable Longitudinal Personalized Alzheimer&#x27;s Disease Forecasting</a></div><div class="paper-tags"><a href="koopman-operator-360d.html">koopman-operator</a></div></td>
 <td>Georgi Hrusanov et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06134">2512.06134</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.22868.html">Constrained Gaussian Random Fields with Continuous Linear Boundary Restrictions for Physics-informed Modeling of States</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Yue Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2511.22868">2511.22868</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04894.html">Data-driven Methods for Delay Differential Equations</a></div></td>
-<td>Dimitri Breda et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04894">2512.04894</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05162.html">How to Tame Your LLM: Semantic Collapse in Continuous Systems</a></div></td>
-<td>C. M. Wyss</td>
-<td><a href="http://arxiv.org/abs/2512.05162">2512.05162</a></td>
 </tr>
 </tbody></table>

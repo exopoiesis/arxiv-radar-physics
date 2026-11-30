@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>neural-differential-equations — 90d</h1>
-  <span class="paper-count">1 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><a href="neural-differential-equations-7d.html">7d</a> <a href="neural-differential-equations-30d.html">30d</a> <strong>90d</strong> <a href="neural-differential-equations-360d.html">360d</a> <a href="neural-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36326.html">Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?</a></div></td>
+<td>Xuanrui Huang</td>
+<td><a href="http://arxiv.org/abs/2611.36326">2611.36326</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03461.html">Unrolled gradients in disguise: bridging interpolation-based and Jacobian regularization for stable neural dynamics</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a></div></td>

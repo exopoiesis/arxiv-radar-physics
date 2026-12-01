@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">752 papers</span>
+  <span class="paper-count">749 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4508,23 +4508,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06871.html">Inverse problems for infinite-dimensional transport PDEs on Wasserstein space</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
 <td>Hongyu Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06871">2512.06871</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.21626.html">Learning where to learn: Training data distribution optimization for scientific machine learning</a></div><div class="paper-tags"><a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Nicolas Guerra et al.</td>
-<td><a href="http://arxiv.org/abs/2505.21626">2505.21626</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05723.html">Taylor Approximation Variance Reduction for Approximation Errors in PDE-constrained Bayesian Inverse Problems</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Ruanui Nicholson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05723">2512.05723</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11860.html">An Operator-Consistent Graph Neural Network for Learning Diffusion Dynamics on Irregular Meshes</a></div></td>
-<td>Yuelian Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11860">2512.11860</a></td>
 </tr>
 </tbody></table>

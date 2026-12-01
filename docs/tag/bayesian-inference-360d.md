@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">401 papers</span>
+  <span class="paper-count">400 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2414,11 +2414,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.10801.html">Q-Cluster: Quantum Error Mitigation Through Noise-Aware Unsupervised Learning</a></div></td>
 <td>Hrushikesh Pramod Patil et al.</td>
 <td><a href="http://arxiv.org/abs/2504.10801">2504.10801</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05566.html">Machine and Deep Learning Regression for Compact Object Equations of State</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a></div></td>
-<td>I. Stergakis et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05566">2512.05566</a></td>
 </tr>
 </tbody></table>

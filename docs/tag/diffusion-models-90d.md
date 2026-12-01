@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>diffusion-models — 90d</h1>
-  <span class="paper-count">102 papers</span>
+  <span class="paper-count">99 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <strong>90d</strong> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -608,23 +608,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02531.html">Spatially Aware World Action Model via Geometric Latent Diffusion</a></div></td>
 <td>Javier Alejandro Lopetegui Gonzalez et al.</td>
 <td><a href="http://arxiv.org/abs/2609.02531">2609.02531</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.00863.html">Conditional Flow Matching for ML-Based Inverse Design Problems</a></div><div class="paper-tags"><a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
-<td>Juliana Felder et al.</td>
-<td><a href="http://arxiv.org/abs/2609.00863">2609.00863</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.00955.html">ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware</a></div></td>
-<td>Yuannuo Feng et al.</td>
-<td><a href="http://arxiv.org/abs/2609.00955">2609.00955</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.01705.html">Generative Diffusion Surrogates with Analytical Variance Schedule</a></div></td>
-<td>Patrick Reichherzer et al.</td>
-<td><a href="http://arxiv.org/abs/2609.01705">2609.01705</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">459 papers</span>
+  <span class="paper-count">458 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2762,11 +2762,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06598.html">From Remote Sensing to Multiple Time Horizons Forecasts: Transformers Model for CyanoHAB Intensity in Lake Champlain</a></div></td>
 <td>Muhammad Adil et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06598">2512.06598</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.01183.html">SegAssess: Panoramic quality mapping for robust and transferable unsupervised segmentation assessment</a></div></td>
-<td>Bingnan Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2509.01183">2509.01183</a></td>
 </tr>
 </tbody></table>

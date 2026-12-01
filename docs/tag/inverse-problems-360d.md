@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>inverse-problems — 360d</h1>
-  <span class="paper-count">416 papers</span>
+  <span class="paper-count">414 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <strong>360d</strong> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2498,17 +2498,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06871.html">Inverse problems for infinite-dimensional transport PDEs on Wasserstein space</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Hongyu Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06871">2512.06871</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.20207.html">Operator learning meets inverse problems: A probabilistic perspective</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Nicholas H. Nelsen et al.</td>
-<td><a href="http://arxiv.org/abs/2508.20207">2508.20207</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05723.html">Taylor Approximation Variance Reduction for Approximation Errors in PDE-constrained Bayesian Inverse Problems</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Ruanui Nicholson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05723">2512.05723</a></td>
 </tr>
 </tbody></table>

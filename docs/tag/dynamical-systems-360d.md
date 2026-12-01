@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">640 papers</span>
+  <span class="paper-count">638 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3842,17 +3842,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06315.html">Control-Oriented System Identification: Classical, Learning, and Physics-Informed Approaches</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a></div></td>
 <td>S. Sivaranjani et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06315">2512.06315</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05685.html">An output scaling layer boosts deep neural networks for multiscale ODE systems</a></div></td>
-<td>Yuxiao Yi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05685">2512.05685</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06134.html">Physics-Informed Neural Koopman Machine for Interpretable Longitudinal Personalized Alzheimer&#x27;s Disease Forecasting</a></div><div class="paper-tags"><a href="koopman-operator-360d.html">koopman-operator</a></div></td>
-<td>Georgi Hrusanov et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06134">2512.06134</a></td>
 </tr>
 </tbody></table>

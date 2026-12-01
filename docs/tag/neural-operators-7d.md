@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,41 +26,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33395.html">Federated Learning with Uncertainty Quantification on Pseudo Label Exchange</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a> · <a href="partial-differential-equations-7d.html">partial-differential-equations</a> · <a href="uncertainty-quantification-7d.html">uncertainty-quantification</a></div></td>
 <td>Jingqiao Tang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33395">2611.33395</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30153.html">IADR: Interface-Augmented Neural Operator for Phase-Field Mean-Curvature Flow</a></div></td>
-<td>Qinyi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30153">2611.30153</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30341.html">FMSNO: Scaling Surface Neural Operators by Learned Flow Matching Reparametrisation</a></div><div class="paper-tags"><a href="cfd-7d.html">cfd</a></div></td>
-<td>Vasilii Liamin et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30341">2611.30341</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31211.html">Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates</a></div></td>
-<td>Konstantinos Dovelos</td>
-<td><a href="http://arxiv.org/abs/2611.31211">2611.31211</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31479.html">Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a></div></td>
-<td>Wencong Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31479">2611.31479</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31526.html">Diagnosing Epistemic Uncertainty in Neural Operators: Effects of Initialization, Discretization, and Function Sampling</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a> · <a href="uncertainty-quantification-7d.html">uncertainty-quantification</a></div></td>
-<td>Tian Yu Yen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31526">2611.31526</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31611.html">Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
-<td>Youngkyu Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31611">2611.31611</a></td>
 </tr>
 </tbody></table>

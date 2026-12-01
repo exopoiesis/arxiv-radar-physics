@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 360d</h1>
-  <span class="paper-count">600 papers</span>
+  <span class="paper-count">597 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <a href="physics-informed-neural-networks-30d.html">30d</a> <a href="physics-informed-neural-networks-90d.html">90d</a> <strong>360d</strong> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3596,23 +3596,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06427.html">A new initialisation to Control Gradients in Sinusoidal Neural network</a></div></td>
 <td>Andrea Combette et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06427">2512.06427</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.18582.html">A Control Perspective on Training PINNs</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
-<td>Matthieu Barreau et al.</td>
-<td><a href="http://arxiv.org/abs/2501.18582">2501.18582</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.12512.html">xLSTM-PINN: Memory-Gated Spectral Remodeling for Physics-Informed Learning</a></div></td>
-<td>Ze Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2511.12512">2511.12512</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05881.html">DAE-HardNet: A Physics Constrained Neural Network Enforcing Differential-Algebraic Hard Constraints</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
-<td>Rahul Golder et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05881">2512.05881</a></td>
 </tr>
 </tbody></table>

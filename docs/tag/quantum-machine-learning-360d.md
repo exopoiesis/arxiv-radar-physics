@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">462 papers</span>
+  <span class="paper-count">460 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2774,17 +2774,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18268.html">Information geometry of bosonic Gaussian thermal states</a></div></td>
 <td>Zixin Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2411.18268">2411.18268</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03000.html">Explicit quantum surrogates for quantum kernel models</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a></div></td>
-<td>Akimoto Nakayama et al.</td>
-<td><a href="http://arxiv.org/abs/2408.03000">2408.03000</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05475.html">PERM EQ x GRAPH EQ: Equivariant Neural Networks for Quantum Molecular Learning</a></div></td>
-<td>Saumya Biswas et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05475">2512.05475</a></td>
 </tr>
 </tbody></table>

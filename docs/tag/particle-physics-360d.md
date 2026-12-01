@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>particle-physics — 360d</h1>
-  <span class="paper-count">91 papers</span>
+  <span class="paper-count">89 papers</span>
   <nav class="window-nav"><a href="particle-physics-7d.html">7d</a> <a href="particle-physics-30d.html">30d</a> <a href="particle-physics-90d.html">90d</a> <strong>360d</strong> <a href="particle-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -548,17 +548,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.16499.html">Boosting probes of CP violation in the top Yukawa coupling with Deep Learning</a></div><div class="paper-tags"><a href="physics-beyond-the-standard-model-360d.html">physics-beyond-the-standard-model</a></div></td>
 <td>Waleed Esmail et al.</td>
 <td><a href="http://arxiv.org/abs/2405.16499">2405.16499</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05566.html">Machine and Deep Learning Regression for Compact Object Equations of State</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
-<td>I. Stergakis et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05566">2512.05566</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05784.html">Machine Learning-Informed 3+1 Sterile Neutrino Global Fits using Posterior Density Estimation of Electron Disappearance Data</a></div></td>
-<td>Joshua Villarreal et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05784">2512.05784</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>inductive-bias — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="inductive-bias-30d.html">30d</a> <a href="inductive-bias-90d.html">90d</a> <a href="inductive-bias-360d.html">360d</a> <a href="inductive-bias-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33806.html">QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference</a></div><div class="paper-tags"><a href="qml-7d.html">qml</a> · <a href="quantum-machine-learning-7d.html">quantum-machine-learning</a></div></td>
 <td>Yixiong Chen</td>
 <td><a href="http://arxiv.org/abs/2611.33806">2611.33806</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31458.html">A fermionic framework for quantum machine learning benchmarks</a></div><div class="paper-tags"><a href="qml-7d.html">qml</a></div></td>
-<td>Jérémie Gince et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31458">2611.31458</a></td>
 </tr>
 </tbody></table>

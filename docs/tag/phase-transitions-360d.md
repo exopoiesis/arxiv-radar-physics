@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-transitions — 360d</h1>
-  <span class="paper-count">131 papers</span>
+  <span class="paper-count">130 papers</span>
   <nav class="window-nav"><a href="phase-transitions-7d.html">7d</a> <a href="phase-transitions-30d.html">30d</a> <a href="phase-transitions-90d.html">90d</a> <strong>360d</strong> <a href="phase-transitions-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -794,11 +794,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.02326.html">Explosive neural networks via higher-order interactions in curved statistical manifolds</a></div></td>
 <td>Miguel Aguilera et al.</td>
 <td><a href="http://arxiv.org/abs/2408.02326">2408.02326</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11866.html">Phase transitions reveal hierarchical structure in deep neural networks</a></div></td>
-<td>Ibrahim Talha Ersoy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11866">2512.11866</a></td>
 </tr>
 </tbody></table>

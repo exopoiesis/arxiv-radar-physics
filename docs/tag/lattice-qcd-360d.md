@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>lattice-qcd — 360d</h1>
-  <span class="paper-count">37 papers</span>
+  <span class="paper-count">36 papers</span>
   <nav class="window-nav"><a href="lattice-qcd-7d.html">7d</a> <a href="lattice-qcd-30d.html">30d</a> <a href="lattice-qcd-90d.html">90d</a> <strong>360d</strong> <a href="lattice-qcd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -230,11 +230,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06044.html">HoloNet: Toward a Unified Einstein-Maxwell-Dilaton Framework of QCD</a></div></td>
 <td>Hong-An Zeng et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06044">2512.06044</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.06729.html">Data-Driven Einstein-Dilaton Model for Pure Yang-Mills Thermodynamics and Glueball Spectrum</a></div></td>
-<td>Xun Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2507.06729">2507.06729</a></td>
 </tr>
 </tbody></table>

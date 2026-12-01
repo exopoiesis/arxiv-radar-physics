@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hep — all</h1>
-  <span class="paper-count">87 papers</span>
+  <span class="paper-count">86 papers</span>
   <nav class="window-nav"><a href="hep-7d.html">7d</a> <a href="hep-30d.html">30d</a> <a href="hep-90d.html">90d</a> <a href="hep-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -530,11 +530,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14877.html">Astro-HEP-BERT: A bidirectional language model for studying the meanings of concepts in astrophysics and high energy physics</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a></div></td>
 <td>Arno Simons</td>
 <td><a href="http://arxiv.org/abs/2411.14877">2411.14877</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.02888.html">HEP ML Lab: An end-to-end framework for applying machine learning into phenomenology studies</a></div><div class="paper-tags"><a href="high-energy-physics-all.html">high-energy-physics</a></div></td>
-<td>Jing Li et al.</td>
-<td><a href="http://arxiv.org/abs/2405.02888">2405.02888</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>black-holes — all</h1>
-  <span class="paper-count">172 papers</span>
+  <span class="paper-count">167 papers</span>
   <nav class="window-nav"><a href="black-holes-7d.html">7d</a> <a href="black-holes-30d.html">30d</a> <a href="black-holes-90d.html">90d</a> <a href="black-holes-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1016,35 +1016,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06390.html">Reconstructing the Genealogy of LIGO-Virgo Black Holes</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="ligo-all.html">ligo</a></div></td>
 <td>Parthapratim Mahapatra et al.</td>
 <td><a href="http://arxiv.org/abs/2406.06390">2406.06390</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22416.html">ERGO-ML: A continuous organization of the X-ray galaxy cluster population in TNG-Cluster with contrastive learning</a></div></td>
-<td>Urmila Chadayammuri et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22416">2410.22416</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01852.html">Relativistic Reflection Modeling in AGN and Related Variability from PCA: A Brief Review</a></div></td>
-<td>A. Danehkar</td>
-<td><a href="http://arxiv.org/abs/2410.01852">2410.01852</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08791.html">A Model-Independent Precision Test of General Relativity using LISA Bright Standard Sirens</a></div><div class="paper-tags"><a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
-<td>Samsuzzaman Afroz et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08791">2406.08791</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04033.html">Modeling the Time Evolution of Compact Binary Systems with Machine Learning</a></div><div class="paper-tags"><a href="inductive-bias-all.html">inductive-bias</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Jianqi Yan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04033">2410.04033</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02251.html">Towards a new generation of reflection models for precision measurements of accreting black holes</a></div></td>
-<td>Cosimo Bambi</td>
-<td><a href="http://arxiv.org/abs/2410.02251">2410.02251</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hamiltonian-learning — all</h1>
-  <span class="paper-count">70 papers</span>
+  <span class="paper-count">67 papers</span>
   <nav class="window-nav"><a href="hamiltonian-learning-7d.html">7d</a> <a href="hamiltonian-learning-30d.html">30d</a> <a href="hamiltonian-learning-90d.html">90d</a> <a href="hamiltonian-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -416,23 +416,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.08017.html">Noise-resistant adaptive Hamiltonian learning</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
 <td>Wenxuan Wang</td>
 <td><a href="http://arxiv.org/abs/2501.08017">2501.08017</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23284.html">Certified algorithms for quantum Hamiltonian learning via energy-entropy inequalities</a></div></td>
-<td>Adam Artymowicz et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23284">2410.23284</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18196.html">Simulating quantum chaos without chaos</a></div></td>
-<td>Andi Gu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18196">2410.18196</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.03794.html">Infusing Self-Consistency into Density Functional Theory Hamiltonian Prediction via Deep Equilibrium Models</a></div></td>
-<td>Zun Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2406.03794">2406.03794</a></td>
 </tr>
 </tbody></table>

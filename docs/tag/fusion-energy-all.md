@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>fusion-energy — all</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">23 papers</span>
   <nav class="window-nav"><a href="fusion-energy-7d.html">7d</a> <a href="fusion-energy-30d.html">30d</a> <a href="fusion-energy-90d.html">90d</a> <a href="fusion-energy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -152,11 +152,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.13529.html">Duqtools: Dynamic uncertainty quantification for Tokamak reactor simulations modelling</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
 <td>Victor Azizi et al.</td>
 <td><a href="http://arxiv.org/abs/2409.13529">2409.13529</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.11098.html">Inertial Confinement Fusion Forecasting via Large Language Models</a></div></td>
-<td>Mingkai Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2407.11098">2407.11098</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electronic-structure — all</h1>
-  <span class="paper-count">216 papers</span>
+  <span class="paper-count">212 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <a href="electronic-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1286,29 +1286,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03002.html">Adaptive-precision potentials for large-scale atomistic simulations</a></div></td>
 <td>David Immel et al.</td>
 <td><a href="http://arxiv.org/abs/2411.03002">2411.03002</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11178.html">Combining Reinforcement Learning with Graph Convolutional Neural Networks for Efficient Design of TiAl/TiAlN Atomic-Scale Interfaces</a></div></td>
-<td>Xinyu Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11178">2410.11178</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.12058.html">Molecular Quantum Chemical Data Sets and Databases for Machine Learning Potentials</a></div></td>
-<td>Arif Ullah et al.</td>
-<td><a href="http://arxiv.org/abs/2408.12058">2408.12058</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10698.html">Random sampling versus active learning algorithms for machine learning potentials of quantum liquid water</a></div></td>
-<td>Nore Stolte et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10698">2410.10698</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09659.html">Many-body Expansion Based Machine Learning Models for Octahedral Transition Metal Complexes</a></div></td>
-<td>Ralf Meyer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09659">2410.09659</a></td>
 </tr>
 </tbody></table>

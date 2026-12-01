@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>inductive-bias — all</h1>
-  <span class="paper-count">258 papers</span>
+  <span class="paper-count">252 papers</span>
   <nav class="window-nav"><a href="inductive-bias-7d.html">7d</a> <a href="inductive-bias-30d.html">30d</a> <a href="inductive-bias-90d.html">90d</a> <a href="inductive-bias-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1526,41 +1526,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.00230.html">Spatially-Aware Diffusion Models with Cross-Attention for Global Field Reconstruction with Sparse Observations</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
 <td>Yilin Zhuang et al.</td>
 <td><a href="http://arxiv.org/abs/2409.00230">2409.00230</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22828.html">SLICES-PLUS: A Crystal Representation Leveraging Spatial Symmetry</a></div><div class="paper-tags"><a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Baoning Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22828">2410.22828</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19353.html">Interleaving Text and Number Embeddings to Solve Mathemathics Problems</a></div></td>
-<td>Marvin Alberts et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19353">2410.19353</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13215.html">Balancing Label Quantity and Quality for Scalable Elicitation</a></div></td>
-<td>Alex Mallen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13215">2410.13215</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06366.html">Physics-Informed Regularization for Domain-Agnostic Dynamical System Modeling</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="hamiltonian-neural-networks-all.html">hamiltonian-neural-networks</a></div></td>
-<td>Zijie Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06366">2410.06366</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04033.html">Modeling the Time Evolution of Compact Binary Systems with Machine Learning</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Jianqi Yan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04033">2410.04033</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01244.html">Equivariant score-based generative models provably learn distributions with symmetries efficiently</a></div></td>
-<td>Ziyu Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01244">2410.01244</a></td>
 </tr>
 </tbody></table>

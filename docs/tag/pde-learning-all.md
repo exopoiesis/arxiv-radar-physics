@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>pde-learning — all</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="pde-learning-7d.html">7d</a> <a href="pde-learning-30d.html">30d</a> <a href="pde-learning-90d.html">90d</a> <a href="pde-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01137.html">Explain Like I&#x27;m Five: Using LLMs to Improve PDE Surrogate Models with Text</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
 <td>Cooper Lorsung et al.</td>
 <td><a href="http://arxiv.org/abs/2410.01137">2410.01137</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13141.html">Federated scientific machine learning for approximating functions and solving differential equations with data heterogeneity</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a> · <a href="sciml-all.html">sciml</a></div></td>
-<td>Handi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13141">2410.13141</a></td>
 </tr>
 </tbody></table>

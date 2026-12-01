@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>inverse-problems — all</h1>
-  <span class="paper-count">731 papers</span>
+  <span class="paper-count">711 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <a href="inverse-problems-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4280,125 +4280,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.18782.html">Principled Probabilistic Imaging using Diffusion Models as Plug-and-Play Priors</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
 <td>Zihui Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2405.18782">2405.18782</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23567.html">Sparse modeling study to extract spectral functions from lattice QCD data</a></div><div class="paper-tags"><a href="lattice-qcd-all.html">lattice-qcd</a></div></td>
-<td>Junichi Takahashi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23567">2410.23567</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20801.html">History-Matching of Imbibition Flow in Multiscale Fractured Porous Media Using Physics-Informed Neural Networks (PINNs)</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Jassem Abbasi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20801">2410.20801</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22822.html">The Reconstruction of the Space-Dependent Thermal Conductivity from Sparse Temperature Measurements</a></div></td>
-<td>Guangting Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22822">2410.22822</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22573.html">Flow Matching for Posterior Inference with Simulator Feedback</a></div></td>
-<td>Benjamin Holzschuh et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22573">2410.22573</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.17333.html">Subspace Diffusion Posterior Sampling for Travel-Time Tomography</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Xiang Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2408.17333">2408.17333</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.19895.html">Fourier Domain Physics Informed Neural Network</a></div></td>
-<td>Jonathan Musgrave et al.</td>
-<td><a href="http://arxiv.org/abs/2409.19895">2409.19895</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16415.html">On conditional diffusion models for PDE simulations</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a> · <a href="diffusion-models-all.html">diffusion-models</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Aliaksandra Shysheya et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16415">2410.16415</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00800.html">Integrating Symbolic Neural Networks with Building Physics: A Study and Proposal</a></div></td>
-<td>Xia Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00800">2411.00800</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14942.html">2D Basement Relief Inversion using Sparse Regularization</a></div></td>
-<td>Francisco Márcio Barboza et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14942">2410.14942</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.12182.html">LifeGPT: Topology-Agnostic Generative Pretrained Transformer Model for Cellular Automata</a></div></td>
-<td>Jaime A. Berkovich et al.</td>
-<td><a href="http://arxiv.org/abs/2409.12182">2409.12182</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13249.html">Annealed Stein Variational Gradient Descent for Improved Uncertainty Estimation in Full-Waveform Inversion</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Miguel Corrales et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13249">2410.13249</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.21024.html">Programming evolution of geometry in shape-morphing sheets via spatiotemporal activation</a></div></td>
-<td>Daniel Duffy et al.</td>
-<td><a href="http://arxiv.org/abs/2405.21024">2405.21024</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.21217.html">NeuroSEM: A hybrid framework for simulating multiphysics problems by coupling PINNs and spectral elements</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Khemraj Shukla et al.</td>
-<td><a href="http://arxiv.org/abs/2407.21217">2407.21217</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.17263.html">Efficient, Multimodal, and Derivative-Free Bayesian Inference With Fisher-Rao Gradient Flows</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Yifan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2406.17263">2406.17263</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08498.html">On a Hidden Property in Computational Imaging</a></div></td>
-<td>Yinan Feng et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08498">2410.08498</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.09614.html">HJ-sampler: A Bayesian sampler for inverse problems of a stochastic process by leveraging Hamilton-Jacobi PDEs and score-based generative models</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="diffusion-models-all.html">diffusion-models</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Tingwei Meng et al.</td>
-<td><a href="http://arxiv.org/abs/2409.09614">2409.09614</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06386.html">A novel, finite-element-based framework for sparse data solution reconstruction and multiple choices</a></div></td>
-<td>Wiera Bielajewa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06386">2410.06386</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05143.html">Leveraging Multimodal Diffusion Models to Accelerate Imaging with Side Information</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Timofey Efimov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05143">2410.05143</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.20592.html">LInK: Learning Joint Representations of Design and Performance Spaces through Contrastive Learning for Mechanism Synthesis</a></div></td>
-<td>Amin Heyrani Nobari et al.</td>
-<td><a href="http://arxiv.org/abs/2405.20592">2405.20592</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.18943.html">Decoding a mean field game by the Cauchy data around its unknown stationary states</a></div></td>
-<td>Hongyu Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2405.18943">2405.18943</a></td>
 </tr>
 </tbody></table>

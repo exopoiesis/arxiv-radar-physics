@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hamiltonian-neural-networks — all</h1>
-  <span class="paper-count">37 papers</span>
+  <span class="paper-count">36 papers</span>
   <nav class="window-nav"><a href="hamiltonian-neural-networks-7d.html">7d</a> <a href="hamiltonian-neural-networks-30d.html">30d</a> <a href="hamiltonian-neural-networks-90d.html">90d</a> <a href="hamiltonian-neural-networks-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -230,11 +230,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05730.html">Learning Subsystem Dynamics in Nonlinear Systems via Port-Hamiltonian Neural Networks</a></div></td>
 <td>G. J. E. van Otterdijk et al.</td>
 <td><a href="http://arxiv.org/abs/2411.05730">2411.05730</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06366.html">Physics-Informed Regularization for Domain-Agnostic Dynamical System Modeling</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="inductive-bias-all.html">inductive-bias</a></div></td>
-<td>Zijie Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06366">2410.06366</a></td>
 </tr>
 </tbody></table>

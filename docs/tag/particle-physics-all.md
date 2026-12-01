@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>particle-physics — all</h1>
-  <span class="paper-count">196 papers</span>
+  <span class="paper-count">190 papers</span>
   <nav class="window-nav"><a href="particle-physics-7d.html">7d</a> <a href="particle-physics-30d.html">30d</a> <a href="particle-physics-90d.html">90d</a> <a href="particle-physics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1154,41 +1154,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03891.html">Calibrating for the Future:Enhancing Calorimeter Longevity with Deep Learning</a></div><div class="paper-tags"><a href="scientific-discovery-all.html">scientific-discovery</a></div></td>
 <td>S. Ali et al.</td>
 <td><a href="http://arxiv.org/abs/2411.03891">2411.03891</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.14806.html">Lorentz-Equivariant Geometric Algebra Transformers for High-Energy Physics</a></div></td>
-<td>Jonas Spinner et al.</td>
-<td><a href="http://arxiv.org/abs/2405.14806">2405.14806</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22417.html">Hybrid quantum-classical approach for combinatorial problems at hadron colliders</a></div><div class="paper-tags"><a href="qaoa-all.html">qaoa</a></div></td>
-<td>Jacob L. Scott et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22417">2410.22417</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18553.html">Optimal Equivariant Architectures from the Symmetries of Matrix-Element Likelihoods</a></div><div class="paper-tags"><a href="physics-beyond-the-standard-model-all.html">physics-beyond-the-standard-model</a></div></td>
-<td>Daniel Maître et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18553">2410.18553</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18262.html">Hamiltonian Matching for Symplectic Neural Integrators</a></div></td>
-<td>Priscilla Canizares et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18262">2410.18262</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.10201.html">Investigating cosmic histories with a stiff era through Gravitational Waves</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="ligo-all.html">ligo</a></div></td>
-<td>Hannah Duval et al.</td>
-<td><a href="http://arxiv.org/abs/2405.10201">2405.10201</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.06788.html">A unified machine learning approach for reconstructing hadronically decaying tau leptons</a></div><div class="paper-tags"><a href="detector-simulation-all.html">detector-simulation</a> · <a href="high-energy-physics-all.html">high-energy-physics</a> · <a href="jet-tagging-all.html">jet-tagging</a></div></td>
-<td>Laurits Tani et al.</td>
-<td><a href="http://arxiv.org/abs/2407.06788">2407.06788</a></td>
 </tr>
 </tbody></table>

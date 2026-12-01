@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>deeponet — all</h1>
-  <span class="paper-count">268 papers</span>
+  <span class="paper-count">263 papers</span>
   <nav class="window-nav"><a href="deeponet-7d.html">7d</a> <a href="deeponet-30d.html">30d</a> <a href="deeponet-90d.html">90d</a> <a href="deeponet-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1592,35 +1592,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02653.html">Deep operator neural network applied to efficient computation of asteroid surface temperature and the Yarkovsky effect</a></div></td>
 <td>Shunjing Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2411.02653">2411.02653</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.24162.html">Conformalized Prediction of Post-Fault Voltage Trajectories Using Pre-trained and Finetuned Attention-Driven Neural Operators</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Amirhossein Mollaali et al.</td>
-<td><a href="http://arxiv.org/abs/2410.24162">2410.24162</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14134.html">Fine-Tuning DeepONets to Enhance Physics-informed Neural Networks for solving Partial Differential Equations</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Sidi Wu</td>
-<td><a href="http://arxiv.org/abs/2410.14134">2410.14134</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20706.html">Super Resolution Based on Deep Operator Networks</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Siyuan Yang</td>
-<td><a href="http://arxiv.org/abs/2410.20706">2410.20706</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06308.html">Quantifying Training Difficulty and Accelerating Convergence in Neural Network-Based PDE Solvers</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Chuqi Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06308">2410.06308</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00357.html">Neural Scaling Laws of Deep ReLU and Deep Operator Network: A Theoretical Study</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a></div></td>
-<td>Hao Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00357">2410.00357</a></td>
 </tr>
 </tbody></table>

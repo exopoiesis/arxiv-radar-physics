@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>data-assimilation — all</h1>
-  <span class="paper-count">279 papers</span>
+  <span class="paper-count">272 papers</span>
   <nav class="window-nav"><a href="data-assimilation-7d.html">7d</a> <a href="data-assimilation-30d.html">30d</a> <a href="data-assimilation-90d.html">90d</a> <a href="data-assimilation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1646,47 +1646,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04140.html">Bayesian inference for geophysical fluid dynamics using generative models</a></div><div class="paper-tags"><a href="oceanography-all.html">oceanography</a></div></td>
 <td>Alexander Lobbe et al.</td>
 <td><a href="http://arxiv.org/abs/2411.04140">2411.04140</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20884.html">Super-resolution with dynamics in the loss</a></div></td>
-<td>Jacob Page</td>
-<td><a href="http://arxiv.org/abs/2410.20884">2410.20884</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20118.html">GeoFUSE: A High-Efficiency Surrogate Model for Seawater Intrusion Prediction and Uncertainty Reduction</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Su Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20118">2410.20118</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16415.html">On conditional diffusion models for PDE simulations</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a> · <a href="inverse-problems-all.html">inverse-problems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Aliaksandra Shysheya et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16415">2410.16415</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16420.html">BI-EqNO: Generalized Approximate Bayesian Inference with an Equivariant Neural Operator Framework</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Xu-Hui Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16420">2410.16420</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14018.html">Toward a Real-Time Digital Twin Framework for Infection Mitigation During Air Travel</a></div><div class="paper-tags"><a href="symbolic-regression-all.html">symbolic-regression</a></div></td>
-<td>Ashok Srinivasan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14018">2410.14018</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11545.html">A model learning framework for inferring the dynamics of transmission rate depending on exogenous variables for epidemic forecasts</a></div><div class="paper-tags"><a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Giovanni Ziarelli et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11545">2410.11545</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09109.html">Compressing high-resolution data through latent representation encoding for downscaling large-scale AI weather forecast model</a></div></td>
-<td>Qian Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09109">2410.09109</a></td>
 </tr>
 </tbody></table>

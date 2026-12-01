@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>symbolic-regression — all</h1>
-  <span class="paper-count">337 papers</span>
+  <span class="paper-count">334 papers</span>
   <nav class="window-nav"><a href="symbolic-regression-7d.html">7d</a> <a href="symbolic-regression-30d.html">30d</a> <a href="symbolic-regression-90d.html">90d</a> <a href="symbolic-regression-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2018,23 +2018,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03358.html">SPINEX_ Symbolic Regression: Similarity-based Symbolic Regression with Explainable Neighbors Exploration</a></div></td>
 <td>MZ Naser et al.</td>
 <td><a href="http://arxiv.org/abs/2411.03358">2411.03358</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14018.html">Toward a Real-Time Digital Twin Framework for Infection Mitigation During Air Travel</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Ashok Srinivasan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14018">2410.14018</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10657.html">AutoTurb: Using Large Language Models for Automatic Algebraic Model Discovery of Turbulence Closure</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="rans-all.html">rans</a> · <a href="turbulence-modeling-all.html">turbulence-modeling</a></div></td>
-<td>Yu Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10657">2410.10657</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08137.html">Generalized Fixed-Depth Prefix and Postfix Symbolic Regression Grammars</a></div><div class="paper-tags"><a href="scientific-discovery-all.html">scientific-discovery</a></div></td>
-<td>Edward Finkelstein</td>
-<td><a href="http://arxiv.org/abs/2410.08137">2410.08137</a></td>
 </tr>
 </tbody></table>

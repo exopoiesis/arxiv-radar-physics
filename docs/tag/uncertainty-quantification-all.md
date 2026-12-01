@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>uncertainty-quantification — all</h1>
-  <span class="paper-count">946 papers</span>
+  <span class="paper-count">927 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5576,119 +5576,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11225.html">Statistical Inference in Tensor Completion: Optimal Uncertainty Quantification and Statistical-to-Computational Gaps</a></div></td>
 <td>Wanteng Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2410.11225">2410.11225</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.24162.html">Conformalized Prediction of Post-Fault Voltage Trajectories Using Pre-trained and Finetuned Attention-Driven Neural Operators</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a></div></td>
-<td>Amirhossein Mollaali et al.</td>
-<td><a href="http://arxiv.org/abs/2410.24162">2410.24162</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23482.html">Multi-fidelity Machine Learning for Uncertainty Quantification and Optimization</a></div></td>
-<td>Ruda Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23482">2410.23482</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.06013.html">Variational Inference for Acceleration of SN Ia Photometric Distance Estimation with BayeSN</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="cosmology-all.html">cosmology</a></div></td>
-<td>Ana Sofía M. Uzsoy et al.</td>
-<td><a href="http://arxiv.org/abs/2405.06013">2405.06013</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20331.html">Embedded Nonlocal Operator Regression (ENOR): Quantifying model error in learning nonlocal operators</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Yiming Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20331">2410.20331</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20118.html">GeoFUSE: A High-Efficiency Surrogate Model for Seawater Intrusion Prediction and Uncertainty Reduction</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Su Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20118">2410.20118</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19269.html">Towards next-generation optical potentials for nuclear reactions and structure calculations</a></div></td>
-<td>Salvatore Simone Perrotta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19269">2410.19269</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19478.html">Physics-based inverse modeling of battery degradation with Bayesian methods</a></div></td>
-<td>Micha C. J. Philipp et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19478">2410.19478</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13228.html">From PINNs to PIKANs: Recent Advances in Physics-Informed Machine Learning</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Juan Diego Toscano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13228">2410.13228</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03329.html">An Integrated Framework for Uncertainty Quantification in High Temperature Gas Cooled Reactors using the HCP Time-dependent Multiphysics code and Dakota toolkit</a></div></td>
-<td>W. Osman et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03329">2411.03329</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14296.html">Unfolding the Network of Peer Grades: A Latent Variable Approach</a></div></td>
-<td>Giuseppe Mignemi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14296">2410.14296</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13368.html">Observation of the Singly Cabibbo-Suppressed Decay $Λ_c^{+}\to pπ^0$</a></div></td>
-<td>BESIII Collaboration et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13368">2410.13368</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14076.html">popclass: a python package for classifying microlensing events</a></div></td>
-<td>Greg Sallaberry et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14076">2410.14076</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19782.html">Data-Driven Uncertainty-Aware Forecasting of Sea Ice Conditions in the Gulf of Ob Based on Satellite Radar Imagery</a></div></td>
-<td>Stefan Maria Ailuro et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19782">2410.19782</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03804.html">Simplifying FFT-based methods for solid mechanics with automatic differentiation</a></div></td>
-<td>Mohit Pundir et al.</td>
-<td><a href="http://arxiv.org/abs/2408.03804">2408.03804</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.14105.html">Barrier discharges in CO$_2$ -- optical emission spectra analysis and E/N determination from intensity ratio</a></div></td>
-<td>Tomáš Hoder et al.</td>
-<td><a href="http://arxiv.org/abs/2406.14105">2406.14105</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01687.html">Uncertainty Quantification with Bayesian Higher Order ReLU KANs</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>James Giroux et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01687">2410.01687</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01218.html">An uncertainty-aware Digital Shadow for underground multimodal CO2 storage monitoring</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Abhinav Prakash Gahlot et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01218">2410.01218</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01793.html">Thermodynamic Bayesian Inference</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Maxwell Aifer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01793">2410.01793</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02079.html">Deep Generative Modeling for Identification of Noisy, Non-Stationary Dynamical Systems</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
-<td>Doris Voina et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02079">2410.02079</a></td>
 </tr>
 </tbody></table>

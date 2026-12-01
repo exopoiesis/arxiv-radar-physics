@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>crystal-structure-prediction — all</h1>
-  <span class="paper-count">82 papers</span>
+  <span class="paper-count">80 papers</span>
   <nav class="window-nav"><a href="crystal-structure-prediction-7d.html">7d</a> <a href="crystal-structure-prediction-30d.html">30d</a> <a href="crystal-structure-prediction-90d.html">90d</a> <a href="crystal-structure-prediction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -494,17 +494,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.10814.html">Data-driven prediction of structure of metal-organic frameworks</a></div></td>
 <td>Elizaveta Yakovenko et al.</td>
 <td><a href="http://arxiv.org/abs/2408.10814">2408.10814</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03484.html">Accelerating Structure Prediction of Molecular Crystals using Actively Trained Moment Tensor Potential</a></div></td>
-<td>Nikita Rybin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03484">2410.03484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01641.html">A method for the automatic generation of a minimal basis set of structural templates for material phase-space exploration</a></div><div class="paper-tags"><a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Caja Annweiler et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01641">2410.01641</a></td>
 </tr>
 </tbody></table>

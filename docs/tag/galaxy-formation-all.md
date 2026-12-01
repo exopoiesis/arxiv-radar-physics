@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>galaxy-formation — all</h1>
-  <span class="paper-count">81 papers</span>
+  <span class="paper-count">78 papers</span>
   <nav class="window-nav"><a href="galaxy-formation-7d.html">7d</a> <a href="galaxy-formation-30d.html">30d</a> <a href="galaxy-formation-90d.html">90d</a> <a href="galaxy-formation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -482,23 +482,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.15324.html">The effects of different cooling and heating function models on a simulated analog of NGC300</a></div></td>
 <td>David Robinson et al.</td>
 <td><a href="http://arxiv.org/abs/2412.15324">2412.15324</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.24069.html">Simulation-based inference of the 2D ex-situ stellar mass fraction distribution of galaxies using variational autoencoders</a></div></td>
-<td>Eirini Angeloudi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.24069">2410.24069</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17844.html">Exploring the halo-galaxy connection with probabilistic approaches</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a> · <a href="normalizing-flows-all.html">normalizing-flows</a></div></td>
-<td>Natália V. N. Rodrigues et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17844">2410.17844</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06736.html">Photometric Analysis for Predicting Star Formation Rates in Large Galaxies Using Machine Learning and Deep Learning Techniques</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a></div></td>
-<td>Satvik Raghav et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06736">2410.06736</a></td>
 </tr>
 </tbody></table>

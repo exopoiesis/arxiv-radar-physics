@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>koopman-operator — all</h1>
-  <span class="paper-count">149 papers</span>
+  <span class="paper-count">147 papers</span>
   <nav class="window-nav"><a href="koopman-operator-7d.html">7d</a> <a href="koopman-operator-30d.html">30d</a> <a href="koopman-operator-90d.html">90d</a> <a href="koopman-operator-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -896,17 +896,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16605.html">Extensions of the Path-integral formula for computation of Koopman eigenfunctions</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
 <td>Shankar A. Deka et al.</td>
 <td><a href="http://arxiv.org/abs/2411.16605">2411.16605</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00198.html">Kernel Operator-Theoretic Bayesian Filter for Nonlinear Dynamical Systems</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
-<td>Kan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00198">2411.00198</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.09920.html">Multi-Step Embed to Control: A Novel Deep Learning-based Approach for Surrogate Modelling in Reservoir Simulation</a></div><div class="paper-tags"><a href="reduced-order-modeling-all.html">reduced-order-modeling</a></div></td>
-<td>Jungang Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2409.09920">2409.09920</a></td>
 </tr>
 </tbody></table>

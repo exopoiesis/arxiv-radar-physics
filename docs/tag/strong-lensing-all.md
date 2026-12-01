@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>strong-lensing — all</h1>
-  <span class="paper-count">41 papers</span>
+  <span class="paper-count">39 papers</span>
   <nav class="window-nav"><a href="strong-lensing-7d.html">7d</a> <a href="strong-lensing-30d.html">30d</a> <a href="strong-lensing-90d.html">90d</a> <a href="strong-lensing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -248,17 +248,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12453.html">Using time series to identify strongly-lensed gravitational waves with deep learning</a></div></td>
 <td>Arthur Offermans et al.</td>
 <td><a href="http://arxiv.org/abs/2411.12453">2411.12453</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16347.html">Domain-Adaptive Neural Posterior Estimation for Strong Gravitational Lens Analysis</a></div><div class="paper-tags"><a href="cosmology-all.html">cosmology</a></div></td>
-<td>Paxson Swierc et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16347">2410.16347</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02936.html">Galaxy-Galaxy Strong Lensing with U-Net (GGSL-UNet). I. Extracting 2-Dimensional Information from Multi-Band Images in Ground and Space Observations</a></div></td>
-<td>Fucheng Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02936">2410.02936</a></td>
 </tr>
 </tbody></table>

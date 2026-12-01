@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>phase-transitions — all</h1>
-  <span class="paper-count">282 papers</span>
+  <span class="paper-count">277 papers</span>
   <nav class="window-nav"><a href="phase-transitions-7d.html">7d</a> <a href="phase-transitions-30d.html">30d</a> <a href="phase-transitions-90d.html">90d</a> <a href="phase-transitions-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1676,35 +1676,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04537.html">The tricritical point of tricritical directed percolation is determined based on neural network</a></div></td>
 <td>Feng Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2411.04537">2411.04537</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.08693.html">Boolean SK Model</a></div></td>
-<td>Linda Albanese et al.</td>
-<td><a href="http://arxiv.org/abs/2409.08693">2409.08693</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15246.html">Convolutional Neural Network analysis of optical texture patterns in liquid-crystal skyrmions</a></div></td>
-<td>J. Terroa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15246">2410.15246</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.05335.html">Critical Phase Transition in Large Language Models</a></div></td>
-<td>Kai Nakaishi et al.</td>
-<td><a href="http://arxiv.org/abs/2406.05335">2406.05335</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.07215.html">Can Large Language Models Reason? A Characterization via 3-SAT</a></div></td>
-<td>Rishi Hazra et al.</td>
-<td><a href="http://arxiv.org/abs/2408.07215">2408.07215</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15746.html">Dynamical Disorder in the Mesophase Ferroelectric HdabcoClO4: A Machine-Learned Force Field Study</a></div></td>
-<td>Elin Dypvik Sødahl et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15746">2410.15746</a></td>
 </tr>
 </tbody></table>

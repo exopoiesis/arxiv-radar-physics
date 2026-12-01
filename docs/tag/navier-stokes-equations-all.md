@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>navier-stokes-equations — all</h1>
-  <span class="paper-count">157 papers</span>
+  <span class="paper-count">153 papers</span>
   <nav class="window-nav"><a href="navier-stokes-equations-7d.html">7d</a> <a href="navier-stokes-equations-30d.html">30d</a> <a href="navier-stokes-equations-90d.html">90d</a> <a href="navier-stokes-equations-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -932,29 +932,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04098.html">Interpretable and Efficient Data-driven Discovery and Control of Distributed Systems</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
 <td>Florian Wolf et al.</td>
 <td><a href="http://arxiv.org/abs/2411.04098">2411.04098</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13154.html">Quantum-Inspired Stochastic Modeling and Regularity in Turbulent Fluid Dynamics</a></div></td>
-<td>Rômulo Damasclin Chaves dos Santos et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13154">2410.13154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06282.html">A novel data-driven method for augmenting turbulence modeling for unsteady cavitating flows</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="les-all.html">les</a> · <a href="rans-all.html">rans</a></div></td>
-<td>Dhruv Apte et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06282">2410.06282</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05473.html">Sparsity of Fourier mass of passively advected scalars in the Batchelor regime</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Alex Blumenthal et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05473">2410.05473</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11617.html">M$^{2}$M: Learning controllable Multi of experts and multi-scale operators are the Partial Differential Equations need</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Aoming Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11617">2410.11617</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>scientific-machine-learning — all</h1>
-  <span class="paper-count">345 papers</span>
+  <span class="paper-count">336 papers</span>
   <nav class="window-nav"><a href="scientific-machine-learning-7d.html">7d</a> <a href="scientific-machine-learning-30d.html">30d</a> <a href="scientific-machine-learning-90d.html">90d</a> <a href="scientific-machine-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2030,59 +2030,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00742.html">Modern, Efficient, and Differentiable Transport Equation Models using JAX: Applications to Population Balance Equations</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
 <td>Mohammed Alsubeihi et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00742">2411.00742</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20592.html">Neural Network-Enhanced Disease Spread Dynamics Over Time and Space</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Randy L. Caga-anan</td>
-<td><a href="http://arxiv.org/abs/2410.20592">2410.20592</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13228.html">From PINNs to PIKANs: Recent Advances in Physics-Informed Machine Learning</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Juan Diego Toscano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13228">2410.13228</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14998.html">A comparative study of NeuralODE and Universal ODE approaches to solving Chandrasekhar White Dwarf equation</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Raymundo Vazquez Martinez et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14998">2410.14998</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14347.html">A Scientific Machine Learning Approach for Predicting and Forecasting Battery Degradation in Electric Vehicles</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Sharv Murgai et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14347">2410.14347</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13141.html">Federated scientific machine learning for approximating functions and solving differential equations with data heterogeneity</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="pde-learning-all.html">pde-learning</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="sciml-all.html">sciml</a></div></td>
-<td>Handi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13141">2410.13141</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12178.html">Model Balancing Helps Low-data Training and Fine-tuning</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Zihang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12178">2410.12178</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11545.html">A model learning framework for inferring the dynamics of transmission rate depending on exogenous variables for epidemic forecasts</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Giovanni Ziarelli et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11545">2410.11545</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09663.html">Optimal Inferential Control of Convolutional Neural Networks</a></div></td>
-<td>Ali Vaziri et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09663">2410.09663</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06452.html">Modeling chaotic Lorenz ODE System using Scientific Machine Learning</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Sameera S Kashyap et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06452">2410.06452</a></td>
 </tr>
 </tbody></table>

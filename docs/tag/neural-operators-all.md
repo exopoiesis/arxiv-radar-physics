@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>neural-operators — all</h1>
-  <span class="paper-count">704 papers</span>
+  <span class="paper-count">694 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4178,65 +4178,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11858.html">Assessing AI-Enhanced Single-Sweep Approximations for Problems with Forward-Peaked Scattering in Slab Geometry</a></div></td>
 <td>Japan K. Patel et al.</td>
 <td><a href="http://arxiv.org/abs/2411.11858">2411.11858</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21025.html">Physics-informed Partitioned Coupled Neural Operator for Complex Networks</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Weidong Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21025">2410.21025</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21481.html">A Mathematical Analysis of Neural Operator Behaviors</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Vu-Anh Le et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21481">2410.21481</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12280.html">A Numerical Study of Chaotic Dynamics of K-S Equation with FNOs</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Surbhi Khetrapal et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12280">2410.12280</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13018.html">Learning Representations for Reasoning: Generalizing Across Diverse Structures</a></div></td>
-<td>Zhaocheng Zhu</td>
-<td><a href="http://arxiv.org/abs/2410.13018">2410.13018</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04655.html">Graph Fourier Neural Kernels (G-FuNK): Learning Solutions of Nonlinear Diffusive Parametric PDEs on Multiple Domains</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Shane E. Loeffler et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04655">2410.04655</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07472.html">Exploring the design space of deep-learning-based weather forecasting systems</a></div><div class="paper-tags"><a href="weather-forecasting-all.html">weather-forecasting</a></div></td>
-<td>Shoaib Ahmed Siddiqui et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07472">2410.07472</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05572.html">Improved deep learning of chaotic dynamical systems with multistep penalty losses</a></div><div class="paper-tags"><a href="chaotic-systems-all.html">chaotic-systems</a></div></td>
-<td>Dibyajyoti Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05572">2410.05572</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02151.html">Quantitative Approximation for Neural Operators in Nonlinear Parabolic Equations</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Takashi Furuya et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02151">2410.02151</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08473.html">Strategies for Pretraining Neural Operators</a></div></td>
-<td>Anthony Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08473">2406.08473</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11617.html">M$^{2}$M: Learning controllable Multi of experts and multi-scale operators are the Partial Differential Equations need</a></div><div class="paper-tags"><a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Aoming Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11617">2410.11617</a></td>
 </tr>
 </tbody></table>

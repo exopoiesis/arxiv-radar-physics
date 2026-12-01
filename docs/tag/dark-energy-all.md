@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dark-energy — all</h1>
-  <span class="paper-count">214 papers</span>
+  <span class="paper-count">206 papers</span>
   <nav class="window-nav"><a href="dark-energy-7d.html">7d</a> <a href="dark-energy-30d.html">30d</a> <a href="dark-energy-90d.html">90d</a> <a href="dark-energy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1250,53 +1250,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02490.html">Model-independent cosmology with joint observations of gravitational waves and $γ$-ray bursts</a></div></td>
 <td>Andrea Cozzumbo et al.</td>
 <td><a href="http://arxiv.org/abs/2411.02490">2411.02490</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.03585.html">Extragalactic Stellar Tidal Streams: Observations meet Simulation</a></div><div class="paper-tags"><a href="cosmological-simulations-all.html">cosmological-simulations</a></div></td>
-<td>Juan Miro-Carretero et al.</td>
-<td><a href="http://arxiv.org/abs/2409.03585">2409.03585</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.13991.html">Accurately Estimating Redshifts from CSST Slitless Spectroscopic Survey using Deep Learning</a></div></td>
-<td>Xingchen Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2407.13991">2407.13991</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14623.html">syren-new: Precise formulae for the linear and nonlinear matter power spectra with massive neutrinos and dynamical dark energy</a></div></td>
-<td>Ce Sui et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14623">2410.14623</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.03293.html">Deep Learning and genetic algorithms for cosmological Bayesian inference speed-up</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Isidro Gómez-Vargas et al.</td>
-<td><a href="http://arxiv.org/abs/2405.03293">2405.03293</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10616.html">Field-level cosmological model selection: field-level simulation-based inference for Stage IV cosmic shear can distinguish dynamical dark energy</a></div></td>
-<td>A. Spurio Mancini et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10616">2410.10616</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06687.html">CombineHarvesterFlow: Joint Probe Analysis Made Easy with Normalizing Flows</a></div><div class="paper-tags"><a href="normalizing-flows-all.html">normalizing-flows</a></div></td>
-<td>Peter L. Taylor et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06687">2406.06687</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05226.html">The e-MANTIS emulator: fast and accurate predictions of the halo mass function in $f(R)$CDM and $w$CDM cosmologies</a></div></td>
-<td>I. Sáez-Casares et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05226">2410.05226</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.10312.html">KiDS-1000 and DES-Y1 combined: Cosmology from peak count statistics</a></div></td>
-<td>Joachim Harnois-Deraps et al.</td>
-<td><a href="http://arxiv.org/abs/2405.10312">2405.10312</a></td>
 </tr>
 </tbody></table>

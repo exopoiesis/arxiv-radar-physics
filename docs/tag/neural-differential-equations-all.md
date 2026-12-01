@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>neural-differential-equations — all</h1>
-  <span class="paper-count">33 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="neural-differential-equations-7d.html">7d</a> <a href="neural-differential-equations-30d.html">30d</a> <a href="neural-differential-equations-90d.html">90d</a> <a href="neural-differential-equations-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -200,17 +200,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.16503.html">Integrating GNN and Neural ODEs for Estimating Non-Reciprocal Two-Body Interactions in Mixed-Species Collective Motion</a></div></td>
 <td>Masahito Uwamichi et al.</td>
 <td><a href="http://arxiv.org/abs/2405.16503">2405.16503</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23667.html">Projected Neural Differential Equations for Learning Constrained Dynamics</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
-<td>Alistair White et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23667">2410.23667</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01786.html">Learning To Solve Differential Equation Constrained Optimization Problems</a></div></td>
-<td>Vincenzo Di Vito et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01786">2410.01786</a></td>
 </tr>
 </tbody></table>

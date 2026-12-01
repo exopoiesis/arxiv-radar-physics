@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>weather-forecasting — all</h1>
-  <span class="paper-count">327 papers</span>
+  <span class="paper-count">317 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <a href="weather-forecasting-30d.html">30d</a> <a href="weather-forecasting-90d.html">90d</a> <a href="weather-forecasting-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1916,65 +1916,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04554.html">Peri-midFormer: Periodic Pyramid Transformer for Time Series Analysis</a></div><div class="paper-tags"><a href="anomaly-detection-all.html">anomaly-detection</a></div></td>
 <td>Qiang Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.04554">2411.04554</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23157.html">Global Simulation of the Solar Wind: A Comparison With Parker Solar Probe Observations During 2018-2022</a></div><div class="paper-tags"><a href="mhd-all.html">mhd</a></div></td>
-<td>Chin-Chun Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23157">2410.23157</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20843.html">Generative Simulations of The Solar Corona Evolution With Denoising Diffusion : Proof of Concept</a></div></td>
-<td>Grégoire Francisco et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20843">2410.20843</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04759.html">Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks</a></div></td>
-<td>Joel Oskarsson et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04759">2406.04759</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18904.html">Modulated Adaptive Fourier Neural Operators for Temporal Interpolation of Weather Forecasts</a></div></td>
-<td>Jussi Leinonen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18904">2410.18904</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14963.html">Deep Learning for Weather Forecasting: A CNN-LSTM Hybrid Model for Predicting Historical Temperature Data</a></div></td>
-<td>Yuhao Gong et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14963">2410.14963</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08637.html">Unsupervised Learning of Spatio-Temporal Patterns in Spiking Neuronal Networks</a></div></td>
-<td>Florian Feiler et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08637">2410.08637</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04539.html">YanTian: An Application Platform for AI Global Weather Forecasting Models</a></div></td>
-<td>Wencong Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04539">2410.04539</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06731.html">Gridded Transformer Neural Processes for Large Unstructured Spatio-Temporal Data</a></div></td>
-<td>Matthew Ashman et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06731">2410.06731</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06560.html">Mitigating Time Discretization Challenges with WeatherODE: A Sandwich Physics-Driven Neural ODE for Weather Forecasting</a></div></td>
-<td>Peiyuan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06560">2410.06560</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07472.html">Exploring the design space of deep-learning-based weather forecasting systems</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a></div></td>
-<td>Shoaib Ahmed Siddiqui et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07472">2410.07472</a></td>
 </tr>
 </tbody></table>

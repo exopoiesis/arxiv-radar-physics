@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chaotic-systems — all</h1>
-  <span class="paper-count">114 papers</span>
+  <span class="paper-count">107 papers</span>
   <nav class="window-nav"><a href="chaotic-systems-7d.html">7d</a> <a href="chaotic-systems-30d.html">30d</a> <a href="chaotic-systems-90d.html">90d</a> <a href="chaotic-systems-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -656,47 +656,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.09886.html">Memory-Augmented Hybrid Quantum Reservoir Computing</a></div></td>
 <td>J. Settino et al.</td>
 <td><a href="http://arxiv.org/abs/2409.09886">2409.09886</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21222.html">Reconstructing dynamics from sparse observations with no training on target system</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
-<td>Zheng-Meng Zhai et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21222">2410.21222</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.03390.html">Prediction of chaotic dynamics and extreme events: A recurrence-free quantum reservoir computing approach</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Osama Ahmed et al.</td>
-<td><a href="http://arxiv.org/abs/2405.03390">2405.03390</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18003.html">Inferring stability properties of chaotic systems on autoencoders&#x27; latent spaces</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Elise Özalp et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18003">2410.18003</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.00568.html">Divide And Conquer: Learning Chaotic Dynamical Systems With Multistep Penalty Neural Ordinary Differential Equations</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
-<td>Dibyajyoti Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2407.00568">2407.00568</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05572.html">Improved deep learning of chaotic dynamical systems with multistep penalty losses</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a></div></td>
-<td>Dibyajyoti Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05572">2410.05572</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01238.html">Data-driven prediction of large-scale spatiotemporal chaos with distributed low-dimensional models</a></div></td>
-<td>C. Ricardo Constante-Amores et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01238">2410.01238</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00480.html">Stability analysis of chaotic systems in latent spaces</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Elise Özalp et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00480">2410.00480</a></td>
 </tr>
 </tbody></table>

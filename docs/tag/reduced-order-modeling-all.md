@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>reduced-order-modeling — all</h1>
-  <span class="paper-count">77 papers</span>
+  <span class="paper-count">75 papers</span>
   <nav class="window-nav"><a href="reduced-order-modeling-7d.html">7d</a> <a href="reduced-order-modeling-30d.html">30d</a> <a href="reduced-order-modeling-90d.html">90d</a> <a href="reduced-order-modeling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -464,17 +464,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00785.html">Proper Latent Decomposition</a></div></td>
 <td>Daniel Kelshaw et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00785">2412.00785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.03789.html">Enhancing Graph U-Nets for Mesh-Agnostic Spatio-Temporal Flow Prediction</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-all.html">computational-fluid-dynamics</a></div></td>
-<td>Sunwoong Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2406.03789">2406.03789</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.09920.html">Multi-Step Embed to Control: A Novel Deep Learning-based Approach for Surrogate Modelling in Reservoir Simulation</a></div><div class="paper-tags"><a href="koopman-operator-all.html">koopman-operator</a></div></td>
-<td>Jungang Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2409.09920">2409.09920</a></td>
 </tr>
 </tbody></table>

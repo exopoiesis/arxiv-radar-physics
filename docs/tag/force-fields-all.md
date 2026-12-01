@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>force-fields — all</h1>
-  <span class="paper-count">186 papers</span>
+  <span class="paper-count">181 papers</span>
   <nav class="window-nav"><a href="force-fields-7d.html">7d</a> <a href="force-fields-30d.html">30d</a> <a href="force-fields-90d.html">90d</a> <a href="force-fields-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1100,35 +1100,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04807.html">Diabatic states of charge transfer with constrained charge equilibration</a></div></td>
 <td>Sohang Kundu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.04807">2411.04807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.17595.html">Density-Based Long-Range Electrostatic Descriptors for Machine Learning Force Fields</a></div></td>
-<td>Carolin Faller et al.</td>
-<td><a href="http://arxiv.org/abs/2406.17595">2406.17595</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18101.html">Molecular Dynamics and Machine Learning Unlock Possibilities in Beauty Design -- A Perspective</a></div></td>
-<td>Yuzhi Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18101">2410.18101</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20470.html">Hamiltonian Score Matching and Generative Flows</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Peter Holderrieth et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20470">2410.20470</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05019.html">Enhancing Accuracy and Feature Insights in Hydration Free Energy Predictions for Small Molecules with Machine Learning</a></div></td>
-<td>Mingjun Han et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05019">2411.05019</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03921.html">Scaling Graph Neural Networks to Large Proteins</a></div></td>
-<td>Justin Airas et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03921">2410.03921</a></td>
 </tr>
 </tbody></table>

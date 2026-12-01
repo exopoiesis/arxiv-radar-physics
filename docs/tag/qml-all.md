@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>qml — all</h1>
-  <span class="paper-count">352 papers</span>
+  <span class="paper-count">342 papers</span>
   <nav class="window-nav"><a href="qml-7d.html">7d</a> <a href="qml-30d.html">30d</a> <a href="qml-90d.html">90d</a> <a href="qml-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2066,65 +2066,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01822.html">Distribution alignment based transfer fusion frameworks on quantum devices for seeking quantum advantages</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
 <td>Xi He et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01822">2411.01822</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23940.html">Quantum Deep Equilibrium Models</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a> · <a href="variational-quantum-algorithms-all.html">variational-quantum-algorithms</a></div></td>
-<td>Philipp Schleich et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23940">2410.23940</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21339.html">Machine Learning and Quantum Intelligence for Health Data Scenarios</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Sanjeev Naguleswaran</td>
-<td><a href="http://arxiv.org/abs/2410.21339">2410.21339</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18618.html">Adiabatic training for Variational Quantum Algorithms</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Ernesto Acosta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18618">2410.18618</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09250.html">Quantum-Trained Convolutional Neural Network for Deepfake Audio Detection</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Chu-Hsuan Abraham Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09250">2410.09250</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05777.html">Integrated Encoding and Quantization to Enhance Quanvolutional Neural Networks</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Daniele Lizzio Bosco et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05777">2410.05777</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18338.html">AQMLator -- An Auto Quantum Machine Learning E-Platform</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Tomasz Rybotycki et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18338">2409.18338</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16308.html">QML-IDS: Quantum Machine Learning Intrusion Detection System</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Diego Abreu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16308">2410.16308</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02998.html">Q-SCALE: Quantum computing-based Sensor Calibration for Advanced Learning and Efficiency</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Lorenzo Bergadano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02998">2410.02998</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02085.html">Multi-Omic and Quantum Machine Learning Integration for Lung Subtypes Classification</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Mandeep Kaur Saggi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02085">2410.02085</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.10932.html">Early Detection of Coronary Heart Disease Using Hybrid Quantum Machine Learning Approach</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Mehroush Banday et al.</td>
-<td><a href="http://arxiv.org/abs/2409.10932">2409.10932</a></td>
 </tr>
 </tbody></table>

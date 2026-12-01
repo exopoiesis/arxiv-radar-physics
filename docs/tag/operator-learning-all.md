@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>operator-learning — all</h1>
-  <span class="paper-count">453 papers</span>
+  <span class="paper-count">444 papers</span>
   <nav class="window-nav"><a href="operator-learning-7d.html">7d</a> <a href="operator-learning-30d.html">30d</a> <a href="operator-learning-90d.html">90d</a> <a href="operator-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2678,59 +2678,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.14558.html">FUSE: Fast Unified Simulation and Estimation for PDEs</a></div></td>
 <td>Levi E. Lingsch et al.</td>
 <td><a href="http://arxiv.org/abs/2405.14558">2405.14558</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.13928.html">Optimal deep learning of holomorphic operators between Banach spaces</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Ben Adcock et al.</td>
-<td><a href="http://arxiv.org/abs/2406.13928">2406.13928</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20951.html">Neural Hamilton: Can A.I. Understand Hamiltonian Mechanics?</a></div></td>
-<td>Tae-Geun Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20951">2410.20951</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14528.html">Domain Adaptive Safety Filters via Deep Operator Learning</a></div></td>
-<td>Lakshmideepakreddy Manda et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14528">2410.14528</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.15992.html">Data Complexity Estimates for Operator Learning</a></div></td>
-<td>Nikola B. Kovachki et al.</td>
-<td><a href="http://arxiv.org/abs/2405.15992">2405.15992</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12925.html">Stochastic Operator Learning for Chemistry in Non-Equilibrium Flows</a></div></td>
-<td>Mridula Kuppa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12925">2410.12925</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20706.html">Super Resolution Based on Deep Operator Networks</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Siyuan Yang</td>
-<td><a href="http://arxiv.org/abs/2410.20706">2410.20706</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06308.html">Quantifying Training Difficulty and Accelerating Convergence in Neural Network-Based PDE Solvers</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Chuqi Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06308">2410.06308</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00357.html">Neural Scaling Laws of Deep ReLU and Deep Operator Network: A Theoretical Study</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a></div></td>
-<td>Hao Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00357">2410.00357</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01065.html">Structure-Preserving Operator Learning</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Nacime Bouziani et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01065">2410.01065</a></td>
 </tr>
 </tbody></table>

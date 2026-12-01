@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>rom — all</h1>
-  <span class="paper-count">103 papers</span>
+  <span class="paper-count">100 papers</span>
   <nav class="window-nav"><a href="rom-7d.html">7d</a> <a href="rom-30d.html">30d</a> <a href="rom-90d.html">90d</a> <a href="rom-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -614,23 +614,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08750.html">Optimal Transport-Based Displacement Interpolation with Data Augmentation for Reduced Order Modeling of Nonlinear Dynamical Systems</a></div></td>
 <td>Moaad Khamlich et al.</td>
 <td><a href="http://arxiv.org/abs/2411.08750">2411.08750</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22679.html">Practical and Accurate Reconstruction of an Illuminant&#x27;s Spectral Power Distribution for Inverse Rendering Pipelines</a></div></td>
-<td>Parisha Joshi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22679">2410.22679</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21583.html">Scalable physics-guided data-driven component model reduction for steady Navier-Stokes flow</a></div></td>
-<td>Seung Whan Chung et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21583">2410.21583</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.01433.html">Domain Decomposition-based coupling of Operator Inference reduced order models via the Schwarz alternating method</a></div></td>
-<td>Ian Moore et al.</td>
-<td><a href="http://arxiv.org/abs/2409.01433">2409.01433</a></td>
 </tr>
 </tbody></table>

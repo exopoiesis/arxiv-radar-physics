@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>high-energy-physics — all</h1>
-  <span class="paper-count">71 papers</span>
+  <span class="paper-count">67 papers</span>
   <nav class="window-nav"><a href="high-energy-physics-7d.html">7d</a> <a href="high-energy-physics-30d.html">30d</a> <a href="high-energy-physics-90d.html">90d</a> <a href="high-energy-physics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -416,29 +416,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.05333.html">Learning Symmetry-Independent Jet Representations via Jet-Based Joint Embedding Predictive Architecture</a></div><div class="paper-tags"><a href="jet-tagging-all.html">jet-tagging</a></div></td>
 <td>Subash Katel et al.</td>
 <td><a href="http://arxiv.org/abs/2412.05333">2412.05333</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.02888.html">HEP ML Lab: An end-to-end framework for applying machine learning into phenomenology studies</a></div><div class="paper-tags"><a href="hep-all.html">hep</a></div></td>
-<td>Jing Li et al.</td>
-<td><a href="http://arxiv.org/abs/2405.02888">2405.02888</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15222.html">AutoFLUKA: A Large Language Model Based Framework for Automating Monte Carlo Simulations in FLUKA</a></div></td>
-<td>Zavier Ndum Ndum et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15222">2410.15222</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13947.html">MACK: Mismodeling Addressed with Contrastive Knowledge</a></div></td>
-<td>Liam Rankin Sheldon et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13947">2410.13947</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.06788.html">A unified machine learning approach for reconstructing hadronically decaying tau leptons</a></div><div class="paper-tags"><a href="detector-simulation-all.html">detector-simulation</a> · <a href="jet-tagging-all.html">jet-tagging</a> · <a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Laurits Tani et al.</td>
-<td><a href="http://arxiv.org/abs/2407.06788">2407.06788</a></td>
 </tr>
 </tbody></table>

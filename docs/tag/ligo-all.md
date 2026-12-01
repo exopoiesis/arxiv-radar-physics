@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>ligo — all</h1>
-  <span class="paper-count">150 papers</span>
+  <span class="paper-count">144 papers</span>
   <nav class="window-nav"><a href="ligo-7d.html">7d</a> <a href="ligo-30d.html">30d</a> <a href="ligo-90d.html">90d</a> <a href="ligo-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -878,41 +878,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.16414.html">Enhancing search pipelines for short gravitational wave transients with Gaussian mixture modelling</a></div></td>
 <td>Leigh Smith et al.</td>
 <td><a href="http://arxiv.org/abs/2407.16414">2407.16414</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20269.html">Machine Learning based Glitch Veto for inspiral binary merger signals using Linear Chirp Transform</a></div></td>
-<td>N. Arutkeerthi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20269">2410.20269</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19956.html">Gravitational-Wave Parameter Estimation in non-Gaussian noise using Score-Based Likelihood Characterization</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Ronan Legin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19956">2410.19956</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15513.html">Mitigating the impact of noise transients in gravitational-wave searches using reduced basis timeseries and convolutional neural networks</a></div></td>
-<td>Ryan Magee et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15513">2410.15513</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11911.html">Transfer Learning Adapts to Changing PSD in Gravitational Wave Data</a></div><div class="paper-tags"><a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
-<td>Beka Modrekiladze</td>
-<td><a href="http://arxiv.org/abs/2410.11911">2410.11911</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.10201.html">Investigating cosmic histories with a stiff era through Gravitational Waves</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Hannah Duval et al.</td>
-<td><a href="http://arxiv.org/abs/2405.10201">2405.10201</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07855.html">Robustness of Deep Learning Models to Precession in Gravitational-Wave Searches for Intermediate-Mass Black Hole Binaries</a></div></td>
-<td>Quirijn Meijer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07855">2410.07855</a></td>
 </tr>
 </tbody></table>

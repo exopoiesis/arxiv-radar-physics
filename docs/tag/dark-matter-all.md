@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dark-matter — all</h1>
-  <span class="paper-count">376 papers</span>
+  <span class="paper-count">372 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <a href="dark-matter-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2246,29 +2246,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00743.html">Decoding Dark Matter: Specialized Sparse Autoencoders for Interpreting Rare Concepts in Foundation Models</a></div></td>
 <td>Aashiq Muhamed et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00743">2411.00743</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.24082.html">First Light and Reionisation Epoch Simulations (FLARES) XVII: Learning the galaxy-halo connection at high redshifts</a></div></td>
-<td>Maxwell G. A. Maltz et al.</td>
-<td><a href="http://arxiv.org/abs/2410.24082">2410.24082</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17844.html">Exploring the halo-galaxy connection with probabilistic approaches</a></div><div class="paper-tags"><a href="galaxy-formation-all.html">galaxy-formation</a> · <a href="normalizing-flows-all.html">normalizing-flows</a></div></td>
-<td>Natália V. N. Rodrigues et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17844">2410.17844</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04755.html">Machine Learning Constraints on Dark Matter Annihilation during the Epoch of Reionization: A CNN Analysis of the 21-cm Signal</a></div></td>
-<td>Atsushi J. Nishizawa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04755">2410.04755</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00755.html">Model-independent searches of new physics in DARWIN with a semi-supervised deep learning pipeline</a></div></td>
-<td>J. Aalbers et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00755">2410.00755</a></td>
 </tr>
 </tbody></table>

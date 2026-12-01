@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>cosmology — all</h1>
-  <span class="paper-count">352 papers</span>
+  <span class="paper-count">348 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <a href="cosmology-30d.html">30d</a> <a href="cosmology-90d.html">90d</a> <a href="cosmology-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2102,29 +2102,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01233.html">A perceptron based ILC method to obtain accurate CMB B-mode angular power spectrum</a></div></td>
 <td>Sarvesh Kumar Yadav</td>
 <td><a href="http://arxiv.org/abs/2411.01233">2411.01233</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.06013.html">Variational Inference for Acceleration of SN Ia Photometric Distance Estimation with BayeSN</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Ana Sofía M. Uzsoy et al.</td>
-<td><a href="http://arxiv.org/abs/2405.06013">2405.06013</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.10707.html">High-redshift Cosmology by Gamma-Ray Bursts: an overview</a></div></td>
-<td>Giada Bargiacchi et al.</td>
-<td><a href="http://arxiv.org/abs/2408.10707">2408.10707</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16347.html">Domain-Adaptive Neural Posterior Estimation for Strong Gravitational Lens Analysis</a></div><div class="paper-tags"><a href="strong-lensing-all.html">strong-lensing</a></div></td>
-<td>Paxson Swierc et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16347">2410.16347</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10942.html">Cosmological and Astrophysical Parameter Inference from Stacked Galaxy Cluster Profiles Using CAMELS-zoomGZ</a></div></td>
-<td>Elena Hernández-Martínez et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10942">2410.10942</a></td>
 </tr>
 </tbody></table>

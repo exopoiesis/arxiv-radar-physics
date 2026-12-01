@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>astrophysics — all</h1>
-  <span class="paper-count">236 papers</span>
+  <span class="paper-count">231 papers</span>
   <nav class="window-nav"><a href="astrophysics-7d.html">7d</a> <a href="astrophysics-30d.html">30d</a> <a href="astrophysics-90d.html">90d</a> <a href="astrophysics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1400,35 +1400,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00987.html">Identifying Telescope Usage in Astrophysics Publications: A Machine Learning Framework for Institutional Research Management at Observatories</a></div></td>
 <td>Vicente Amado Olivo et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00987">2411.00987</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21076.html">Accelerated Bayesian parameter estimation and model selection for gravitational waves with normalizing flows</a></div><div class="paper-tags"><a href="normalizing-flows-all.html">normalizing-flows</a></div></td>
-<td>Alicja Polanska et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21076">2410.21076</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23971.html">Stochastic Reconstruction of Gappy Lagrangian Turbulent Signals by Conditional Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a> · <a href="plasma-physics-all.html">plasma-physics</a></div></td>
-<td>Tianyi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23971">2410.23971</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18875.html">Exploring the Universe with SNAD: Anomaly Detection in Astronomy</a></div></td>
-<td>Alina A. Volnova et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18875">2410.18875</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17322.html">Blast: a Web Application for Characterizing the Host Galaxies of Astrophysical Transients</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>D. O. Jones et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17322">2410.17322</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06736.html">Photometric Analysis for Predicting Star Formation Rates in Large Galaxies Using Machine Learning and Deep Learning Techniques</a></div><div class="paper-tags"><a href="galaxy-formation-all.html">galaxy-formation</a></div></td>
-<td>Satvik Raghav et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06736">2410.06736</a></td>
 </tr>
 </tbody></table>

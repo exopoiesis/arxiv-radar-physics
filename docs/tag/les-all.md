@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>les — all</h1>
-  <span class="paper-count">102 papers</span>
+  <span class="paper-count">100 papers</span>
   <nav class="window-nav"><a href="les-7d.html">7d</a> <a href="les-30d.html">30d</a> <a href="les-90d.html">90d</a> <a href="les-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -614,17 +614,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01885.html">Prediction of three-dimensional chemically reacting compressible turbulence based on implicit U-Net enhanced Fourier neural operator</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a></div></td>
 <td>Zhiyao Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01885">2411.01885</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13890.html">Machine Learning-Based Estimation of Superdroplet Growth Rates Using DNS Data</a></div></td>
-<td>Divyaprakash et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13890">2410.13890</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06282.html">A novel data-driven method for augmenting turbulence modeling for unsteady cavitating flows</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="rans-all.html">rans</a></div></td>
-<td>Dhruv Apte et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06282">2410.06282</a></td>
 </tr>
 </tbody></table>

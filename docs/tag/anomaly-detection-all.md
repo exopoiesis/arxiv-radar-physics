@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>anomaly-detection — all</h1>
-  <span class="paper-count">551 papers</span>
+  <span class="paper-count">542 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <a href="anomaly-detection-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3266,59 +3266,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01040.html">Identify Backdoored Model in Federated Learning via Individual Unlearning</a></div></td>
 <td>Jiahao Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01040">2411.01040</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22558.html">Unsupervised Multimodal Fusion of In-process Sensor Data for Advanced Manufacturing Process Monitoring</a></div></td>
-<td>Matthew McKinney et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22558">2410.22558</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16489.html">LLM-TS Integrator: Integrating LLM for Enhanced Time Series Modeling</a></div></td>
-<td>Can Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16489">2410.16489</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16544.html">Spatio-temporal Multivariate Cluster Evolution Analysis for Detecting and Tracking Climate Impacts</a></div></td>
-<td>Warren L. Davis et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16544">2410.16544</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12943.html">Semi-supervised Learning for Detecting Inverse Compton Emission in Galaxy Clusters</a></div></td>
-<td>Sheng-Chieh Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12943">2410.12943</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19799.html">RESISTO Project: Safeguarding the Power Grid from Meteorological Phenomena</a></div></td>
-<td>Jacob Rodríguez-Rivero et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19799">2410.19799</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03888.html">Dual-Modeling Decouple Distillation for Unsupervised Anomaly Detection</a></div></td>
-<td>Xinyue Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2408.03888">2408.03888</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04154.html">Applying Quantum Autoencoders for Time Series Anomaly Detection</a></div></td>
-<td>Robin Frehner et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04154">2410.04154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06576.html">On The Relationship between Visual Anomaly-free and Anomalous Representations</a></div></td>
-<td>Riya Sadrani et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06576">2410.06576</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02721.html">Domain-Specific Retrieval-Augmented Generation Using Vector Stores, Knowledge Graphs, and Tensor Factorization</a></div></td>
-<td>Ryan C. Barron et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02721">2410.02721</a></td>
 </tr>
 </tbody></table>

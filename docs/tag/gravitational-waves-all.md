@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>gravitational-waves — all</h1>
-  <span class="paper-count">139 papers</span>
+  <span class="paper-count">134 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <a href="gravitational-waves-90d.html">90d</a> <a href="gravitational-waves-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -818,35 +818,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.04775.html">The first catalog of candidate white dwarf-main sequence binaries in open star clusters: A new window into common envelope evolution</a></div></td>
 <td>Steffani M. Grondin et al.</td>
 <td><a href="http://arxiv.org/abs/2407.04775">2407.04775</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.11103.html">Vetting quark-star models with gravitational waves in the hierarchical Bayesian framework</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Ziming Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2409.11103">2409.11103</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.11885.html">A Trifecta of Modelling Tools: A Bayesian Binary Black Hole Model Selection combining Population Synthesis and Galaxy Formation Models</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Liana Rauf et al.</td>
-<td><a href="http://arxiv.org/abs/2406.11885">2406.11885</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11911.html">Transfer Learning Adapts to Changing PSD in Gravitational Wave Data</a></div><div class="paper-tags"><a href="ligo-all.html">ligo</a></div></td>
-<td>Beka Modrekiladze</td>
-<td><a href="http://arxiv.org/abs/2410.11911">2410.11911</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.02470.html">A neural network-based gravitational wave interpolant with applications to low-latency analyses</a></div></td>
-<td>Ryan Magee et al.</td>
-<td><a href="http://arxiv.org/abs/2408.02470">2408.02470</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08791.html">A Model-Independent Precision Test of General Relativity using LISA Bright Standard Sirens</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a></div></td>
-<td>Samsuzzaman Afroz et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08791">2406.08791</a></td>
 </tr>
 </tbody></table>

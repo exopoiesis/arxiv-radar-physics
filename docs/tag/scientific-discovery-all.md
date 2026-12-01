@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>scientific-discovery — all</h1>
-  <span class="paper-count">826 papers</span>
+  <span class="paper-count">818 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <a href="scientific-discovery-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4922,53 +4922,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00444.html">Expert-level protocol translation for self-driving labs</a></div></td>
 <td>Yu-Zhe Shi et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00444">2411.00444</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02429.html">IdeaBench: Benchmarking Large Language Models for Research Idea Generation</a></div></td>
-<td>Sikun Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02429">2411.02429</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21480.html">AiSciVision: A Framework for Specializing Large Multimodal Models in Scientific Image Classification</a></div></td>
-<td>Brendan Hogan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21480">2410.21480</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09881.html">GRRIS: a real-time intra-site observation scheduling scheme for distributed survey telescope arrays</a></div></td>
-<td>Yajie Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09881">2410.09881</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14943.html">Workflows Community Summit 2024: Future Trends and Challenges in Scientific Workflows</a></div></td>
-<td>Rafael Ferreira da Silva et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14943">2410.14943</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08137.html">Generalized Fixed-Depth Prefix and Postfix Symbolic Regression Grammars</a></div><div class="paper-tags"><a href="symbolic-regression-all.html">symbolic-regression</a></div></td>
-<td>Edward Finkelstein</td>
-<td><a href="http://arxiv.org/abs/2410.08137">2410.08137</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05663.html">Abstract Hardware Grounding towards the Automated Design of Automation Systems</a></div></td>
-<td>Yu-Zhe Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05663">2410.05663</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18982.html">O1 Replication Journey: A Strategic Progress Report -- Part 1</a></div></td>
-<td>Yiwei Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18982">2410.18982</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06769.html">DISCOVERYWORLD: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents</a></div></td>
-<td>Peter Jansen et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06769">2406.06769</a></td>
 </tr>
 </tbody></table>

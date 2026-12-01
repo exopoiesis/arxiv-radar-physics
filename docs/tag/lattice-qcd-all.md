@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>lattice-qcd — all</h1>
-  <span class="paper-count">66 papers</span>
+  <span class="paper-count">63 papers</span>
   <nav class="window-nav"><a href="lattice-qcd-7d.html">7d</a> <a href="lattice-qcd-30d.html">30d</a> <a href="lattice-qcd-90d.html">90d</a> <a href="lattice-qcd-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -392,23 +392,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03784.html">Neural Network Modeling of Heavy-Quark Potential from Holography</a></div></td>
 <td>Ou-Yang Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2408.03784">2408.03784</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23567.html">Sparse modeling study to extract spectral functions from lattice QCD data</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a></div></td>
-<td>Junichi Takahashi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23567">2410.23567</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00163.html">AI for Nuclear Physics: the EXCLAIM project</a></div></td>
-<td>Simonetta Liuti et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00163">2408.00163</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03082.html">Building Hadron Potentials from Lattice QCD with Deep Neural Networks</a></div></td>
-<td>Lingxiao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03082">2410.03082</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>computational-fluid-dynamics — all</h1>
-  <span class="paper-count">320 papers</span>
+  <span class="paper-count">315 papers</span>
   <nav class="window-nav"><a href="computational-fluid-dynamics-7d.html">7d</a> <a href="computational-fluid-dynamics-30d.html">30d</a> <a href="computational-fluid-dynamics-90d.html">90d</a> <a href="computational-fluid-dynamics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1904,35 +1904,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08122.html">Physics-Informed Neural Networks with Complementary Soft and Hard Constraints for Solving Complex Boundary Navier-Stokes Equations</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="pinns-all.html">pinns</a></div></td>
 <td>Chuyu Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2411.08122">2411.08122</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19514.html">Parametric Nonlinear Volterra Series via Machine Learning: Transonic Aerodynamics</a></div></td>
-<td>Gabriele Immordino et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19514">2410.19514</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18917.html">Using Parametric PINNs for Predicting Internal and External Turbulent Flows</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a> · <a href="rans-all.html">rans</a></div></td>
-<td>Shinjan Ghosh et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18917">2410.18917</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.03789.html">Enhancing Graph U-Nets for Mesh-Agnostic Spatio-Temporal Flow Prediction</a></div><div class="paper-tags"><a href="reduced-order-modeling-all.html">reduced-order-modeling</a></div></td>
-<td>Sunwoong Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2406.03789">2406.03789</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.04969.html">Towards aerodynamic surrogate modeling based on $β$-variational autoencoders</a></div><div class="paper-tags"><a href="surrogate-modeling-all.html">surrogate-modeling</a></div></td>
-<td>Víctor Francés-Belda et al.</td>
-<td><a href="http://arxiv.org/abs/2408.04969">2408.04969</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00422.html">Exploring Physics-Informed Neural Networks: From Fundamentals to Applications in Complex Systems</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Sai Ganga et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00422">2410.00422</a></td>
 </tr>
 </tbody></table>

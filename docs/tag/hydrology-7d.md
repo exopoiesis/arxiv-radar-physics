@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32505.html">An Integrated Remote Sensing and Machine Learning Framework for Mapping Hazard Associated with Leached Metals</a></div><div class="paper-tags"><a href="remote-sensing-7d.html">remote-sensing</a></div></td>
-<td>Salman Karim et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32505">2611.32505</a></td>
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01073.html">Beware of Sharp Minima: Loss Landscape Geometry Predicts the Generalizability of Hydrological Models</a></div></td>
+<td>Max Nghiem Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01073">2612.01073</a></td>
 </tr>
 </tbody></table>

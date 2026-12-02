@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02102.html">Operator Learning for Data Assimilation and Unique Continuation in PDEs</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a> · <a href="neural-operators-360d.html">neural-operators</a> · <a href="operator-learning-360d.html">operator-learning</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
+<td>Aras Bacho</td>
+<td><a href="http://arxiv.org/abs/2612.02102">2612.02102</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37001.html">Deterministic Operator Networks: Approximation Rates and Locally Conservative Operator Learning</a></div></td>
 <td>Young Ju Lee et al.</td>
@@ -914,11 +920,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07162.html">DeepSVM: Learning Stochastic Volatility Models with Physics-Informed Deep Operator Networks</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Kieran A. Malandain et al.</td>
 <td><a href="http://arxiv.org/abs/2512.07162">2512.07162</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00681.html">Alpha-VI DeepONet: A prior-robust variational Bayesian approach for enhancing DeepONets with uncertainty quantification</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Soban Nasir Lone et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00681">2408.00681</a></td>
 </tr>
 </tbody></table>

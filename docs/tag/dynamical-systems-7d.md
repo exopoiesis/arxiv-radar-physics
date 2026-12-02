@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01927.html">Flow matching-based segmentation of non-Gaussian time series</a></div></td>
+<td>Yuting Liang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01927">2612.01927</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36920.html">Bi-fidelity Design of Nonlinear Dynamical Systems Under Uncertainty Using Neural Networks</a></div></td>
 <td>Maryam Maghazeh et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34768.html">The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow</a></div></td>
 <td>Ilon Joseph et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34768">2611.34768</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33238.html">Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors</a></div></td>
-<td>George Stamatelis et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33238">2611.33238</a></td>
 </tr>
 </tbody></table>

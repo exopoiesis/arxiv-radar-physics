@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>remote-sensing — 30d</h1>
-  <span class="paper-count">27 papers</span>
+  <span class="paper-count">29 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <strong>30d</strong> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00671.html">Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset</a></div></td>
+<td>Sirui Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00671">2612.00671</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00803.html">Interpretable Remote Sensing Image Classification with Limited Labels Based on Active Learning of Deep Belief Rules</a></div></td>
+<td>Lianmeng Jiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00803">2612.00803</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01404.html">Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions</a></div><div class="paper-tags"><a href="uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Jonathan Hobbs et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01404">2612.01404</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35644.html">Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing</a></div></td>
@@ -170,11 +188,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03382.html">ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization</a></div></td>
 <td>Zitong Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.03382">2611.03382</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02211.html">Forecasting Earth Surface Change in Embedding Space</a></div></td>
-<td>Jingtao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02211">2611.02211</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>cosmology — 90d</h1>
-  <span class="paper-count">42 papers</span>
+  <span class="paper-count">43 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <a href="cosmology-30d.html">30d</a> <strong>90d</strong> <a href="cosmology-360d.html">360d</a> <a href="cosmology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02407.html">An emulator-based halo model for galaxy assembly bias</a></div></td>
+<td>Keitaro Ishikawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02407">2612.02407</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36689.html">hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$α$ Forest Cosmology</a></div><div class="paper-tags"><a href="dark-matter-90d.html">dark-matter</a></div></td>

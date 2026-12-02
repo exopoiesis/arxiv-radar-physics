@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 360d</h1>
-  <span class="paper-count">597 papers</span>
+  <span class="paper-count">598 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <a href="physics-informed-neural-networks-30d.html">30d</a> <a href="physics-informed-neural-networks-90d.html">90d</a> <strong>360d</strong> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00845.html">Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
+<td>Brandon Cerón Vega et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00845">2612.00845</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00900.html">A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
+<td>Congying Chang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00900">2612.00900</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01432.html">A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a> · <a href="rom-360d.html">rom</a></div></td>
+<td>Hassaan Idrees et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01432">2612.01432</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02184.html">Ultra-weak separable physics-informed neural networks</a></div></td>
+<td>Bruno Jacob et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02184">2612.02184</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36133.html">Quasinormal Modes of Schwarzschild-MOG Black Holes: Scalar, Electromagnetic, and Coupled Vector-Tensor Perturbations via WKB and PINNs</a></div><div class="paper-tags"><a href="black-holes-360d.html">black-holes</a> · <a href="pinns-360d.html">pinns</a></div></td>
@@ -3578,23 +3602,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08396.html">Rheological Parameter Identification in Granular Materials Using Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
 <td>Barbara Baldoni et al.</td>
 <td><a href="http://arxiv.org/abs/2512.08396">2512.08396</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.18332.html">IG-PINNs: Interface-gated physics-informed neural networks for solving elliptic interface problems</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
-<td>Jiachun Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2506.18332">2506.18332</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.24327.html">Inferring Cosmological Parameters with Evidential Physics-Informed Neural Networks</a></div></td>
-<td>Hai Siong Tan</td>
-<td><a href="http://arxiv.org/abs/2509.24327">2509.24327</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06427.html">A new initialisation to Control Gradients in Sinusoidal Neural network</a></div></td>
-<td>Andrea Combette et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06427">2512.06427</a></td>
 </tr>
 </tbody></table>

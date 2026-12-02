@@ -16,6 +16,24 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01749.html">A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power</a></div></td>
+<td>Krzysztof Siwek</td>
+<td><a href="http://arxiv.org/abs/2612.01749">2612.01749</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01950.html">Physics informed Noise Priors for Conditional Generation of Turbulent Flow Fields</a></div></td>
+<td>Yixuan Tong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01950">2612.01950</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02062.html">Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models</a></div><div class="paper-tags"><a href="phase-transitions-90d.html">phase-transitions</a></div></td>
+<td>McKinley K. Paul</td>
+<td><a href="http://arxiv.org/abs/2612.02062">2612.02062</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37090.html">FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation</a></div></td>
 <td>Mingju Gao et al.</td>
@@ -590,23 +608,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03382.html">SurgeGen: A Hybrid Generative Diffusion Framework for Storm Surge Scenario Synthesis</a></div><div class="paper-tags"><a href="surrogate-modeling-90d.html">surrogate-modeling</a></div></td>
 <td>Shunan Zheng et al.</td>
 <td><a href="http://arxiv.org/abs/2609.03382">2609.03382</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02016.html">Perceptually Regularized Diffusion Model for Image Super-Resolution</a></div><div class="paper-tags"><a href="remote-sensing-90d.html">remote-sensing</a></div></td>
-<td>Chuxiangbo Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02016">2609.02016</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02068.html">DynG-Diff: A State-Aware Dynamic Guidance Diffusion Framework for Probabilistic Time Series Forecasting</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a></div></td>
-<td>Zhente Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02068">2609.02068</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02531.html">Spatially Aware World Action Model via Geometric Latent Diffusion</a></div></td>
-<td>Javier Alejandro Lopetegui Gonzalez et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02531">2609.02531</a></td>
 </tr>
 </tbody></table>

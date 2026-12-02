@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01136.html">Learning Quantum Circuit Structure for Born Machines with a Generative Transformer</a></div></td>
+<td>Yuma Nakamura et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01136">2612.01136</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33806.html">QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
 <td>Yixiong Chen</td>
@@ -1154,11 +1160,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.25158.html">Physics-Informed Inductive Biases for Voltage Prediction in Distribution Grids</a></div></td>
 <td>Ehimare Okoyomon et al.</td>
 <td><a href="http://arxiv.org/abs/2509.25158">2509.25158</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06315.html">Control-Oriented System Identification: Classical, Learning, and Physics-Informed Approaches</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>S. Sivaranjani et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06315">2512.06315</a></td>
 </tr>
 </tbody></table>

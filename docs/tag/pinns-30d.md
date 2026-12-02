@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>pinns — 30d</h1>
-  <span class="paper-count">41 papers</span>
+  <span class="paper-count">42 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <strong>30d</strong> <a href="pinns-90d.html">90d</a> <a href="pinns-360d.html">360d</a> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00845.html">Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
+<td>Brandon Cerón Vega et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00845">2612.00845</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00900.html">A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
+<td>Congying Chang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00900">2612.00900</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01432.html">A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="rom-30d.html">rom</a></div></td>
+<td>Hassaan Idrees et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01432">2612.01432</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02242.html">Singular layer PINN methods for steep reaction-diffusion equations in convex polygonal domains</a></div></td>
+<td>Gung-Min Gie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02242">2612.02242</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36133.html">Quasinormal Modes of Schwarzschild-MOG Black Holes: Scalar, Electromagnetic, and Coupled Vector-Tensor Perturbations via WKB and PINNs</a></div><div class="paper-tags"><a href="black-holes-30d.html">black-holes</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
@@ -242,23 +266,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02800.html">A Legendre-Based Modified Extreme Learning Machine for Convection-Diffusion Equations: Steady-State, Continuous-Time, and Discrete-Time Formulations</a></div></td>
 <td>Gadade Navnath Ankush et al.</td>
 <td><a href="http://arxiv.org/abs/2611.02800">2611.02800</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.01616.html">Mean Field Game Problem with Kantorovich Potential Coupling: An Attrition model</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
-<td>Avetik Arakelyan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.01616">2611.01616</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.01723.html">A sensor-driven physics-informed neural network for real-time occupant-centric space heating control</a></div></td>
-<td>Yunfei Bai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.01723">2611.01723</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02084.html">Black Hole Love Numbers with Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="black-holes-30d.html">black-holes</a></div></td>
-<td>Maria J. Rodriguez et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02084">2611.02084</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01742.html">Collaborative AI agents uncover compact symbolic patterns in human behaviour</a></div></td>
+<td>Qifei Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01742">2612.01742</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36301.html">Modeling the CMB Optical Depth from Reionization Physics: A Symbolic Regression Approach</a></div><div class="paper-tags"><a href="symbolic-regression-90d.html">symbolic-regression</a></div></td>
 <td>Marek Detière-Venkatesh et al.</td>
@@ -80,11 +86,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08536.html">Physical Law Ecology: mapping multi-mechanism ecologies as the zeroth step of data-driven scientific discovery</a></div><div class="paper-tags"><a href="scientific-discovery-90d.html">scientific-discovery</a> · <a href="symbolic-regression-90d.html">symbolic-regression</a></div></td>
 <td>Xiongheng Bian et al.</td>
 <td><a href="http://arxiv.org/abs/2609.08536">2609.08536</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02862.html">Continuous data assimilation in steady Navier-Stokes equations with unknown viscosity: robust and efficient solvers and fast parameter recovery</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a> · <a href="navier-stokes-equations-90d.html">navier-stokes-equations</a></div></td>
-<td>L. Rebholz et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02862">2609.02862</a></td>
 </tr>
 </tbody></table>

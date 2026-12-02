@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">458 papers</span>
+  <span class="paper-count">460 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00671.html">Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset</a></div></td>
+<td>Sirui Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00671">2612.00671</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00803.html">Interpretable Remote Sensing Image Classification with Limited Labels Based on Active Learning of Deep Belief Rules</a></div></td>
+<td>Lianmeng Jiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00803">2612.00803</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01404.html">Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
+<td>Jonathan Hobbs et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01404">2612.01404</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35644.html">Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing</a></div></td>
@@ -2756,11 +2774,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06877.html">SceneMixer: Exploring Convolutional Mixing Networks for Remote Sensing Scene Classification</a></div></td>
 <td>Mohammed Q. Alkhatib et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06877">2512.06877</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06598.html">From Remote Sensing to Multiple Time Horizons Forecasts: Transformers Model for CyanoHAB Intensity in Lake Champlain</a></div></td>
-<td>Muhammad Adil et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06598">2512.06598</a></td>
 </tr>
 </tbody></table>

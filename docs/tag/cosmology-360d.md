@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02407.html">An emulator-based halo model for galaxy assembly bias</a></div></td>
+<td>Keitaro Ishikawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02407">2612.02407</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36689.html">hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$α$ Forest Cosmology</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
 <td>Ming-Feng Ho et al.</td>
@@ -1076,11 +1082,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07236.html">Counting voids and filaments: Betti Curves as a Powerful Probe for Cosmology</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
 <td>Jiayi Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.07236">2512.07236</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06319.html">A Fully Photometric Approach to Type Ia Supernova Cosmology in the LSST Era: Host Galaxy Redshifts and Supernova Classification</a></div><div class="paper-tags"><a href="dark-energy-360d.html">dark-energy</a></div></td>
-<td>Ayan Mitra et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06319">2512.06319</a></td>
 </tr>
 </tbody></table>

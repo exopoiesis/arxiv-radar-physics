@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 90d</h1>
-  <span class="paper-count">98 papers</span>
+  <span class="paper-count">101 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <strong>90d</strong> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00622.html">Conformal Structure Optimisation under a Matched Guarantee</a></div></td>
+<td>Fanyi Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00622">2612.00622</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01404.html">Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions</a></div><div class="paper-tags"><a href="remote-sensing-90d.html">remote-sensing</a></div></td>
+<td>Jonathan Hobbs et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01404">2612.01404</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02131.html">Random-Split Accuracy versus Real Generalization: A Reproducibility Study of Machine Learning Models for Entrained Fraction Prediction</a></div></td>
+<td>Pablo Guillen-Rondon</td>
+<td><a href="http://arxiv.org/abs/2612.02131">2612.02131</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35398.html">Forecasting tipping times from data: extrapolation of critical transitions and uncertainty quantification</a></div></td>

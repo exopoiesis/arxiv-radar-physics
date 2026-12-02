@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01044.html">The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)</a></div></td>
+<td>Emma E. Yu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01044">2612.01044</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34512.html">A Genetic Algorithm Approach to Reconstructing Scalar-Tensor Lagrangians</a></div></td>
 <td>Mikel Artola et al.</td>
@@ -632,11 +638,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.13666.html">A model-independent assessment of the late-time dark energy density evolution</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
 <td>Rayff de Souza et al.</td>
 <td><a href="http://arxiv.org/abs/2511.13666">2511.13666</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06319.html">A Fully Photometric Approach to Type Ia Supernova Cosmology in the LSST Era: Host Galaxy Redshifts and Supernova Classification</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
-<td>Ayan Mitra et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06319">2512.06319</a></td>
 </tr>
 </tbody></table>

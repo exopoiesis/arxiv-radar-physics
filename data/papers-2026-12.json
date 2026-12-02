@@ -1,0 +1,1146 @@
+{
+ "2612.00581": {
+  "abstract": "Graph neural networks have been proposed for power flow and outage screening, with their number of layers chosen by trial. Each layer of a linear message-passing network that repeats the grid's Laplacian adds one degree to a polynomial filter in it; the depth such a network needs is therefore the order of a filter that approximates the inverse of the Laplacian. Classical approximation theory shows that this order grows as the square root of a condition number taken once the few eigenvectors with eigenvalues near zero are treated apart, but what sets this number on a real grid is unexplained, and filter-based outage factors lack error bounds. We write the condition number exactly as the product of a part set by the grid's topology and three factors set by its line weights, one for the largest eigenvalue, one for their spread and one for how they are arranged across the grid. We derive a model for each, one of them an effective-medium equation from condensed-matter physics in which each line's leverage replaces the lattice constant. We further prove (i) exact error formulas for outages of any size, (ii) per-line error bounds that certify each screened flow, and (iii) a lower bound on the number of hops that any message-passing model requires, trained or not. Tested on real and synthetic grids, the topology model and the effective-medium equation together give between half and twice the exact condition number in every case, and on the grids where we train them, nonlinear networks started from the filter require close to the predicted depth. The depth can thus be predicted from the grid's data before any training.",
+  "authors": [
+   "Nikhil Ravi"
+  ],
+  "categories": [
+   "eess.SP",
+   "cs.LG",
+   "eess.SY"
+  ],
+  "comment": "73 pages, 11 figures",
+  "first_author": "Nikhil Ravi",
+  "pdf_url": "http://arxiv.org/pdf/2612.00581",
+  "primary_category": "eess.SP",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "What sets the depth of a graph neural network on a power grid: topology, line weights and their arrangement",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00613": {
+  "abstract": "Data-driven emulators of NWP, such as Pangu-Weather, FuXi, the ECMWF AIFS and Google WeatherNext2, now rival operational physics-based systems at a fraction of the inference cost, and Aurora extends the approach to particulate air pollution. Their outputs, however, are global gridded fields that need dedicated compute infrastructure, analysis-grade input data and domain expertise to use, so they rarely reach the people whose decisions depend on weather and air quality. Existing language-model systems in the atmospheric sciences either assist scientists working with archived data or answer from documents, observations or a single conventional forecast service. This paper presents NimbusAI, to the authors' knowledge the first multi-agent AI system for the atmospheric sciences that couples open-weight language models, from SLMs to LLMs, with several open-weight AI weather and air quality forecasting models running on infrastructure the operator controls, and delivers their forecasts to non-expert users through natural language. A declarative registry makes six forecast sources interchangeable at runtime: conventional NWP, two hosted AI emulators, and Pangu-Weather, FuXi and Aurora run on-premise as scheduled batch jobs. Each source declares, field by field, whether a value is predicted, derived, borrowed from another model with attribution, or absent, and a missing value is reported as missing instead of being filled in. All 14 control answers on the default configuration were grounded in the retrieved data, against 12 of 14 when the same pipeline ran on laptop-class SLMs, and specialist selection reached an F1 score of 0.987 with perfect recall. Six post-hoc verification mechanisms changed the result by a single answer, so they disclose defects but do not prevent them. The changes that improved grounding were made in how sources and their capabilities are described to the agents.",
+  "authors": [
+   "Bayley Knights",
+   "Erick Giovani Sperandio Nascimento"
+  ],
+  "categories": [
+   "cs.AI",
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Bayley Knights",
+  "pdf_url": "http://arxiv.org/pdf/2612.00613",
+  "primary_category": "cs.AI",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00622": {
+  "abstract": "Conformal prediction (CP) is a widely used model-free uncertainty quantification technique that provides prediction sets with finite sample statistical coverage guarantees. While CP guarantees marginal coverage, the size and shape of its prediction sets depend on the choice of non-conformity scores and the underlying predictive model. When the underlying predictive model is complex or multimodal, incorporating the highest predictive density (HPD) regions derived from Bayesian posterior predictive distributions can give more adaptive and substantially smaller prediction sets. However, it remains unclear when and to what extent HPD regions improve CP set efficiency, and how different conformal optimisation strategies affect this improvement. Here, we provide a systematic construction and optimisation framework for Bayesian CP under multimodal predictive distribution, and study when HPD set geometry produces material efficiency gains. We also evaluate different conformal optimisation approaches under the same PAC coverage guarantee and quantify their relative efficiency across unimodal, multimodal, overlapping distributions, and under model misspecification. Across the four settings, HPD candidates reduce CP set size by up to 47%. The gain will be the most obvious when the multimodal distribution is well-separated. Our results also demonstrate that Bayesian CP-set efficiency depends jointly on HPD geometry, statistical coverage, data splitting allocation, and the characteristics of the optimisation parameters.",
+  "authors": [
+   "Fanyi Wu",
+   "Zihan Yu",
+   "Samuel Kaski",
+   "Michele Caprio"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "60 pages, 15 figures, 28 tables",
+  "first_author": "Fanyi Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.00622",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Conformal Structure Optimisation under a Matched Guarantee",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00671": {
+  "abstract": "Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale hyperspectral archives often lack reliable annotations and multimodal alignment. These limitations become increasingly critical in the era of foundation models (FMs), which rely on large-scale, diverse data for pre-training. Moreover, emerging multimodal and conditional generative paradigms further require structured semantic and language-level signals. This paper reviews the evolution of hyperspectral datasets and foundation models, identifying key data bottlenecks that limit current research. We argue that the lack of large-scale mul- timodal hyperspectral datasets remains a fundamental barrier. To address this issue, we propose the One-for-All Hyperspec- tral Image dataset (OFA-HSI), which integrates multi-resolution hyperspectral imagery, multispectral imagery (MSI), land-cover annotations, and text-based descriptions across diverse regions. OFA-HSI provides a unified data infrastructure for hyperspectral learning and supports the development of general-purpose mod- els for pre-training foundation models. We further establish a benchmarking framework to evaluate hyperspectral foundation models on multiple tasks. OFA-HSI is designed not merely as a hyperspectral archive but as a reusable data infrastructure connecting pretraining, adaptation, and downstream evaluation. The dataset (except EnMAP) and code will be publicly shared at [https://github.com/zhu-xlab/OFA-HSI].",
+  "authors": [
+   "Sirui Wang",
+   "Jiang He",
+   "Zhenghang Yuan",
+   "Shanwen Wang",
+   "Xin Sun",
+   "Xiao Xiang Zhu"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Sirui Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.00671",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00803": {
+  "abstract": "Remote sensing image classification is the core of intelligent interpretation of remote sensing images, and trustworthy decisions are critical to many safe-critical applications. Currently, this field faces two major challenges in trustworthiness guarantee: first, the black-box nature of deep learning models leads to poor interpretability of classification decisions, which impairs the trustworthiness of the results; second, the contradiction between the models' reliance on large-scale labeled samples and the high cost of annotation causes a decline in model reliability when labeled data is scarce, thus triggering doubts about the trustworthiness of classification decisions. To address the above problems, this paper proposes a framework based on Prototype-based Deep Belief Rules (PDBR) and Deep Reinforcement-based Active Learning (DRAL) to construct a more interpretable remote sensing image classification model with limited labels. This method first leverages the prototype-based deep belief rules to construct an interpretable process for remote sensing image classification. Second, it adaptively searches for the optimal sample selection policy based on DRAL by introducing the group relative policy optimization mechanism; meanwhile, it takes PDBR-based interpretable classifier to design smoother and denser reward signals, and relies on group relative rewards to achieve stable policy update and efficient policy search. Finally, it builds a cyclic iterative framework of the sample selector and the interpretable classification model, which ensures the classification performance while reducing the cost and demand for expert annotation. Experimental results show that this method significantly reduces the number of labeled samples while maintaining high classification accuracy and interpretability.",
+  "authors": [
+   "Lianmeng Jiao",
+   "Zijing Wang",
+   "Jiawei Wu"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Lianmeng Jiao",
+  "pdf_url": "http://arxiv.org/pdf/2612.00803",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Interpretable Remote Sensing Image Classification with Limited Labels Based on Active Learning of Deep Belief Rules",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00839": {
+  "abstract": "Accurate nowcasting of heavy rainfall remains difficult because convective extremes evolve abruptly, are highly non-stationary, and occupy only a small fraction of radar pixels. Existing deep learning models frequently generate over-smoothed predictions and excessive false alarms, especially at high rainfall thresholds. We propose Quantum Enhanced RainNet (QERainNet), a hybrid quantum-classical framework for pixel-level segmentation of hourly heavy rainfall events from radar sequences. Built on an EfficientNet-B4 encoder and a RainNet-style decoder, the framework introduces parameterized quantum circuits as lightweight feature-modulation operators. A quantum squeeze-and-excitation (QuantumSE) module is inserted into the encoder to recalibrate channel responses and strengthen convective-core-sensitive features, while a quantum bridge (QuantumBridge) module is placed at the bottleneck to enhance the separability of rare heavy rainfall patterns in high-level semantic space. Experiments on reprocessed radar precipitation data from the German Weather Service show that the proposed framework outperforms recurrent and transformer-based baselines across all evaluated thresholds. At the most challenging 1-hour accumulation threshold of 20 mm, QERainNet improves the Critical Success Index from 0.0567 to 0.0922 and reduces the False Alarm Ratio from 0.9368 to 0.8863 relative to Earthformer, indicating a better detection--false-alarm trade-off. Ablation results show that the two quantum modules play complementary roles in suppressing background-induced false alarms and enhancing event-sensitive semantics. End-to-end inference on the Tianyan-176 superconducting quantum computer system provides preliminary evidence that the proposed modulation mechanism can be executed on noisy intermediate-scale quantum hardware with nearly the same verification performance as in simulation.",
+  "authors": [
+   "Zhaowei Li",
+   "Yixiong Chen",
+   "Yin Tao",
+   "Tianqi Zong",
+   "Jianjian Gao",
+   "Jiaqi Chen",
+   "Xinyuan Qin",
+   "Qiankun Wang",
+   "Junhe Wang",
+   "Jiping Fu",
+   "Shengbin Wang",
+   "Hantao Sun"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.LG",
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Zhaowei Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.00839",
+  "primary_category": "quant-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00845": {
+  "abstract": "We investigate the application of the spectral physics-informed neural networks to the computation of black hole quasinormal frequencies (QNFs) with emphasis on the excited modes. Traditional physics-informed neural networks (PINNs) architectures identify the fundamental mode robustly but face significant difficulties for finding the overtones. We explored several regularization strategies to overcome this limitation, and we propose a validation protocol by which we consider a frequency valid only when it appears reproducibly across independent runs. We then use a spectral PINN formulation based on Chebyshev polynomials, in which the only trainable parameters are the complex coefficients of the expansion and the frequency itself. Using an anticollapse term and sigmoid barriers acting on the components of $ω$, to test the usefulness of the spectral PINNs, we apply the methodology to the Poschl-Teller potential, to gravitational perturbations of the Schwarzschild black hole, and to the Klein--Gordon field in the dimensionally reduced BTZ black hole. Using a few tens of trainable parameters and requiring no prior knowledge of the frequencies sought, we reproduce six excited frequencies of the first system to machine precision, the first four frequencies of the second, and ten consecutive frequencies of the third. Spectral PINNs are therefore a promising alternative for computing excited QNFs. We identify spectral bias as the main limitation of the method, which points to the need for new strategies able to reach higher excited modes.",
+  "authors": [
+   "Brandon Cerón Vega",
+   "Alfredo López-Ortega"
+  ],
+  "categories": [
+   "gr-qc"
+  ],
+  "comment": "Already published in Universe Journal. 26 pages. 17 tables",
+  "first_author": "Brandon Cerón Vega",
+  "pdf_url": "http://arxiv.org/pdf/2612.00845",
+  "primary_category": "gr-qc",
+  "published": "2026-12-01",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00900": {
+  "abstract": "The accuracy of physics-informed neural networks (PINNs) is sensitive to sampling measures of collocation points, especially for high-dimensional problems and solutions with complex local structures. To improve the sampling efficiency under a fixed budget, we propose a Learnable Interpolant Flow Sampling (LIFS) framework, which formulates collocation updates as continuous transport from the current collocation distribution to a residual-induced target distribution. The method introduces an endpoint-preserving learnable interpolation path and alternately optimizes the path and velocity networks through a max--min objective. The learned velocity field then moves the existing collocation points to update the training set. This approach eliminates the need to compute Jacobian matrices or explicitly calculate probability densities, significantly reducing training costs compared with other sampling methods based on generative models. For continuous transport toward a fixed residual target, our analysis links velocity fitting error, distributional discrepancy, and perturbations in the next-stage training objective. Experiments on parametric optimal control, lid-driven cavity flow, a ten-dimensional nonlinear elliptic equation, the viscous Burgers equation, and a two-dimensional Allen--Cahn problem show that LIFS improves accuracy under a fixed collocation budget, with computational times comparable to those of several baseline methods. Additional experiments demonstrate effective matching to its stage-specific residual targets and a degree of robustness within reasonable hyperparameter ranges. Ablation experiments show that learnable paths achieve lower solution errors and velocity field energies than fixed paths.",
+  "authors": [
+   "Congying Chang",
+   "Shilun Wei",
+   "Kejun Tang",
+   "Zhengan Yao",
+   "Zhihong Xia"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Congying Chang",
+  "pdf_url": "http://arxiv.org/pdf/2612.00900",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00965": {
+  "abstract": "We investigate how a small number of quantum-computed data points can reduce uncertainty in important physical quantities, and how the statistical precision of quantum calculations affects uncertainty reduction. Using Bayesian inference with simulated quantum-computed data, we demonstrate significant and quantifiable uncertainty reduction with as few as 1-10 quantum calculations in two physically motivated applications: inference of the cold curve of anhydrous phase B, a high-pressure magnesium silicate mineral, and inference of the 239Pu(n,2n) nuclear reaction cross section. In both cases, we find that a small number of sufficiently precise calculations can sharpen inference of physical quantities, including reductions in posterior standard deviation exceeding 50%. We also examine how computational precision relates to the total quantum resources needed to achieve specific inference objectives. Under a resource-scaling approximation, these tradeoffs suggest problem-dependent precision targets that may be more resource efficient than maximizing precision of an individual calculation. Overall, our results illustrate how statistical methodology, particularly Bayesian inference, can help characterize the scientific impact of quantum computing.",
+  "authors": [
+   "Giri Gopalan",
+   "Amy E. Lovell",
+   "Anna Hayes",
+   "Ionel Stetcu",
+   "Sven Rudin",
+   "Stephan Eidenbenz"
+  ],
+  "categories": [
+   "quant-ph",
+   "stat.AP",
+   "stat.ME"
+  ],
+  "comment": null,
+  "first_author": "Giri Gopalan",
+  "pdf_url": "http://arxiv.org/pdf/2612.00965",
+  "primary_category": "quant-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "bayesian-inference"
+  ],
+  "title": "The Value of a Quantum Calculation: Precision, Sample Complexity, and Uncertainty Reduction in Scientific Inference",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01044": {
+  "abstract": "Automated methods of classifying transients have become increasingly useful as spectroscopic surveys grow to tens of millions of observations. We present a convolutional neural network (CNN) designed to classify transient spectra collected by the Dark Energy Spectroscopic Instrument (DESI). We also explore a tokenized transformer architecture as an alternative, redshift-invariant approach that learns the relative positions of spectral features without depending on their absolute position. Both models are trained to classify 8 categories of spectra: Type Ia, Type II, and Type Ib/Ic supernovae (SNe), kilonovae, tidal disruption events (TDEs), stars, quasars, and galaxies. To form our training set, we injected transient spectra onto real DESI galaxy spectra and then processed them through DESI's pipelines to produce realistic simulated observations. After training, we validated both models against a sample of 1563 spectroscopically confirmed DESI transients, galaxies, quasars, and stars. Evaluated on this sample, the transformer achieved an average recall of 80% weighted across all classes and a weighted average F1-score of 79%, compared to 76% for both metrics for the CNN. When evaluated on a held-out set of simulated training data, the transformer achieved a weighted recall and F1-score of 97%, compared to 96% for the CNN. Deploying the transformer across DESI's first five years of data yielded ~580 confirmed transients, of which 318 were newly classified, comprising 167 SN Ia, 94 SN II, 56 SN Ib/c, and 1 TDE. We aim to deploy these methods as part of the DESI pipeline to identify new transient candidates nightly.",
+  "authors": [
+   "Emma E. Yu",
+   "Xander J. Hall",
+   "Antonella Palmese",
+   "Ariel Amsellem",
+   "Segev BenZvi",
+   "Jessica Nicole Aguilar",
+   "Steven Ahlen",
+   "Alejandro Aviles",
+   "Florian Beutler",
+   "Davide Bianchi",
+   "David Brooks",
+   "Aurelio Carnero Rosell",
+   "Todd Claybaugh",
+   "Andrei Cuceu",
+   "Axel de la Macorra",
+   "Andreu Font-Ribera",
+   "Jaime E. Forero-Romero",
+   "Enrique Gaztañaga",
+   "Satya Gontcho A Gontcho",
+   "Alma Xochitl Gonzalez-Morales",
+   "Gaston Gutierrez",
+   "Hiram K. Herrera-Alcantar",
+   "Mustapha Ishak",
+   "Jorge Jimenez",
+   "Robert Kehoe",
+   "David Kirkby",
+   "Anthony Kremin",
+   "Martin Landriau",
+   "Laurent Le Guillou",
+   "Michael E. Levi",
+   "Aaron Meisner",
+   "Ramon Miquel",
+   "Seshadri Nadathur",
+   "Enrique Paillas",
+   "Nathalie Palanque-Delabrouille",
+   "Will Percival",
+   "Francisco Prada",
+   "Ignasi Pérez-Ràfols",
+   "Corentin Ravoux",
+   "Graziano Rossi",
+   "Lado Samushia",
+   "Eusebio Sanchez",
+   "Christoph Saulder",
+   "David Schlegel",
+   "Michael Schubnell",
+   "Joseph Harry Silber",
+   "Małgorzata Siudek",
+   "Gregory Tarlé",
+   "Benjamin Alan Weaver"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.GA",
+   "astro-ph.IM"
+  ],
+  "comment": "33 pages, 17 figures",
+  "first_author": "Emma E. Yu",
+  "pdf_url": "http://arxiv.org/pdf/2612.01044",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-01",
+  "tags": [
+   "dark-energy"
+  ],
+  "title": "The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01073": {
+  "abstract": "In hydrology, many parameter configurations exhibit comparable performance on training data, but a (seemingly random) subset of these fail to generalize under climate change, leading to poor post-deployment performance. In this paper, we aim to demonstrate that this failure to generalize may be a result of the underlying structure of the loss landscape at these local extrema. Specifically, we hypothesize that parameter sets at sharp minima have poor generalization ability while parameter sets at flat minima have strong generalization ability. While optimizing for flat minima has gained significant attention in computer science, most notably through algorithms like Sharpness-Aware Minimization (SAM), these techniques remain largely unexplored in the hydrology community. We evaluate the effectiveness of SAM in finding more generalizable deep learning models using the CAMELS dataset, a standard benchmark in hydrology. By demonstrating the link between flat solutions and improved test accuracy, our work highlights practical, easily implementable methods that hydrologists can use to improve model generalization.",
+  "authors": [
+   "Max Nghiem Lee",
+   "Joseph Janssen",
+   "Ching-Yao Lai"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Max Nghiem Lee",
+  "pdf_url": "http://arxiv.org/pdf/2612.01073",
+  "primary_category": "stat.ML",
+  "published": "2026-12-01",
+  "tags": [
+   "hydrology"
+  ],
+  "title": "Beware of Sharp Minima: Loss Landscape Geometry Predicts the Generalizability of Hydrological Models",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01114": {
+  "abstract": "The advent of Large Language Models (LLMs) and other advances in Artificial Intelligence (AI) has revolutionized natural language processing across a wide range of domains. However, applying these to high-stakes domains, such as medical question answering, presents significant challenges, particularly in ensuring factual accuracy and navigating complex, multi-step reasoning. This paper explores the use of KQT-Med, a system that utilizes specialized quantum machine learning to collaborate and automate the Medical Question Answering task. We integrate the generative capabilities of LLMs with the structured reasoning of quantum technique to retrieve information, generate answers, and confirm their accuracy. Our method achieves strong performance on the MedQA-USMLE and MedMCQA datasets, demonstrating notable performances of 90.40% on MedQA-USMLE and 81.40% on MedMCQA, highlighting its reliability and consistency in high-stakes medical applications.",
+  "authors": [
+   "Peng Guo",
+   "Yujian Liang",
+   "Xiang Zhu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "13 pages, 4 figures",
+  "first_author": "Peng Guo",
+  "pdf_url": "http://arxiv.org/pdf/2612.01114",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "KQT-Med: Medical Question Answering via Knowledge Quantum Transformers",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01136": {
+  "abstract": "A quantum circuit Born machine (QCBM) is a quantum circuit whose measurement outcomes follow a target probability distribution, so that each measurement yields one sample. Standard QCBMs fix the circuit structure by hand and tune only the rotation angles by gradient descent. The structure is therefore never optimised, and training is exposed to barren plateaus. Here we adapt the generative quantum eigensolver (GQE), in which a transformer writes a circuit as a sequence of (Pauli operator, rotation angle) tokens, from energy minimisation to distribution matching. The resulting model, G-QCBM, keeps this transformer but trains it differently. It stores the best circuits found so far in a replay buffer and learns to imitate them, weighting each circuit by how closely it matches the target distribution. We test G-QCBM on four continuous target distributions (Gaussian, bimodal, exponential, and log-normal) at 20 qubits, where every target has about one million ($2^{20}$) entries to match. Trained on the Kullback-Leibler (KL) divergence, it reaches a KL 14-300 times lower than the conventional variational QCBM trained on either KL or the maximum mean discrepancy (MMD), while using 2.2-3.1 times fewer CX gates. The advantage does not carry over to structured discrete targets (GHZ, Bars-and-Stripes, Dicke states), where the variational QCBM outperforms G-QCBM even when G-QCBM is given the target's symmetry as an inductive bias. These results suggest that GQE-style circuit generators are better suited to targets whose probability is spread smoothly over many basis states than to targets concentrated on a few symmetry-constrained states.",
+  "authors": [
+   "Yuma Nakamura",
+   "Jen-Yu Chang",
+   "Mohammad Ghazi Vakili",
+   "Kerem Berk Bozkurt",
+   "Nan Yow Chen",
+   "Austin H. Cheng",
+   "Qi Gao",
+   "Ikko Hamamura",
+   "Carlos Jimenez Zepeda",
+   "Shu Kanno",
+   "Hideaki Kawaguchi",
+   "Kimberlee Keithley",
+   "Takao Kobayashi",
+   "En-Jui Kuo",
+   "Tai-Yue Li",
+   "Shunya Minami",
+   "Yoshihiro Ogura",
+   "Manav Ramprasad",
+   "Michihiko Sugawara",
+   "Yohichi Suzuki",
+   "Shumpei Uno",
+   "Varinia Bernales",
+   "Alán Aspuru-Guzik"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "comment": "37 pages including Supplementary Information; 4 figures and 3 tables in the main text, 14 figures and 6 tables in the SI. Code: https://github.com/the-matter-lab/GQCBM",
+  "first_author": "Yuma Nakamura",
+  "pdf_url": "http://arxiv.org/pdf/2612.01136",
+  "primary_category": "quant-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "inductive-bias"
+  ],
+  "title": "Learning Quantum Circuit Structure for Born Machines with a Generative Transformer",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01141": {
+  "abstract": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in recent papers on algorithms, complexity and related fields, design algorithms and prove bounds, check the outcome with scripts, independent AI reviewers and, where possible, machine-checked proofs in Lean 4, and publish each result in a public repository with a verification status and an importance score. The framework combines agents, scientific skills, an agentic workflow engine with verifiers outside the agents' control, a compute scheduler and a rate-limited literature gateway. As an example of what such tooling can produce, we report the 264 results it published in October and November 2026 in 44 fields, among them quantum algorithms and query complexity, distributed graph algorithms, quantum machine learning, quantum circuit compilation, spiking neural networks, traffic routing, mathematical biology and self-supervised learning. Each result comes with a short summary for non-specialists, the previous state of the problem with references, the new result, its verification status and its score.",
+  "authors": [
+   "Sebastian Senge"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "194 pages, 2 figures. Results repository: https://github.com/ssenge/LAIF. Also available at doi:10.5281/zenodo.24700912",
+  "first_author": "Sebastian Senge",
+  "pdf_url": "http://arxiv.org/pdf/2612.01141",
+  "primary_category": "cs.AI",
+  "published": "2026-12-01",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01331": {
+  "abstract": "In this study, we present a probabilistic calibration framework for identifying the material and model parameters of full-scale post-tensioned concrete beams. The research is based on an experimental program focused on verifying the behavior of high-strength concrete structures for nuclear power plants and developing their digital twins. The experiments included short-term four-point bending tests under laboratory conditions, as well as long-term monitoring of creep and the influence of the external environment at an outdoor testing site. To overcome the high computational demands of the nonlinear finite element model, a surrogate model based on sparse polynomial chaos with hyperbolic truncation was developed. A subsequent global sensitivity analysis using additive Sobol' indices revealed that more than 95 % of the total response variance is governed by only ten key model parameters. Bayesian inference using Markov chain Monte Carlo was first successfully verified on synthetic data and subsequently applied to real experimental measurements.",
+  "authors": [
+   "Matyáš Ratislav",
+   "Eliška Kočková",
+   "Jan Sýkora"
+  ],
+  "categories": [
+   "cs.CE",
+   "math-ph"
+  ],
+  "comment": "22 pages, 13 figures",
+  "first_author": "Matyáš Ratislav",
+  "pdf_url": "http://arxiv.org/pdf/2612.01331",
+  "primary_category": "cs.CE",
+  "published": "2026-12-01",
+  "tags": [
+   "bayesian-inference"
+  ],
+  "title": "Probabilistic Identification of Full-Scale Post-Tensioned Concrete Beams from Laboratory and Outdoor Load Tests",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01404": {
+  "abstract": "The expanding role of remote sensing products in Earth system data records (ESDRs) is providing enhanced utility for science and applications through improved spatio-temporal coverage and resolution. A remote sensing retrieval algorithm produces estimates of geophysical quantities of interest (QOIs) from observed radiances. This inverse problem is subject to multiple sources of uncertainty. Simulation-based uncertainty quantification (SBUQ) is a framework for characterizing the end-to-end propagation of uncertainty through this complex observing and inference system. This work documents the implementation of SBUQ for retrievals of atmospheric carbon dioxide (CO$_2$) from the Orbiting Carbon Observatory-2 and -3 (OCO-2/3) satellites. The joint probabilistic behavior of the retrievals and true states is investigated through Monte Carlo experiments that incorporate realistic variation in atmospheric and surface conditions, along with plausible sources of error due to imperfect knowledge of the observing system. The procedure yields a statistical model for XCO$_2$, the column average CO$_2$ concentration, given the retrieved state, and this model can be applied to operational data products.",
+  "authors": [
+   "Jonathan Hobbs",
+   "Amy Braverman",
+   "Joaquim Teixeira",
+   "Otto Lamminpää",
+   "Matthew Shen"
+  ],
+  "categories": [
+   "stat.AP"
+  ],
+  "comment": "20 pages, 11 figures",
+  "first_author": "Jonathan Hobbs",
+  "pdf_url": "http://arxiv.org/pdf/2612.01404",
+  "primary_category": "stat.AP",
+  "published": "2026-12-01",
+  "tags": [
+   "remote-sensing",
+   "uncertainty-quantification"
+  ],
+  "title": "Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01431": {
+  "abstract": "The $Z$-pole run is a key part of the physics program at future circular electron--positron colliders. It will produce a very large sample of $Z$ bosons, enabling precision electroweak measurements. In this work, we measure the forward--backward asymmetries $A_{FB}$ in $Z$ decays using the AGORA detector simulation, and from these observables we extract the effective weak mixing angle $\\sin^2θ_W^{\\mathrm{eff}}$. To improve the efficiency and purity of bottom, charm, and strange quark tagging, we use the ParticleTransformer deep learning architecture. With the resulting tagging performance, we obtain the asymmetry observables and estimate their statistical uncertainties, as well as the corresponding precision of $\\sin^2θ_W^{\\mathrm{eff}}$ for unpolarized beams.   Motivated by the SLD experience, we also include beam polarization and simulate longitudinally polarized cross-sections to see how much it helps the $\\sin^2θ_W^{\\mathrm{eff}}$ measurement. In addition to statistical precision, we give a qualitative and quantitative account of the main systematic uncertainties and discuss how they affect our results. Our study shows that combining polarization with modern deep learning methods can bring the precision of these electroweak observables at future circular electron--positron colliders to a globally leading level.",
+  "authors": [
+   "Libo Liao",
+   "Minqia Li",
+   "Zhaoling Zhang",
+   "Xu Gao",
+   "Shudong Wang",
+   "Weimin Song",
+   "Shu Han",
+   "Jin Zhang",
+   "Gang Li"
+  ],
+  "categories": [
+   "hep-ex"
+  ],
+  "comment": "19 pages, 7 figures, 8 tables",
+  "first_author": "Libo Liao",
+  "pdf_url": "http://arxiv.org/pdf/2612.01431",
+  "primary_category": "hep-ex",
+  "published": "2026-12-01",
+  "tags": [
+   "detector-simulation"
+  ],
+  "title": "Measurements of the $A_{FB}$ and $\\sin^2θ_W^{\\mathrm{eff}}$ at Future Circular Electron Positron Colliders with Deep Learning",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01432": {
+  "abstract": "Predicting vortex shedding from bluff bodies across different operating conditions remains computationally expensive. Reduced Order Models (ROMs) and Physics-Informed Neural Networks (PINNs) offer faster alternatives, but their parametric accuracy and extrapolation behaviour are rarely assessed under identical conditions. Here we compare a Full Order Model (FOM), a ROM and a hybrid PINN in two-dimensional simulations of flow past a circular cylinder. Both surrogate models were trained at six Reynolds numbers, $\\mathit{Re} = 200$--$250$, and tested at multiple unseen Reynold numbers both inside and outside this training range. The results indicate that inside the training interval, both models achieve comparable accuracy and accurate flow field construction, while for prediction outside the training range, ROM showed increased accuracy. However, in terms of flow field predictions, PINNs attained higher accuracy for the cross-stream velocity component, while ROM did so for the pressure and vorticity reconstruction. In terms of computational cost, once trained, the PINN was about 2000x faster than the FOM and the ROM about 26x faster, but PINN training took eight times longer than ROM construction. The PINN therefore becomes the more economical choice beyond roughly 65 queries, while the ROM can be preferable for fewer. However, for the tested scale-up model, these values decreased further, and the break-even point was only 8 for the PINN and 3 for the ROM, which shows that these methods can be used extensively for larger problems.",
+  "authors": [
+   "Hassaan Idrees",
+   "Mazhar Shehzad",
+   "Nemo Malhomme",
+   "Muhammad Sajid",
+   "Andrea Mola",
+   "Marco Paggi"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Hassaan Idrees",
+  "pdf_url": "http://arxiv.org/pdf/2612.01432",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-01",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns",
+   "rom"
+  ],
+  "title": "A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Fluid Dynamics & Plasma Physics",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01444": {
+  "abstract": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computationally expensive and produce massive data volumes, with a single run producing tens of terabytes of data. This makes directly storing intermediate timesteps impractical and motivates the use of (lossy) compression. Recent neural compression approaches achieve favorable rate-distortion trade-offs by augmenting reconstruction objectives with physics-informed losses that preserve derived quantities such as the electrostatic potential and heat flux. However, neural network based representations can be difficult to optimize and refine when additional constraints are imposed. We introduce GyroSplat, a compression method for gyrokinetic fields inspired by Gaussian splatting. GyroSplat represents each plasma field as a weighted sum of independent Gaussian-Gabor splats, yielding a representation that is linear in its coefficients. This linearity enables a staged optimization strategy in which splats are first fitted to minimize reconstruction error, then refined against the potential, and subsequently new splats are added to correct the transport. Moreover, derived quantities admit closed-form expressions in terms of the splat coefficients, enabling efficient refinement via a Gauss-Newton procedure. Experiments on gyrokinetic simulations show that GyroSplat achieves improved trade-offs at matched storage over established compression baselines on the potential and fitted heat-flux spectrum while remaining competitive on field reconstruction. Our experiments use one family of electrostatic turbulence with kinetic ions and adiabatic electrons. These results highlight Gaussian splatting as an effective and flexible approach to compression of scientific simulation data.",
+  "authors": [
+   "Gerald Gutenbrunner",
+   "Andreas Radler",
+   "Gianluca Galletti",
+   "William Hornsby",
+   "Lorenzo Zanisi",
+   "Naomi Carey",
+   "Edoardo Critelli",
+   "Stanislas Pamela",
+   "Johannes Brandstetter",
+   "Fabian Paischer"
+  ],
+  "categories": [
+   "physics.plasm-ph",
+   "cs.LG"
+  ],
+  "comment": "Blog post: https://gyrosplat.github.io/ Code: https://github.com/ml-jku/neural-gyrokinetics Dataset: https://huggingface.co/datasets/CakeMixCore/gyrosplat-dataset-gkw",
+  "first_author": "Gerald Gutenbrunner",
+  "pdf_url": "http://arxiv.org/pdf/2612.01444",
+  "primary_category": "physics.plasm-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01580": {
+  "abstract": "We present the two-loop virtual electroweak corrections without closed fermion loops, the so-called bosonic corrections, to muon-pair production in up-quark-antiquark annihilation in the Standard Model. Together with the fermionic corrections, which we recompute with the same tools, they complete the second-order virtual electroweak amplitude of this Drell-Yan channel. We work in the complex-mass scheme with an $\\overline{\\rm MS}$ electric charge, keep the muon mass in all bosonic diagrams, and derive the bosonic two-loop counterterms, the second-order on-shell wave-function constants of a massless quark and a massive lepton, and the bosonic part of the second-order infrared subtraction operator. The 11,515 two-loop diagrams are reduced to 4,774 master integrals, which we evaluate numerically with the auxiliary-mass-flow method. At a benchmark phase-space point all poles cancel to a relative precision of $2.1\\times10^{-8}$ or better. Together with the square of the infrared-subtracted one-loop amplitude we obtain the bosonic part of the finite double-virtual hard function. In closed third-generation fermion triangles with an internal photon, a $γ_5$ reading point next to the photon breaks the photon Ward identity. Once our result is converted to the $Z$-mass definition of the published fermionic result, the whole remaining difference from it comes from this reading point. With the consistent reading, confirmed in the 't Hooft-Veltman-Breitenlohner-Maison scheme, and our own $Z$-mass definition, we give the complete double-virtual hard function at the benchmark point. Most of the implementation and running was done by a coding agent based on a large language model under our direction. We describe how we steered the agent and which of its errors our validation caught.",
+  "authors": [
+   "Johann Usovitsch"
+  ],
+  "categories": [
+   "hep-ph",
+   "hep-th"
+  ],
+  "comment": "39 pages, 1 figure, 11 tables, ancillary files with numerical results, counterterms and IR operators",
+  "first_author": "Johann Usovitsch",
+  "pdf_url": "http://arxiv.org/pdf/2612.01580",
+  "primary_category": "hep-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Two-loop bosonic electroweak corrections and the complete double-virtual hard function for $u\\bar{u}\\toμ^+μ^-$",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01736": {
+  "abstract": "Can one benchmark a quantum algorithm at scale without a large quantum computer? Intuitively there is a tension: to test an algorithm in every respect one must know what it outputs, so benchmarking without limits on a classical computer would amount to simulating the computation. Yet for several algorithms proposed as candidates for quantum advantage, and hence believed not to be classically simulable, interesting quantities are classically accessible, that is, computable without a quantum computer, and from them task-relevant benchmarks follow. Examples are the mean solution quality in decoded quantum interferometry, score moments in shallow QAOA, and parity moments of classically trained, quantum-deployed generative models. In this note we investigate this tension. We ask how informative classically accessible quantities can be before computing them becomes as hard as replacing the quantum algorithm classically, using heuristics for optimization and generative modeling as examples. We first survey which performance-informative quantities, for example various application scores and diversity measures in generative modeling, and success probabilities in optimization, can be computed from the classically accessible quantities. We then elaborate how a true tension arises only for much stronger information than these benchmarks need: approximate expectation values, even of very broad classes of tests, do not by themselves yield a classical sampler, whereas conditional information, known Fourier support or the circuit description sometimes do. For optimization, where a replacement need only find comparably good solutions, partial conditional information already suffices. This note draws chiefly on established results and a few direct consequences; it does not settle the usefulness or hardness of particular trained models.",
+  "authors": [
+   "Vedran Dunjko"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "comment": "33 pages; this is a research note, somehow between a mini-survey and a perspectives piece with a few new observations. It provides some context for parts of the technical paper in ref [6] of the note",
+  "first_author": "Vedran Dunjko",
+  "pdf_url": "http://arxiv.org/pdf/2612.01736",
+  "primary_category": "quant-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "qaoa"
+  ],
+  "title": "On Benchmarking Quantum Algorithms Without Quantum Computers",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01742": {
+  "abstract": "Discovering concise and generalizable mathematical laws governing human behaviour remains a fundamental challenge due to its inherent complexity, stochasticity, and contextual dependence. Although growing observational data offer unprecedented opportunities for equation discovery, identifying meaningful mathematical structures and validating their scientific significance remain difficult, particularly when ground-truth equations are unknown. Here we present HUME (Human Understanding through Multi-agent Exploration), a collaborative framework that integrates dynamic multi-agent equation discovery with human-machine scientific validation. HUME coordinates specialized agents through adaptive strategies and asynchronous collaboration, enabling diverse exploration guided by physical priors and hierarchical equation structures. A configurable scientific validation protocol further combines numerical accuracy, reconstruction of emergent phenomena, symbolic interpretation, and cross-domain generalization to assess candidate equations beyond predictive fitting. Across six equation discovery benchmarks, HUME outperforms thirteen competing methods while maintaining compact equations and robustness to noise. Applied to real-world behaviour, HUME discovers an interpretable car-following equation that reproduces collective traffic waves and transfers to pedestrian dynamics. It further identifies a mathematical structure underlying bursty chess decision-making that generalizes to human communication and autonomous AI agent activity, revealing distinctive temporal patterns in machine-generated behaviour. These findings establish HUME as a promising framework for discovering and evaluating transferable mathematical regularities across complex behavioural systems.",
+  "authors": [
+   "Qifei Li",
+   "Jiaxu Cui",
+   "Nachuan Xing",
+   "Yang Yu",
+   "Qipeng Wang",
+   "Weiting Liu",
+   "Qiuyang Huang",
+   "Xuemin Zhang",
+   "Bo Yang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Qifei Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.01742",
+  "primary_category": "cs.AI",
+  "published": "2026-12-01",
+  "tags": [
+   "equation-discovery"
+  ],
+  "title": "Collaborative AI agents uncover compact symbolic patterns in human behaviour",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01749": {
+  "abstract": "Diffusion models for probabilistic photovoltaic power forecasting typically retain the unbounded formulation inherited from image generation, in which both the forward and reverse processes operate over the entire real line. But solar generation is constrained between zero and nameplate capacity, and in the dataset used here, it remains exactly at zero for 43 to 45 percent of hourly observations. When evaluated on 2 years of hourly data from three GEFCom2014 plants, conditioned on archived numerical weather predictions, the standard unbounded model places 27-32\\% of its predictive samples below zero. This paper replaces that approach with a discrete-continuous mixture instead. A classifier estimates the probability of zero generation at each lead time, and a diffusion model applied to a logit-transformed variable, trained with a masked loss, describes the output when it is positive. The mixture achieves the lowest continuous ranked probability score at all three plants, improving over the unbounded model by 11-14\\% and over the best of four benchmark methods by 13-20\\%. Two additional experiments test how far the results generalize. An attention network, with 66 times as many parameters, narrows the score gap but does not reduce the share of physically impossible samples. On a second, independent dataset of 10 Chinese stations at a different temporal resolution (PVOD Database), the performance near the boundary reproduces exactly, although the relative ranking of the formulations does not carry over.",
+  "authors": [
+   "Krzysztof Siwek"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": "20 pages, 4 figures, submitted to Solar Energy",
+  "first_author": "Krzysztof Siwek",
+  "pdf_url": "http://arxiv.org/pdf/2612.01749",
+  "primary_category": "cs.CE",
+  "published": "2026-12-01",
+  "tags": [
+   "diffusion-models"
+  ],
+  "title": "A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01827": {
+  "abstract": "In strongly coupled field theories, perturbation theory cannot be employed to study the low-energy spectrum. Thus, non-perturbative techniques are required. We employ the variational method, a rigorous, non-perturbative approach which provides variational upper bounds on the energy eigenstates of the theory. An essential step in the variational method is the choice of trial wave function. In this work, we study the viability of employing a neural network as our variational ansatz. As a first step towards phenomenologically interesting strongly coupled theories like quantum chromodynamics, we study scalar field theories with quartic couplings.",
+  "authors": [
+   "Martí Rovira",
+   "Vincenzo Greco",
+   "Robert Perry",
+   "Assumpta Parreño"
+  ],
+  "categories": [
+   "hep-th",
+   "hep-lat",
+   "nucl-th"
+  ],
+  "comment": null,
+  "first_author": "Martí Rovira",
+  "pdf_url": "http://arxiv.org/pdf/2612.01827",
+  "primary_category": "hep-th",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "A Variational Approach to Quantum Field Theory",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01833": {
+  "abstract": "Gravitational-wave detector calibration errors are a typically neglected source of systematic error in black hole spectroscopy and subsequent tests of general relativity. We investigate these systematic errors by exploring how calibration errors distort quasi-normal modes (QNMs) and bias the inference of their damping times and frequencies with pyRing. To understand this bias, we develop a hierarchy of increasingly simplified models. Applying the Cutler--Vallisneri bias formula to the full pyRing waveform reproduces the biases obtained from full Bayesian inference, at a fraction of the computational cost. Repeating this calculation with a single damped sinusoid representing the (2,2,0) QNM recovers most of the bias, but the remaining waveform content must be included for quantitative accuracy. Finally, a simple heuristic calculation explains the broad features of the bias, indicating that it is driven primarily by the frequency derivative of the calibration error near the QNM frequency. We assess the impact of neglecting calibration errors on the pyRing analysis of GWTC-4.0. We find a typical bias in the frequency and damping time of the (2,2,0) QNM of 5% of the posterior standard deviation, with biases from individual events largely averaging out at the catalogue level. This confirms that calibration errors are currently a subdominant source of systematic error in black hole spectroscopy, and suggests roughly an order-of-magnitude increase in signal-to-noise ratio from GWTC-4.0 would be required before calibration errors become comparable to statistical errors.",
+  "authors": [
+   "Joshua Sharkey",
+   "John Veitch",
+   "Christopher P. L. Berry"
+  ],
+  "categories": [
+   "gr-qc",
+   "astro-ph.HE"
+  ],
+  "comment": "16 pages, 4 figures",
+  "first_author": "Joshua Sharkey",
+  "pdf_url": "http://arxiv.org/pdf/2612.01833",
+  "primary_category": "gr-qc",
+  "published": "2026-12-01",
+  "tags": [
+   "bayesian-inference"
+  ],
+  "title": "Remixing Quasi-Normal Modes: Exploring How Detector Calibration Errors Distort Black Hole Spectroscopy",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01927": {
+  "abstract": "Time series segmentation for identifying persistent dynamical regimes is a fundamental problem in complex dynamical systems and nonequilibrium statistical physics. However, existing approaches typically rely on strong structural or distributional assumptions, including prescribed dynamical models, parametric forms of state distributions, and manually prescribed low-dimensional summary statistics for segment separation. These requirements limit their applicability in real-world scenarios involving high-dimensional and non-Gaussian data. To address these challenges, we develop a flow matching-based framework for modeling and segmenting non-stationary and non-Gaussian time series. The proposed model consists of two components. The first is a collection of regime-specific continuous flow models, which provide accurate and scalable representations of state distributions across different regimes without requiring predefined distribution families or manually prescribed statistical summaries. The second is a neural network-based soft assignment function, which, together with the proposed temporal smoothing and balance regularization terms, enables reliable segmentation for time series with persistent structures. The effectiveness and robustness of the proposed method are demonstrated on three benchmarks, including two synthetic non-stationary datasets and a molecular system.",
+  "authors": [
+   "Yuting Liang",
+   "Xintong Wang",
+   "Ling Guo",
+   "Hao Wu"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yuting Liang",
+  "pdf_url": "http://arxiv.org/pdf/2612.01927",
+  "primary_category": "stat.ML",
+  "published": "2026-12-01",
+  "tags": [
+   "dynamical-systems"
+  ],
+  "title": "Flow matching-based segmentation of non-Gaussian time series",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01935": {
+  "abstract": "Machine Learning (ML) strategies have recently been integrated with Data Assimilation (DA) methods to jointly estimate the states and dynamics of a parametric State-Space Model (SSM) from a sequence of observations. In this context, Chen, Sanz-Alonso and Willet [SIAM Journal on Mathematics of Data Science, 9 (2022) pp. 801-833] propose the AD-EnKF framework based on the Ensemble Kalman Filter (EnKF) algorithm in DA with better empirical performance than the Expectation-Maximization (EM) algorithm. However, the EnKF algorithm relies on an inflation hyper-parameter which is sensitive and computationally expensive to tune in practice. We extend the AD-EnKF objective function to jointly estimate the parameters of the dynamical system and the inflation. We first investigate the asymptotic behavior of the objective function as the ensemble size of EnKF tends to infinity using a mean-field approach in Linear-Gaussian systems, and then analyze its global optimal solutions to show the possibility of estimating the states accurately in a simplified setting. Under small ensemble size, we numerically show that our approach can achieve comparable or better state estimation accuracy than the AD-EnKF with hand-tuned inflation in both high-dimensional Linear-Gaussian and non-linear Lorenz 96 systems, while significantly reducing the computational time. Finally, we conduct additional numerical experiments to complement the theoretical results in asymptotic regimes. These results indicate the potential of including the inflation estimation in the data-driven AD-EnKF framework to improve state estimation for larger-scale systems in DA.",
+  "authors": [
+   "Jordan Ramassamy",
+   "Sixin Zhang",
+   "Selime Gürol",
+   "Serge Gratton"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Jordan Ramassamy",
+  "pdf_url": "http://arxiv.org/pdf/2612.01935",
+  "primary_category": "stat.ML",
+  "published": "2026-12-01",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "AD-EnKF with Adaptive Inflation for Data-Driven State Estimation",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01950": {
+  "abstract": "Diffusion models have become a leading generative framework for high-fidelity image synthesis. Extending these models to scientific computing (e.g., generation of turbulent and geophysical flow-like fields) presents substantial challenges. Unlike natural images, turbulence obeys strict statistical laws and multiscale physical constraints. Conventional isotropic Gaussian white noise is spatially uncorrelated and has a flat per-mode power spectrum, requiring the denoising network to recover complex multiscale correlations from a structureless state and placing a burden on the denoising process. To overcome these limitations, the Kolmogorov-Spectral Adapted Diffusion (KSA-Diff) model is proposed, introducing a physics informed prior containing the critical spectral information of the target flow into the noise space and consequently embedding physically motivated multiscale spectral structure into the time-varying corruption process to guide conditional generation. Flow-field super resolution and sparse construction across four datasets -- two numerical simulations (Kolmogorov flow and channel flow) and two real-world observational datasets (typhoon thermal-infrared imagery and sea surface current speed fields) show that the physics informed noise outperforms Gaussian and blue noise baselines in MSE (up to 87.52%), radial spectral fidelity (up to 92.59%), and probability density function tracking (up to 26.26%)",
+  "authors": [
+   "Yixuan Tong",
+   "Dong Xu",
+   "Andrea Mazzino",
+   "Jinhan Xie",
+   "Wanxiu Teng",
+   "Hui Li",
+   "Xuerui Mao"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yixuan Tong",
+  "pdf_url": "http://arxiv.org/pdf/2612.01950",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-01",
+  "tags": [
+   "diffusion-models"
+  ],
+  "title": "Physics informed Noise Priors for Conditional Generation of Turbulent Flow Fields",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01953": {
+  "abstract": "As machine learning and artificial intelligence find their way into nearly every aspect of climate, weather, and Earth system modelling, it is worth analysing how our design decisions shape the science, the computational resources required, and the communities affected by our models. A growing body of literature discusses the ethical, equitable, green, transparent, and trustworthy implementation of ML/AI in Earth and environmental sciences, yet translating these principles into day-to-day research practice remains a challenge. Here, we distill these discussions into a practical checklist that ML/AI and Earth science practitioners can use to assess their own applications across three dimensions of responsible AI: environmental sustainability, equity and fairness, and trustworthiness and transparency. For each question, we point to concrete examples and actionable suggestions from recent literature, in order to bridge the gap between aspirational principles and the decisions researchers face at every stage of the model development pipeline.",
+  "authors": [
+   "Amirpasha Mozaffari",
+   "Filippo Dainelli",
+   "Marina Castaño",
+   "Lluís Palma",
+   "Alessio Melli",
+   "Oscar Dimdore-Miles",
+   "Bruna Gràvalos Talló",
+   "Yara Yousef",
+   "Amanda Duarte"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Amirpasha Mozaffari",
+  "pdf_url": "http://arxiv.org/pdf/2612.01953",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "A stage-by-stage checklist for responsible AI in weather and climate modelling",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02035": {
+  "abstract": "We develop a deep Hilbert--Galerkin method (DHGM) for partially observed stochastic control problems (i.e. partially observed Markov decision processes with continuous time and state spaces). These problems frequently arise in fields such as engineering, finance, and statistics, and represent situations where latent (signal) variables of interest to the controller can only be inferred from noisy observations. In general, the conditional distribution of the signal does not admit any finite-dimensional structure, leading to an inherently infinite-dimensional optimization problem on the space of distributions (alongside time and the observed quantities).   We solve this problem by learning the solution of an infinite-dimensional Hamilton--Jacobi--Bellman (HJB) equation and its corresponding optimal control with DHGM. We compare eight feature maps for the space of probability distributions. Using a particle filter, we implement these learned solutions and measure control performance via Monte Carlo on several difficult benchmark problems.   We demonstrate that solving the infinite-dimensional HJB equation using DHGM consistently and substantially outperforms two common reinforcement learning (RL) methods (proximal policy optimization (PPO) and soft actor-critic (SAC)), and a recent particle control method, in accuracy, efficiency and generalization across initial conditions. These results demonstrate the advantages of utilizing a PDE structure even in unconventional contexts such as infinite-dimensional Hilbert spaces or when alternatives such as RL are present.",
+  "authors": [
+   "Jackson Hebner",
+   "Samuel N. Cohen",
+   "Filippo de Feo",
+   "Justin Sirignano"
+  ],
+  "categories": [
+   "math.OC",
+   "cs.LG",
+   "math.PR",
+   "stat.ML"
+  ],
+  "comment": "51 pages",
+  "first_author": "Jackson Hebner",
+  "pdf_url": "http://arxiv.org/pdf/2612.02035",
+  "primary_category": "math.OC",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Deep Hilbert--Galerkin Methods for Partially Observed Stochastic Control",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02043": {
+  "abstract": "We calculate the mass spectra of compact singly heavy pentaquarks $qqqq\\bar Q$ ($q=u,d$; $Q=c,b$) in the nonrelativistic AL1 constituent quark model. We solve the five-body Schrodinger equation using variational Monte Carlo with a deep neural network parametrization of the spatial wave function. The calculated masses lie 261-662 MeV above the corresponding lowest allowed $S$-wave baryon-meson thresholds in the $qqqq\\bar c$ sector and 264-560 MeV above those in the $qqqq\\bar b$ sector. Thus, within this model, we find no bound states among the compact configurations considered. Configuration mixing is appreciable in the $I=1$ sector, with mixing angles reaching approximately $32^\\circ$ for $qqqq\\bar c$. The calculated root-mean-square radii indicate that the heavy antiquark lies within the light-quark distribution. The root-mean-square radii about the center of mass are approximately 0.6-0.7 fm, consistent with a compact spatial structure.",
+  "authors": [
+   "Du Wang",
+   "Yi Qiao. Bo Lan",
+   "Xiao-Ling Li"
+  ],
+  "categories": [
+   "hep-ph"
+  ],
+  "comment": null,
+  "first_author": "Du Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.02043",
+  "primary_category": "hep-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Investigation of compact singly heavy $qqqq\\bar{Q}$ pentaquark systems via deep-neural-network-based variational Monte Carlo approach",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02062": {
+  "abstract": "Yang and Lee showed that phase transitions are signaled by zeros of the partition function that approach the physical axis in the thermodynamic limit. Later work showed that the way in which the zeros approach the axis gives the order of the transition. However, partition-function zeros have not been located for any statistical-mechanics model of machine learning. Biroli and coworkers showed that the backward trajectories of a generative diffusion model on a two-class Gaussian mixture, with the exact empirical score, pass through two transitions: speciation, at which a trajectory commits to a class, and collapse, at which it commits to a single training image and can no longer generalize. This work presents the first computation of the zero loci of these transitions in complex diffusion time, thus extending Yang-Lee analysis to models of learning. For speciation, the joint density of $N$ cloned backward trajectories, introduced here, is shown to be identical to the partition function of the Curie-Weiss magnet and thus shares its well-known zero locus. These zeros approach the real axis along $45^\\circ$ rays, identifying speciation as a second-order transition. The rays also follow from K.C. Lee's two-phase cumulant expansion of the zero condition, which was developed for first-order transitions and is here extended to a second-order transition. For collapse, the training point on which a trajectory ends competes with a time-parameterized random energy model (REM) formed by the rest of its class, as found by Biroli and coworkers. The zeros show that collapse, which heralds the onset of memorization, is a first-order transition. Furthermore, its leading zero determines the width of the memorization regime at the finite training-set size conditions relevant to real diffusion models.",
+  "authors": [
+   "McKinley K. Paul"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.dis-nn"
+  ],
+  "comment": "14 pages, 6 figures, 1 table",
+  "first_author": "McKinley K. Paul",
+  "pdf_url": "http://arxiv.org/pdf/2612.02062",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-01",
+  "tags": [
+   "diffusion-models",
+   "phase-transitions"
+  ],
+  "title": "Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models",
+  "topics": [
+   "Generative Models & Discovery",
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02087": {
+  "abstract": "A Langmuir probe poses an inverse problem in kinetic theory, since the measured current-voltage characteristic (CVC) is an integral of the electron energy probability function (EEPF) with a kernel representing the probability that an electron of a given energy reaches the probe. Classical theory gives this kernel in two limits, free flight and diffusion, where the EEPF is recovered from the second or the first derivative of the CVC. We compute the kernel with virtual probes (kinetic simulations of the plasma perturbed by spherical, cylindrical, and planar probes) and recover the EEPF by fitting the virtual probe to the CVC itself, instead of taking its second derivative, as in most measurements. For a sphere, neither derivative formula is adequate at mean free paths between about 0.01 and 1 probe radii (the second derivative overestimates the electron temperature by 3 percent at a mean free path of one radius and by 31 percent at 0.1 radius), and for a wire this range moves to longer mean free paths. In twin experiments with 1 percent noise, the inversion recovers the logarithm of the EEPF with a mean error of 0.003-0.07 over three orders of magnitude of the mean free path. However, the CVC does not identify its own kernel, which depends on the particle transport controlled by gas pressure, collision cross sections, and geometry. For published argon data, an accurate wire-probe kernel gives densities in a capacitive discharge at 1-3 Torr that are 26-80 percent higher than those obtained with the collisionless kernel used in the experiments.",
+  "authors": [
+   "Vladimir I. Kolobov",
+   "Robert R. Arslanbekov"
+  ],
+  "categories": [
+   "physics.plasm-ph"
+  ],
+  "comment": "with Supplemental Material; submitted to Phys. Rev. E",
+  "first_author": "Vladimir I. Kolobov",
+  "pdf_url": "http://arxiv.org/pdf/2612.02087",
+  "primary_category": "physics.plasm-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Virtual probes and recovery of electron energy distribution from current-voltage characteristics",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02102": {
+  "abstract": "We study operator-learning approximations of unique continuation, or data assimilation, operators for five linear partial differential equations: Poisson, heat, wave, Stokes, and Helmholtz. The input consists of interior observations, the forcing, and any prescribed auxiliary data. We formulate the compatible data space for each problem. Since elliptic unique continuation is unbounded in the inherited data norm, we distinguish two settings. A graph norm gives bounded linear continuation operators and standard approximation estimates. In the inherited data norm, conditional stability on a priori bounded classes gives logarithmic estimates globally in $H^q(D)$, $0\\leq q<1$, and Hölder estimates in interior $H^1$ norms. We derive deterministic approximation bounds for DeepONet, Fourier and convolutional neural operators, kernel regression, and PCA-Net, together with uniform and population residual-based error estimates. These include finite-sample, residual-quadrature, optimization, and input-compression terms in the norms justified by each equation, including local velocity for the Stokes conditional estimate. Numerical experiments compare DeepONet and a kernel based operator learning method across observation geometries and under observation noise.",
+  "authors": [
+   "Aras Bacho"
+  ],
+  "categories": [
+   "math.NA",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Aras Bacho",
+  "pdf_url": "http://arxiv.org/pdf/2612.02102",
+  "primary_category": "math.NA",
+  "published": "2026-12-01",
+  "tags": [
+   "data-assimilation",
+   "deeponet",
+   "neural-operators",
+   "operator-learning",
+   "partial-differential-equations"
+  ],
+  "title": "Operator Learning for Data Assimilation and Unique Continuation in PDEs",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02131": {
+  "abstract": "The entrained droplet fraction $e$ is a key closure for pressure-drop, film-thickness and dry-out predictions in annular flow. Machine-learning (ML) models for $e$ report high accuracy, but they are usually validated with random train/test splits in which measurements from the same experimental campaign appear on both sides, a leakage that can overstate performance in a new facility. We reproduce, from its public supplementary data, the 8-6-1 artificial neural network (ANN) of Aliyu et al. (2023), trained on 1367 vertical-flow measurements from 29 studies, and extend it with modern regressors, campaign-wise validation and uncertainty quantification. Five empirical correlations scatter widely (best $R^2=0.06$, RMSE $=0.28$) and the ANN is much better: over ten random 80/10/10 splits the re-implemented network reaches test $R^2=0.878\\pm0.045$, below the reported $R^2=0.97$, which could not be reconstructed because the feature scaling was not reported. Repeated measurements bound any deterministic model at $R^2\\le0.986$. Log-scaled inputs with larger, seed-averaged networks, or a Gaussian process (GP) with per-input length scales, reduce the randomly cross-validated RMSE to 0.060 ($R^2=0.956$). However, when whole experimental sources are held out, every model degrades to RMSE 0.27-0.38, no better than the best correlation, and neither physics-hybrid residual learning nor monotonic constraints closes the gap. The GP's nominal 95% intervals still contain 94.9% of the measurements on unseen sources, but only by widening to a mean width of 0.992, so the model signals when it is extrapolating. Notebooks, data and a reproducibility checklist are openly available. Random validation is therefore insufficient for entrained-fraction modeling; group-wise validation and uncertainty quantification should become standard practice for ML closures in multiphase flow.",
+  "authors": [
+   "Pablo Guillen-Rondon"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG"
+  ],
+  "comment": "14 pages, 10 figures, 5 tables. Code, data and notebooks: https://github.com/guillenrondonp/entrained-fraction-reproducibility",
+  "first_author": "Pablo Guillen-Rondon",
+  "pdf_url": "http://arxiv.org/pdf/2612.02131",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-01",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Random-Split Accuracy versus Real Generalization: A Reproducibility Study of Machine Learning Models for Entrained Fraction Prediction",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02184": {
+  "abstract": "Separable physics-informed neural networks (SPINNs) represent a PDE solution as a low-rank sum of products of one-dimensional networks. Standard SPINNs minimize pointwise residuals, differentiating each network to the full order of the equation. Here we introduce an ultra-weak formulation for $d$-dimensional SPINNs. We test the equation against tensor products of fixed one-dimensional Fourier, sine, and Legendre-Galerkin functions matched to the boundary conditions. Integration by parts moves every spatial derivative of order two or higher onto the test functions, and each modal residual is weighted to approximate a dual norm. At most first-order spatial derivatives of the network are needed, and linear terms reduce to one-dimensional quadratures without forming $N^d$ grids in memory. We compare the ultra-weak and strong formulations on eight problems with matched networks, parameter counts, optimizers, schedules, and iterations. On 3D+1 Cahn-Hilliard, 2D lid-driven cavity flow ($\\mathrm{Re} = 1000$), forced Kolmogorov flow ($\\mathrm{Re} = 10^4$), and viscous Burgers, the ultra-weak formulation lowers relative $L^2$ error by factors of $3.4$ to $35.4$. On Rayleigh-Bénard convection at $\\mathrm{Ra} = 10^4$ and $10^5$, it reaches velocity errors below $0.4\\%$, whereas balanced strong baselines collapse to a near-conducting state. On Kuramoto-Sivashinsky, advection-diffusion, and Korteweg-de Vries, both formulations yield comparable errors under SOAP, while the ultra-weak formulation lowers error by factors of $4.0$ on Kuramoto-Sivashinsky and $4.8$ on Korteweg-de Vries under Adam. Comparisons with dense Fourier-feature PirateNets confirm that the ultra-weak loss drives the main accuracy gain while separable networks reach lower error without dense $N^d$ evaluations in three dimensions.",
+  "authors": [
+   "Bruno Jacob",
+   "Carlos Antonio Ribeiro Duarte"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "22 pages, 7 figures",
+  "first_author": "Bruno Jacob",
+  "pdf_url": "http://arxiv.org/pdf/2612.02184",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "physics-informed-neural-networks"
+  ],
+  "title": "Ultra-weak separable physics-informed neural networks",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02191": {
+  "abstract": "Electrical impedance tomography (EIT) is a noninvasive technique for estimating internal electrical conductivity distributions based on boundary voltage measurements. However, conventional image reconstruction continues to be challenging because the inverse problem is ill-posed. This study evaluates a deep learning method for direct localization and electrical characterization of inclusions without image reconstruction. A finite element model of a circular tank with 16 electrodes was used to generate 1 million numerical samples incorporating variations in inclusion position, size, conductivity contrast, background conductivity, excitation current, electrode contact impedance, and measurement noise. A two-branch one-dimensional convolutional neural network (1D-CNN) was trained exclusively on numerical inclusion data using 256 normalized differential voltage features to predict the inclusion's spatial region and logarithmic conductivity ratio. Evaluation on the held-out numerical test dataset yielded a region classification accuracy of 94.15% and a conductivity estimation coefficient of determination (R2) of 0.9261. When applied to experimental measurements at 100 kHz without retraining, the model achieved region classification accuracies of 90.91% and 74.36% for acrylonitrile butadiene styrene (ABS) and dialysis inclusions, respectively. Conductivity estimation for dialysis inclusions achieved an R2 of 0.4934, increasing to 0.6397 in a sensitivity analysis excluding one outlier. These promising results show the ability of a numerically trained deep learning model to gain both spatial and electrical information directly from experimental EIT measurements. Further improvement of the physical model, more precise calibration, experimental verification, and biological validation may facilitate the future translation of this approach toward human EIT applications.",
+  "authors": [
+   "Yasna Hajikarimian",
+   "Zahra Karimi",
+   "Natalie Verdugo",
+   "Joseph H Schwab",
+   "Hamid Ghaednia"
+  ],
+  "categories": [
+   "eess.SP",
+   "physics.med-ph",
+   "q-bio.QM"
+  ],
+  "comment": null,
+  "first_author": "Yasna Hajikarimian",
+  "pdf_url": "http://arxiv.org/pdf/2612.02191",
+  "primary_category": "eess.SP",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Simulation to Experiment Generalization in Reconstruction-Free Electrical Impedance Tomography: Machine Learning Predictions of Object Properties from Voltage Measurements",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02227": {
+  "abstract": "Recent climate extremes have exceeded many historical observational records. Yet, estimating changes in those extremes with Earth System Models is limited by their biases and the cost of those simulations, inherently limiting the sampling of the rarest extreme events. To address this gap, we train Genevra, a flow-matching generative model on an Earth System Model large ensemble to learn the joint distribution of monthly temperature and precipitation anomalies as a function of CO2 concentration, aerosols, and month, and fine-tune on reanalysis correcting both mean and rare-event statistics. On mean state, extreme-value statistics and temperature-precipitation dependence, the fine-tuned model performs on par with established statistical bias correction methods. Whereas these methods are limited to the number of realizations the Earth System Model provides, Genevra is able to achieve unprecedented sampling of past and future climate variability at the global scale, including the simulation of rare extreme events.",
+  "authors": [
+   "Violette Launeau",
+   "Mathieu Vrac",
+   "Francesco Immorlano",
+   "Léo Lemordant",
+   "Stephan Mandt",
+   "Pierre Gentine"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Violette Launeau",
+  "pdf_url": "http://arxiv.org/pdf/2612.02227",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Generative emulation of past and near-future climate variability",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02242": {
+  "abstract": "We propose a singular layer Physics-Informed Neural Network (sl-PINN) framework for solving singularly perturbed reaction-diffusion equations on convex polygonal domains. Such problems are characterized by steep boundary layers and corner singularities when the diffusivity parameter is small, posing significant challenges for conventional numerical methods and standard PINNs. To address these difficulties, we incorporate analytically derived corner boundary layer correctors into the neural network architecture, enabling accurate resolution of multiscale features near geometric singularities. Numerical experiments on various polygonal domains confirm that our sl-PINN achieves substantially higher accuracy than standard PINNs, particularly in the small-diffusivity regime, where sharp transitions of the solution occur. This work illustrates the advantage of integrating classical asymptotic techniques with neural network-based solvers for challenging singular perturbation problems.",
+  "authors": [
+   "Gung-Min Gie",
+   "Youngjoon Hong",
+   "Chang-Yeol Jung"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": "30 pages; Accepted for publication in a proceedings volume of the American Mathematical Society",
+  "first_author": "Gung-Min Gie",
+  "pdf_url": "http://arxiv.org/pdf/2612.02242",
+  "primary_category": "math.NA",
+  "published": "2026-12-01",
+  "tags": [
+   "pinns"
+  ],
+  "title": "Singular layer PINN methods for steep reaction-diffusion equations in convex polygonal domains",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02250": {
+  "abstract": "We derive geometric and noise scaling laws for predictive information in quantum error correction (QEC) and use them to guide the design of generative neural decoders. For finite Calderbank-Shor-Steane (CSS) codes under independent Pauli noise, the mutual information across a cut in the joint syndrome-logical distribution has a leading low-noise term proportional to $p\\log_2(1/p)$. Its coefficient is a channel-weighted count of single faults affecting both sides of the cut, linking code geometry and noise to a necessary memory bound for recurrent neural network (RNN) decoders. Exact and Monte Carlo calculations test the information scaling for toric, 2D color, and bivariate-bicycle (BB) codes. We use the geometric coefficient and noise dependence to calibrate empirical RNN-width relations and select candidate widths for generative decoding under specified likelihood-based performance criteria. Together, these scaling law results connect the physical fault structure of quantum error correction codes to practical choices of neural decoder capacity.",
+  "authors": [
+   "Zhai Wang",
+   "Muchun Yang",
+   "Boyu Jin",
+   "Di Luo"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "6 pages, 5 figures, 1 table",
+  "first_author": "Zhai Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.02250",
+  "primary_category": "quant-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "quantum-error-correction"
+  ],
+  "title": "Scaling Laws for Neural Quantum Error Decoding",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02324": {
+  "abstract": "Robustness in machine learning usually means invariance, which is evaluated by perturbing an input while the correct label stays fixed. This evaluation setup fails for PDE surrogates: changing a coefficient or a boundary condition moves the physical solution, and changing the mesh or the sensor changes how the solution is measured. Physical robustness should instead be evaluated by how well the prediction tracks changes in the correct output, in both direction and magnitude. Nominal accuracy does not guarantee response fidelity: under a Burgers viscosity shift, an FNO with held-out field error below 2% still mispredicted the response by half the true response magnitude. To make physical robustness measurable and trainable, we decompose changed-target error into nominal error and sensitivity mismatch, introduce diagnostics that grade the response at held-out severities, and evaluate three training interventions on six specification-shift tasks. Our evaluation identifies effective training interventions for different perturbations, PDEs, and backbones: response alignment cut the response mismatch on public multi-viscosity Burgers data roughly sixfold and led on coefficient and boundary shifts, whereas stress augmentation cut evaluation-mesh and initial-condition error by 21.5% and 16.2% over a matched changed-label baseline. Adversarial training, a standard approach to robustness in machine learning, instead increased evaluation-mesh and initial-condition error by roughly 28%. Based on these results, we argue that a surrogate should be judged by how faithfully the prediction tracks the governing system, not by how little the prediction moves when the physics changes.",
+  "authors": [
+   "Bum Jun Kim",
+   "Takashi Furuya"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CE"
+  ],
+  "comment": "59 pages, 5 figures",
+  "first_author": "Bum Jun Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.02324",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Physical Robustness under Equation Corruption",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02407": {
+  "abstract": "Galaxy assembly bias, the dependence of the galaxy-halo connection on halo properties other than mass, is a potential systematic in cosmological analyses of galaxy clustering, yet halo models built on emulators of $N$-body simulations usually describe both halo clustering and galaxy occupation as functions of mass alone. Using the Dark Quest II simulations, we emulate the halo power spectrum in real and redshift space as a function of mass and concentration, at a single cosmology. On this emulator we build a halo model of the galaxy power spectrum in which centrals are reordered by concentration at fixed mass, with the mean occupation unchanged and the strength of the assembly bias set by one parameter, $σ_{ab}$. We fit the monopole, quadrupole and number density of mocks built on the same halos with a known $σ_{ab}$. Ignoring the assembly bias leaves the fit good and the Alcock-Paczynski (AP) parameters unbiased, but shifts the halo occupation distribution (HOD) parameters by up to $27σ$. With the total number density, $σ_{ab}$ is not determined: a change in the HOD can mimic most of the signal. With number densities split by host mass, $k \\leq 0.5\\,h$/Mpc and fixed AP parameters, we obtain $σ_{ab} = 0.103 \\pm 0.005$ (input 0.10) and every HOD parameter within $0.7σ$ of its input. Smaller scales bias $σ_{ab}$ through the accuracy of the model rather than the data, and freeing the AP parameters breaks the recovery. In a survey-like volume, again with $k \\leq 0.5\\,h$/Mpc, the assembly bias is not detected, but including it in the model still returns every parameter within $1.5σ$ of its input at the maximum of the posterior without deteriorating the precision of the AP parameters. Measuring this assembly bias requires both a constraint on the HOD that is blind to it and a model accurate to the level of the data.",
+  "authors": [
+   "Keitaro Ishikawa",
+   "Satoshi Tanaka",
+   "Yosuke Kobayashi",
+   "Hironao Miyatake",
+   "Takahiro Nishimichi"
+  ],
+  "categories": [
+   "astro-ph.CO"
+  ],
+  "comment": "45 pages, 11 figures, 6 tables. Comments and suggestions are welcome",
+  "first_author": "Keitaro Ishikawa",
+  "pdf_url": "http://arxiv.org/pdf/2612.02407",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-01",
+  "tags": [
+   "cosmology"
+  ],
+  "title": "An emulator-based halo model for galaxy assembly bias",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-01"
+ }
+}

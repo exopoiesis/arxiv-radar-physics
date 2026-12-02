@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">638 papers</span>
+  <span class="paper-count">637 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01927.html">Flow matching-based segmentation of non-Gaussian time series</a></div></td>
+<td>Yuting Liang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01927">2612.01927</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36920.html">Bi-fidelity Design of Nonlinear Dynamical Systems Under Uncertainty Using Neural Networks</a></div></td>
@@ -3830,17 +3836,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.17933.html">From Observations to Parameters: Detecting Changepoint in Nonlinear Dynamics with Simulation-based Inference</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
 <td>Xiangbo Deng et al.</td>
 <td><a href="http://arxiv.org/abs/2510.17933">2510.17933</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03081.html">Calibrating Geophysical Predictions under Constrained Probabilistic Distributions</a></div></td>
-<td>Zhewen Hou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03081">2512.03081</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06315.html">Control-Oriented System Identification: Classical, Learning, and Physics-Informed Approaches</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a></div></td>
-<td>S. Sivaranjani et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06315">2512.06315</a></td>
 </tr>
 </tbody></table>

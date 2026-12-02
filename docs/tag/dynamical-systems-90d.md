@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dynamical-systems — 90d</h1>
-  <span class="paper-count">110 papers</span>
+  <span class="paper-count">109 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <strong>90d</strong> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01927.html">Flow matching-based segmentation of non-Gaussian time series</a></div></td>
+<td>Yuting Liang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01927">2612.01927</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36920.html">Bi-fidelity Design of Nonlinear Dynamical Systems Under Uncertainty Using Neural Networks</a></div></td>
@@ -662,17 +668,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04329.html">Data-Driven Learning of Unknown Nonlinear Differential Equations Using Functional Analysis</a></div></td>
 <td>Seyyed Shaho Alaviani et al.</td>
 <td><a href="http://arxiv.org/abs/2609.04329">2609.04329</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02063.html">LaST-SR: Laplace-Inspired Steady-Transient Complex-Frequency Decomposition for Single Image Super-Resolution</a></div></td>
-<td>Linhao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02063">2609.02063</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.02068.html">DynG-Diff: A State-Aware Dynamic Guidance Diffusion Framework for Probabilistic Time Series Forecasting</a></div><div class="paper-tags"><a href="diffusion-models-90d.html">diffusion-models</a></div></td>
-<td>Zhente Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.02068">2609.02068</a></td>
 </tr>
 </tbody></table>

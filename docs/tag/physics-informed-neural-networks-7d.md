@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 7d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="physics-informed-neural-networks-30d.html">30d</a> <a href="physics-informed-neural-networks-90d.html">90d</a> <a href="physics-informed-neural-networks-360d.html">360d</a> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00845.html">Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
+<td>Brandon Cerón Vega et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00845">2612.00845</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00900.html">A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
+<td>Congying Chang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00900">2612.00900</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01432.html">A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a> · <a href="rom-7d.html">rom</a></div></td>
+<td>Hassaan Idrees et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01432">2612.01432</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02184.html">Ultra-weak separable physics-informed neural networks</a></div></td>
+<td>Bruno Jacob et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02184">2612.02184</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36133.html">Quasinormal Modes of Schwarzschild-MOG Black Holes: Scalar, Electromagnetic, and Coupled Vector-Tensor Perturbations via WKB and PINNs</a></div><div class="paper-tags"><a href="black-holes-7d.html">black-holes</a> · <a href="pinns-7d.html">pinns</a></div></td>
@@ -50,41 +74,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35093.html">How to train quantum models with a single shot per state</a></div><div class="paper-tags"><a href="quantum-machine-learning-7d.html">quantum-machine-learning</a></div></td>
 <td>Alessandro Romancino et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35093">2611.35093</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28057.html">Pulsar magnetospheres with stable dissipative current sheets</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Ioannis Contopoulos et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28057">2611.28057</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31834.html">SPARK: Spectral Preconditioned Analytic Residual Kolmogorov Arnold Networks for incompressible Navier Stokes equations</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Dathi Rajasekhar et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31834">2611.31834</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31996.html">Physics-informed neural networks for strong normal shocks in kinetic relaxation models and the hard-sphere Boltzmann equation</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Ehsan Roohi</td>
-<td><a href="http://arxiv.org/abs/2611.31996">2611.31996</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32774.html">Contract2Reach: Discretization-Induced Contractive Dynamic Programming for High-Dimensional Hamilton-Jacobi Reachability</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Jaeyoung Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32774">2611.32774</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33489.html">Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows</a></div><div class="paper-tags"><a href="navier-stokes-equations-7d.html">navier-stokes-equations</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Mickaël Delcey et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33489">2611.33489</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33549.html">FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Kyriakos C. Georgiou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33549">2611.33549</a></td>
 </tr>
 </tbody></table>

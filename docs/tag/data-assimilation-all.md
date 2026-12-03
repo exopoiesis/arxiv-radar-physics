@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>data-assimilation — all</h1>
-  <span class="paper-count">274 papers</span>
+  <span class="paper-count">276 papers</span>
   <nav class="window-nav"><a href="data-assimilation-7d.html">7d</a> <a href="data-assimilation-30d.html">30d</a> <a href="data-assimilation-90d.html">90d</a> <a href="data-assimilation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,6 +26,18 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02102.html">Operator Learning for Data Assimilation and Unique Continuation in PDEs</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a> · <a href="neural-operators-all.html">neural-operators</a> · <a href="operator-learning-all.html">operator-learning</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
 <td>Aras Bacho</td>
 <td><a href="http://arxiv.org/abs/2612.02102">2612.02102</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02723.html">Observation-space verification of AI weather models in JEDI</a></div></td>
+<td>Clémentine Hardy Gas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02723">2612.02723</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02890.html">Statistical priors and dynamical constraints in the backward reconstruction of decaying turbulence</a></div><div class="paper-tags"><a href="navier-stokes-equations-all.html">navier-stokes-equations</a></div></td>
+<td>Yexiao He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02890">2612.02890</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-26</td>

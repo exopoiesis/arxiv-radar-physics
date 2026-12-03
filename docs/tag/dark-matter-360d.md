@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dark-matter — 360d</h1>
-  <span class="paper-count">165 papers</span>
+  <span class="paper-count">168 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <strong>360d</strong> <a href="dark-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03222.html">Effective-model approach to exotic heating with the 21-cm power spectrum</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a></div></td>
+<td>Daniela Montes-Doria et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03222">2612.03222</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03279.html">Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
+<td>Jianxiang Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03279">2612.03279</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03968.html">Agentic program search for primordial black hole models in single-field inflation</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
+<td>Ze-Yu Peng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03968">2612.03968</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02576.html">The DREAMS Mass-Varied Suite: Reconstructing Full-Box Scaling Relations Using only Zoom-in Simulations</a></div><div class="paper-tags"><a href="astrophysics-360d.html">astrophysics</a> · <a href="cosmology-360d.html">cosmology</a></div></td>
+<td>Alex M. Garcia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02576">2612.02576</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36689.html">hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$α$ Forest Cosmology</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
@@ -998,11 +1022,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15741.html">Reconstruction of the dark matter density profile from cosmic positron anomaly data</a></div></td>
 <td>K. M. Belotsky et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15741">2512.15741</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06642.html">Masked Autoencoder Pretraining on Strong-Lensing Images for Joint Dark-Matter Model Classification and Super-Resolution</a></div></td>
-<td>Achmad Ardani Prasha et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06642">2512.06642</a></td>
 </tr>
 </tbody></table>

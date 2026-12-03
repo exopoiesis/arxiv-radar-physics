@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03113.html">Iterative Physics-Informed Corrections for PDE Solving</a></div></td>
+<td>Jin Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03113">2612.03113</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03349.html">Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
+<td>Aina Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03349">2612.03349</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03669.html">Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching</a></div></td>
+<td>Owen M. Brook et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03669">2612.03669</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02102.html">Operator Learning for Data Assimilation and Unique Continuation in PDEs</a></div><div class="paper-tags"><a href="data-assimilation-7d.html">data-assimilation</a> · <a href="deeponet-7d.html">deeponet</a> · <a href="neural-operators-7d.html">neural-operators</a> · <a href="operator-learning-7d.html">operator-learning</a></div></td>
@@ -32,29 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35607.html">Don&#x27;t Handcraft, Learn: Generalizable Monitor Functions for Adaptive Mesh Movement via Variational Information Bottleneck</a></div></td>
 <td>Zhixiang Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35607">2611.35607</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33688.html">Two 3-Dimensional Coefficient Inverse Problems for Wave-like Equations With a Single Location of the Point Source</a></div><div class="paper-tags"><a href="inverse-problems-7d.html">inverse-problems</a></div></td>
-<td>Michael V. Klibanov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33688">2611.33688</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34085.html">Exact Integration of ReLU-type Neural Networks for Solving PDEs</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Shima Baharlouei et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34085">2611.34085</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34314.html">Variational Principles and Machine Learning: a Numerical Analysis and PDE perspective</a></div></td>
-<td>Charalambos G. Makridakis</td>
-<td><a href="http://arxiv.org/abs/2611.34314">2611.34314</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34452.html">Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
-<td>Konstantin Riedl et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34452">2611.34452</a></td>
 </tr>
 </tbody></table>

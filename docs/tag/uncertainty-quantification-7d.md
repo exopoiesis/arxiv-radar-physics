@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03137.html">Bayesian Optimal Experimental Design for Time-zero determination</a></div><div class="paper-tags"><a href="phase-transitions-7d.html">phase-transitions</a></div></td>
+<td>Samuel Klein et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03137">2612.03137</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00622.html">Conformal Structure Optimisation under a Matched Guarantee</a></div></td>
 <td>Fanyi Wu et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35398.html">Forecasting tipping times from data: extrapolation of critical transitions and uncertainty quantification</a></div></td>
 <td>Davide Papapicco et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35398">2611.35398</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33939.html">CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching</a></div></td>
-<td>Shizhuang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33939">2611.33939</a></td>
 </tr>
 </tbody></table>

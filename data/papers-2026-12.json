@@ -1142,5 +1142,1207 @@
    "Astrophysics & Cosmology"
   ],
   "updated": "2026-12-01"
+ },
+ "2612.02533": {
+  "abstract": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a random tiling of computational units of a characteristic scale, consisting of loop-rich regions combined with integrating long connections to distant regions. In this critical region, the spectral dimension of the network is in the range 2-2.22, corre- sponding to the measured diffusion dimension of the human connectome. We show that criticality leads to an optimal learning of both details and long-scale features and to a Lévy jump distribution between conceptually distant attractors in thinking, a feature we identify with the creativity of intelligent systems.",
+  "authors": [
+   "Carlo A. Trugenberger",
+   "Tobias Hartung",
+   "M. Cristina Diamantini",
+   "Karl Jansen"
+  ],
+  "categories": [
+   "cs.AI",
+   "cond-mat.stat-mech",
+   "cs.LG",
+   "cs.NE"
+  ],
+  "comment": null,
+  "first_author": "Carlo A. Trugenberger",
+  "pdf_url": "http://arxiv.org/pdf/2612.02533",
+  "primary_category": "cs.AI",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "A possible path towards intelligence",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02550": {
+  "abstract": "We present a probabilistic framework based on statistical model distillation to discover inelastic constitutive material models with quantified uncertainties. Noisy and finite stress-strain observations are subject to non-negligible uncertainty. As a consequence, relying on a deterministic point estimate of the material parameters can lead to overconfident constitutive model identification and predictions. The proposed framework infers a joint probability density over the parameters of a generalized standard material model by matching its history-dependent stress response density to a Gaussian process conditioned on noisy stress-strain observations. Neural network based normalizing flows represent expressive material parameter densities, which are determined by minimizing the Wasserstein-1 distance between the target and the response density induced by the constitutive model. This transfers the uncertainty from the stress-strain response level to the constitutive parameters without requiring an explicit prior density on material parameters. We subsequently sparsify the initially distilled model based on parameter sensitivities to remove unsupported mechanisms and discover the structure of the constitutive model supported by the data. We assess the framework on five incompressible benchmark models representing elastic, viscoelastic, viscoelastic-elastoplastic, elastic-viscoplastic, and viscoelastic-viscoplastic responses and analyze the results statistically.",
+  "authors": [
+   "Atharva Potnis",
+   "Jorge-Humberto Urrea-Quintero",
+   "David Anton",
+   "Henning Wessels"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Atharva Potnis",
+  "pdf_url": "http://arxiv.org/pdf/2612.02550",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "normalizing-flows"
+  ],
+  "title": "Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02576": {
+  "abstract": "Hydrodynamic simulations have become a crucial part of modern galaxy evolutionary theory. Yet, the computational cost of high-resolution simulations limits our ability to systematically explore the (multi-dimensional) parameter space governing galaxy evolution. In this work, we present the DREAMS Mass-Varied suite of $1,580$ high-resolution hydrodynamic and dark matter-only zoom-in simulations created with our new initial conditions generation pipeline: the Running Every Model~(REM) Cycle. These zoom-in simulations span the halo mass range of $\\sim10^9~{\\rm M}_\\odot$ to $10^{13}~{\\rm M}_\\odot$ in addition to having variations in their underlying cosmology~($Ω_{\\rm M}$ and $σ_8$) and astrophysics with the IllustrisTNG feedback physics model~(supernova and Active Galactic Nuclei, or AGN, feedback). We employ a normalizing flow emulator to learn the dependence of the galaxy-halo relationship on the astrophysics and halo mass variations. We apply this emulator and successfully reconstruct multiple scaling relations of the large-volume TNG50 simulation. We then show what the TNG50 simulation would look like under continuously varied alternative astrophysical feedback scenarios. In all, the DREAMS Mass-Varied suite, and emulation thereof, represents a novel methodology for exploring the full range of cosmological simulation parameter space without the need to run expensive hydrodynamic boxes, saving orders of magnitude in compute without sacrificing resolution.",
+  "authors": [
+   "Alex M. Garcia",
+   "Paul Torrey",
+   "Jonah C. Rose",
+   "Mariangela Lisanti",
+   "Ethan Fahimi",
+   "Jonathan Kho",
+   "Kassidy E. Kollmann",
+   "Ethan Lilie",
+   "Lucas S. Mandacaru Guerra",
+   "Davis Robinson",
+   "Dhruv T. Zimmerman",
+   "Niusha Ahvazi",
+   "Arpit Arora",
+   "Aklant Bhowmick",
+   "Akaxia Cruz",
+   "Hyunsu Kong",
+   "Jiaxuan Li",
+   "Christopher C. Lovell",
+   "Ryan Low",
+   "Andrew B. Pace",
+   "Xuejian Shen",
+   "Francis-Yan Cyr-Racine",
+   "Arya Farahi",
+   "Lars Hernquist",
+   "Nitya Kallivayalil",
+   "Lisa J. Kewley",
+   "Zachary Lubberts",
+   "Francisco Villaescusa-Navarro",
+   "Mark Vogelsberger"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "7 Figures, 16 pages + 3 Appendices. To be submitted to ApJ. Comments Welcome",
+  "first_author": "Alex M. Garcia",
+  "pdf_url": "http://arxiv.org/pdf/2612.02576",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-01",
+  "tags": [
+   "astrophysics",
+   "cosmology",
+   "dark-matter"
+  ],
+  "title": "The DREAMS Mass-Varied Suite: Reconstructing Full-Box Scaling Relations Using only Zoom-in Simulations",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02600": {
+  "abstract": "We announce a series of new explicit results on enumerative invariants of compact Calabi--Yau threefolds, including Gopakumar-Vafa, Pandharipande-Thomas and Donaldson-Thomas invariants. Our main target are rank 0 Donaldson-Thomas invariants, also called D4-D2-D0 indices or MSW invariants, which are expected to have precise mock modular properties, as a consequence of S-duality in string theory. We confirm these predictions on several examples of one-parameter CY threefolds at an unprecedented level of detail. Our method exploits an intricate set of rigorous wall-crossing relations between these invariants, as in previous works by the authors, with a number of significant extensions made possible by combining human expertise with publicly available AI models. In view of the strain induced by powerful AI models on the standard workflow in theoretical and mathematical physics, we adopt an unconventional way of communicating research by providing a condensed preview of some of our results in the present paper, referring to several companion drafts available in a Git repository, along with accompanying data and code. Although these drafts are not ready for publication yet, we have cross-checked all the claims. Along with this preview, we are setting up a new collaboration of physicists and mathematicians, called CYCLOPS, centered on the enumerative invariants of compact Calabi--Yau threefolds. Further results from the collaboration will be available on the same repository and released as standard scientific publications in due time.",
+  "authors": [
+   "Sergei Alexandrov",
+   "Soheyla Feyzbakhsh",
+   "Albrecht Klemm",
+   "Boris Pioline",
+   "Thorsten Schimannek",
+   "for the CYCLOPS collaboration"
+  ],
+  "categories": [
+   "hep-th",
+   "math.AG"
+  ],
+  "comment": "24 pages; 6 companion drafts, supporting data and code available from the Git repository https://github.com/cyclops-collab/cyclops-public",
+  "first_author": "Sergei Alexandrov",
+  "pdf_url": "http://arxiv.org/pdf/2612.02600",
+  "primary_category": "hep-th",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02666": {
+  "abstract": "In this work, we propose a quantum machine learning approach based on adaptive quantum kernels and evaluate its classification performance on five small, real-world datasets. The training procedure consists of two stages. First, cross-validation selects the number of circuit layers and the regularization parameter. Second, kernel classifier optimization determines the circuit parameters and classifier weights. We show that this second stage is crucial for improving the classification performance. After optimization, the quantum model achieves higher mean test balanced accuracy than the selected classical baseline on four datasets and comparable performance on the remaining dataset. When all classical methods considered are included in the comparison, the quantum model achieves higher test balanced accuracy in 20 of the 25 comparisons across datasets and train-test splits (80% of cases).",
+  "authors": [
+   "Dario Melegari",
+   "Alessandro Verri",
+   "Paolo Solinas"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "comment": "15 pages, 7 figures",
+  "first_author": "Dario Melegari",
+  "pdf_url": "http://arxiv.org/pdf/2612.02666",
+  "primary_category": "quant-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "Adaptive Quantum Kernels for Small-Data Classification",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02676": {
+  "abstract": "Camera-based autonomous systems rely on dense perception models that jointly estimate motion, geometry, and semantics from video. This demo presents a live physical adversarial-patch system showing that a single printed road artifact can simultaneously disrupt optical flow, monocular depth estimation, and semantic segmentation. The patch is optimized in the latent space of a diffusion model, encouraging a visually plausible and printable appearance while preserving cross-task adversarial effect. In the demonstration, a camera-equipped robot car drives through a miniature road scene and streams video to a GPU server running RAFT, Depth-Anything-v2, and PSPNet. Attendees observe the RGB input together with the three model outputs in real time, revealing synchronized perception failures as the patch enters view. The demo highlights the need to evaluate physical adversarial robustness at the level of multi-task perception pipelines rather than isolated models.",
+  "authors": [
+   "Sergey Muravlev",
+   "Sergey Lavrushkin",
+   "Daniel Kanta",
+   "Georgii Bychkov",
+   "Dmitriy Vatolin"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Accepted at ACM Multimedia 2026",
+  "first_author": "Sergey Muravlev",
+  "pdf_url": "http://arxiv.org/pdf/2612.02676",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02711": {
+  "abstract": "Nowcasting of extreme convective wind gusts remains challenging because of their rapid evolution and highly localized occurrence. Existing approaches generally rely on two complementary sources of predictability: recent surface observations, which capture local atmospheric boundary layer conditions, and numerical weather prediction (NWP) forecasts, which provide forward-looking guidance on the mesoscale and synoptic-scale evolution of the atmosphere. In this study, we develop a hybrid wind gust nowcasting framework based on the Tabular Prior-data Fitted Network (TabPFN), a pretrained foundation model for tabular prediction. The framework uses near-surface observations from the New York State Mesonet (NYSM) in conjunction with archived forecasts from the High-Resolution Rapid Refresh (HRRR) model. To account for spatial variability, we further augment the predictors with neighborhood-based lagged cross-correlations derived from historical NYSM observations. We evaluate the framework against four baselines: (i) persistence, (ii) raw HRRR gust potential, (iii) TabPFN-based statistical postprocessing of HRRR guidance, and (iv) TabPFN-based prediction using NYSM observations alone. Backtesting results show that the hybrid framework outperforms all four baselines over the entire six-hour forecast horizon and better captures the spatiotemporal evolution of extreme wind gust events. Feature importance analysis reveals a gradual shift in predictor importance with forecast lead time. Recent surface observations dominate the short-lead predictions, whereas HRRR-derived predictors become increasingly important beyond 2-3 hours and eventually dominate. These findings demonstrate the promise of pretrained tabular foundation models as computationally efficient tools for wind gust nowcasting, because they integrate the complementary sources of predictability from recent observations and NWP guidance.",
+  "authors": [
+   "Chau-Lam Yu",
+   "Harish Baki",
+   "Sukanta Basu"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "22 pages, 11 figures (6 in main text, 5 in supplementary material). Submitted to Environmental Research Letters",
+  "first_author": "Chau-Lam Yu",
+  "pdf_url": "http://arxiv.org/pdf/2612.02711",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02723": {
+  "abstract": "Machine-learning weather models now forecast the atmosphere about as well as conventional physics-based models when both are compared with gridded reanalyses. Using them in data assimilation, where forecasts are combined with observations to estimate the state of the atmosphere, requires a stricter test: their forecasts must reproduce what real instruments measure when converted into the observed quantities by the same software that the assimilation system uses. We add to the Joint Effort for Data assimilation Integration (JEDI) a generic interface through which a forecast model is run while JEDI computes the simulated observations along the forecast. We use it to compare two versions of the European Centre for Medium-Range Weather Forecasts Artificial Intelligence Forecasting System (AIFS), with 13 pressure levels and 137 model levels, and the hybrid NeuralGCM model with a physics-based model, the Model for Prediction Across Scales (MPAS). Observation-minus-forecast (O-F) departures for radiosondes, aircraft, satellite winds and satellite radiances are computed over daily 30-hour forecasts in July 2026, without assimilating any observations.   For cloud-free scenes over the ocean and below the stratosphere, the machine-learning forecasts are as close to or closer to the observations than the physics-based reference for most observation types, and this is not explained by a loss of forecast variability. Elsewhere, the differences come mainly from how the model state is presented to the observation calculations: the number of vertical levels, the height of the model top, how often forecast states are provided, and quantities the models do not predict, cloud in particular. The 137-level AIFS meets our screening criteria for most observation types. The results show which observations each model can already support in data assimilation and which require further development.",
+  "authors": [
+   "Clémentine Hardy Gas",
+   "Yannick Trémolet",
+   "François Hébert",
+   "Liam Adams",
+   "Fábio Diniz",
+   "Steven Vahl",
+   "Thomas Auligné",
+   "Dale M. Barker"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "28 pages, 16 figures",
+  "first_author": "Clémentine Hardy Gas",
+  "pdf_url": "http://arxiv.org/pdf/2612.02723",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "Observation-space verification of AI weather models in JEDI",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02784": {
+  "abstract": "Coupled climate emulators based on artificial intelligence simulate centuries of climate at a fraction of the cost of their training models. Their evaluation has focused on El Niño-Southern Oscillation (ENSO) statistics, and whether they reproduce the processes that generate it remains largely untested. We evaluate ENSO in five 500-yr control simulations of SamudrACE against its training model GFDL-CM4, reanalyses, and 37 CMIP6 models. We examine its feedbacks, recharge oscillator dynamics, and heat budget together with its statistics and teleconnections. SamudrACE largely inherits the tropical Pacific mean state, the ENSO feedbacks, and the recharge oscillator period of GFDL-CM4. It also retains the frequency of eastern Pacific and coastal El Niño events and the relationship between ENSO amplitude and the zonal sea surface temperature gradient. Its main departure is a weaker stochastic forcing, consistent with its lower ENSO amplitude and the near absence of very strong events. This weaker ENSO is more regular, with most of its variability near 3 years and El Niño events that tend to recur at that interval, consistent with locking to a subharmonic of the annual cycle. Such a regular oscillation affects predictability, with a decrease in the autocorrelation of Niño-3.4 anomalies across boreal spring about twice as large as in its training model. With weaker warm anomalies in the eastern Pacific, the tropical rainfall response is displaced westward, while boreal winter teleconnections are otherwise retained. These results suggest that although coupled emulators can reproduce ENSO statistics, some of the processes that generate it may need improvement.",
+  "authors": [
+   "Gerardo A. Rivera Tello",
+   "Jake W. Casselman",
+   "Christina Karamperidou"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "Total: 33 pages, consisting of 26 pages and 15 figures in the main manuscript, and 7 pages and 8 figures in the Supplementary Material. This Work has been submitted to Journal of Climate. Copyright in this Work may be transferred without further notice",
+  "first_author": "Gerardo A. Rivera Tello",
+  "pdf_url": "http://arxiv.org/pdf/2612.02784",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "ENSO Simulation in a Coupled AI Climate Emulator",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02861": {
+  "abstract": "An MRI scan can be read as a rendering of tissue microstructure: the signal of a millimeter voxel comes from micrometer-scale sources such as storage iron, myelin sheaths and water. We build a physics-grounded world model of brain tissue that can be rendered, inverted and intervened on. A neural operator, trained on 100K simulated microstructures at 0.2 um, renders multi-echo gradient-echo magnitude and magnetic susceptibility from a voxel's tissue state, including its dependence on fiber orientation. It reproduces the orientation dependence of the white-matter decay rate measured in three cohorts (1,379 scans). Inverse rendering (a learned initialization followed by a physics fit) recovers iron, myelin and free-water maps; it outperforms classical and learned baselines on synthetic brains under noise, protocol and generator shifts, and its maps agree with histology in an ex vivo multiple-sclerosis brain. Intervening on the inferred tissue state through a label-free disease stage produces model-based healthy twins. On synthetic pairs where the true healthy scan is known, physics twins are more accurate than tissue-space, image-to-image and flow-matching twins at every training-set size, and their change error is only 0.03-0.07 above that of an oracle given each subject's true regional change. The model is differentiable, so it can also plan MRI acquisitions: Cramer-Rao bounds rank echo schedules for tissue-specific targets, and refitting in vivo scans with retrospectively removed echoes confirms the predicted ranking (Spearman correlation = 0.92). In Alzheimer's disease, the model attributes signal changes to iron, myelin and water and reveals changes of opposite sign that decay rate alone does not show.",
+  "authors": [
+   "Mert Sisman",
+   "Seyyed Ali Hosseini",
+   "Manxi Xu",
+   "Alexandra G. Roberts",
+   "Nesrine Rahmouni",
+   "Alexey V. Dimov",
+   "Jinwei Zhang",
+   "Thanh D. Nguyen",
+   "Pascal Spincemaille",
+   "Pedro Rosa-Neto",
+   "Yi Wang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Mert Sisman",
+  "pdf_url": "http://arxiv.org/pdf/2612.02861",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "A Physics-Grounded World Model of Brain Tissue: Rendering, Inverting and Intervening on Microstructure in MRI",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02890": {
+  "abstract": "Reconstructing an earlier state of a turbulent flow from a later observation is ill-posed: viscosity erases the small scales of the past, and the nonlinear dynamics amplify errors at the energetic scales. We examine two sources of the missing information in twin experiments of freely decaying two-dimensional turbulence, in which the truth is known: a statistical prior learned by a neural network, and the Navier-Stokes equations, enforced by adjoint-variational data assimilation (4DVar). Used alone, each source trades recovering the past against reproducing the observation. The network recovers the energetic scales of the past but, advanced in time, misses the observation at long horizons. 4DVar without a prior reproduces the observation, but the singular values of the tangent map show that the observation is insensitive to most small-scale directions of the initial state, which the optimization fills with spurious structures. Starting 4DVar from the network and preconditioning its corrections with the mean enstrophy spectrum of the training data lowers the initial-state error several-fold relative to the network and by an order of magnitude relative to 4DVar alone, while reproducing the observation more closely than either beyond the shortest horizon. For initial states outside the training distribution, the combination no longer improves on the network at long horizons, but such cases end with a residual above the in-distribution range and can thus be recognized without the truth. The prior thus determines which past is typical, the equations which past is consistent with the observation, and the residual when the two disagree.",
+  "authors": [
+   "Yexiao He",
+   "Hongyi Ke",
+   "Junhao Zhao",
+   "Bowei Tian",
+   "Ang Li",
+   "Qi Wang"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yexiao He",
+  "pdf_url": "http://arxiv.org/pdf/2612.02890",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-01",
+  "tags": [
+   "data-assimilation",
+   "navier-stokes-equations"
+  ],
+  "title": "Statistical priors and dynamical constraints in the backward reconstruction of decaying turbulence",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02991": {
+  "abstract": "Variational quantum algorithms (VQAs) provide a promising route for leveraging noisy intermediate-scale quantum (NISQ) devices and quantum simulators in machine learning. In this work, we propose an end-to-end hybrid quantum--classical reinforcement learning (RL) architecture in which a variational quantum circuit (VQC) replaces the conventional deep neural network feature extractor. Using amplitude embedding, we encode a structured partial observation vector (151 features, zero-padded to 256 dimensions) into an 8-qubit quantum state and integrate the resulting quantum representation into the Proximal Policy Optimization (PPO) framework for stable policy updates.   Experiments on MiniGrid demonstrate that the proposed hybrid PPO agent trains faster and more stably than hybrid baselines built on Advantage Actor--Critic (A2C) and Double Deep Q-Network (DDQN) under a shared 50{,}000-episode budget. On MiniGrid 5 by 5 Empty, PPO reaches the theoretical optimal-return level at approximately 20{,}000 episodes and surpasses the best performance of A2C and DDQN within fewer than 10{,}000 episodes, whereas A2C remains below the optimal level at 50{,}000 episodes and DDQN fails to reach the optimum and exhibits late-stage performance degradation within the same 50{,}000-episode budget. We further observe favorable trainable-parameter efficiency in noiseless simulation: the VQC-based agent, with 303 total trainable parameters (80 quantum; 223 classical), achieves performance comparable to classical baselines requiring on the order of 1000 parameters.",
+  "authors": [
+   "Sheng-Chieh Tseng",
+   "Samuel Yen-Chi Chen",
+   "Ying-Jer Kao"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Sheng-Chieh Tseng",
+  "pdf_url": "http://arxiv.org/pdf/2612.02991",
+  "primary_category": "quant-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "variational-quantum-algorithms"
+  ],
+  "title": "Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03013": {
+  "abstract": "Constraints on the galaxy-galaxy merger rate have taken on new importance for interpreting the recent pulsar timing array evidence for a nanohertz gravitational wave background. Empirical merger rate estimates depend on the timescale over which systems appear as galaxy pairs or remain morphologically disturbed. We use high-time-resolution data from the TNG50 cosmological simulation to study observable merger features at ~50 Myr intervals over multi-Gyr timescales. As case studies, we identify two gas-rich galaxy mergers within the TNG50 \"subboxes\" and employ a realistic mock HST/CANDELS image pipeline. A pre-trained convolutional neural network is applied to identify mergers versus non-mergers. For both systems, the average merger observability timescale is ~900 Myr, but they exhibit significant differences in their observability patterns. The \"minor\" merger (a massive, low-redshift merger with mass ratio q=0.24) has a nearly continuous observability window that begins ~200 Myr before coalescence. The long post-merger observability time is accompanied by intense star formation quenching. The \"major\" merger (less massive and at a higher redshift of z=0.62) instead exhibits modest star formation enhancement throughout. It has multiple discontinuous merger windows starting ~1.5 Gyr before the merger and is observable for <300 Myr post-merger. Star formation, AGN feedback, merger dynamics, redshift, mass, and mass ratio all contribute to these distinct observability patterns. Our findings suggest that empirical estimates of merger timescales and merger rates are more sensitive to selection effects than if a continuous observability window centered on the merger time were assumed.",
+  "authors": [
+   "Austin D. Fraley",
+   "Laura Blecha",
+   "Aimee L. Schechter",
+   "Xuejian Shen",
+   "Julia M. Comerford"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "22 pages, 9 figures, submitted to ApJ",
+  "first_author": "Austin D. Fraley",
+  "pdf_url": "http://arxiv.org/pdf/2612.03013",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "A CNN-based Morphological Examination of Two Galaxy Mergers & their Observability Timescales in the High-Temporal-Resolution TNG50 Subboxes",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03017": {
+  "abstract": "Many approaches to constraining neural network outputs rely on a modular design in which a raw neural network backbone provides approximation power and a correction layer enforces constraints. Existing methods handle a wide range of constraints, from affine and quadratic to linear matrix inequalities and general nonlinear constraints. While some architectures implement the correction in closed form, others use iterative updates that progressively reduce constraint violations, particularly when a single-step correction is computationally difficult. We develop a unified theory of correction operators between function spaces to characterize when correction-based architectures preserve or lose backbone expressivity. We prove that corrected networks inherit universal approximation of feasible targets from the raw class under verifiable conditions on the correction operator or the geometry of the feasible set. For iterative corrections, we establish universal approximation guarantees at arbitrary iteration count and identify conditions under which approximation-error bounds for the raw class transfer to the corrected class with an iteration-independent factor. Consequently, one can choose a sufficient backbone approximation accuracy according to the desired overall approximation accuracy, independently of the iteration count. Applying the theory to a broad range of existing architectures yields previously unavailable universal approximation guarantees and recovers established ones. Furthermore, we establish a fundamental limitation of the modular design principle. This limitation applies to prescribed Lipschitz bounds, monotonicity, convexity, and certain ODE/PDE solution classes. Any correction that relies only on the raw function's local behavior and enforces feasibility on the entire space of continuous functions must map every raw function to the same feasible function.",
+  "authors": [
+   "Juho Bae",
+   "Navid Azizan"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Juho Bae",
+  "pdf_url": "http://arxiv.org/pdf/2612.03017",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "When Does Constraint Enforcement Preserve Expressivity?",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03024": {
+  "abstract": "Certifying probabilistic regions of attraction (p-ROAs) for stochastic neural control systems with nonsmooth neural controllers is challenging. Physics-informed neural network (PINN) methods can yield less conservative p-ROA estimates by approximating stochastic Zubov solutions with a pair of local and outer certification. However, the nonsmooth activation functions in neural controllers, like ReLU, can violate the smoothness assumptions of existing local second-order verification, while direct satisfiability modulo theories (SMT) encoding is costly. We present BLIP (Bernstein-Lifted Iterative p-ROA Verification), a sound abstraction-and-refinement framework using certified controller Taylor models (TMs) built through layerwise Bernstein approximation. Composing these TMs with stochastic plant dynamics provides generator upper bounds for local and outer certification. For difficult near-equilibrium tasks unresolved by these bounds, BLIP lifts controller remainders into auxiliary variables, yielding a smooth generator for second-order certification. Network-derived incremental quadratic constraints reintroduce certified state--remainder coupling lost during lifting, restricting spurious near-equilibrium combinations. Propagation-aware refinement selectively increases Bernstein orders at influential nodes, with Direct-SMT fallback. Combining verified local and outer certificates yields the certified p-ROA inner approximations without modifying the controller. Experiments on five benchmarks demonstrate successful certification and lower verification costs than Direct-SMT in all completed whole-task comparisons.",
+  "authors": [
+   "XueZhou Tang",
+   "Yufeng Li"
+  ],
+  "categories": [
+   "cs.LO"
+  ],
+  "comment": "21 pages",
+  "first_author": "XueZhou Tang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03024",
+  "primary_category": "cs.LO",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "BLIP: Bernstein-Lifted Iterative p-ROA Verification for Stochastic Neural Control Systems with Nonsmooth Controllers",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03025": {
+  "abstract": "The rapid proliferation of Earth observation platforms has produced an unprecedented volume of unlabeled satellite imagery, creating new opportunities for self-supervised pretraining of remote sensing foundation models. In practice, however, training is increasingly constrained by compute rather than data availability. Ground sample distance and the uneven distribution of visual structure across the Earth's surface make training-content selection an important part of compute allocation. We present a compute-aware framework for remote sensing foundation model pretraining that combines scaling studies, dataset mixing, and interest-guided sampling to improve representation quality under constrained computational budgets. Our sampling approach precomputes lightweight interest sidecars for large raster scenes using GPU-based image statistics and uses offline epoch plans to prioritize structurally informative chips throughout training while remaining fully compatible with existing masked autoencoder pipelines. In the recorded campaign comparison, offline interest-guided pretraining reaches a validation-loss threshold of 0.15 using approximately 49% of the reported tokens required by conventional sampling. At the shared reported 5,000-step checkpoint, the interest-guided campaign achieves 13.00 percentage points higher EuroSAT classification accuracy and 11.50 points higher DIOR-R detection mAP. Together with our scaling and dataset-mixing studies, these results inform practical training decisions under constrained compute budgets.",
+  "authors": [
+   "Charith Wickrema",
+   "Eliza Mace",
+   "Heidys Cabrera",
+   "Shivangi Sarkar",
+   "Sravya Kotamraju",
+   "Eric Hughes",
+   "Guido Zarrella"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Charith Wickrema",
+  "pdf_url": "http://arxiv.org/pdf/2612.03025",
+  "primary_category": "cs.CV",
+  "published": "2026-12-02",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03060": {
+  "abstract": "Accurate short-term forecasting of agricultural subsurface drainage flow and water-table depth (WTD) can support adaptive water management. This study developed and evaluated a long short-term memory (LSTM)-based deep neural network (DNN) for 1-, 3-, and 7-day prediction of flow and WTD under free and controlled drainage conditions using meteorological information and field observations from four southeastern Michigan fields. Performance was evaluated through cross-validation using observed future weather inputs and compared with the process-based DRAINMOD model. Direct multi-horizon and sliding DNN formulations achieved comparable accuracy under ideal conditions, while maximum mean discrepancy regularization improved average DNN performance. The DNN generally outperformed DRAINMOD, particularly for WTD. Mean Nash-Sutcliffe efficiency (NSE) and Kling-Gupta efficiency (KGE) for WTD ranged from 0.70-0.91 and 0.83-0.92 for DNN and 0.29-0.60 and 0.57-0.76 for DRAINMOD, respectively. For flow, mean NSE and KGE ranges were 0.64-0.78 and 0.68-0.75 for DNN and 0.58-0.71 and 0.54-0.70 for DRAINMOD, respectively. Weather forecast uncertainty reduced performance, particularly for sliding prediction and longer horizons, whereas noise-augmented training improved resilience. With two years of observations, allocating more data to training generally improved performance. Pooling data across fields further improved predictions, approaching the performance of field-specific models trained on longer records. Overall, multi-field learning and noise-augmented training improved robustness to data scarcity and forecast uncertainty, supporting adaptive drainage management.",
+  "authors": [
+   "Ashkan Tehrani",
+   "Ramin Akbari",
+   "Ehsan Ghane",
+   "Jiyoon Yi"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CE"
+  ],
+  "comment": "Supplementary material appended to the main manuscript. Submitted to Artificial Intelligence in Agriculture",
+  "first_author": "Ashkan Tehrani",
+  "pdf_url": "http://arxiv.org/pdf/2612.03060",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Short-Term Forecasting of Subsurface Drainage Flow and Water-Table Depth Using Deep Learning",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03113": {
+  "abstract": "Conventional single-stage physics-informed neural solvers approximate solutions to partial differential equations (PDEs) by directly optimizing a neural representation of the solution field. For challenging PDEs, however, this direct optimization can be difficult. We introduce Iterative Physics-informed Corrections (IterCorr), which constructs the solution through a sequence of refinement stages. At each stage, a corrector predicts an additive update conditioned on the current solution estimate and is trained using the governing residual. To regularize correction learning, we introduce annealed perturbations to the current solution estimate. Across four PDE benchmarks and four neural backbones, IterCorr achieves lower mean relative $L_2$ errors than single-stage physics-informed baselines trained with the same number of gradient updates. Ablation studies identify iterative corrections as the primary source of the improvement, with annealed perturbations providing additional regularization benefits.",
+  "authors": [
+   "Jin Wu",
+   "Xinquan Huang",
+   "Paris Perdikaris"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Jin Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.03113",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "partial-differential-equations"
+  ],
+  "title": "Iterative Physics-Informed Corrections for PDE Solving",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03137": {
+  "abstract": "Accurate determination of the temporal overlap between optical pump and electron probe pulses is a prerequisite for ultrafast electron diffraction (UED) experiments. Conventional approaches rely on iterative human-guided delay scans requiring approximately 250 measurements with manual interpretation, imposing significant overhead on experimental throughput and reproducibility. Here we demonstrate fully autonomous closed-loop time-zero determination at the SLAC MeV-UED facility using Bayesian optimal experimental design (BOED), achieving sub-100 fs temporal precision within 50 measurements, a fivefold improvement in measurement efficiency over conventional methods. Using the Debye-Waller suppression of Bragg peak intensities in a photo-excited bismuth thin film as the observable, we implement and compare two BOED approaches: an amortized method using a pre-trained neural posterior sampling model that enables real-time inference, and an online Bayesian method that optimizes an acquisition function to determine the most informative next measurement. Both approaches are paired with automated uncertainty quantification routines, enabling objective convergence criteria absent in manual methods; when a beam realignment shifted time-zero by 0.5 ps, both methods automatically re-established the new time-zero. The automated framework applies directly to UED and X-ray free-electron-laser facilities, supporting time-resolved studies of ultrafast phenomena including coherent phonon dynamics, photoinduced phase transitions, and non-equilibrium carrier-lattice coupling in quantum materials.",
+  "authors": [
+   "Samuel Klein",
+   "Zhe Zhang",
+   "Dylan Kennedy",
+   "Surjendu Bhattacharyya",
+   "Xinxin Cheng",
+   "Sharon Philip",
+   "Auralee Edelen",
+   "Robert Joel England",
+   "Daniel Ratner",
+   "Ryan Roussel",
+   "Sean Gasiorowski",
+   "Fuhao Ji"
+  ],
+  "categories": [
+   "physics.acc-ph",
+   "cond-mat.mtrl-sci",
+   "physics.data-an"
+  ],
+  "comment": "12 pages, 8 figures",
+  "first_author": "Samuel Klein",
+  "pdf_url": "http://arxiv.org/pdf/2612.03137",
+  "primary_category": "physics.acc-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "phase-transitions",
+   "uncertainty-quantification"
+  ],
+  "title": "Bayesian Optimal Experimental Design for Time-zero determination",
+  "topics": [
+   "Generative Models & Discovery",
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03173": {
+  "abstract": "Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each candidate cycle otherwise needs a finite element method (FEM) solve to check temperature and degree-of-cure limits. They are cited as up to 500 times faster than FEM, with training cost amortized over many runs at fixed physics. In autoclave cure the inputs to a cure model change with prepreg out-time, tooling and the part's position in the autoclave, and each such revision requires the surrogate to be retrained. This paper measures how that retraining cost behaves under physics revision and how the resulting break-even reuse count scales with the cost of one FEM solve. A PINO trained on twenty FEM solves of a one-dimensional model of the autoclave cure of a 38 mm AS4/8552 laminate is subjected to five parameter revisions and one boundary-operator revision, each repaired with ten FEM solves of the revised problem. In FEM-equivalent solves (FES), wall-clock time divided by the time of one FEM solve on the same machine, one full FEM optimization costs 31 to 34 FES and one repair 117 to more than 1,533 FES. In 22 of 24 revision-strategy pairs the repair succeeds in every seed or in none, and neither the magnitude of a revision nor how far it moves the solution orders its cost. On the 0.8 s solve used here the surrogate becomes the cheaper route after 3.6 to more than 45 re-optimizations per revision; with the cheapest strategy that count falls to one once a solve costs 7 to 28 times more, and approaches a floor of 0.59 set by the twenty FEM solves of training and validation data.",
+  "authors": [
+   "Joshua Gibson",
+   "Andrew Couch",
+   "Cheng Chen"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CE",
+   "cs.LG"
+  ],
+  "comment": "Under review at the 55th SME North American Manufacturing Research Conference (NAMRC 55, 2027). 4 figures, 5 tables",
+  "first_author": "Joshua Gibson",
+  "pdf_url": "http://arxiv.org/pdf/2612.03173",
+  "primary_category": "cs.AI",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03175": {
+  "abstract": "Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors. Over long autoregressive roll-outs, these hallucinations compound and cause the generated video to drift away from the actual environment. A simultaneous third-person exocentric video provides an independent observation of the physical scene that can ground first-person egocentric generation in reality. However, bridging the extreme viewpoint gap between third- and first-person cameras while maintaining this grounding over long horizons remains challenging. We present Vistral, a reality-grounded streaming exo-to-ego video generator. Given an initial egocentric frame and a target camera trajectory, Vistral lifts the exocentric video into a cached 3D point cloud once and renders it into each target egocentric view chunk by chunk. These rendered observations are injected into the history pathway of a frozen autoregressive video diffusion model at the temporal positions of the frames being denoised. Because every chunk is re-rendered directly from the observed 3D scene rather than prior generated frames, the grounding signal does not depend on the generated history, reducing long-horizon drift. On Ego-Exo4D, Vistral achieves the best image fidelity (PSNR, SSIM, LPIPS and CLIP-I) on both seen and unseen clips. Over 30-second roll-outs, it reduces FID by 32.4% (from 102.3 to 69.2) relative to autoregressive EgoX and depth error by 31% relative to the strongest baseline, and, compared with the same Helios backbone without exocentric input, it reduces FID by 21% and 3D point-tracking error by 53%. With the exocentric geometry cached, it generates a 30-second clip in 1.7 minutes on a single H100 GPU.",
+  "authors": [
+   "Yunyi Chen",
+   "Yang Gao",
+   "Wuyang Li",
+   "Yu-Cheng Chou",
+   "Xingrui Wang",
+   "Jiahao Wang",
+   "Jinghao Zheng",
+   "Shengze Jiang",
+   "Alexandre Alahi"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "11 pages, 6 figures, 3 tables",
+  "first_author": "Yunyi Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.03175",
+  "primary_category": "cs.CV",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03222": {
+  "abstract": "The 21-cm signal is sensitive to the thermal history of the intergalactic medium, providing a promising probe of exotic energy injection. Connecting such measurements to particle physics requires specifying a microscopic model and following its energy-deposition cascade. We introduce an effective description of the redshift-dependent energy-deposition history and use simulation-based inference to separate the reconstruction of exotic heating from its particle-physics interpretation. As an illustrative application, we consider dark matter (DM) decay into $e^-e^+$ pairs. We use DarkHistory to construct a physically motivated prior and exo21cmFAST to predict the 21-cm signal. Using mock SKA-Low observations, we find that the exotic-heating amplitude is recovered more robustly than its redshift evolution. For detectable DM contributions, the typical width of the 68 per cent credible interval on the heating amplitude is $\\sim 0.17$ dex, i.e. the amplitude is constrained to within a factor of $\\sim 1.2$, whereas the heating-history shape is constrained only over a restricted range of signal strengths. Consequently, the mapped $(m_χ, τ_χ)$ posterior is confined to a narrow iso-amplitude relation but can remain broad and multi-modal in DM mass. In the absence of detectable DM heating, we obtain lower lifetime limits reaching $\\sim 10^{30}$ s around $m_χ\\sim 10^8$-$10^9$ eV/$c^2$ for the optimistic weak galaxy heating scenario, assuming 1080 hours of observation. Our results confirm that future 21-cm measurements can constrain the thermal impact of exotic energy injection. The effective description provides an interface between cosmological inference and particle models, making explicit which constraints arise from the measured history and which depend on the particle-physics mapping.",
+  "authors": [
+   "Daniela Montes-Doria",
+   "Yuxiang Qin",
+   "Laura Lopez-Honorez",
+   "Gaétan Facchinetti"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "hep-ph"
+  ],
+  "comment": "25 pages, 14 figures, 2 tables. Submitted to MNRAS",
+  "first_author": "Daniela Montes-Doria",
+  "pdf_url": "http://arxiv.org/pdf/2612.03222",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-02",
+  "tags": [
+   "dark-matter",
+   "particle-physics"
+  ],
+  "title": "Effective-model approach to exotic heating with the 21-cm power spectrum",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03279": {
+  "abstract": "Fuzzy dark matter (FDM) exhibits distinctive wave-like behavior on small scales, making dwarf galaxies sensitive probes of FDM properties, especially the particle mass $m_{\\mathrm{FDM}}$. However, existing constraints based on the dark matter (DM) density profiles of dwarf galaxies often rely on assumptions such as the parametric soliton profile, simulation-calibrated soliton--halo relation, and specific treatments of baryonic effects. Here, we propose a data-driven Bayesian method to constrain the FDM particle mass that does not require these assumptions. This method combines mass-modeling inference from stellar data with self-consistent FDM halo reconstruction using appropriate superpositions of energy eigenmodes. For each $m_{\\mathrm{FDM}}$, we identify the subset of DM density profiles allowed by the stellar data that can be self-consistently reconstructed, enabling direct Bayesian inference of the FDM particle mass. Applying this framework to the dwarf galaxies, i.e., Leo~II, Draco, and Fornax, with their DM density profiles inferred using a higher-order Jeans method, the joint constraint of the three dwarf galaxies gives $m_{\\mathrm{FDM}}> 2.4\\times10^{-21}~\\mathrm{eV}$ and $1.2\\times10^{-21}~\\mathrm{eV}$ at 95% confidence level (CL) and $20{:}1$ posterior ratio (PR), respectively. Additionally, our method is readily applicable to other dwarf galaxies and mass-modeling approaches, and can be straightforwardly combined with other probes to obtain more stringent joint constraints. For instance, we find that the joint constraint with Lyman-$α$ forest data can further reach to $m_{\\mathrm{FDM}}> 3.4\\times10^{-21}~\\mathrm{eV}$ and $1.6\\times10^{-21}~\\mathrm{eV}$ at 95% CL and $20{:}1$ PR, respectively.",
+  "authors": [
+   "Jianxiang Liu",
+   "Yan Gong"
+  ],
+  "categories": [
+   "astro-ph.GA",
+   "astro-ph.CO"
+  ],
+  "comment": "9 pages, 5 figures",
+  "first_author": "Jianxiang Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.03279",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-02",
+  "tags": [
+   "bayesian-inference",
+   "dark-matter"
+  ],
+  "title": "Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03305": {
+  "abstract": "We study how researcher discretion affects the credibility of rainfall-based instrumental variables (IVs). Using generative AI, we review 4,191 research papers and show that multiple rainfall measures instrument the same outcome, while individual measures instrument multiple endogenous variables. We then analyze fourteen rainfall metrics from six remote sensing products using panel data from over 23,000 households in six African countries. Adding household fixed effects substantially weakens first-stage relevance, while alternative metrics and products yield different coefficients and significance levels. The findings reveal a tension between instrument relevance and exogeneity, raising concerns about exclusion restriction violations and highlighting opportunities for selective inference.",
+  "authors": [
+   "Jeffrey D. Michler",
+   "Anna Josephson",
+   "Chandrakant Agme",
+   "Talip Kilic"
+  ],
+  "categories": [
+   "econ.EM"
+  ],
+  "comment": null,
+  "first_author": "Jeffrey D. Michler",
+  "pdf_url": "http://arxiv.org/pdf/2612.03305",
+  "primary_category": "econ.EM",
+  "published": "2026-12-02",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03341": {
+  "abstract": "We present MATSIM-AGENTS, an open-source agentic AI framework for atomistic materials investigation on leadership-class HPC systems. The framework integrates LLM, MLIP, and first-principles simulations to automate scientific hypothesis generation, numerical investigation, evidence assessment, and adaptive exploration. We illustrate the framework performance across six representative material systems through evaluations of scientific reasoning, evidence-based decisions, iterative structural exploration, and computational scalability. MATSIM-AGENTS advances scalability through distributed HPC execution, portability across heterogeneous computing environments, deployment flexibility through locally hosted or remotely accessed LLMs, and backend flexibility through interchangeable simulation methods. Together, these capabilities will enable scalable, evidence-driven atomistic materials investigations by integrating scientific reasoning, numerical simulations, and adaptive computational decision-making within a unified infrastructure.",
+  "authors": [
+   "Massimiliano Lupo Pasini",
+   "Zekun Chen",
+   "Anubhav Jain"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "66 pages, 16 figures, 35 tables",
+  "first_author": "Massimiliano Lupo Pasini",
+  "pdf_url": "http://arxiv.org/pdf/2612.03341",
+  "primary_category": "cs.AI",
+  "published": "2026-12-02",
+  "tags": [
+   "mlip"
+  ],
+  "title": "MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03349": {
+  "abstract": "Systems of partial differential equations with industrial processes involving multiple coupled variables in heterogeneous media. However, prevalent physics-informed neural networks (PINNs) often underperform in these scenarios. Discrepancies in physical attributes and severe magnitude mismatch among loss terms are inherent to heterogeneous media, which prevent traditional PINNs from balancing global optimization with local loss convergence. To this end, a physics-guided moment-estimation adaptive-weighting learning (PGME-AWL) framework is proposed for physical-field reconstruction in heterogeneous media. Its MEAW mechanism exploits the first- and second-order moments of cross-loss relative optimization deviations to mitigate severe, time-varying loss magnitude imbalances. A decoupling-coupling training strategy is further developed to coordinate global optimization and individual objective refinement by separately optimizing and subsequently integrating loss objectives through adaptive weighting. Moreover, conditional convergence results are established under smoothness, gradient compatibility, and gradient dominance assumptions. Finally, extensive experiments, including comparisons with state-of-the-art methods and detailed ablation studies, validate the effectiveness and feasibility of PGME-AWL. On the heterogeneous Maxwell benchmark, PGME-AWL reduces the relative $L_2$ error $E_z$ by 96.40% and increases the $R^2$ of $H_x$ by 17.91% compared with the Leaky Integral Controller method.",
+  "authors": [
+   "Aina Wang",
+   "Guanjie You",
+   "Tongbo Li",
+   "Chen Wang",
+   "Pan Qin"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Aina Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03349",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "partial-differential-equations",
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03393": {
+  "abstract": "In conventional invariant-based shortcuts to adiabaticity, control fields are constructed from coherent dynamics, and the effects of spontaneous emission are evaluated subsequently. For population transfer to the nuclear isomer of $^{229}$Th via the hyperfine electronic bridge in $^{229}\\mathrm{Th}^{3+}$, it is particularly important to account for spontaneous emission in the control design, since the spontaneous-emission rate of the intermediate electronic state far exceeds the available laser coupling strengths. We show that different control fields constructed using Lewis--Riesenfeld invariants can achieve complete population transfer within the same duration in the coherent limit, yet yield markedly different transfer efficiencies in the presence of spontaneous emission. A physics-informed neural network (PINN) provides a natural framework for incorporating the dissipative equations of motion directly into the design of the control fields through the loss function. Independent master-equation propagation shows that, under the same peak-coupling constraints, the PINN fields yield higher transfer efficiencies than the invariant-based fields considered here, particularly at short transfer times.",
+  "authors": [
+   "Yao Du",
+   "Jian-Jian Cheng"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Yao Du",
+  "pdf_url": "http://arxiv.org/pdf/2612.03393",
+  "primary_category": "quant-ph",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Physics-informed neural-network control of nuclear-isomer population transfer in $^{229}\\mathrm{Th}^{3+}$",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03404": {
+  "abstract": "Scientific dynamical systems often contain mechanisms that are partly known, such as diffusion, local reactions, and particle interactions, while their relative contributions and unmodeled components must be learned from data. We propose TaskKernel-GNN, which represents known local mechanisms as parameterized candidate task kernels and adds neural kernels to compensate for dynamics outside the prior library. Independent mixture weights are learned for message generation and node update, separating inter-node interactions from local responses. Candidate analytical kernels are calibrated using fixed root-mean-square scales estimated from training data. We evaluate the model on two-dimensional reaction--diffusion dynamics, three-dimensional cardiac electrophysiology, and molecular energy and force prediction. In the in-distribution PDEBench test, relative to the strongest baseline for each structural metric, TaskKernel-GNN reduces the deviations of the final-step amplitude and gradient-norm ratios from the ideal value of one by 69.3\\% and 83.9\\%, respectively. In openCARP fine-mesh extrapolation, it reduces local-activation-time mean absolute error by about 85\\% relative to MeshGraphNet on jointly activated nodes. On entirely unseen ISO17 molecules, it reduces mean absolute error in atomic force components by 11.3\\% relative to PaiNN. Controlled ablations further show that neural completion lowers rollout error when candidate mechanisms are incomplete and 4, 16, or 64 training trajectories are available, whereas error increases with only one trajectory. TaskKernel-GNN therefore provides a unified framework for grey-box scientific dynamics in which useful but incomplete priors can be combined with data-driven compensation.Code is available at https://github.com/CXY0112/TaskKernel-GNN.",
+  "authors": [
+   "Yue Zhang",
+   "Xingyu Chen",
+   "Jun Guo",
+   "Jingcai Guo",
+   "Yanchao Shi"
+  ],
+  "categories": [
+   "cs.LG",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Yue Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03404",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "dynamical-systems"
+  ],
+  "title": "TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03423": {
+  "abstract": "Realistic image compositing requires jointly resolving foreground appearance, illumination, and cast-shadow consistency. These factors are mutually constrained: appearance adjustment alone cannot correct lighting mismatch, while unconstrained shadow generation may improve local realism but violate scene geometry. We therefore propose Intrinsic Harmonization with Physical-Anchor Diffusion (iPAD), a unified coarse-to-fine framework for shadow-aware image compositing. iPAD first harmonizes the foreground in intrinsic albedo space and estimates background illumination using an environment-aware spherical-harmonic representation to relight the foreground consistently with the scene. It then combines the reconstructed scene geometry with the estimated illumination direction to construct a physically grounded coarse shadow prior that encodes shadow direction, contact region, and global layout. Conditioned on this prior, a diffusion model refines the shadow by recovering soft boundaries and realistic local appearance. By constraining global shadow structure with geometry while delegating fine-scale appearance synthesis to diffusion, iPAD balances physical plausibility and visual realism. Experiments on the DESOBAv2 benchmark and real-world compositing cases demonstrate that iPAD achieves stronger shadow structural fidelity while improving the perceived coherence of foreground appearance, illumination, and cast shadows in the final composites.",
+  "authors": [
+   "Chenxin Zheng",
+   "Lechao Cheng",
+   "Shengeng Tang",
+   "Yimin Liu",
+   "Tianrui Hui",
+   "Nan Pu",
+   "Zhun Zhong"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Chenxin Zheng",
+  "pdf_url": "http://arxiv.org/pdf/2612.03423",
+  "primary_category": "cs.CV",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03485": {
+  "abstract": "We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $Δn$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$π$-conjugated DUV NLO materials.",
+  "authors": [
+   "Polina Yu. Cherezova",
+   "Dmitry V. Rybkovskiy",
+   "Artem R. Oganov"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.optics"
+  ],
+  "comment": "15 pages, 6 figures",
+  "first_author": "Polina Yu. Cherezova",
+  "pdf_url": "http://arxiv.org/pdf/2612.03485",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "crystal-structure-prediction"
+  ],
+  "title": "LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03532": {
+  "abstract": "Unsupervised time series anomaly detection (TSAD) requires jointly modeling long-range temporal dependencies and fine-grained temporal-feature interactions. Existing state-space and convolutional hybrids typically extract global and local patterns independently or in parallel, leaving local features insufficiently informed by global context. We propose CoMambaAD, a reconstruction-based encoder-decoder that performs progressive global-to-local refinement. Its Multiscale Temporal-Feature Fusion module first contextualizes the sequence using State Space Duality (SSD) and then applies Expanded Convolution (ExConv) to refine multiscale temporal-feature neighborhoods through lightweight multi-branch convolutions. An Anomaly-Enhanced Compression-Reconstruction module further enforces reconstruction through a compact latent bottleneck without an encoder-decoder skip bypass, encouraging the model to retain recurring normal structure so that poorly represented deviations tend to produce larger residuals. We characterize the sequential dependency, derive the parameter and multiply-accumulate costs of Ex-Conv, and analyze the local rank constraint induced by the bottleneck. Against 27 baselines on six univariate and multivariate datasets, CoMambaAD obtains macro-averages of 72.0%, 91.0%, and 72.0% in Best RPA-F1, VUS-ROC, and VUS-PR, respectively, ranking first in Best RPA-F1 and VUS-PR and second in VUS-ROC among methods with complete results.",
+  "authors": [
+   "Rui Wang",
+   "Zexin Wu",
+   "Xudong Mou",
+   "Tiejun Wang",
+   "Yilong Yang",
+   "Shiru Chen",
+   "Tianyu Wo",
+   "Hao Peng",
+   "Xudong Liu",
+   "Renyu Yang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Rui Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03532",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "anomaly-detection"
+  ],
+  "title": "CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03535": {
+  "abstract": "Digital twins (DTs) enable pre-deployment validation of ubiquitous artificial intelligence in sustainable sixth-generation networks. Radio access network (RAN) DTs capture traffic dynamics, protocol operations, and radio conditions to evaluate resource-management and quality-of-service policies without service disruption. However, task-oriented RAN DTs face a tradeoff between explainability and efficiency: protocol replication is interpretable but costly, while black-box predictors are efficient yet opaque and unreliable under interventions. We present an explainable causal DT framework for task-oriented RAN optimization using dynamic structural causal models. The framework characterizes task-relevant causal pathways from control actions to key performance indicators (KPIs), decomposes the RAN DT into network-element domains coupled through explicit protocol interfaces, and represents local mechanisms as rule-driven, physics-guided, or structure-constrained learned components according to protocol knowledge, physical principles, and empirical evidence. A case study shows that reconstruction accuracy and intervention interpretability capture distinct qualities of RAN DTs: the structured DT improves predictive fidelity, while mechanism-aware specification enables traceable what-if analysis along protocol-consistent KPI pathways.",
+  "authors": [
+   "Shaowen Xiong",
+   "Fan Meng",
+   "Zening Liu",
+   "Yongming Huang"
+  ],
+  "categories": [
+   "cs.NI",
+   "cs.LG"
+  ],
+  "comment": "7 pages, 4 figures, 1 table. Accepted for publication in IEEE Communications Magazine",
+  "first_author": "Shaowen Xiong",
+  "pdf_url": "http://arxiv.org/pdf/2612.03535",
+  "primary_category": "cs.NI",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03538": {
+  "abstract": "Scientific applications use Earth observation (EO) imagery to inventory facilities, monitor environments, and assess disasters. Costly expert pixel annotations make open-vocabulary segmentation (OVS) valuable for obtaining target masks from pretrained models through text queries. Existing remote sensing benchmarks expand dataset scale and category diversity, but lack systematic coverage and evaluation for scientific applications. We introduce SciOVS, a benchmark linking zero-shot evaluation, failure diagnosis and few-shot adaptation across six scientific application domains, 24 datasets, 30 tasks and 7,072 queries. Across 30 models, zero-shot mIoU peaks at only 33.97%, while high positive-query success can accompany substantial target-absent false positives. Broadly pretrained foundation models transfer better than narrow EO specialists. Query formulation tests reveal persistent region confusion, while response tracing identifies a key bottleneck in spatial mask formation: localized target signals often spread into background or fall below the decision threshold. To validate this diagnosis, we propose SciAdapt, which uses target-background criteria from five annotated examples per task to guide target selection before spatial aggregation. Across three compact models, it raises mean mIoU from 27.11% to 45.72% and lowers target-absent false-positive rate from 17.34% to 5.02%. With the same annotated examples, these models outperform a leading multimodal model in mIoU and process queries 2.4-3.3 times as fast. SciOVS establishes a common basis for assessing and improving OVS for scientific applications.",
+  "authors": [
+   "Zaiyan Zhang",
+   "Yu Wan",
+   "Junwei Luo",
+   "Ruizhong Liu",
+   "Xinyu Tong",
+   "Wenke Huang",
+   "Yinxia Cao",
+   "Fenghua Ling",
+   "Peiqin Zhuang",
+   "Jie Li",
+   "Hao Chen",
+   "Qiangqiang Yuan"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Zaiyan Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03538",
+  "primary_category": "cs.CV",
+  "published": "2026-12-02",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03601": {
+  "abstract": "While physics-based weather and climate models are composed of coupled Earth system components, AI emulators are trained on data from the coupled record, splitting out specific fields to train specific components and then potentially coupling them again. Crucially, an emulator of one component (e.g., the atmosphere) is trained on data already imprinted by the others (e.g., land, ocean, ice, etc.). We explore this in the two-component Lorenz-96 system, a system that is simple enough to compute the correct causal relationships exactly, but complex enough to exhibit coupling and chaotic behaviour. We show that the emulators trained on the coupled Lorenz-96 system are unable to learn the correct causal sensitivity between the different components, and that this causal collapse is expected and well-supported by the causal inference and machine learning literature. We identify two routes to this collapse. The first operates whenever one component can be largely recovered from the emulator's other inputs, and the second when a hidden part of one component covaries with another. We show that using a training record built with a purposefully non-physical forcing sequence removes the imprinting and restores the ability of the emulator to learn the true sensitivity. While we do not believe that causal collapse explains all of the problems encountered when building AI emulators of the Earth system, we do believe it is lurking in every emulator trained on Earth system data. It remains to be seen to what extent it outweighs the many other challenges that arise during model development and use.",
+  "authors": [
+   "Elizabeth A. Barnes",
+   "Lucas Howard",
+   "Karen A. McKinnon"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Elizabeth A. Barnes",
+  "pdf_url": "http://arxiv.org/pdf/2612.03601",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Causal collapse in autoregressive AI emulators of the coupled Earth system",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03649": {
+  "abstract": "In this article, a novel parameterisation is introduced within the atmospheric muon bundle generator MUPAGE, which describes the flux and energy distribution of single muons and multiple-muon bundles expected in the deep-sea KM3NeT neutrino detectors. The simulation of atmospheric muons is closely connected to an unresolved issue in the field of cosmic-ray physics, known as the Muon Puzzle, whereby atmospheric muon data are systemically underestimated by simulations, as reported by multiple cosmic-ray experiments worldwide. The hadronic interaction models, used in detailed cosmic-ray air shower simulations such as CORSIKA, are a potential source of this discrepancy. The KM3NeT collaboration has also reported a higher atmospheric muon event rate compared to predictions by state-of-the-art cosmic-ray flux and hadronic interaction models. A novel, data-driven atmospheric lepton flux model Daemonflux has recently been shown to address this discrepancy with respect to the KM3NeT data. The means through which Daemonflux is included in the simulation of atmospheric muons in KM3NeT is discussed in this article, and the validation of this new simulation is performed through comparison with data. Using the method described in this article, the difference between the KM3NeT data and the simulations falls below 10%, and the systematic uncertainties arising from the atmospheric muon flux are significantly reduced.",
+  "authors": [
+   " The KM3NeT Collaboration"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "hep-ex"
+  ],
+  "comment": "19 pages, 7 figures",
+  "first_author": " The KM3NeT Collaboration",
+  "pdf_url": "http://arxiv.org/pdf/2612.03649",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Simulation of atmospheric muons using the \\texttt{Daemonflux} model in the KM3NeT experiment and comparison to data",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03669": {
+  "abstract": "Orbital stabilisation, the task of achieving stable periodic behaviour, is central to many systems from electric motors to walking robots. This task is particularly challenging when underactuated, where conventional controllers often cancel nonlinearities. Analytical energy pumping-damping (EPD) avoids this cancellation through an energy-based structure but requires solving partial differential equations, the matching conditions, which typically admit solutions only under restrictive assumptions. Learning-based control increasingly embeds structure for reliability, offering a way to relax these analytical requirements. We propose neural energy pumping-damping (NEPD), a passivity-inspired approach where neural networks learn approximate matching solutions within a partitioned port-Hamiltonian form, enforcing the EPD structure everywhere by construction. This structure promotes periodicity, gives controllers interpretable as energy pumping and damping, and allows convergence rates to be retuned post-training. NEPD converges beyond the training region on a cart-pole and induction motor, and even stabilises a Pendubot orbit defined by a virtual holonomic constraint, where exact matching is not possible off orbit. Stable periodic behaviour can thus be learned with interpretable, port-Hamiltonian structure, even with approximate matching.",
+  "authors": [
+   "Owen M. Brook",
+   "Andrew Wynn",
+   "Urban Fasel"
+  ],
+  "categories": [
+   "eess.SY",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "comment": null,
+  "first_author": "Owen M. Brook",
+  "pdf_url": "http://arxiv.org/pdf/2612.03669",
+  "primary_category": "eess.SY",
+  "published": "2026-12-02",
+  "tags": [
+   "partial-differential-equations"
+  ],
+  "title": "Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03785": {
+  "abstract": "Recurrent neural networks (RNNs) for sequence modeling and dynamical system reconstruction are most commonly trained with teacher forcing (TF), which is easy to optimize but suffers from exposure bias: at inference time the model must run autonomously on its own predictions, a regime it never experienced during training. Many methods mix teacher-forced and autonomous training, including input-noise training, scheduled sampling, interpolation between ground truth and prediction, generalized teacher forcing, and sparse teacher forcing. What these methods implicitly optimize has not been compared in a common form. We present a perturbation analysis around the teacher-forced trajectory, linearized to first order in the propagated errors with the squared loss kept exact, showing that, under explicit assumptions, these variants can all be read as the pure TF loss plus a data-dependent quadratic regularizer that penalizes local prediction errors propagated through products of Jacobians, with a method-specific weighting. We apply this view to our previously proposed opportunistic teacher forcing (OTF), which runs the model autonomously where observations are missing. In OTF the regularizer acts at full strength inside observation gaps, with weights fixed by the observation pattern, so the only tunable part comes from the forcing variant used within observed intervals. Because the gap mask is deterministic, we bound the gap penalty in terms of the gap length. We further discuss how the balance between the TF loss and the regularizer, set implicitly by each method's weighting, offers a lens on overfitting and training failure, with the cross term between base error and autonomous drift as a possible additional effect, and we note an analogy with the Network Information Criterion. The analysis is theoretical; numerical validation is left to forthcoming work.",
+  "authors": [
+   "Sutashu Tomonaga",
+   "Kenji Doya"
+  ],
+  "categories": [
+   "cs.LG",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Sutashu Tomonaga",
+  "pdf_url": "http://arxiv.org/pdf/2612.03785",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Teacher Forcing Variants as Implicit Regularizers: A Perturbation Analysis with Application to Opportunistic Teacher Forcing",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03968": {
+  "abstract": "A single-field model of inflation responsible for primordial black hole (PBH) dark matter while remaining consistent with the cosmic microwave background (CMB) is difficult to construct. In this paper, we automate this construction with AgenticEvolve (arXiv:2610.31326), our evolutionary program search framework driven by large language model (LLM) agents. Each run consists of several parallel searches, called islands, and on each island an agent carries out the search in a persistent session. The agents can propose models from their knowledge of published models and revise them through numerical experiments that they design and run themselves. Here, we extend AgenticEvolve so that a task can provide a computational interface for the agents' analysis scripts. In our task, the interface is the numerical solver used by the evaluator, and the solver computes the inflationary background, the power spectrum of curvature perturbations and the mass function of PBHs. The agents found dozens of potentials that generate asteroid-mass PBH dark matter under both the Planck and Atacama Cosmology Telescope (ACT) DR6 constraints on the spectral index $n_s$ at CMB scales. We discuss the implications of our results.",
+  "authors": [
+   "Ze-Yu Peng",
+   "Qing-Yu Lan",
+   "Zhan-He Wang",
+   "Gen Ye",
+   "Jun Zhang",
+   "Yun-Song Piao"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "cs.AI",
+   "cs.NE",
+   "gr-qc",
+   "hep-th"
+  ],
+  "comment": null,
+  "first_author": "Ze-Yu Peng",
+  "pdf_url": "http://arxiv.org/pdf/2612.03968",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-02",
+  "tags": [
+   "cosmology",
+   "dark-matter"
+  ],
+  "title": "Agentic program search for primordial black hole models in single-field inflation",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04071": {
+  "abstract": "Dynamic Mode Decomposition (DMD) is a widely used data-driven method for approximating the Koopman operator associated with nonlinear dynamical system and for extracting spectral information that reveals the structure of the underlying dynamics. In its standard batch form, computation of the DMD matrix involves the SVD of the full data matrix, which is impractical when snapshots arrive continuously and the underlying dynamics drift over time. Online (streaming) DMD avoids recomputation by updating a low-rank factorization of the data matrix as each snapshot arrives, and windowing or forgetting factors let it track time-varying systems. These recursive updates and downdates, however, are numerically delicate. This paper proposes a new numerically robust framework for online DMD algorithms, based on the truncated (rank-revealing) UTV (RR-UTV) and the LQ/QR decompositions. New snapshots are incorporated and old ones removed or downplayed by a forgetting factor using orthogonal transformations based low-rank factorizations. These transformations combine Givens rotations, Gram-Schmidt algorithm with selective reorthogonalizations and rank decisions based on careful numerical analysis. Together they keep the factors in low rank factorization orthonormal to working precision. Numerical experiments on selected case study problems demonstrate improved accuracy of the computed eigenvalues and modes, and more reliable forecasting.",
+  "authors": [
+   "Ela Đimoti",
+   "Zlatko Drmač"
+  ],
+  "categories": [
+   "math.NA",
+   "cs.MS",
+   "math.DS"
+  ],
+  "comment": null,
+  "first_author": "Ela Đimoti",
+  "pdf_url": "http://arxiv.org/pdf/2612.04071",
+  "primary_category": "math.NA",
+  "published": "2026-12-02",
+  "tags": [
+   "koopman-operator"
+  ],
+  "title": "Online DMD in the TQ Form: Updating and Downdating Rank-Revealing Truncation Without the Loss of Structure",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04159": {
+  "abstract": "The growing use of machine learning in safety-critical settings heightens vulnerability to adversarial attacks. Existing defense mechanisms typically either lack formal guarantees or depend on restrictive assumptions about the model family, the threat model, or the perturbation budget, and many only offer point-wise certification. Importantly, they often overlook the inherent stochasticity of modern training pipelines, which undermines their practical reliability. We introduce a probabilistic framework that views gradient-based training as a discrete-time stochastic dynamical system and formulates adversarial robustness as a safety verification task. Leveraging barrier certificates (BCs), we derive sufficient conditions to probabilistically certify a robust radius against worst-case $\\ell_p$-bounded perturbation, guaranteeing that the final model parameters remain within a safe set. For tractable computation, we represent BCs with neural networks and obtain probably approximately correct (PAC) guarantees through a scenario convex problem. Our method identifies the largest certified radius for which the trained model is probabilistically accurate with a specified confidence level. Experiments on MNIST, SVHN, and CIFAR-10 show that our framework offers formal robustness guarantees under stochastic training, while being model-agnostic and not requiring prior knowledge of the attack strategy.",
+  "authors": [
+   "Sara Taheri",
+   "Majid Zamani"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Published at the 43rd International Conference on Machine Learning (ICML 2026). Official proceedings version: https://proceedings.mlr.press/v306/taheri26b.html",
+  "first_author": "Sara Taheri",
+  "pdf_url": "http://arxiv.org/pdf/2612.04159",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Probabilistic Robustness Certificates against Adversarial Attacks",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04178": {
+  "abstract": "In scientific machine learning, we use benchmarks to compare models across a variety of physical systems, but we lack methods to reliably assess their scalability to real-world applications. We present a stepwise benchmark that keeps the underlying physics fixed while increasing complexity and spatial extent under realistic, increasing constraints of data scarcity. We apply this concept to 2D subsurface heat transport with interacting open-loop geothermal heat pumps, where long-range advection, heterogeneous subsurface properties, and large spatial domains are characteristic of real applications. The benchmark consists of three steps of training data, ranging from isolated heat pumps up to thousands of interacting pumps in deployment scenarios. As an additional challenge case, trained models are applied to an unseen metropolitan-scale domain. We provide a common evaluation protocol and leaderboard, problem-specific metrics, training and test data, and baselines. Several established architectures fail to predict the source-induced temperature perturbations already in the early steps. ConvNeXt performs reasonably well on the first two steps, while training a problem-specific LGCNN demonstrates that the later benchmark steps are generally feasible. The results show that computational scalability becomes a major constraint when applying scientific machine learning models to large spatial domains. The benchmark complements existing model-comparison suites by addressing the gap between advances in generalizable ML methods for PDE-based applications and their application to real-world challenges.",
+  "authors": [
+   "Julia Pelzer",
+   "Serge Kotchourko",
+   "Amin Totounferoush",
+   "Miriam Schulte"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted at the AI for Science Workshop at NeurIPS 2026",
+  "first_author": "Julia Pelzer",
+  "pdf_url": "http://arxiv.org/pdf/2612.04178",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "scientific-machine-learning"
+  ],
+  "title": "Stepwise Benchmarking on Real-World, Data-Scarce Groundwater Problems",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04193": {
+  "abstract": "Detections of gravitational-wave inspirals can be used to reconstruct the equation of state of self-bound quark stars. Measured masses and tidal deformabilities of sub-solar-mass quark stars, which are nearly incompressible, constrain mainly the density, while those of high-mass configurations constrain the quark-matter sound speed. We use symbolic regression to relate the inspiral GW observables to the equation of state parameters (with RMS relative errors below 0.5% over the fitted parameter range), and employ Bayesian parameter inference to show that both the LIGO-Virgo-KAGRA network at projected O5 sensitivity and third-generation Einstein Telescope-Cosmic Explorer network constrain the quark-matter equation of state if both low- (sub-solar-mass) and high-mass (near maximum mass) quark-star binaries are observed. A pair of such events also provides a consistency test of the self-bound quark-star hypothesis, which we demonstrate for a nucleonic equation of state.",
+  "authors": [
+   "Anirudh S. Nemmani",
+   "J. Leszek Zdunik",
+   "Michał Bejger"
+  ],
+  "categories": [
+   "gr-qc",
+   "astro-ph.HE"
+  ],
+  "comment": "11 pages, 13 figures, comments welcome",
+  "first_author": "Anirudh S. Nemmani",
+  "pdf_url": "http://arxiv.org/pdf/2612.04193",
+  "primary_category": "gr-qc",
+  "published": "2026-12-02",
+  "tags": [
+   "ligo",
+   "symbolic-regression"
+  ],
+  "title": "Gravitational-wave reconstruction of quark-matter equation of state",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04288": {
+  "abstract": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $ω$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.",
+  "authors": [
+   "Sebastian Dick",
+   "Peter Skopp",
+   "Alexander G. Donchev",
+   "Michael Bergdorf",
+   "Abhijit Raman",
+   "Simon Axelrod",
+   "Milena Mathew",
+   "Mihail Bogojeski",
+   "Mark A. Moraes",
+   "David E. Shaw"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Sebastian Dick",
+  "pdf_url": "http://arxiv.org/pdf/2612.04288",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "mlip"
+  ],
+  "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04296": {
+  "abstract": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of ``primitives'' which build up complex models or spiking neural networks (SNNs). NIR has been used as a comparability layer across platforms, but its effectiveness in communicating semantics is untested. In this paper, we test this assumption by constructing a compiler that lowers a NIR graph into a digital circuit, executable by an FPGA. We (1) establish a theoretical framework to carry NIR primitives across various computational environments, (2) implement a toolchain, \\NAME, to compile an input NIR graph into a streaming dataflow accelerator optimised for throughput, and (3) evaluate our claimed advantages using the output accelerator targeting a PYNQ-Z2 FPGA. To evaluate the effectiveness of primitive-level verification, we show the discretisation and quantisation effects of our accelerator, which outlines how an accelerator can be verified bottom up. We demonstrate general applicability by successfully compiling a spiking wavelet encoder for the MIT-BIH dataset and a dense network solving MNIST. The wavelet encoder is able to effectively encode a signal from the MIT-BIH dataset at 2,848 samples per second, and the MNIST network compares favourably in performance and utilisation metrics, processing 2.8x more images than Spiker+. This work demonstrates a novel FPGA dataflow compilation using NIR as the input representation, and lays for future NIR iterations.",
+  "authors": [
+   "Michail Rontionov",
+   "Francisco Ayala Le Brun",
+   "Nassim Beladel",
+   "David Thomas",
+   "Charlotte Frenkel",
+   "Jens Egholm Pedersen"
+  ],
+  "categories": [
+   "cs.AR"
+  ],
+  "comment": null,
+  "first_author": "Michail Rontionov",
+  "pdf_url": "http://arxiv.org/pdf/2612.04296",
+  "primary_category": "cs.AR",
+  "published": "2026-12-02",
+  "tags": [
+   "dynamical-systems"
+  ],
+  "title": "NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04307": {
+  "abstract": "The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question. Here, we present a Bayesian inference study comparing their orbital periods, eccentricities, and mass ratios with two synthetic populations of detectable dormant BHs: one formed in low-mass young star clusters, simulated with the $N$-body code PeTar coupled with SEVN, and one formed through isolated binary evolution, simulated with SEVN under the same assumptions. With this approach, we aim to quantify how many dormant BHs formed dynamically in clusters. Our simulations indicate that $71_{-16}^{+11}\\%$ of all dormant BHs form in clusters, but, as they are harder to detect, they make up only $43_{-16}^{+16}\\%$ of the detected sample. The combined model is strongly preferred over purely isolated ($\\ln\\mathcal{B}=5.1$) and purely dynamical ($\\ln\\mathcal{B}=8.4$) models. If $\\sim16\\%$ of stars form in low-mass bound clusters, clusters are $\\sim4$ times more efficient per unit stellar mass than the field at forming detectable Gaia BHs. We classify eight systems, including Gaia BH1 and BH3, as likely to originate from clusters and ten as isolated, while six remain undetermined. Eccentricity is the main discriminant: all cluster-originated systems have $e \\geq 0.43$, while most isolated ones have $e\\leq0.21$. Using a weakly modelled inference method, we estimate the lower edge of the pair-instability mass gap to be at $\\sim43.7^{+7.1}_{-6.3}\\,$M$_\\odot$, consistent with gravitational-wave constraints. Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.",
+  "authors": [
+   "Daniel Marín Pina",
+   "Stefano Rinaldi",
+   "Michela Mapelli",
+   "Christian Burt",
+   "Víctor López Oller"
+  ],
+  "categories": [
+   "astro-ph.GA",
+   "astro-ph.SR"
+  ],
+  "comment": "9 pages, 6 figures, to be submitted to A&A",
+  "first_author": "Daniel Marín Pina",
+  "pdf_url": "http://arxiv.org/pdf/2612.04307",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-02",
+  "tags": [
+   "bayesian-inference",
+   "black-holes"
+  ],
+  "title": "Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
  }
 }

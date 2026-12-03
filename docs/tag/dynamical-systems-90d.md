@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dynamical-systems — 90d</h1>
-  <span class="paper-count">109 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <strong>90d</strong> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03404.html">TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics</a></div></td>
+<td>Yue Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03404">2612.03404</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04296.html">NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation</a></div></td>
+<td>Michail Rontionov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04296">2612.04296</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01927.html">Flow matching-based segmentation of non-Gaussian time series</a></div></td>
@@ -650,23 +662,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05337.html">Variational Continuation for Double Pendulum Periodic Orbits</a></div></td>
 <td>Leo Yao et al.</td>
 <td><a href="http://arxiv.org/abs/2609.05337">2609.05337</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03921.html">Data-Based Clustering and Control of Similar Biological Systems</a></div></td>
-<td>Peilin Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03921">2609.03921</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04177.html">A Computationally Feasible Framework for Causal Probabilistic Explanation</a></div></td>
-<td>Rafal Urbaniak et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04177">2609.04177</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04329.html">Data-Driven Learning of Unknown Nonlinear Differential Equations Using Functional Analysis</a></div></td>
-<td>Seyyed Shaho Alaviani et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04329">2609.04329</a></td>
 </tr>
 </tbody></table>

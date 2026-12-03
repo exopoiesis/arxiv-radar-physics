@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03137.html">Bayesian Optimal Experimental Design for Time-zero determination</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a></div></td>
+<td>Samuel Klein et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03137">2612.03137</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00622.html">Conformal Structure Optimisation under a Matched Guarantee</a></div></td>
 <td>Fanyi Wu et al.</td>
@@ -3122,11 +3128,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09059.html">A Diffusion-Based Framework for High-Resolution Precipitation Forecasting over CONUS</a></div></td>
 <td>Marina Vicens-Miquel et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09059">2512.09059</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.09484.html">Fredholm Neural Networks</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Kyriakos Georgiou et al.</td>
-<td><a href="http://arxiv.org/abs/2408.09484">2408.09484</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>cfd — 360d</h1>
-  <span class="paper-count">208 papers</span>
+  <span class="paper-count">207 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <a href="cfd-30d.html">30d</a> <a href="cfd-90d.html">90d</a> <strong>360d</strong> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1256,11 +1256,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14725.html">Generative Urban Flow Modeling: From Geometry to Airflow with Graph Diffusion</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a></div></td>
 <td>Francisco Giral et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14725">2512.14725</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.01024.html">A data-driven framework to identify restenosis-prone regions in femoral arteries from geometric and inflow waveform parameters</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a> · <a href="rom-360d.html">rom</a></div></td>
-<td>Chotirawee Chatpattanasiri et al.</td>
-<td><a href="http://arxiv.org/abs/2512.01024">2512.01024</a></td>
 </tr>
 </tbody></table>

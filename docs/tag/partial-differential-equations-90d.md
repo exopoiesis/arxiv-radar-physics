@@ -16,6 +16,24 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03113.html">Iterative Physics-Informed Corrections for PDE Solving</a></div></td>
+<td>Jin Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03113">2612.03113</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03349.html">Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
+<td>Aina Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03349">2612.03349</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03669.html">Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching</a></div></td>
+<td>Owen M. Brook et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03669">2612.03669</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02102.html">Operator Learning for Data Assimilation and Unique Continuation in PDEs</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a> · <a href="deeponet-90d.html">deeponet</a> · <a href="neural-operators-90d.html">neural-operators</a> · <a href="operator-learning-90d.html">operator-learning</a></div></td>
 <td>Aras Bacho</td>
@@ -758,23 +776,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05012.html">Solution-space heterogeneity shapes federated learning dynamics across partial differential equations</a></div><div class="paper-tags"><a href="pde-learning-90d.html">pde-learning</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
 <td>Ping Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2609.05012">2609.05012</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03343.html">Learning Informative Prior with Infinite-Dimensional Continuous Normalizing Flow for Bayesian Inverse Problem</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="inverse-problems-90d.html">inverse-problems</a> · <a href="normalizing-flows-90d.html">normalizing-flows</a></div></td>
-<td>Yang Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03343">2609.03343</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03626.html">Residual neural networks overcome the curse of dimensionality for semilinear heat equations</a></div></td>
-<td>Ilkhom Mukhammadiev et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03626">2609.03626</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03768.html">Computing high-order mixed derivatives in physics-informed neural networks using multi-index Bell polynomials</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
-<td>Fumihiro Imoto</td>
-<td><a href="http://arxiv.org/abs/2609.03768">2609.03768</a></td>
 </tr>
 </tbody></table>

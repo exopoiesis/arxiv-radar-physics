@@ -28,6 +28,18 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.02102">2612.02102</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02723.html">Observation-space verification of AI weather models in JEDI</a></div></td>
+<td>Clémentine Hardy Gas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02723">2612.02723</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02890.html">Statistical priors and dynamical constraints in the backward reconstruction of decaying turbulence</a></div><div class="paper-tags"><a href="navier-stokes-equations-30d.html">navier-stokes-equations</a></div></td>
+<td>Yexiao He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02890">2612.02890</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36187.html">Predicting subsurface turbulence statistics from free-surface observations across flow regimes using a shallow neural network</a></div><div class="paper-tags"><a href="remote-sensing-30d.html">remote-sensing</a></div></td>
 <td>Kristoffer S. Moen et al.</td>
@@ -98,17 +110,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.07160.html">A Survey of Nonlinear Filtering Methods for Data Assimilation and Recent Advances in Generative AI-Enabled Score Filters</a></div><div class="paper-tags"><a href="chaotic-systems-30d.html">chaotic-systems</a> · <a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
 <td>Cath Pham et al.</td>
 <td><a href="http://arxiv.org/abs/2611.07160">2611.07160</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03612.html">Efficient Closure Learning in Dynamical Systems: A Comparison of Data-Assimilated and Embedded Approaches</a></div><div class="paper-tags"><a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
-<td>Rileigh Bandy et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03612">2611.03612</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03916.html">When Latent Dynamics Meet Data Assimilation: A Benchmark of Koopman-Type Representations</a></div></td>
-<td>Zhiwei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03916">2611.03916</a></td>
 </tr>
 </tbody></table>

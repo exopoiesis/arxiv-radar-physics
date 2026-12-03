@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04178.html">Stepwise Benchmarking on Real-World, Data-Scarce Groundwater Problems</a></div></td>
+<td>Julia Pelzer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04178">2612.04178</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37068.html">Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="sciml-360d.html">sciml</a></div></td>
 <td>Carl Julius Martensen et al.</td>
@@ -1232,11 +1238,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05306.html">Uncertainty Quantification for Scientific Machine Learning using Sparse Variational Gaussian Process Kolmogorov-Arnold Networks (SVGP KAN)</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Y. Sungtaek Ju</td>
 <td><a href="http://arxiv.org/abs/2512.05306">2512.05306</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.09484.html">Fredholm Neural Networks</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Kyriakos Georgiou et al.</td>
-<td><a href="http://arxiv.org/abs/2408.09484">2408.09484</a></td>
 </tr>
 </tbody></table>

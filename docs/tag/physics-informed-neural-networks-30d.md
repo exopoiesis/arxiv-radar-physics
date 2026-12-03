@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03349.html">Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="pinns-30d.html">pinns</a></div></td>
+<td>Aina Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03349">2612.03349</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00845.html">Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
 <td>Brandon Cerón Vega et al.</td>
@@ -326,11 +332,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05659.html">Adaptive Domain Decomposition for Finite Basis Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
 <td>Sarah Helfert et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05659">2611.05659</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03542.html">Variational Functional Neural Networks (vfNN)</a></div></td>
-<td>Chinmay Katke et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03542">2611.03542</a></td>
 </tr>
 </tbody></table>

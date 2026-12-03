@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03222.html">Effective-model approach to exotic heating with the 21-cm power spectrum</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
+<td>Daniela Montes-Doria et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03222">2612.03222</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34888.html">The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning</a></div></td>
 <td>Gaia Grosso et al.</td>
@@ -542,11 +548,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11133.html">Machine Learning</a></div></td>
 <td>Javier M. Duarte et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11133">2512.11133</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.16499.html">Boosting probes of CP violation in the top Yukawa coupling with Deep Learning</a></div><div class="paper-tags"><a href="physics-beyond-the-standard-model-360d.html">physics-beyond-the-standard-model</a></div></td>
-<td>Waleed Esmail et al.</td>
-<td><a href="http://arxiv.org/abs/2405.16499">2405.16499</a></td>
 </tr>
 </tbody></table>

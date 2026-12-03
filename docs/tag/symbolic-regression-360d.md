@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04193.html">Gravitational-wave reconstruction of quark-matter equation of state</a></div><div class="paper-tags"><a href="ligo-360d.html">ligo</a></div></td>
+<td>Anirudh S. Nemmani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04193">2612.04193</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36301.html">Modeling the CMB Optical Depth from Reionization Physics: A Symbolic Regression Approach</a></div><div class="paper-tags"><a href="equation-discovery-360d.html">equation-discovery</a></div></td>
 <td>Marek Detière-Venkatesh et al.</td>
@@ -1202,11 +1208,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.00522.html">Discovery of a Physically Interpretable Data-Driven Wind-Turbine Wake Model</a></div><div class="paper-tags"><a href="les-360d.html">les</a> · <a href="rans-360d.html">rans</a></div></td>
 <td>Kherlen Jigjid et al.</td>
 <td><a href="http://arxiv.org/abs/2505.00522">2505.00522</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06683.html">Understanding Charge Radii with Machine Learning: Discovering Physics Expressions</a></div></td>
-<td>B. Maheshwari et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06683">2512.06683</a></td>
 </tr>
 </tbody></table>

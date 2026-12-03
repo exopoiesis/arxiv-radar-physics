@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">402 papers</span>
+  <span class="paper-count">403 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03279.html">Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
+<td>Jianxiang Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03279">2612.03279</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04307.html">Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes</a></div><div class="paper-tags"><a href="black-holes-360d.html">black-holes</a></div></td>
+<td>Daniel Marín Pina et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04307">2612.04307</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00965.html">The Value of a Quantum Calculation: Precision, Sample Complexity, and Uncertainty Reduction in Scientific Inference</a></div></td>
@@ -2420,11 +2432,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07971.html">Stellar Multiplicity via Speckle Interferometry with the 3.6 m Devasthal Optical Telescope</a></div></td>
 <td>Km Nitu Rai et al.</td>
 <td><a href="http://arxiv.org/abs/2512.07971">2512.07971</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.17933.html">From Observations to Parameters: Detecting Changepoint in Nonlinear Dynamics with Simulation-based Inference</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Xiangbo Deng et al.</td>
-<td><a href="http://arxiv.org/abs/2510.17933">2510.17933</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>bayesian-inference — all</h1>
-  <span class="paper-count">717 papers</span>
+  <span class="paper-count">719 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <a href="bayesian-inference-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03279.html">Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a></div></td>
+<td>Jianxiang Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03279">2612.03279</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04307.html">Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a></div></td>
+<td>Daniel Marín Pina et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04307">2612.04307</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00965.html">The Value of a Quantum Calculation: Precision, Sample Complexity, and Uncertainty Reduction in Scientific Inference</a></div></td>

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02550.html">Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty</a></div></td>
+<td>Atharva Potnis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02550">2612.02550</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27362.html">NormFlowSDE: Normalizing Flows for Amortized Bayesian State Estimation</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a></div></td>
 <td>Yi Zhang et al.</td>
@@ -68,11 +74,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05822.html">Generalizing HVAC Control With Domain Randomized Reinforcement Learning</a></div></td>
 <td>Pablo Boitel et al.</td>
 <td><a href="http://arxiv.org/abs/2609.05822">2609.05822</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03343.html">Learning Informative Prior with Infinite-Dimensional Continuous Normalizing Flow for Bayesian Inverse Problem</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="inverse-problems-90d.html">inverse-problems</a> · <a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
-<td>Yang Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03343">2609.03343</a></td>
 </tr>
 </tbody></table>

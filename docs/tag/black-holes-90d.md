@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04307.html">Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a></div></td>
+<td>Daniel Marín Pina et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04307">2612.04307</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36133.html">Quasinormal Modes of Schwarzschild-MOG Black Holes: Scalar, Electromagnetic, and Coupled Vector-Tensor Perturbations via WKB and PINNs</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
 <td>Daniel Andrés Rojas Ordoñez et al.</td>
@@ -146,11 +152,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06211.html">Alternative neural-network follow-up for all-sky FrequencyHough in continuous gravitational-wave searches</a></div><div class="paper-tags"><a href="gravitational-waves-90d.html">gravitational-waves</a> · <a href="ligo-90d.html">ligo</a></div></td>
 <td>Martina Di Cesare et al.</td>
 <td><a href="http://arxiv.org/abs/2609.06211">2609.06211</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04340.html">Waveform models for the gravitational-wave memory effect: III. Phenomenological frequency-domain model for nonspinning binaries</a></div><div class="paper-tags"><a href="ligo-90d.html">ligo</a></div></td>
-<td>Arwa Elhashash et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04340">2609.04340</a></td>
 </tr>
 </tbody></table>

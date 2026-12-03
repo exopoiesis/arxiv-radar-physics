@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03532.html">CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection</a></div></td>
+<td>Rui Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03532">2612.03532</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37006.html">Simultaneous Multi-Anomaly Detection Using Quantum Kernel-Based Machine Learning</a></div></td>
 <td>Takao Tomono et al.</td>
@@ -1658,11 +1664,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14708.html">SGEMAS: A Self-Growing Ephemeral Multi-Agent System for Unsupervised Online Anomaly Detection via Entropic Homeostasis</a></div></td>
 <td>Mustapha Hamdi</td>
 <td><a href="http://arxiv.org/abs/2512.14708">2512.14708</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.21371.html">Evaluation of Large Language Models for Numeric Anomaly Detection in Power Systems</a></div></td>
-<td>Yichen Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2511.21371">2511.21371</a></td>
 </tr>
 </tbody></table>

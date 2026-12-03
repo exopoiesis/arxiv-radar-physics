@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04193.html">Gravitational-wave reconstruction of quark-matter equation of state</a></div><div class="paper-tags"><a href="symbolic-regression-90d.html">symbolic-regression</a></div></td>
+<td>Anirudh S. Nemmani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04193">2612.04193</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24485.html">Neural-Network Identification of LIGO Noise Transients Using Binary Auxiliary-Channel Activity</a></div></td>
 <td>D. Chintala et al.</td>
@@ -86,11 +92,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06211.html">Alternative neural-network follow-up for all-sky FrequencyHough in continuous gravitational-wave searches</a></div><div class="paper-tags"><a href="black-holes-90d.html">black-holes</a> · <a href="gravitational-waves-90d.html">gravitational-waves</a></div></td>
 <td>Martina Di Cesare et al.</td>
 <td><a href="http://arxiv.org/abs/2609.06211">2609.06211</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04340.html">Waveform models for the gravitational-wave memory effect: III. Phenomenological frequency-domain model for nonspinning binaries</a></div><div class="paper-tags"><a href="black-holes-90d.html">black-holes</a></div></td>
-<td>Arwa Elhashash et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04340">2609.04340</a></td>
 </tr>
 </tbody></table>

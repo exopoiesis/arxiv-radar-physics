@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 90d</h1>
-  <span class="paper-count">97 papers</span>
+  <span class="paper-count">96 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <strong>90d</strong> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,6 +26,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01141.html">LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026</a></div></td>
 <td>Sebastian Senge</td>
 <td><a href="http://arxiv.org/abs/2612.01141">2612.01141</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02666.html">Adaptive Quantum Kernels for Small-Data Classification</a></div></td>
+<td>Dario Melegari et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02666">2612.02666</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-27</td>
@@ -584,17 +590,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05313.html">SAR and InSAR Change Detection with Quantum Generative Models</a></div></td>
 <td>Samwel K. Sekwao et al.</td>
 <td><a href="http://arxiv.org/abs/2609.05313">2609.05313</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03640.html">Quantum Hamiltonian Evolution for Coherent Quantum Learning</a></div></td>
-<td>Ignacio B. Acedo et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03640">2609.03640</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04367.html">Quantum Graph Neural Networks for Jet Tagging on Quantum Hardware</a></div></td>
-<td>Benjamin Jobilal et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04367">2609.04367</a></td>
 </tr>
 </tbody></table>

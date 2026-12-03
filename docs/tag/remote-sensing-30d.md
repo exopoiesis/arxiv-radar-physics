@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>remote-sensing — 30d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <strong>30d</strong> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03025.html">Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing</a></div></td>
+<td>Charith Wickrema et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03025">2612.03025</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03305.html">Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data</a></div></td>
+<td>Jeffrey D. Michler et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03305">2612.03305</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03538.html">SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation</a></div></td>
+<td>Zaiyan Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03538">2612.03538</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00671.html">Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset</a></div></td>
@@ -182,11 +200,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05569.html">Role-based Effectiveness of an Epistemic Uncertainty Estimate in Training Models for Semantic Segmentation of 3D LiDAR Point Clouds</a></div></td>
 <td>Krishnakumar N et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05569">2611.05569</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03382.html">ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization</a></div></td>
-<td>Zitong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03382">2611.03382</a></td>
 </tr>
 </tbody></table>

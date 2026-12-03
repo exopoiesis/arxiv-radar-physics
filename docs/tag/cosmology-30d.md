@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>cosmology — 30d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <strong>30d</strong> <a href="cosmology-90d.html">90d</a> <a href="cosmology-360d.html">360d</a> <a href="cosmology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03968.html">Agentic program search for primordial black hole models in single-field inflation</a></div><div class="paper-tags"><a href="dark-matter-30d.html">dark-matter</a></div></td>
+<td>Ze-Yu Peng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03968">2612.03968</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02407.html">An emulator-based halo model for galaxy assembly bias</a></div></td>
 <td>Keitaro Ishikawa et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02407">2612.02407</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02576.html">The DREAMS Mass-Varied Suite: Reconstructing Full-Box Scaling Relations Using only Zoom-in Simulations</a></div><div class="paper-tags"><a href="astrophysics-30d.html">astrophysics</a> · <a href="dark-matter-30d.html">dark-matter</a></div></td>
+<td>Alex M. Garcia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02576">2612.02576</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-26</td>
@@ -104,11 +116,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05157.html">Macrocanonical Generator Networks: Data-Efficient Neural Surrogates for Amortized Physics Simulation</a></div><div class="paper-tags"><a href="scientific-machine-learning-30d.html">scientific-machine-learning</a> · <a href="uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
 <td>Niall Jeffrey et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05157">2611.05157</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02627.html">Recovering Missing Degrees of Freedom in Simulation-Trained Field-Level Generative Models</a></div></td>
-<td>Masato Shirasaki et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02627">2611.02627</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>scientific-discovery — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <a href="scientific-discovery-360d.html">360d</a> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,15 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35868.html">DeltaScience: Benchmarking AI Agents on Real Scientific Problems</a></div></td>
-<td>Mingjun Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35868">2611.35868</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36672.html">An AI scientist for autonomous quantum microscopy of magnetic minerals</a></div></td>
-<td>Changyu Yao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36672">2611.36672</a></td>
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04936.html">Copanion: Towards a Trustworthy Autonomous Research Agent</a></div></td>
+<td>Xiaohe Bo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04936">2612.04936</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">403 papers</span>
+  <span class="paper-count">401 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05433.html">Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
+<td>Kazuya Furusawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05433">2612.05433</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03279.html">Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
@@ -2414,23 +2420,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08911.html">A Bayesian Approach Study of Hybrid Neutron Stars</a></div></td>
 <td>Fábio Köpp et al.</td>
 <td><a href="http://arxiv.org/abs/2512.08911">2512.08911</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07169.html">Bayesian Inference of Heavy-Quark Dissipation and Jet Transport Parameters from D-Meson observables in heavy-ion collisions at the LHC energies</a></div></td>
-<td>Xu-Fei Xue et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07169">2512.07169</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07236.html">Counting voids and filaments: Betti Curves as a Powerful Probe for Cosmology</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
-<td>Jiayi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07236">2512.07236</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07971.html">Stellar Multiplicity via Speckle Interferometry with the 3.6 m Devasthal Optical Telescope</a></div></td>
-<td>Km Nitu Rai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07971">2512.07971</a></td>
 </tr>
 </tbody></table>

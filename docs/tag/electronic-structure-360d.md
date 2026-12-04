@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06053.html">A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals</a></div><div class="paper-tags"><a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
+<td>Andreas Riedmiller et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06053">2612.06053</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34694.html">Automatic dual basis sets for self-consistent field calculations</a></div></td>
 <td>Joonatan Huhtasalo et al.</td>
@@ -728,11 +734,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.02581.html">Automated Construction of Artificial Lattice Structures with Designer Electronic States</a></div></td>
 <td>Ganesh Narasimha et al.</td>
 <td><a href="http://arxiv.org/abs/2508.02581">2508.02581</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07537.html">XMCQDPT2-Fidelity Transfer-Learning Potentials and a Wavepacket Oscillation Model with Power-Law Decay for Ultrafast Photodynamics</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Ivan V. Dudakov et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07537">2512.07537</a></td>
 </tr>
 </tbody></table>

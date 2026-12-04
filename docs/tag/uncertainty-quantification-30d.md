@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 30d</h1>
-  <span class="paper-count">38 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <strong>30d</strong> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -224,23 +224,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.06464.html">Microdroplet Generator Surrogate Enhancement and Inverse Design Through an Uncertainty-Guided Framework</a></div></td>
 <td>David Gabriel Harispe et al.</td>
 <td><a href="http://arxiv.org/abs/2611.06464">2611.06464</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.04269.html">Integrating Machine Learning and Uncertainty Quantification for Real-Time Decision-Making in Digital Twins: A System-Centric Review and Perspective</a></div><div class="paper-tags"><a href="surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Yi-Ping Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.04269">2611.04269</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05157.html">Macrocanonical Generator Networks: Data-Efficient Neural Surrogates for Amortized Physics Simulation</a></div><div class="paper-tags"><a href="cosmology-30d.html">cosmology</a> · <a href="scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
-<td>Niall Jeffrey et al.</td>
-<td><a href="http://arxiv.org/abs/2611.05157">2611.05157</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05684.html">Efficient Gaussian Process Modeling for Large Replicated and Censored Data in Industrial Research</a></div></td>
-<td>Ying Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.05684">2611.05684</a></td>
 </tr>
 </tbody></table>

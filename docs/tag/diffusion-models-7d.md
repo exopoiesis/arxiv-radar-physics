@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04622.html">Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
+<td>Bongseok Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04622">2612.04622</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01749.html">A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power</a></div></td>
 <td>Krzysztof Siwek</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37090.html">FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation</a></div></td>
 <td>Mingju Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.37090">2611.37090</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35375.html">VideoCoS: When Do Executable World States Help Video Reasoning and Generation?</a></div></td>
-<td>Shoubin Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35375">2611.35375</a></td>
 </tr>
 </tbody></table>

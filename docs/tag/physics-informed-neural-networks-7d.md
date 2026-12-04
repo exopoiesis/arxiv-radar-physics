@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05493.html">Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
+<td>Ange Valli</td>
+<td><a href="http://arxiv.org/abs/2612.05493">2612.05493</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03349.html">Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a> · <a href="pinns-7d.html">pinns</a></div></td>
 <td>Aina Wang et al.</td>
@@ -44,11 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02184.html">Ultra-weak separable physics-informed neural networks</a></div></td>
 <td>Bruno Jacob et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02184">2612.02184</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36133.html">Quasinormal Modes of Schwarzschild-MOG Black Holes: Scalar, Electromagnetic, and Coupled Vector-Tensor Perturbations via WKB and PINNs</a></div><div class="paper-tags"><a href="black-holes-7d.html">black-holes</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Daniel Andrés Rojas Ordoñez et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36133">2611.36133</a></td>
 </tr>
 </tbody></table>

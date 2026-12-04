@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04541.html">Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
+<td>Brian Rogers et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04541">2612.04541</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01742.html">Collaborative AI agents uncover compact symbolic patterns in human behaviour</a></div></td>
 <td>Qifei Li et al.</td>
@@ -50,11 +56,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.07215.html">Fractional physics-informed neural networks to model social media virality</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
 <td>Alex Koong et al.</td>
 <td><a href="http://arxiv.org/abs/2611.07215">2611.07215</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05758.html">Mechanical Engineering Skills: An Open Library of Agent Skills for Design, Analysis and Manufacturing</a></div><div class="paper-tags"><a href="cfd-30d.html">cfd</a></div></td>
-<td>Achuth Chandrasekhar et al.</td>
-<td><a href="http://arxiv.org/abs/2611.05758">2611.05758</a></td>
 </tr>
 </tbody></table>

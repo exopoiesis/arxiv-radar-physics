@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04936.html">Copanion: Towards a Trustworthy Autonomous Research Agent</a></div></td>
+<td>Xiaohe Bo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04936">2612.04936</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35868.html">DeltaScience: Benchmarking AI Agents on Real Scientific Problems</a></div></td>
 <td>Mingjun Xu et al.</td>
@@ -3116,11 +3122,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.09494.html">Representation Retrieval Learning for Heterogeneous Data Integration</a></div></td>
 <td>Qi Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2503.09494">2503.09494</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07086.html">ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking</a></div></td>
-<td>Yunzhe Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07086">2512.07086</a></td>
 </tr>
 </tbody></table>

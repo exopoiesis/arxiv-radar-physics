@@ -16,6 +16,24 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05229.html">Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers</a></div></td>
+<td>Bahadır Utku Kesgin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05229">2612.05229</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05239.html">Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification</a></div></td>
+<td>Dubravko Ćulibrk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05239">2612.05239</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05330.html">Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs</a></div></td>
+<td>Pan Yin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05330">2612.05330</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03025.html">Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing</a></div></td>
 <td>Charith Wickrema et al.</td>
@@ -50,23 +68,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01404.html">Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions</a></div><div class="paper-tags"><a href="uncertainty-quantification-7d.html">uncertainty-quantification</a></div></td>
 <td>Jonathan Hobbs et al.</td>
 <td><a href="http://arxiv.org/abs/2612.01404">2612.01404</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35644.html">Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing</a></div></td>
-<td>Adam Ren et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35644">2611.35644</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36187.html">Predicting subsurface turbulence statistics from free-surface observations across flow regimes using a shallow neural network</a></div><div class="paper-tags"><a href="data-assimilation-7d.html">data-assimilation</a></div></td>
-<td>Kristoffer S. Moen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36187">2611.36187</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36614.html">LunarGloc: Direct Lunar Global Localization with Renderer in the Loop</a></div></td>
-<td>Chee-Kheng Chng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36614">2611.36614</a></td>
 </tr>
 </tbody></table>

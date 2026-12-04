@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>bayesian-inference — 90d</h1>
-  <span class="paper-count">79 papers</span>
+  <span class="paper-count">78 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <strong>90d</strong> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05433.html">Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays</a></div><div class="paper-tags"><a href="gravitational-waves-90d.html">gravitational-waves</a></div></td>
+<td>Kazuya Furusawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05433">2612.05433</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03279.html">Data-Driven Bayesian Joint Constraints on Fuzzy Dark Matter from Dwarf Galaxies</a></div><div class="paper-tags"><a href="dark-matter-90d.html">dark-matter</a></div></td>
@@ -476,17 +482,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07858.html">An Approximate Bayesian Deep Learning Approach for Uncertainty-aware Differential Emission Measure Estimates in the Solar Corona from the SDO</a></div><div class="paper-tags"><a href="uncertainty-quantification-90d.html">uncertainty-quantification</a></div></td>
 <td>N. Balodhi et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07858">2609.07858</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04614.html">Bayesian thermal digital twin for a space habitat subjected to an impact event</a></div></td>
-<td>Sreehari Manikkan et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04614">2609.04614</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05118.html">Probing Neutron Star Equation of State Universality with Gravitational Waves</a></div></td>
-<td>Praveer Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2609.05118">2609.05118</a></td>
 </tr>
 </tbody></table>

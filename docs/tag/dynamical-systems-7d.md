@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dynamical-systems — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05640.html">Reservoir computing with fast-slow separation for robustly reconstructing bifurcations</a></div></td>
+<td>Satoshi Oishi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05640">2612.05640</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06148.html">Revisiting Machine Learning for Koopman Operator Methods</a></div><div class="paper-tags"><a href="koopman-operator-7d.html">koopman-operator</a></div></td>
+<td>João Böger et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06148">2612.06148</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03404.html">TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics</a></div></td>

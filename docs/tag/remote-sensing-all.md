@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>remote-sensing — all</h1>
-  <span class="paper-count">1018 papers</span>
+  <span class="paper-count">1021 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05229.html">Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers</a></div></td>
+<td>Bahadır Utku Kesgin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05229">2612.05229</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05239.html">Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification</a></div></td>
+<td>Dubravko Ćulibrk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05239">2612.05239</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05330.html">Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs</a></div></td>
+<td>Pan Yin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05330">2612.05330</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03025.html">Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing</a></div></td>

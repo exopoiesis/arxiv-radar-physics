@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>anomaly-detection — 360d</h1>
-  <span class="paper-count">275 papers</span>
+  <span class="paper-count">274 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <strong>360d</strong> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05082.html">LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors</a></div></td>
+<td>Ziqi Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05082">2612.05082</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03532.html">CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection</a></div></td>
@@ -1652,17 +1658,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08320.html">Developing a Strong CPS Defender: An Evolutionary Approach</a></div></td>
 <td>Qingyuan Hu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.08320">2512.08320</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07910.html">The interstellar signature: A computational framework for open source interstellar tracking</a></div></td>
-<td>Pancha Narayan Sahu</td>
-<td><a href="http://arxiv.org/abs/2512.07910">2512.07910</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14708.html">SGEMAS: A Self-Growing Ephemeral Multi-Agent System for Unsupervised Online Anomaly Detection via Entropic Homeostasis</a></div></td>
-<td>Mustapha Hamdi</td>
-<td><a href="http://arxiv.org/abs/2512.14708">2512.14708</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05495.html">IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors</a></div></td>
+<td>Simone Raciti et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05495">2612.05495</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01935.html">AD-EnKF with Adaptive Inflation for Data-Driven State Estimation</a></div></td>
 <td>Jordan Ramassamy et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02890.html">Statistical priors and dynamical constraints in the backward reconstruction of decaying turbulence</a></div><div class="paper-tags"><a href="navier-stokes-equations-7d.html">navier-stokes-equations</a></div></td>
 <td>Yexiao He et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02890">2612.02890</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36187.html">Predicting subsurface turbulence statistics from free-surface observations across flow regimes using a shallow neural network</a></div><div class="paper-tags"><a href="remote-sensing-7d.html">remote-sensing</a></div></td>
-<td>Kristoffer S. Moen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36187">2611.36187</a></td>
 </tr>
 </tbody></table>

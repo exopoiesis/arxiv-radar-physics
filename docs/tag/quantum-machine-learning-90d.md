@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06245.html">Interpretability in Quantum Machine Learning</a></div></td>
+<td>Michael Montgomery et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06245">2612.06245</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01114.html">KQT-Med: Medical Question Answering via Knowledge Quantum Transformers</a></div></td>
 <td>Peng Guo et al.</td>
@@ -584,11 +590,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10729.html">A Quantum-Inspired Dequantization Method for Diagonally Weighted Matrix Functions: Application to Learning with Optimized Random Features</a></div></td>
 <td>Natsuto Isogai et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10729">2609.10729</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05313.html">SAR and InSAR Change Detection with Quantum Generative Models</a></div></td>
-<td>Samwel K. Sekwao et al.</td>
-<td><a href="http://arxiv.org/abs/2609.05313">2609.05313</a></td>
 </tr>
 </tbody></table>

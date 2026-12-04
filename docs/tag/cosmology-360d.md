@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>cosmology — 360d</h1>
-  <span class="paper-count">180 papers</span>
+  <span class="paper-count">178 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <a href="cosmology-30d.html">30d</a> <a href="cosmology-90d.html">90d</a> <strong>360d</strong> <a href="cosmology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1082,17 +1082,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.10032.html">Photo-$z$ Estimation with Normalizing Flow</a></div></td>
 <td>Yiming Ren et al.</td>
 <td><a href="http://arxiv.org/abs/2510.10032">2510.10032</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07125.html">Vision Transformers for Cosmological Fields: Application to Weak Lensing Mass Maps</a></div></td>
-<td>Jash Kakadia et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07125">2512.07125</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07236.html">Counting voids and filaments: Betti Curves as a Powerful Probe for Cosmology</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
-<td>Jiayi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07236">2512.07236</a></td>
 </tr>
 </tbody></table>

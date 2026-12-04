@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05640.html">Reservoir computing with fast-slow separation for robustly reconstructing bifurcations</a></div></td>
+<td>Satoshi Oishi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05640">2612.05640</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06148.html">Revisiting Machine Learning for Koopman Operator Methods</a></div><div class="paper-tags"><a href="koopman-operator-90d.html">koopman-operator</a></div></td>
+<td>João Böger et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06148">2612.06148</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03404.html">TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics</a></div></td>
 <td>Yue Zhang et al.</td>
@@ -650,17 +662,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06206.html">Non-parametric Formal Synthesis of Unknown Stochastic Systems: Asymptotic Convergence Guarantees</a></div></td>
 <td>Zhi Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.06206">2609.06206</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04963.html">Fractal basins trap latent reasoning</a></div></td>
-<td>Jeffrey Lai et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04963">2609.04963</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05337.html">Variational Continuation for Double Pendulum Periodic Orbits</a></div></td>
-<td>Leo Yao et al.</td>
-<td><a href="http://arxiv.org/abs/2609.05337">2609.05337</a></td>
 </tr>
 </tbody></table>

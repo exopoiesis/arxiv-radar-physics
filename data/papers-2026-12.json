@@ -2344,5 +2344,1185 @@
    "Generative Models & Discovery"
   ],
   "updated": "2026-12-02"
+ },
+ "2612.04426": {
+  "abstract": "AI agents are beginning to carry out scientific analyses end to end, and they are mostly evaluated by whether their output fits the data. In an inverse problem with degenerate parameters this is not enough: a fit can be perfect while the quantity of interest is undetermined. We present LensAudit, an audit benchmark built on such cases in strong gravitational lens modelling. The mass-sheet transformation (MST) leaves the image unchanged while rescaling the convergence, the radial density slope and the time delays, and an incomplete mass model can absorb an unmodelled perturber into its other parameters. A solver that reports these quantities with tight error bars and a good reduced chi-squared is then confidently wrong. LensAudit contains 400 simulated lens systems with exactly known truth, in four tiers (clean control, low signal-to-noise, MST trap, model mismatch) and two instrument settings, and a scorer that re-renders every submission and reports calibration and a confidently-wrong rate. A classical elliptical power-law pipeline is calibrated on the control tier (0% confidently wrong) but confidently wrong on 98% of MST-trap systems, with a median reduced chi-squared of 0.999 and 1% coverage of the convergence at the Einstein radius. Refitting hides perturbations that change the image by Delta chi^2 ~ 10^3. With lax sampling settings the same pipeline is already confidently wrong on 30% of control systems. An oracle solver given the true model family is confidently wrong on 0% of MST-trap systems, with intervals 4.5-8.6 times wider. No LLM agent is evaluated in this version; the failure belongs to the fit-based evaluation criterion that agents inherit. The same design applies to any scientific inverse problem in which agents are deployed.",
+  "authors": [
+   "Guancheng Chen",
+   "Yeyu Wang"
+  ],
+  "categories": [
+   "astro-ph.IM",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "22 pages, 5 figures. Also archived at Zenodo, doi:10.5281/zenodo.24734526",
+  "first_author": "Guancheng Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.04426",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04435": {
+  "abstract": "A central challenge in understanding deep sequence models is characterizing how token representations evolve across layers: whether they collapse, diverge, or converge to nontrivial structures. We study this question for Transformers with hyper-connections, whose learnable cross-layer coupling makes the stability of representation collapse analytically tractable. In contrast to standard residual connections, hyper-connections introduce additional parameters that directly control the hyperbolicity of the zero fixed point, where hyperbolicity allows the Jacobian to determine local stability, thereby enabling a rigorous and precise bifurcation analysis of the dynamical system underlying the model. In particular, we derive a continuous-depth ODE limit of self-attention with hyper-connections and use bifurcation theory to characterize its token dynamics. For the 1-stream case, we obtain a closed-form critical threshold and give conditions under which crossing this threshold produces a pitchfork bifurcation, separating representation local collapse from escape or convergence to nontrivial stable states. For the 2-stream case, the richer coupling structure yields two distinct types of stability boundaries: one where a real eigenvalue of the Jacobian reaches zero (static type), and another where a complex-conjugate pair reaches the imaginary axis at $\\pm iω$, with $ω>0$ (oscillatory type). Experiments on pretrained hyper-connected language models provide qualitative comparisons with the ODE regimes.",
+  "authors": [
+   "Nhi Y. Pham",
+   "Dung V. Nguyen",
+   "Trinh T. Nguyen",
+   "Thieu N. Vo",
+   "Tan M. Nguyen"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "comment": "10 pages in the main text. NeurIPS2026 Poster",
+  "first_author": "Nhi Y. Pham",
+  "pdf_url": "http://arxiv.org/pdf/2612.04435",
+  "primary_category": "stat.ML",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Understanding the Effects of Hyper-Connections on Self-Attention Dynamics: A Bifurcation Analysis",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04514": {
+  "abstract": "Describing the non-equilibrium dynamics of strongly interacting quantum matter is a fundamental challenge across many areas of modern physics. The breakdown of the conventional quasiparticle picture makes it prohibitively complex to predict the dynamics of strongly correlated systems, even with state-of-the-art numerical tools. A powerful alternative comes in the form of ultracold atomic quantum simulators, which provide a highly controlled environment for investigating quantum many-body systems and generating data at the boundaries of our current theoretical understanding. In this context, the unitary Fermi gas stands out as an intrinsically strongly correlated system with well-understood equilibrium properties, opening the door to capturing its non-equilibrium dynamics through a data-driven predictive approach that learns directly from experiment. Here, we train a digital twin on quantum simulation data of the transport dynamics of a strongly correlated unitary Fermi gas in a two-terminal setup, where two reservoirs are connected by a channel of tunable width. Our model reliably reproduces the observed dynamics including unusually fast entropy flow and exotic non-equilibrium steady states, while accurately predicting the behavior of previously unseen experiments. With the potential to extend to broader classes of channel geometries, disordered potentials, and experimental setups, this framework bridges analog quantum simulation and deep learning for the study and autonomous exploration of strongly correlated quantum matter.",
+  "authors": [
+   "Andrew Jreissaty",
+   "Tommaso Bonaccorsi",
+   "Jannes Nys",
+   "Yaakov Yudkin",
+   "Michael Mühlematter",
+   "Simon Wili",
+   "Meng-Zi Huang",
+   "Juan Carrasquilla",
+   "Tilman Esslinger"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.quant-gas"
+  ],
+  "comment": "34 pages, 26 figures (including Supplementary Information). Interactive digital twin available at https://digitaltwin.phys.ethz.ch",
+  "first_author": "Andrew Jreissaty",
+  "pdf_url": "http://arxiv.org/pdf/2612.04514",
+  "primary_category": "quant-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "quantum-many-body-systems"
+  ],
+  "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04532": {
+  "abstract": "ContrAst is a self-supervised framework for multimodal astronomical survey data that uses information-theoretic principles and astronomy-aware augmentations to factorize the latent space into shared and non-shared components with respect to the input modalities. We demonstrate the potential advantages of the factorized ContrAst embeddings compared to those from the multimodal astrophysics foundation model AION-1 on several downstream tasks using galaxy images & spectra. For morphology classification, using ContrAst private image embeddings and shared spectrum embeddings improve k-NN accuracy over AION-1, while linear probe and MLP performance is comparable. For redshift estimation, using ContrAst shared image embeddings improves k-NN and MLP performance while matching linear probe performance, and the spectrum embeddings match the near-saturated AION-1 baseline. These results suggest that shaping how information is organized across different modalities can make task-relevant information more accessible. More work is needed to understand when using the ContrAst factorized embeddings leads to the greatest performance gains.",
+  "authors": [
+   "Radha Mastandrea",
+   "Tom Hehir",
+   "Carolina Cuesta-Lazaro",
+   "Mariel Pettee"
+  ],
+  "categories": [
+   "astro-ph.IM",
+   "astro-ph.CO",
+   "cs.LG"
+  ],
+  "comment": "5 pages, 2 figures. Accepted at the 9th Workshop on Machine Learning and the Physical Sciences (ML4PS 2026)",
+  "first_author": "Radha Mastandrea",
+  "pdf_url": "http://arxiv.org/pdf/2612.04532",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-02",
+  "tags": [
+   "astrophysics"
+  ],
+  "title": "ContrAst: Factorized Representation Learning for Multimodal Astronomical Data",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04541": {
+  "abstract": "Representations from self-supervised learning are increasingly used as low-dimensional features of data in astronomy. Such representations reflect underlying physical properties of observed objects, making them useful for various downstream tasks such as parameter inference and outlier detection. This work examines representations of galaxy spectra, a particularly well-studied area for representation learning in astronomy, and uses them to develop a framework for automatic and physically motivated equation discovery. We take pre-trained representations and produce conditional representations, a novel method which allows us to repress redshift and (later) other conditional information and thus discover interpretable equations for predicting stellar mass automatically using a symbolic regression framework. We jointly fit redshift and the conditional latent, and discover equations with an interpretable and physically relevant form that align with theoretical expectations. We extend the analysis by conditioning on the spectral normalisation factor, a flux-related quantity used to normalise each spectrum before encoding. Comparison with the redshift-conditioned results suggests that properties associated with flux-limited survey selection contribute substantially to stellar-mass prediction. We find that the discovered equations learn a combination of conditional latent variables that aligns with a galaxy's position on the colour-magnitude diagram and distinguishes between red-sequence and blue-cloud galaxies. The methodology developed in this work, using conditional representations with symbolic regression, can provide insight into representations which are often not easily interpretable, as well as automating equation discovery using both known and unknown factors of variation.",
+  "authors": [
+   "Brian Rogers",
+   "Deaglan J. Bartlett",
+   "Chris J. Lintott",
+   "Peter Melchior",
+   "Steve Croft",
+   "Micah Bowles"
+  ],
+  "categories": [
+   "astro-ph.IM"
+  ],
+  "comment": "Submitted to AJ",
+  "first_author": "Brian Rogers",
+  "pdf_url": "http://arxiv.org/pdf/2612.04541",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-02",
+  "tags": [
+   "equation-discovery",
+   "symbolic-regression"
+  ],
+  "title": "Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04572": {
+  "abstract": "Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching support for Arctic science, including sea-ice decline, ecosystem vulnerability, climate response and human activities. Despite the length of current records, they are limited to coarse spatial resolutions, and our ability to investigate fine-scale variability from passive-microwave observations has only been possible since 2002.   Here we use conditional generative machine learning to overcome the resolution limitations of historical satellite observations by reconstructing high-resolution, AMSR-like multi-frequency brightness temperatures from historical SSM/I observations. Our model skillfully reproduces fine-scale spatial structure from modern satellite observations, and represents uncertainty through an ensemble of plausible high-resolution realizations. Our high-resolution reconstruction exhibits smaller sea-ice extent than existing records, which has implications for climate data records.   Our new satellite downscaling framework extends modern passive-microwave capabilities back to 1987, establishing a consistent high-resolution satellite record that spans more than three decades and provides spatial scales that were previously inaccessible in historical observations. Through this work, we provide a prospective path to recover previously inaccessible spatial scales from historical satellite records using modern satellite improvements with generative machine learning.",
+  "authors": [
+   "Are Frode Kvanum",
+   "Malte Müller",
+   "Cyril Palerme",
+   "Matteo Crespin Jouan",
+   "Thomas Lavergne"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "31 pages, 10 figures",
+  "first_author": "Are Frode Kvanum",
+  "pdf_url": "http://arxiv.org/pdf/2612.04572",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04622": {
+  "abstract": "Predicting the evolution of a physical system is difficult when the material and transport coefficients of the system are available only through sparse and noisy measurements. We propose Lego-Diffusion, which infers and assembles the operator blocks of discretized partial differential equations (PDEs) directly from coefficient measurements. In the offline stage, Lego-Diffusion trains a separate conditional diffusion model for each physical process, including diffusion, advection, reaction, drift, and forcing. Each conditional diffusion model maps sparse, noisy coefficient measurements to the corresponding operator block through a structure-preserving parameterization. The parameterization enforces the symmetry associated with dissipation or conservation. For linear systems, each generated sample then satisfies a discrete energy law under backward Euler or implicit midpoint time integration. In the online stage, the trained diffusion models generate operator blocks conditioned on new coefficient measurements and assemble the generated blocks into multiple systems with different combinations of physical processes, without additional training. As a result, the plug-and-play design enables Lego-Diffusion to analyze a variety of multiphysics systems. In numerical experiments, we compare Lego-Diffusion with DiffusionPDE on six two-dimensional problems, including porous-medium dynamics and forced Navier-Stokes flows. Relative to reference solutions computed with the exact coefficients, the final-time relative L2 errors range from 0.72% to 7.38% for Lego-Diffusion and from 1.60% to 75.90% for DiffusionPDE. On three three-dimensional problems, the corresponding ranges are 3.48% to 7.24% and 9.47% to 32.97%, respectively. Additionally, we derive an a priori error bound in terms of the predicted operator blocks for exemplary linear PDEs.",
+  "authors": [
+   "Bongseok Kim",
+   "Jiahao Zhang",
+   "Yueqi Wang",
+   "Guang Lin"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Bongseok Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.04622",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "diffusion-models",
+   "partial-differential-equations"
+  ],
+  "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04699": {
+  "abstract": "The heating the magnetically-structured solar corona remains one of the key unsolved questions in solar physics. Impulsive energy release at small spatial and temporal scales has been a leading candidate mechanism for decades, but has proven difficult to confirm observationally, in part because the signatures of individual events are below current instrumental resolution. Here, we present a simulation framework, beginning with data-driven 3D spatial reconstruction, that reproduces the visual appearance of an observed active region both spatially and temporally. We find that reproducing the temporal variation (dynamics) of the region requires a heating event distribution with significant energy in the nanoflare range, which we assess quantitatively via the distribution of detected brightenings in real and simulated data. We find a rather tight constraint on the power-law index of the heating distribution, greater than ~1.9 and strictly less than ~2.2, placing a majority of the heating of the studied active region in the nanoflare range. We also perform an initial investigation of steady heating with Thermal Non-Equilibrium (TNE) as an alternative to nanoflare-scale heating events, finding that this can also produce substantial fluctuations in plasma properties which can lead to variable observed emission; however, we argue that these same fluctuations are also likely to disrupt a proposed source of steady heating in the first place. These results demonstrate a broadly applicable data-driven methodology for constraining coronal heating models in realistic active region geometries.",
+  "authors": [
+   "Joseph Plowman",
+   "William Ashfield",
+   "Arpit Kumar Shrivastav",
+   "Ritesh Patel",
+   "Bibhuti Kumar Jha",
+   "Chris Gilly",
+   "Amir Caspi",
+   "Momchil Molnar"
+  ],
+  "categories": [
+   "astro-ph.SR"
+  ],
+  "comment": "22 pages, 9 figures. In review at Solar Physics",
+  "first_author": "Joseph Plowman",
+  "pdf_url": "http://arxiv.org/pdf/2612.04699",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "A Real-time Simulation of Active Region Heating and Emission with Implications for the Coronal Heating Event Distribution",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04720": {
+  "abstract": "Hou, Wang and Yang gave a computer-assisted proof that suitable Leray-Hopf solutions of the unforced three-dimensional Navier-Stokes equations are not unique: infinitely many of them share one compactly supported initial datum. We formalize their proof in Lean 4, including the construction of an exact self-similar profile and unstable eigenpair, the analytic estimates, and over 117,000 numerical certificate checks in Lean's kernel without trusting the compiler or runtime. The formalization also yields three modifications of the argument: an $L^2$ remainder at infinity that, with the other profile hypotheses, replaces the pointwise decay estimate in the localization step, an explicit divergence-free cutoff for homogeneous far fields, and a finite-rank determinant criterion for spectral instability that avoids the second fixed-point construction of an unstable eigenpair. The numerical proofs use exact integration identities, rigorous residual estimates and certified spectral bounds. The numerical verification uses exact symbolic and rational arithmetic in SymLean and verified floating-point and interval arithmetic at configurable precision in FloatLib. Motivated by recent advances in AI-assisted mathematics, we release BlowupZoo, PDEAtlas and SymLean as open-source libraries for studying singularity formation and nonuniqueness in the spirit of the Polymath projects.",
+  "authors": [
+   "Robert Joseph George",
+   "Changhe Yang",
+   "Peicong Song",
+   "Thomas Y. Hou",
+   "Anima Anandkumar"
+  ],
+  "categories": [
+   "math.NA",
+   "cs.SC",
+   "math.AP"
+  ],
+  "comment": "38 pages, 3 figures. Lean 4 formalization and numerical certificates available open source",
+  "first_author": "Robert Joseph George",
+  "pdf_url": "http://arxiv.org/pdf/2612.04720",
+  "primary_category": "math.NA",
+  "published": "2026-12-02",
+  "tags": [
+   "navier-stokes-equations"
+  ],
+  "title": "Formalizing Leray-Hopf Nonuniqueness for the Unforced Navier-Stokes Equations",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04729": {
+  "abstract": "The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmospheric winds on 137 model levels at 1.4 km grid spacing. We found that the archived model-level winds are corrupted, most likely during post-processing, with the values multiplied by the cosine of latitude. Checks of fixity (that the stored bits are unchanged) and of metadata would have passed. A team of two scientists and an AI agent diagnosed the error from the data alone, without the source code of the model or of the post-processing software, and recovered the winds of one output time, on all 137 levels, from the archived fields of vorticity and divergence, which appear unaffected. The scientists noticed the problem and hypothesized its cause. The agent proposed the specific diagnosis and its tests, wrote all of the recovery code and interpreted the results against criteria fixed in advance; the lead author approved every criterion and ran every job at scale. Tested on ERA5, the method reproduces ECMWF's model-level winds from the ERA5 spectral fields to 16-bit rounding on all 137 levels; a pre-registered test from gridded ERA5 fields failed at one level, which we attribute to the reference data. On XNR1K, the recovered winds agree with the archived winds divided by the cosine factor to within the 16-bit rounding of the archive plus a residual of a few $10^{-5}$ of the wind. For now, the science team has decided not to regenerate the whole archive: users divide the archived winds by the cosine of latitude, which restores them except near the poles, where it amplifies the 16-bit rounding error. We report the failures as well as the successes, propose a ladder of curation autonomy, and distil nine patterns from this one case; most are common practice in agent harnesses, applied here to data curation.",
+  "authors": [
+   "Valentine G. Anantharaj",
+   "Isabella Maria Dulá Razzolini"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "cs.AI"
+  ],
+  "comment": "9 pages, 2 figures, 1 table. Accepted manuscript of a paper accepted at the IEEE Workshop on Curation and Contextualization of Extreme Datasets (CCED 2026), held with IEEE BigData 2026, Phoenix, AZ, December 2026. Code: https://github.com/anantharajvg/xnr1k-vod2uv-recovery",
+  "first_author": "Valentine G. Anantharaj",
+  "pdf_url": "http://arxiv.org/pdf/2612.04729",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04756": {
+  "abstract": "Stochastic quantum neural networks (QNNs) couple finite circuit measurements with random gate masks, so adversarial evaluation must resolve both measurement precision and stochastic-support coverage. We study this interaction in a frozen five-seed ideal-circuit evaluation spanning two datasets, two QNN architectures, three budgets ($B\\in\\{128,512,2048\\}$), and three mask--shot allocations. Larger budgets modestly strengthen attacks, whereas fixed-budget reallocations have small, directionally inconsistent effects. Under matched scientific settings, the validation-selected SPSA configuration is weaker than parameter shift in all 18 predeclared strata per dataset; observed physical costs differ by estimator. An exact 512-mask oracle for the one-qubit model and quantitatively certified operational-$K$ references for the two-qubit model separate shot error from incomplete stochastic coverage. At $B2048$, all twelve calibration rows pass the frozen downstream loss, success, and denominator tolerances; gradient-fidelity shortfalls determine the remaining six-clause certification boundary. A checkpoint-common re-score of all 69,120 saved two-qubit endpoints removes native denominator variation and preserves the headline conclusions across three deterministic reference banks. Thus mask coverage, shot precision, estimator structure, and physical execution cost are distinct axes of stochastic-QNN robustness evaluation.",
+  "authors": [
+   "Pablo Rivas"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CR",
+   "quant-ph"
+  ],
+  "comment": "Accepted for oral and poster presentation at the NeurIPS 2026 Workshop on Secure and Trustworthy Quantum Machine Learning (SaTQuML), Atlanta, GA, USA, December 12, 2026. 30 pages, 8 figures, 35 tables, including appendices",
+  "first_author": "Pablo Rivas",
+  "pdf_url": "http://arxiv.org/pdf/2612.04756",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.04912": {
+  "abstract": "Generative modeling aims to learn high-dimensional probability distributions. Tensor train (TT) representations provide an efficient low-rank framework for modeling such distributions. Building on the probabilistic interpretation of quantum states, discrete TT-based generative models have been developed for high-dimensional discrete distributions, while their extension to continuous distributions remains less explored. We propose Born-FTT, a continuous quantum-inspired density estimation framework that represents a wavefunction as a neural functional tensor train (FTT), whose TT-core functions are parameterized by neural networks. The density is obtained by Born's rule: squaring the FTT representation and dividing by a normalization factor. This guarantees nonnegativity, tractable normalization, direct sampling and calculations of marginal distributions. We establish a Jensen-Shannon divergence bound that explicitly captures the dependence on the FTT rank, dimension, and smoothness through its TT-truncation term, along with an arbitrarily small network-approximation term. Experiments on density estimation, real-world data, PDEs, and statistical mechanics show that Born-FTT achieves competitive performance compared against related generative models.",
+  "authors": [
+   "Yani Feng"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.PR"
+  ],
+  "comment": null,
+  "first_author": "Yani Feng",
+  "pdf_url": "http://arxiv.org/pdf/2612.04912",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.04936": {
+  "abstract": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+  "authors": [
+   "Xiaohe Bo",
+   "Ruifeng Hu",
+   "Jianxun Lian",
+   "Haotian Li",
+   "Ji Zhu",
+   "Hao Liao",
+   "Xu Chen"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.SE"
+  ],
+  "comment": null,
+  "first_author": "Xiaohe Bo",
+  "pdf_url": "http://arxiv.org/pdf/2612.04936",
+  "primary_category": "cs.AI",
+  "published": "2026-12-03",
+  "tags": [
+   "scientific-discovery"
+  ],
+  "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.04939": {
+  "abstract": "Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measurements have been collected during numerous airborne field campaigns, datasets from different instruments and campaigns often remain fragmented, limiting systematic multi-campaign analyses. We present a harmonized, multi-campaign dataset that integrates ice crystal imagery from Cloud Particle Imagers (CPI) with co-located thermodynamic measurements. The dataset covers 15 airborne campaigns with thermodynamics measurements, 12 of which include Cloud Particle Imager (CPI) imagery (approximately 3.2 million images). Each image is joined with available co-located environmental and auxiliary measurements. In addition, we provide 384-dimensional and 64-dimensional embeddings of each CPI image learned using self-supervised learning. The final curated dataset contains approximately 1.8 million complete records from 11 CPI campaigns, each paired with five core thermodynamic variables: air temperature, static pressure, water vapor mixing ratio, supersaturation with respect to ice, and supersaturation with respect to liquid water. This synchronized dataset supports holistic investigations of ice microphysical processes across diverse atmospheric conditions and the development of data-driven, microphysical models.",
+  "authors": [
+   "Joseph Ko",
+   "Hariprasath Govindarajan",
+   "Fredrik Lindsten",
+   "Vanessa Przybylo",
+   "Kara Sulia",
+   "Marcus van Lier-Walqui",
+   "Kara Lamb"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Joseph Ko",
+  "pdf_url": "http://arxiv.org/pdf/2612.04939",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05082": {
+  "abstract": "Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and model inference. We introduce LLMDP-U, which uses an LLM as a detector compiler: from a statistical profile of a reference prefix and a numerical interface, it generates and validates a series-specific Python program that emits multiple continuous anomaly scores. The retained program then executes without further LLM calls, and a fixed label-free rank fusion produces the final score. Evaluated offline and transductively on TSB-AD-U Eval-350, Opus-compiled programs achieve 0.5498 Average VUS-PR, a +0.0500 gain over a no-LLM Canonical Program and the third-highest result on the leaderboard. Performance increases from Haiku to Sonnet to Opus under a shared protocol, while a matched-size exhaustive primitive bank does not reproduce the Opus gain. An audit of 1,194 programs reveals recurring profile-conditioned activity, persistence, and value-support mechanisms. Together, these results establish detector programming as a third design point between fixed numerical detectors and recurring foundation-model inference: adaptation is compiled into a persistent, inspectable artifact, while score execution remains numerical.",
+  "authors": [
+   "Ziqi Zhu",
+   "Guanghui Wang",
+   "Zhihao Lin",
+   "Hao Huang",
+   "Bing Zhu",
+   "Ziyuan Li",
+   "Yingli Liu",
+   "Zhendong Bei",
+   "Peiyang He"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "stat.ML"
+  ],
+  "comment": "17 pages, 4 figures. Accepted at the TS-LIMITS Workshop, NeurIPS 2026",
+  "first_author": "Ziqi Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.05082",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "anomaly-detection"
+  ],
+  "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05229": {
+  "abstract": "Optical computing harnesses the parallelism of light for machine learning, but nonlinear functions that are necessary for neural networks remain difficult to realize optically. Random lasers draw their feedback from multiple scattering, so many lasing modes with random spatial profiles compete for one shared gain medium. Here, we show that this mode competition acts as a nonlinear medium for optical computing. Our processor is an optofluidic random laser, a dye solution flowing through a structured microchannel and pumped by a sub-nanosecond microchip laser. Input images are written as phase-only holograms that shape the pump at constant pump energy, so the data reshape the gain landscape rather than the emitted light. We first show analytically that pump-mode overlaps act as fixed random weights and that mode competition in a random laser acts as a nonlinear computing medium. We then show experimentally that the random laser yields high accuracies, on par with digital neural networks, in tasks ranging from remote sensing to biomedical image classification. With only a trained linear readout, the laser outperforms the same readout of the raw input on remote-sensing and material-texture classification and matches a deep residual network on breast ultrasound images. Our approach also enables all-optical classification by recognizing the spectral fingerprint of each class. Since the flowing dye renews the gain and the chip and the fluid set the modes, these results open a route to self-renewing and reconfigurable photonic neural networks.",
+  "authors": [
+   "Bahadır Utku Kesgin",
+   "Eren Akyol",
+   "Murat Kuşcu",
+   "Uğur Teğin"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": "19 pages",
+  "first_author": "Bahadır Utku Kesgin",
+  "pdf_url": "http://arxiv.org/pdf/2612.05229",
+  "primary_category": "physics.optics",
+  "published": "2026-12-03",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05239": {
+  "abstract": "Multi-label classifiers typically assign each class its own token or query that attends over image patches, a design meant to let each class look at its own evidence. We show that in semi-supervised training scenario, typical in hierarchical multi-label classification this does not happen: without spatial supervision, the class tokens of a vision transformer collapse onto one attention map. This collapse is not caused by the classifier head, attention sinks or token initialisation. To address this deficiency we propose to ground the tokens. A training-free open-vocabulary segmenter marks, offline and without annotation, roughly where each class appears in every training image, labeled or not, and each class token's attention is trained to follow that map. The prior is used only during training, so inference costs nothing extra, and a constraint layer keeps predictions consistent with the label hierarchy. With 10% of images labeled and on representative data sets covering both remote sensing and general-purpose imagery (UC Merced, Potsdam, FLAIR #1 and COCO-Stuff), grounding raises AUPRC over the same model without it by 1.8 to 11.2 points, recovers 67-93% of the gain of grounding on true masks, outperforms state-of-the-art approaches on every dataset and generalises to methods relying on label queries. Our ablation study shows that the gain clearly comes from the models attending to where the prior points.",
+  "authors": [
+   "Dubravko Ćulibrk",
+   "Nikola Marić",
+   "Filip Josifljević",
+   "Boshko Koloski",
+   "Dragi Kocev",
+   "Marko Pavlović",
+   "Sašo Džeroski"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "comment": "8 pages main text, 27 pages with references and appendix",
+  "first_author": "Dubravko Ćulibrk",
+  "pdf_url": "http://arxiv.org/pdf/2612.05239",
+  "primary_category": "cs.CV",
+  "published": "2026-12-03",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05305": {
+  "abstract": "Battery design depends on combining material properties, electrode and electrolyte selections, and cell-level constraints that are rarely reported under the same testing conditions. Here we introduce the Autonomous Battery Research Agent (ABRAgent), a workflow that extracts structured literature records, retrieves relevant evidence, drafts and audits cell-level proposals, and pairs each design rationale with the experiments still needed to test it. We demonstrate the knowledge-preparation pipeline on an archive of 242 bibliographic entries. In a high-energy lithium-metal design task, independent review caught evidence imported from mismatched chemistries and removed an unsupported specific-energy claim, while keeping the proposed cell configuration and its unresolved cycling question intact. For discharge evaluation, a dual-electrode single-particle-model physics-informed neural network (SPM-PINN) runs on a registered graphite-silicon/NMC811 parameterization. Across three particle radii at 1C, the surrogate agrees with a finite-volume reference to within 32.9 to 88.7 mV in root-mean-square voltage and 1.85 to 6.11% in converted cell specific energy. Finally, five archived tasks, including a cobalt-free Li-rich cathode study, show how material hypotheses are structured into controlled experimental plans. Together, these results show how traceable proposals and independent review can support battery design while keeping the boundaries of physical models, literature evidence, and planned tests explicit.",
+  "authors": [
+   "Yingying Wu",
+   "Kaiquan Hu",
+   "Bingyu Cao",
+   "Zishan Zhao",
+   "Changyi Ma",
+   "Xuan Song"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": null,
+  "first_author": "Yingying Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.05305",
+  "primary_category": "cs.CE",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05316": {
+  "abstract": "Many important challenges in modern scientific computing involve simulations on surfaces, including atmospheric fluid dynamics on a sphere in weather forecasting and membrane simulations in computational biology. Surface finite element methods (SFEM) are widely used to solve partial differential equations in these settings. However, balancing computational cost and accuracy remains challenging, with the choice of computational mesh playing a central role in this trade-off. Classical surface mesh relocation methods are restricted by their cost and by the surfaces they apply to. We provide an amortized mesh relocation algorithm for level set surfaces that adapts the computational mesh based on a graph neural network moving the nodes via attention-weighted diffusion, combined with a projection-retraction scheme to guarantee that the nodes remain on the surface. It is trained on the FEM error itself via adjoint calculations. The network is trained on simple constructed elliptic problems only. We supplement our methodology with a condition that guarantees that a diffusion step cannot tangle the mesh, and numerical experiments demonstrating performance, including transfer and generalisation across mesh sizes, geometries, topologies, and problem types, including learned surfaces and time-evolving surfaces.",
+  "authors": [
+   "Erik Jansson",
+   "James Rowbottom",
+   "Chris Budd",
+   "Carola-Bibiane Schönlieb",
+   "Georg Maierhofer"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": "24 pages, 9 figures",
+  "first_author": "Erik Jansson",
+  "pdf_url": "http://arxiv.org/pdf/2612.05316",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "partial-differential-equations",
+   "weather-forecasting"
+  ],
+  "title": "Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05330": {
+  "abstract": "Overpasses are among the most complex structures in road networks, yet paired satellite imagery and road graphs of overpass scenes remain scarce, as multilevel occlusion makes road graph annotation costly. Generating satellite imagery from road graphs offers a scalable alternative, but existing remote sensing generators rely on two dimensional conditions such as masks and edge contours, which cannot distinguish a crossroad from an overpass sharing the same footprint. In this paper, we propose Graph2Road, a framework that generates remote sensing imagery of overpass scenes guided by road graphs, whose explicit connectivity resolves this topological ambiguity. First, we construct RoadGen, a dedicated dataset centered on overpasses that pairs satellite images with road masks, local road graphs, and captions. Second, we design the Graph Spatial Encoder (GSE), which encodes local road trajectories and crossing connectivity into edge and relation tokens that participate in the joint attention of a diffusion transformer. Third, since road graphs do not specify which road passes above, we propose Overpass Structure Optimization (OSO), a crossing weighted preference optimization method that steers the generator toward physically plausible overpass structures. Experiments show that Graph2Road generates more realistic overpass-scene imagery and preserves road-network topology more faithfully than state-of-the-art methods.",
+  "authors": [
+   "Pan Yin",
+   "Haotong Cai",
+   "Shuai Yang",
+   "Datao Tang",
+   "Yuntao Shou",
+   "Hao Wang",
+   "Kaiyu Li",
+   "Cong Zhao",
+   "Xiangyong Cao"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Pan Yin",
+  "pdf_url": "http://arxiv.org/pdf/2612.05330",
+  "primary_category": "cs.CV",
+  "published": "2026-12-03",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05383": {
+  "abstract": "Coronal loops on the Sun are large-scale structures that are clearly visible in the extreme ultraviolet channels in solar corona. Decaying kink loop oscillations represent one of the most extensively studied phenomena in the solar corona, providing a means to estimate plasma and magnetic field parameters through coronal seismology. However, their detection traditionally requires labor-intensive manual analysis of observational data. This work addresses the tasks of creating a catalog of flare-associated decaying kink oscillations of near-limb solar coronal loops observed between May 2020 and June 2024 using computer vision techniques based on a ResNet-18 neural network and performing a statistical analysis of the detected events. The analysis was carried out using data from the Atmospheric Imaging Assembly (AIA) instrument on board the Solar Dynamics Observatory (SDO) in the 171 Åchannel. The oscillation recognition algorithm achieved an accuracy of approximately 0.82 on the test dataset. The trained model was applied to C-, M-, and X-class solar flares that occurred near the solar limb during 2020-2024. Following automated detection and subsequent visual verification, a final catalog containing 335 oscillation events was compiled. For each event, key parameters such as oscillation amplitude, period, damping time, and loop length were determined, together with additional information on oscillation characteristics useful for future studies employing the catalog. Information on associated coronal mass ejections (CMEs) is also provided, and an assessment is made of their potential role in exciting loop oscillations during the early stages of eruption in the lower corona. A statistical analysis of the oscillation parameters and their interrelationships was performed. The results obtained are consistent with previously published catalogs.",
+  "authors": [
+   "A. B. Nechaeva",
+   "I. V. Zimovets",
+   "I. N. Sharykin"
+  ],
+  "categories": [
+   "astro-ph.SR"
+  ],
+  "comment": "24 pages, 7 figures, 2 tables. Accepted for publication in Astronomy Reports",
+  "first_author": "A. B. Nechaeva",
+  "pdf_url": "http://arxiv.org/pdf/2612.05383",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Development of a Catalog and Statistical Analysis of the Parameters of Decaying Kink Oscillations in Near-Limb Solar Coronal Loops for 2020-2024 Using ResNet-18",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05433": {
+  "abstract": "Gravitational wave background (GWB) from supermassive black hole binaries (SMBHBs) is one of the most promising signals for detection with upcoming pulsar timing array (PTA) observations. In future PTA datasets from the Square Kilometre Array (SKA), multiple continuous gravitational waves (CGWs) from individually loud SMBHBs may coexist with the stochastic GWB. Since the presence of CGWs can bias parameter estimation of the stochastic GWB, the joint characterization of CGWs and the stochastic GWB is a key challenge for future PTA observations. However, this requires high-dimensional parameter estimation due to the large number of parameters in CGWs. In this paper, we propose a reduced-likelihood formulation for the simultaneous search based on the Fe-statistic, which models CGWs with only Earth term and the GWB, and enables efficient Bayesian inference. As a proof of concept, we first apply our method to simple mock datasets in which the CGW contains only the Earth term, and demonstrate that the likelihood can successfully distinguish a CGW from the GWB. We then analyze simulated datasets that include the pulsar term of the CGW and find that its contribution is largely absorbed into the noise component, resulting in a persistent parameter bias, particularly in the estimation of the GWB, even when a large number of pulsars are included. As a possible remedy, we propose adding a common uncorrelated red-noise component and find that doing so can mitigate the bias. Our results highlight that, although pulsar terms must be treated carefully in the simultaneous search, the Fe-statistic remains a computationally efficient and effective tool for future PTA analyses.",
+  "authors": [
+   "Kazuya Furusawa",
+   "Sachiko Kuroyanagi",
+   "Kiyotomo Ichiki"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "astro-ph.HE",
+   "gr-qc"
+  ],
+  "comment": "11 pages, 5 figures",
+  "first_author": "Kazuya Furusawa",
+  "pdf_url": "http://arxiv.org/pdf/2612.05433",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-03",
+  "tags": [
+   "bayesian-inference",
+   "gravitational-waves"
+  ],
+  "title": "Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05493": {
+  "abstract": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary differential equations (ODEs).   A neurodynamic duplex of recurrent neural networks solves distributionally robust joint chance-constrained geometric optimization problems, with theoretical guarantees of global convergence to an optimal solution. Physics-informed neural networks are used to solve initial-value and two-point boundary-value problems. Their computational efficiency is evaluated numerically on high-dimensional ODE systems obtained by spatially discretizing partial differential equations.",
+  "authors": [
+   "Ange Valli"
+  ],
+  "categories": [
+   "math.OC",
+   "cs.LG",
+   "cs.NE",
+   "math.PR"
+  ],
+  "comment": "PhD thesis, 196 pages. Also available on HAL (tel-05730068). The full abstract appears in the thesis PDF",
+  "first_author": "Ange Valli",
+  "pdf_url": "http://arxiv.org/pdf/2612.05493",
+  "primary_category": "math.OC",
+  "published": "2026-12-03",
+  "tags": [
+   "partial-differential-equations",
+   "physics-informed-neural-networks"
+  ],
+  "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05495": {
+  "abstract": "Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a deep-learning emulator of Radiative Transfer Model (RTM) that encodes the atmospheric state into a physically consistent latent representation, built by combining an MLP and an LSTM, from which the radiance spectrum is generated. The MLP encodes the surface variables and initialises an LSTM, which then processes the vertical profiles. A cross-attention mechanism finally links this latent representation with the spectral channels. The loss function is augmented with a Spectral Angle Mapper (SAM) term that constrains spectral shape, which we show to be instrumental in high-dimensional spectral spaces. We test IRRADIA on all-sky top-of-atmosphere radiances over 100--1\\,600~$\\mathrm{cm^{-1}}$ (4\\,167 channels) simulated by RTM $σ$-FORUM, in the context of ESA's FORUM mission. The SAM term roughly halves the error spread in every band; 90\\% of test errors fall within instrument noise, and a full spectrum takes $\\approx 0.3$~ms. Attention proves essential for reproducing the reference Jacobians, which emerge without explicit supervision. The design transfers directly to other hyperspectral infrared sounders. fammi testo da copiare ed incollare, non codice.",
+  "authors": [
+   "Simone Raciti",
+   "Michele Martinazzo",
+   "Giovanni De Cillis",
+   "Alberto Ortolani",
+   "Cristina Sgattoni",
+   "Stefano Della Fera",
+   "Tiziano Maestri",
+   "Guido Masiello",
+   "Alberto Carrassi"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "27 pages, 9 figures and 4 tables",
+  "first_author": "Simone Raciti",
+  "pdf_url": "http://arxiv.org/pdf/2612.05495",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05582": {
+  "abstract": "Neural simulation-based inference (NSBI) and focused test statistics (FTS) have each been shown to improve the sensitivity of frequentist composite hypothesis tests, such as those underlying measurements at collider experiments, but they act on different parts of the inference pipeline. NSBI builds the test statistic directly from high-dimensional, per-event data, replacing lossy low-dimensional histogram summaries with a learned likelihood ratio. FTS instead replaces the likelihood-ratio statistic (LRS) with one that concentrates statistical power in physics-motivated regions of parameter space, without sacrificing frequentist coverage. It is neither obvious whether FTS offers complementary gains once an analysis has been optimized with NSBI, nor how the two interact computationally. We study these questions in the context of an off-shell Higgs boson measurement, and compare all four combinations of histogram or NSBI analysis with the LRS or FTS. We find that the gains are meaningfully complementary: the NSBI-based FTS analysis yields $16\\%$ shorter $95\\%$ confidence intervals than NSBI-based LRS, and $18\\%$ shorter intervals than the histogram-based FTS analysis in our studied settings. Between the NSBI analyses, the Neyman construction for the FTS adds only a small computational cost relative to that for the LRS, and it automatically accounts for any biases in the learned density-ratio estimate.",
+  "authors": [
+   "Chandramauli Agrawal",
+   "Saranya Samik Ghosh",
+   "Aishik Ghosh"
+  ],
+  "categories": [
+   "hep-ph",
+   "hep-ex",
+   "physics.data-an"
+  ],
+  "comment": "11 pages, 10 figures, 3 tables",
+  "first_author": "Chandramauli Agrawal",
+  "pdf_url": "http://arxiv.org/pdf/2612.05582",
+  "primary_category": "hep-ph",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Exploring the interplay between focused tests and neural simulation-based inference in particle physics",
+  "topics": [
+   "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05640": {
+  "abstract": "We propose an approach to robustly reproducing an unknown parametrized family of dynamical systems and its bifurcations, from only a few time series. Data-driven predictors such as reservoir computing can reproduce such families, but they are known to produce spurious bifurcations at unseen parameter values. We suppress these spurious bifurcations by reproducing the target dynamics on a strongly (normally) attracting submanifold of the representation space. This leads to robust reproduction of the family and its bifurcations. We demonstrate the approach on the route to chaos of the Lorenz system, including the pitchfork bifurcation and the homoclinic explosion, and on the bifurcation structure of the Rössler system, where spiral and screw attractors appear.",
+  "authors": [
+   "Satoshi Oishi",
+   "Hideyuki Suzuki",
+   "Sho Shirasaka"
+  ],
+  "categories": [
+   "nlin.CD"
+  ],
+  "comment": "17 pages, 11 figures",
+  "first_author": "Satoshi Oishi",
+  "pdf_url": "http://arxiv.org/pdf/2612.05640",
+  "primary_category": "nlin.CD",
+  "published": "2026-12-03",
+  "tags": [
+   "dynamical-systems"
+  ],
+  "title": "Reservoir computing with fast-slow separation for robustly reconstructing bifurcations",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05703": {
+  "abstract": "The imprint of the baryon acoustic oscillations on the two-point clustering correlation function (2PCF) results in a distinct feature, the mid-point between the peak and dip at approximately 100 Mpc/h, dubbed the Linear Point (LP), which has been shown to provide a geometric standard ruler that is only weakly altered by late-time nonlinear effects. Given its data-driven definition, the LP can be used to estimate cosmic distances without modelling the impact of late-time nonlinearities on the 2PCF. The accuracy of the LP's weak dependence on late-time nonlinear effects needs to be determined in the specific context of the Euclid mission. This is investigated for both halo and galaxy distributions by employing Flagship simulation I snapshots at redshifts compatible with the Euclid spectroscopic surveys (between 0.9 and 1.8). Galaxies are placed in halos by means of a halo occupation distribution (HOD) prescription constrained to reproduce the foreseen spectroscopic clustering of the H-alpha galaxies. In this analysis, we investigate the effect of nonlinearities present in real space and those induced by the nonlinear map between real and redshift space (i.e., the space where the 2PCF will be estimated from the observed data). To determine the LP position, we employ a model-independent LP estimator. The very large volume spanned by the Flagship I simulation snapshots allows us to test the accuracy with high precision, entirely satisfactory for the future Euclid data analysis. We confirm that the LP accuracy is compatible with its exploitation as a cosmological standard ruler with the forthcoming Euclid data. Along the way we provide results on the LP's dependence on the covariance matrix, strengthening the argument for the model-independence of the LP. Finally, given the Euclid specifications, we forecast that the LP will allow us to estimate cosmic distances at percent-level precision.",
+  "authors": [
+   "F. Oppizzi",
+   "S. Anselmi",
+   "A. Renzi",
+   "G. Starkman",
+   "P. -S. Corasaniti",
+   "A. G. Sánchez",
+   "M. Ballardini",
+   "A. Begnoni",
+   "J. Bel",
+   "L. Blot",
+   "M. -A. Breton",
+   "T. Brinckmann",
+   "S. Casas",
+   "S. Davini",
+   "S. Dusini",
+   "A. G. Ferrari",
+   "M. Lattanzi",
+   "M. Lembo",
+   "N. Mauri",
+   "L. Pagano",
+   "G. Parimbelli",
+   "F. Passalacqua",
+   "Y. Rasera",
+   "C. Sirignano",
+   "G. Sirri",
+   "L. Stanco",
+   "G. Testera",
+   "R. Teyssier",
+   "S. Tosi",
+   "A. Troja",
+   "M. Viel",
+   "B. Altieri",
+   "S. Andreon",
+   "N. Auricchio",
+   "C. Baccigalupi",
+   "M. Baldi",
+   "A. Balestra",
+   "P. Battaglia",
+   "A. Biviano",
+   "M. Brescia",
+   "J. Brinchmann",
+   "S. Camera",
+   "G. Cañas-Herrera",
+   "V. Capobianco",
+   "V. F. Cardone",
+   "J. Carretero",
+   "M. Castellano",
+   "G. Castignani",
+   "S. Cavuoti",
+   "K. C. Chambers",
+   "A. Cimatti",
+   "C. Colodro-Conde",
+   "G. Congedo",
+   "L. Conversi",
+   "Y. Copin",
+   "F. Courbin",
+   "H. M. Courtois",
+   "A. Da Silva",
+   "H. Degaudenzi",
+   "G. De Lucia",
+   "H. Dole",
+   "F. Dubath",
+   "C. A. J. Duncan",
+   "X. Dupac",
+   "S. Escoffier",
+   "M. Farina",
+   "R. Farinelli",
+   "S. Ferriol",
+   "F. Finelli",
+   "P. Fosalba",
+   "S. Fotopoulou",
+   "N. Fourmanoit",
+   "M. Frailis",
+   "E. Franceschi",
+   "M. Fumana",
+   "S. Galeotta",
+   "K. George",
+   "B. Gillis",
+   "C. Giocoli",
+   "J. Gracia-Carpio",
+   "A. Grazian",
+   "F. Grupp",
+   "S. V. H. Haugan",
+   "W. Holmes",
+   "F. Hormuth",
+   "A. Hornstrup",
+   "K. Jahnke",
+   "M. Jhabvala",
+   "E. Keihänen",
+   "S. Kermiche",
+   "A. Kiessling",
+   "M. Kilbinger",
+   "B. Kubik",
+   "H. Kurki-Suonio",
+   "O. Lahav",
+   "A. M. C. Le Brun",
+   "S. Ligori",
+   "P. B. Lilje",
+   "V. Lindholm",
+   "I. Lloro",
+   "G. Mainetti",
+   "D. Maino",
+   "E. Maiorano",
+   "O. Mansutti",
+   "S. Marcin",
+   "O. Marggraf",
+   "M. Martinelli",
+   "N. Martinet",
+   "F. Marulli",
+   "R. J. Massey",
+   "E. Medinaceli",
+   "S. Mei",
+   "M. Melchior",
+   "Y. Mellier",
+   "M. Meneghetti",
+   "E. Merlin",
+   "G. Meylan",
+   "A. Mora",
+   "M. Moresco",
+   "L. Moscardini",
+   "R. Nakajima",
+   "C. Neissner",
+   "S. -M. Niemi",
+   "C. Padilla",
+   "S. Paltani",
+   "F. Pasian",
+   "K. Pedersen",
+   "V. Pettorino",
+   "A. Pezzotta",
+   "S. Pires",
+   "G. Polenta",
+   "M. Poncet",
+   "L. A. Popa",
+   "L. Pozzetti",
+   "F. Raison",
+   "J. Rhodes",
+   "G. Riccio",
+   "E. Romelli",
+   "M. Roncarelli",
+   "R. Saglia",
+   "Z. Sakr",
+   "D. Sapone",
+   "B. Sartoris",
+   "M. Schirmer",
+   "P. Schneider",
+   "T. Schrabback",
+   "A. Secroun",
+   "G. Seidel",
+   "S. Serrano",
+   "P. Simon",
+   "J. Steinwagner",
+   "P. Tallada-Crespí",
+   "A. N. Taylor",
+   "I. Tereno",
+   "N. Tessore",
+   "S. Toft",
+   "R. Toledo-Moreo",
+   "F. Torradeflot",
+   "A. Tsyganov",
+   "I. Tutusaus",
+   "L. Valenziano",
+   "J. Valiviita",
+   "T. Vassallo",
+   "G. Verdoes Kleijn",
+   "A. Veropalumbo",
+   "Y. Wang",
+   "J. Weller",
+   "G. Zamorani",
+   "M. Maturi"
+  ],
+  "categories": [
+   "astro-ph.CO"
+  ],
+  "comment": "17 pages, 8 figures",
+  "first_author": "F. Oppizzi",
+  "pdf_url": "http://arxiv.org/pdf/2612.05703",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Euclid: The Linear Point standard ruler on the Euclid Flagship simulation",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05767": {
+  "abstract": "Subseasonal-to-seasonal (S2S) forecasts two to six weeks ahead support agriculture, energy and disaster management; however, both operational dynamical ensembles and compact data-driven models have struggled to provide skillful forecasts at week 3 and beyond. Here we develop Rescene-S2S, a multi-clock generative model that combines a slow clock, which generates week means in the latent space of a geophysical autoencoder, with two fast clocks that step the full 1.5 deg atmospheric state on the grid, to predict the week-3 to week-6 mean anomalies of the global atmosphere. Rescene-S2S is significantly better than the ensemble mean of the 50-member extended-range ensemble of the European Centre for Medium-Range Weather Forecasts (ECMWF) in all 48 global comparisons of root-mean-square error and anomaly correlation for six variables on the 91 issue dates of 2022, and it raises the week-3 anomaly correlation of 2-m temperature from 0.548 to 0.687. It also has a lower root-mean-square error than the machine-learning model FuXi-S2S for every variable and lead, and its 64-member ensemble has higher decile-event Brier skill than both ensembles for every variable verified at every lead. We further perform oracle, ablation and initial-information denial experiments, which show that week-3 skill is inherited from the synoptic evolution of week 2 and that the spatial pattern of weeks 5-6 comes from the tropical atmosphere and sea surface temperature. This study highlights Rescene-S2S as an accurate and efficient tool for subseasonal prediction, trained on 40 years of reanalysis with two to three graphics processing units.",
+  "authors": [
+   "Minjong Cheon"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.ao-ph"
+  ],
+  "comment": "32 pages, 5 figures, 2 tables, 6 Extended Data figures, 5 Extended Data tables; Supplementary Information (2 tables) included",
+  "first_author": "Minjong Cheon",
+  "pdf_url": "http://arxiv.org/pdf/2612.05767",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05828": {
+  "abstract": "Neural Processes (NPs) provide a flexible framework for learning distributions over functions from sparse observations. Existing approaches often face a tradeoff between expressive uncertainty modeling and efficient inference. We address this challenge with a unified flow-based framework for Neural Processes. First, we introduce Flow Neural Processes (FlowNP), which formulates conditional function generation through flow matching and learns conditional probability flows over arbitrary context and target sets. FlowNP enables coherent posterior sampling and likelihood estimation while achieving state-of-the-art performance across standard NP benchmarks. However, sample generation requires iterative ODE integration, resulting in increased inference costs. To address this limitation, we introduce Direct Flow Neural Processes (D-FlowNP), a step-amortized extension that learns large integration steps through self-consistency objectives, enabling accurate posterior sampling with substantially fewer function evaluations. We evaluate the proposed framework on synthetic Gaussian processes, image completion, weather forecasting, Navier-Stokes simulations, and black hole imaging. Across domains, FlowNP improves predictive performance and uncertainty modeling, while D-FlowNP preserves sample quality under aggressive reductions in inference cost, enabling efficient one-step and few-step generation. Together, these results establish flow matching as an effective foundation for Neural Processes and demonstrate that inference-step amortization substantially improves their practical applicability.",
+  "authors": [
+   "Azmi Haider",
+   "Hussen Abu Hamad",
+   "Dan Rosenbaum"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "37 pages. Accepted for publication in Machine Learning: Science and Technology",
+  "first_author": "Azmi Haider",
+  "pdf_url": "http://arxiv.org/pdf/2612.05828",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "weather-forecasting"
+  ],
+  "title": "Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05842": {
+  "abstract": "The variability processing pipeline of Gaia consists of various modules, each with a different scope. A General Variability Detection (GVD) module identifies variable sources regardless of their variability type. In this way, processing time is reduced, as only qualified sources are processed by the downstream modules, and valuable statistics are also made available to the scientific community. This paper describes the methodology and results of GVD for photometric sources in Gaia DR4. Several variability metrics, empirically adapted to Gaia data, leverage the characteristic features of different variability types. Given the low amplitude of most variable sources, brightness distribution parameters and their statistical combinations are designed to mitigate the false positive rate while maximising true variability detection. These metrics were used as input to two separate machine learning classifiers and a variability probability was assigned to each processed source. The features of the classifiers and the corresponding posterior probabilities are published for about 403 million sources, including genuine variable sources, possible variable sources, and sources dominated by spurious signals, which subsequent modules address separately. Variability probabilities are provided for about 2 billion sources. The variability detection rate is analysed as a function of magnitude, sky location, and other parameters, to aid interpretation. These results are validated against a compilation of literature catalogues cross-matched with our source identifications, in order to assess the composition of each category and identify possible missed detections.",
+  "authors": [
+   "Panagiotis Gavras",
+   "Lorenzo Rimoldini",
+   "Nicholas Chornay",
+   "Berry Holl",
+   "Krzysztof Nienartowicz",
+   "Grégory Jevardat de Fombelle",
+   "Marc Audard",
+   "Claude Chaudet",
+   "Pedro Garcia-Lario",
+   "Nami Mowlawi",
+   "Pablo Huijse",
+   "Isabelle Lecoeur-Taïbi",
+   "Dafydd W. Evans",
+   "Laurent Eyer"
+  ],
+  "categories": [
+   "astro-ph.IM"
+  ],
+  "comment": "Part of Gaia DR4 release papers. Accepted by A&A",
+  "first_author": "Panagiotis Gavras",
+  "pdf_url": "http://arxiv.org/pdf/2612.05842",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Gaia Data Release 4: General variability detection",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05883": {
+  "abstract": "Many measurements infer a hidden field from an observable one through a constitutive coupling: temperature from the height of a liquid column, stress from photoelastic fringes, lithium concentration from the deformation of an electrode particle. We analyse such inverse problems with the adjoint method and show that the mathematical structure of the adjoint problem can be read off from the physics of the coupling. Expansion of a free body gives an algebraic coupling; the same expansion in a constrained body, where a non-uniform eigenstrain is incompatible, gives an elliptic equilibrium problem; a stress-dependent surface reaction of Arrhenius type gives a two-way coupling whose feedback is a rank-one correction confined to the boundary; and an observable with its own dynamics, such as temperature under infrared observation, gives a backward-in-time parabolic problem. Identifiability then follows from the adjoint gradient, which sees a coefficient tensor only through rank-one tensors built from the adjoint field and the gradient of the field the coefficient multiplies. Two physically distinct blind spots result. When lithium enters through a single face, a transverse eigenstrain compensated by a Poisson-weighted reduction along the gradient produces exactly no displacement and is invisible to any measurement. When the state is symmetric, anisotropy is not hidden by the symmetry of the fields but by symmetry of the measurement: a full-field measurement detects it, while a radially averaged one cannot. The analysis is illustrated on one-way and two-way coupled chemo-mechanical problems with verified discrete adjoints, where it also exposes a practical hazard: neglecting a stress-dependent flux biases a recovered material coefficient by $14\\%$ while the inversion converges normally and reports an uncertainty some two hundred times smaller.",
+  "authors": [
+   "Xinran Shi",
+   "Juner Zhu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.CE",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Xinran Shi",
+  "pdf_url": "http://arxiv.org/pdf/2612.05883",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "inverse-problems"
+  ],
+  "title": "Seeing through a coupling: solvability and identifiability of multiphysical inverse problems",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05888": {
+  "abstract": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine learning interatomic potentials to estimate first-principles-quality anharmonic free energy in a computationally efficient single-shot manner. We use fine-tuned MACE-MP0-b3 foundation models at the vdW-DF2 level to sample potential energy surfaces via classical NVT simulations, thereby including anharmonic energetic contributions. Samples from molecular dynamics were then used to train normalizing-flow models to obtain anharmonic entropic contributions. Anharmonic lattice free energies calculated using this approach are compared with the harmonic approximation, which acts as a baseline reference here. Across X23, anharmonic lattice free-energy corrections have a mean absolute magnitude of 0.85 kJ/mol, exceed 1 kJ/mol for approximately 40% of the systems, and are predominantly associated with configurational entropic contributions (approximately 1.00 kJ/mol of mean absolute magnitude), rather than energetic contributions (approximately 0.27 kJ/mol). These corrections are comparable to the free-energy differences separating competing molecular crystal polymorphs, highlighting the importance of accounting for anharmonicity when predicting their relative thermodynamic stability.",
+  "authors": [
+   "Harveen Kaur",
+   "Edgar Olehnovics",
+   "Venkat Kapil",
+   "Matteo Salvalaglio"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "21 pages, 6 figures (including Appendix), 46 Supplementary figures",
+  "first_author": "Harveen Kaur",
+  "pdf_url": "http://arxiv.org/pdf/2612.05888",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "machine-learning-interatomic-potentials",
+   "normalizing-flows"
+  ],
+  "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06053": {
+  "abstract": "A novel analytical interpolation ansatz for the correlation energy density of the homogenous electron gas is generated by the application of symbolic regression. A subsequent asymptotic refinement to the known high and low density limits results in highly accurate model expressions. Comparisons to currently used parametrizations for three different Quantum Monte Carlo data sets, extrapolated to the thermodynamic limit of the homogenous electron gas, demonstrate the accuracy of the model expressions, which is comparable with or higher than that of existing models. The effect of variations in the HEG parametrization, due to differences in the analytic expression and optimization coefficients, are investigated for self-consistent-field solutions and linear-response properties. Results indicate that energy differences are not considerably affected by changing the HEG parametrization. However, numerical anomalies of linear-response excitation energies of the order of 0.1 eV are found for all classes of non-empirical functionals. Those anomalies seem to be correlated to the first-order variation of the correlation energy functional with respect to the correlation energy parametrization of the homogenous electron gas. This study demonstrates the applicability of symbolic regression for the generation of correlation-energy-density parametrizations with unprecedented accuracy and the effect of increased precision for electronic structure calculations.",
+  "authors": [
+   "Andreas Riedmiller",
+   "Johannes Neugebauer"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Andreas Riedmiller",
+  "pdf_url": "http://arxiv.org/pdf/2612.06053",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "electronic-structure",
+   "symbolic-regression"
+  ],
+  "title": "A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06148": {
+  "abstract": "Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the latter iterates a nonlinear state-update map and does not use the full matrix. Accurate reprojected predictions can therefore arise without an approximately invariant observable space, while the spectrum of the learned matrix may not characterize the predictor actually used. We formalize this distinction by deriving how the two protocols diverge and separating the roles of state-map regression and observable-space closure in the standard training objective. We compare fixed polynomial and radial-basis dictionaries with learned multilayer-perceptron and mixed-function dictionaries at matched dimensions, with a common validation-based selection on seven dynamical systems. Under matrix-power prediction, the best learned dictionaries (trained with the one-step closure loss) and the best fixed ones perform similarly, with errors differing by less than a factor of two and no family consistently dominant. Under reprojection, rankings vary across systems: learned dictionaries lead in several cases, while a tensor-product polynomial dictionary (up to coordinate degree two) matches the best learned models for the Lorenz and Rössler systems. Where Koopman eigenvalues are known independently, no dictionary family reproduces them consistently better, emphasizing that prediction errors should be reported alongside the prediction protocol, closure residuals and spectral tests in a stated function space.",
+  "authors": [
+   "João Böger",
+   "Oskar Bohn Lassen",
+   "Niccolò Zagli",
+   "Simon Driscoll",
+   "Francisco Camara Pereira"
+  ],
+  "categories": [
+   "nlin.CD",
+   "cs.LG",
+   "math.DS"
+  ],
+  "comment": "32 pages (24 pages main text + 8 pages supplementary material). Submitted to Chaos (if published, it will be found at https://pubs.aip.org/aip/cha). Code, data, and trained models: https://doi.org/10.5281/zenodo.24783787",
+  "first_author": "João Böger",
+  "pdf_url": "http://arxiv.org/pdf/2612.06148",
+  "primary_category": "nlin.CD",
+  "published": "2026-12-03",
+  "tags": [
+   "dynamical-systems",
+   "koopman-operator"
+  ],
+  "title": "Revisiting Machine Learning for Koopman Operator Methods",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06156": {
+  "abstract": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precipitation skill relative to persistence. Although performing broadly comparably in accuracy and better in uncertainty calibration, comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation skill than SEAS5 over the western United States in winter and the Tibetan Plateau region in summer. Exploratory diagnostics associate these gains with jet-related variability, background-flow biases, and barotropic energy conversion. These findings highlight forecast-evolving boundaries and realistic atmospheric circulation responses as complementary key factors for hybrid seasonal prediction.",
+  "authors": [
+   "Yanbo Nie",
+   "Agniv Sengupta",
+   "Duncan Watson-Parris",
+   "Michael J. DeFlorio",
+   "Luca Delle Monache"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Yanbo Nie",
+  "pdf_url": "http://arxiv.org/pdf/2612.06156",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06159": {
+  "abstract": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional diffusion model to denoise Gaussian noise and generate latent motion sequences. To support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. Building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. However, kinematic plausibility alone does not guarantee stable physical execution. To address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. The resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. Extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that RoboMo generates diverse, long-horizon whole-body motions. Simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. Project website:https://Robo-Mo.github.io.",
+  "authors": [
+   "Chenhui Dong",
+   "Zhipeng Wang",
+   "Haozhe Xu",
+   "Wenhao Feng",
+   "Yifei Zhao",
+   "Yanmin Zhou",
+   "Bin He"
+  ],
+  "categories": [
+   "cs.RO"
+  ],
+  "comment": null,
+  "first_author": "Chenhui Dong",
+  "pdf_url": "http://arxiv.org/pdf/2612.06159",
+  "primary_category": "cs.RO",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06208": {
+  "abstract": "Departures from general relativity on cosmological scales can be described by two functions of time and scale, $μ$ and $Σ$, which modify the Poisson and lensing equations. The most general tests let both vary in bins of redshift and scale, but every bin adds a parameter to the Einstein-Boltzmann equations, and sampling costs have limited such analyses to a few bins. We show that Hamiltonian Monte Carlo (HMC) keeps this cost affordable when a differentiable code solves the equations at every step on GPUs. We therefore developed GRAVITAX, a new Einstein-Boltzmann code in JAX that computes the lensed cosmic microwave background (CMB) and lensing-potential spectra, and linear and nonlinear matter power spectra, with their exact derivatives. To our knowledge, these are the first such HMC analyses of Stage IV likelihoods. In $Λ$CDM, with 158 parameters for a simulated Simons Observatory-like CMB experiment and three Stage IV surveys, GRAVITAX reproduces the posterior of CAMB and Cobaya, with means within 0.07 standard deviations and widths within 5 per cent, and one GPU-hour does the work of about 270 CPU core-hours per effective sample. With $μ$ and $Σ$ free in four bins of redshift and four of scale, it reproduces the 90-parameter posterior of MGCAMB, with one GPU-hour doing the work of about 2100 CPU core-hours, and recovers an injected departure from general relativity. Emulators of binned models must be retrained for every choice of bins; GRAVITAX needs none, and it can also help to develop emulators for such models. GRAVITAX is publicly available at https://github.com/ECLIPSE-AI4Science/gravitax",
+  "authors": [
+   "Alessio Spurio Mancini"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "astro-ph.IM"
+  ],
+  "comment": "27 pages, 10 figures. GRAVITAX available at https://github.com/ECLIPSE-AI4Science/gravitax",
+  "first_author": "Alessio Spurio Mancini",
+  "pdf_url": "http://arxiv.org/pdf/2612.06208",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-03",
+  "tags": [
+   "ai4science"
+  ],
+  "title": "GRAVITAX: testing gravity with a differentiable Boltzmann code",
+  "topics": [
+   "Astrophysics & Cosmology",
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06245": {
+  "abstract": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Under a gauge invariance assumption on the distribution of trained unitaries, we show that the bias and variance of Fourier sampling probabilities across independent training runs are governed by the Hilbert space dimension of the feature register and the indecisiveness of the classifier. We then devise and efficient numerical test to check for consistency with the gauge invariance assumption and apply it to several models trained with the Red Cedar quantum machine learning framework on gene expression data using up to 14 qubits. The models satisfy interpretability alongside prediction, thereby expanding the potential uses of quantum computers in data-driven discovery.",
+  "authors": [
+   "Michael Montgomery",
+   "Sonika Johri"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "12 pages, 2 figures",
+  "first_author": "Michael Montgomery",
+  "pdf_url": "http://arxiv.org/pdf/2612.06245",
+  "primary_category": "quant-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "Interpretability in Quantum Machine Learning",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06265": {
+  "abstract": "Stratocumulus are a major source of uncertainty for recent and future trends in aerosol-cloud-climate cooling because anthropogenic aerosols can modulate non-linear transitions in their radiative properties. Using a physics-informed, multiscale dynamical system that generalizes detailed simulation data, we show that such transitions are notably more sensitive to perturbations in initial than in boundary conditions. From recent satellite data, we estimate that stratocumulus initial conditions are perturbed by mesoscale plumes of anthropogenic aerosol in at least 3% of cases. Even for this lower bound, resolving mesoscale plume perturbations already doubles the aerosol-cloud-climate cooling of stratocumulus transitions as compared to previous estimates. Current methods for estimating aerosol-cloud-climate cooling do not resolve this disproportionate effect of mesoscale aerosol variability and therefore miss a notable contribution.",
+  "authors": [
+   "Benjamin Hernandez",
+   "Johanna Mayer",
+   "Franziska Glassmeier"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "astro-ph.EP"
+  ],
+  "comment": "23 pages, 9 figures (3 in main text, 6 in supporting text), 1 table",
+  "first_author": "Benjamin Hernandez",
+  "pdf_url": "http://arxiv.org/pdf/2612.06265",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
  }
 }

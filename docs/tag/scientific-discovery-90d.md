@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04936.html">Copanion: Towards a Trustworthy Autonomous Research Agent</a></div></td>
+<td>Xiaohe Bo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04936">2612.04936</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35868.html">DeltaScience: Benchmarking AI Agents on Real Scientific Problems</a></div></td>
 <td>Mingjun Xu et al.</td>
@@ -650,11 +656,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05807.html">MolParser-Mobile: Ultrafast OCSR System for Large-Scale Chemical Literature Mining</a></div></td>
 <td>Xi Fang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.05807">2609.05807</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05093.html">LLM-Guided Program Evolution for Circle Packing: Breaking 10 Packomania Records for $28</a></div></td>
-<td>Wes Sander</td>
-<td><a href="http://arxiv.org/abs/2609.05093">2609.05093</a></td>
 </tr>
 </tbody></table>

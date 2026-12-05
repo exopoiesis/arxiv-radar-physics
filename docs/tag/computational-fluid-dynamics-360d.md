@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>computational-fluid-dynamics — 360d</h1>
-  <span class="paper-count">170 papers</span>
+  <span class="paper-count">168 papers</span>
   <nav class="window-nav"><a href="computational-fluid-dynamics-7d.html">7d</a> <a href="computational-fluid-dynamics-30d.html">30d</a> <a href="computational-fluid-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="computational-fluid-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1022,17 +1022,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11017.html">Integrating Uncertainty Quantification into Computational Fluid Dynamics Models of Coronary Arteries Under Steady Flow</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Muhammad Usman et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11017">2512.11017</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09013.html">Graph Deep Learning for Intracranial Aneurysm Blood Flow Simulation and Risk Assessment</a></div></td>
-<td>Paul Garnier et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09013">2512.09013</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14725.html">Generative Urban Flow Modeling: From Geometry to Airflow with Graph Diffusion</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a></div></td>
-<td>Francisco Giral et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14725">2512.14725</a></td>
 </tr>
 </tbody></table>

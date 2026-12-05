@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dark-energy — 360d</h1>
-  <span class="paper-count">104 papers</span>
+  <span class="paper-count">103 papers</span>
   <nav class="window-nav"><a href="dark-energy-7d.html">7d</a> <a href="dark-energy-30d.html">30d</a> <a href="dark-energy-90d.html">90d</a> <strong>360d</strong> <a href="dark-energy-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -632,11 +632,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05142.html">Effective $Λ$CDM model emerging from $f(Q,T)$ under a special EOS limit in symmetric cosmology with Bayesian and ANN observational constraints</a></div></td>
 <td>Anil Kumar Yadav et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05142">2512.05142</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.13666.html">A model-independent assessment of the late-time dark energy density evolution</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
-<td>Rayff de Souza et al.</td>
-<td><a href="http://arxiv.org/abs/2511.13666">2511.13666</a></td>
 </tr>
 </tbody></table>

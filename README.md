@@ -1,8 +1,8 @@
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 21478 papers across 26 months.
+**Total corpus:** 21483 papers across 26 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -91,7 +91,7 @@
 |**2026-11-23**|**Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates**|Konstantinos Dovelos|[2611.31211](http://arxiv.org/abs/2611.31211)|[md](abstracts/2611.31211.md)|
 |**2026-11-23**|**Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization**|Wencong Yang et al.|[2611.31479](http://arxiv.org/abs/2611.31479)|[md](abstracts/2611.31479.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Dynamical Systems & PDE Learning
 
@@ -148,7 +148,7 @@
 |**2026-11-23**|**ISLA: A Coordinate-Free, Measure-Weighted Transformer for Boundary-Driven PDEs**|Peter Sharpe|[2611.17141](http://arxiv.org/abs/2611.17141)|[md](abstracts/2611.17141.md)|
 |**2026-11-23**|**AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics**|Peter Sharpe et al.|[2611.17152](http://arxiv.org/abs/2611.17152)|[md](abstracts/2611.17152.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Quantum Physics & Information
 
@@ -205,12 +205,19 @@
 |**2026-11-13**|**Agentic AI for Discovering Fault-Tolerant Quantum Circuits**|Aritra Lahiri et al.|[2611.18504](http://arxiv.org/abs/2611.18504)|[md](abstracts/2611.18504.md)|
 |**2026-11-12**|**Scaling Pêlagos: Multi-GPU Orchestration for Relay Belief-Propagation Decoding**|Xulong Tang et al.|[2611.16285](http://arxiv.org/abs/2611.16285)|[md](abstracts/2611.16285.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Materials Science & Condensed Matter
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-03**|**The Promise and Challenges of Quantum Computing Potential Energy Surfaces**|Bryan Clark et al.|[2612.04798](http://arxiv.org/abs/2612.04798)|[md](abstracts/2612.04798.md)|
+|**2026-12-03**|**The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications**|Smita Chaturvedi et al.|[2612.05139](http://arxiv.org/abs/2612.05139)|[md](abstracts/2612.05139.md)|
+|**2026-12-03**|**Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms**|Nancy Semwal et al.|[2612.05566](http://arxiv.org/abs/2612.05566)|[md](abstracts/2612.05566.md)|
+|**2026-12-03**|**Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?**|Tong Zheng et al.|[2612.05675](http://arxiv.org/abs/2612.05675)|[md](abstracts/2612.05675.md)|
+|**2026-12-03**|**Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials**|Harveen Kaur et al.|[2612.05888](http://arxiv.org/abs/2612.05888)|[md](abstracts/2612.05888.md)|
+|**2026-12-03**|**A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals**|Andreas Riedmiller et al.|[2612.06053](http://arxiv.org/abs/2612.06053)|[md](abstracts/2612.06053.md)|
+|**2026-12-03**|**Compressibility of randomized quantum measurement records reveals entanglement and criticality**|Zahra Farahmand et al.|[2612.06300](http://arxiv.org/abs/2612.06300)|[md](abstracts/2612.06300.md)|
 |**2026-12-02**|**Bayesian Optimal Experimental Design for Time-zero determination**|Samuel Klein et al.|[2612.03137](http://arxiv.org/abs/2612.03137)|[md](abstracts/2612.03137.md)|
 |**2026-12-02**|**MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation**|Massimiliano Lupo Pasini et al.|[2612.03341](http://arxiv.org/abs/2612.03341)|[md](abstracts/2612.03341.md)|
 |**2026-12-02**|**LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material**|Polina Yu. Cherezova et al.|[2612.03485](http://arxiv.org/abs/2612.03485)|[md](abstracts/2612.03485.md)|
@@ -254,15 +261,8 @@
 |**2026-11-19**|**Recovering from Averages: An Inverse Problem Perspective on Machine-Learning Interatomic Potentials**|Tina Torabi et al.|[2611.26819](http://arxiv.org/abs/2611.26819)|[md](abstracts/2611.26819.md)|
 |**2026-11-18**|**Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction**|Aamod Varma et al.|[2611.22140](http://arxiv.org/abs/2611.22140)|[md](abstracts/2611.22140.md)|
 |**2026-11-18**|**Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials**|Yunsung Lim et al.|[2611.23760](http://arxiv.org/abs/2611.23760)|[md](abstracts/2611.23760.md)|
-|**2026-11-18**|**Materials representations organize transferable supervision for chemical extrapolation**|Enda Xiao et al.|[2611.23837](http://arxiv.org/abs/2611.23837)|[md](abstracts/2611.23837.md)|
-|**2026-11-18**|**Technical Note on Matlantis PFP v9: Extending the Element and Domain Coverage of the r2SCAN Training Data**|Daiki Shintani et al.|[2611.23873](http://arxiv.org/abs/2611.23873)|[md](abstracts/2611.23873.md)|
-|**2026-11-18**|**Topological Quantum Reservoir Computing**|Zhi-Lei Zhang et al.|[2611.24013](http://arxiv.org/abs/2611.24013)|[md](abstracts/2611.24013.md)|
-|**2026-11-18**|**A GPU-Native Nested Sampling Framework for Finite-Temperature Materials Modelling with Machine-Learned Interatomic Potentials**|Nico Unglert et al.|[2611.24088](http://arxiv.org/abs/2611.24088)|[md](abstracts/2611.24088.md)|
-|**2026-11-18**|**Quantum Annealing with a Quantum Neural Network: Width of Annealing Matters**|Mojtaba Asadollahi et al.|[2611.24089](http://arxiv.org/abs/2611.24089)|[md](abstracts/2611.24089.md)|
-|**2026-11-18**|**Machine learning interatomic potentials and orientational defects in polymers**|Arnold Kiv et al.|[2611.24148](http://arxiv.org/abs/2611.24148)|[md](abstracts/2611.24148.md)|
-|**2026-11-18**|**Orbital-weighted learning for transition metal complexes**|Gabriel Klassen et al.|[2611.24421](http://arxiv.org/abs/2611.24421)|[md](abstracts/2611.24421.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Fluid Dynamics & Plasma Physics
 
@@ -319,7 +319,7 @@
 |**2026-11-12**|**Mitigating variance shrinkage in multi-task galaxy property inference from imaging data via statistical manifold alignment**|Zhijian Luo et al.|[2611.16598](http://arxiv.org/abs/2611.16598)|[md](abstracts/2611.16598.md)|
 |**2026-11-12**|**Partition of Unity Data-driven Finite Element Method for Anisotropic Diffusion in Magnetized Plasmas**|Siu Wun Cheung et al.|[2611.17086](http://arxiv.org/abs/2611.17086)|[md](abstracts/2611.17086.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Particle & High Energy Physics
 
@@ -376,7 +376,7 @@
 |**2026-11-14**|**Improving Early Detection of Scientifically Interesting Radio Sources Using Enhanced Isolation Forest**|Pfunzo Thavhana et al.|[2611.21674](http://arxiv.org/abs/2611.21674)|[md](abstracts/2611.21674.md)|
 |**2026-11-13**|**Quantum Graph Neural Networks: Architectures, Trainability, and Applications**|Zeinab Sharifi et al.|[2611.17886](http://arxiv.org/abs/2611.17886)|[md](abstracts/2611.17886.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Astrophysics & Cosmology
 
@@ -433,7 +433,7 @@
 |**2026-11-23**|**A data-driven absolute amplitude calibration for the Radio Neutrino Observatory Greenland (RNO-G)**|RNO-G Collaboration et al.|[2611.30977](http://arxiv.org/abs/2611.30977)|[md](abstracts/2611.30977.md)|
 |**2026-11-23**|**MAASAI: A Tool-Augmented Multi-Agent System for Astronomical Data Analysis**|S. Riggi et al.|[2611.31088](http://arxiv.org/abs/2611.31088)|[md](abstracts/2611.31088.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Climate, Weather & Geophysics
 
@@ -490,7 +490,7 @@
 |**2026-11-23**|**Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments**|Yiding Luo et al.|[2611.31564](http://arxiv.org/abs/2611.31564)|[md](abstracts/2611.31564.md)|
 |**2026-11-23**|**Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations**|Mingqiang Wang et al.|[2611.35016](http://arxiv.org/abs/2611.35016)|[md](abstracts/2611.35016.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Generative Models & Discovery
 
@@ -547,7 +547,7 @@
 |**2026-11-25**|**CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching**|Shizhuang Wang et al.|[2611.33939](http://arxiv.org/abs/2611.33939)|[md](abstracts/2611.33939.md)|
 |**2026-11-25**|**The Socratic PAUSE: safeguarding scientific judgement at AI speed**|Abdulkadir Celik et al.|[2611.34222](http://arxiv.org/abs/2611.34222)|[md](abstracts/2611.34222.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:Fourier neural operators
 
@@ -589,7 +589,7 @@
 |**2024-11-13**|**Extending Quantum Perceptrons: Rydberg Devices, Multi-Class Classification, and Error Tolerance**|Ishita Agarwal et al.|[2411.09093](http://arxiv.org/abs/2411.09093)|[md](abstracts/2411.09093.md)|
 |**2024-11-01**|**Pretraining Codomain Attention Neural Operators for Solving Multiphysics PDEs**|Md Ashiqur Rahman et al.|[2403.12553](http://arxiv.org/abs/2403.12553)|[md](abstracts/2403.12553.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:e3nn, equivariant tensor networks
 
@@ -607,7 +607,7 @@
 |**2024-12-10**|**Relaxed Equivariant Graph Neural Networks**|Elyssa Hofgard et al.|[2407.20471](http://arxiv.org/abs/2407.20471)|[md](abstracts/2407.20471.md)|
 |**2024-11-14**|**Equivariant Symmetry Breaking Sets**|YuQing Xie et al.|[2402.02681](http://arxiv.org/abs/2402.02681)|[md](abstracts/2402.02681.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:PINNs, Bayesian SciML
 
@@ -625,7 +625,7 @@
 |**2025-01-30**|**Deep Learning Alternatives of the Kolmogorov Superposition Theorem**|Leonardo Ferreira Guilhoto et al.|[2410.01990](http://arxiv.org/abs/2410.01990)|[md](abstracts/2410.01990.md)|
 |**2024-11-21**|**A Foundation Model for the Earth System**|Cristian Bodnar et al.|[2405.13063](http://arxiv.org/abs/2405.13063)|[md](abstracts/2405.13063.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:equivariant ML, generative models
 
@@ -642,7 +642,7 @@
 |**2025-06-02**|**Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems**|Maksim Zhdanov et al.|[2502.17019](http://arxiv.org/abs/2502.17019)|[md](abstracts/2502.17019.md)|
 |**2024-11-21**|**A Foundation Model for the Earth System**|Cristian Bodnar et al.|[2405.13063](http://arxiv.org/abs/2405.13063)|[md](abstracts/2405.13063.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:neural operators, PDE learning
 
@@ -669,7 +669,7 @@
 |**2024-11-05**|**FUSE: Fast Unified Simulation and Estimation for PDEs**|Levi E. Lingsch et al.|[2405.14558](http://arxiv.org/abs/2405.14558)|[md](abstracts/2405.14558.md)|
 |**2024-11-05**|**Poseidon: Efficient Foundation Models for PDEs**|Maximilian Herde et al.|[2405.19101](http://arxiv.org/abs/2405.19101)|[md](abstracts/2405.19101.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:extreme events, dynamical systems
 
@@ -681,7 +681,7 @@
 |**2025-08-21**|**GEN2: A Generative Prediction-Correction Framework for Long-time Emulations of Spatially-Resolved Climate Extremes**|Mengze Wang et al.|[2508.15196](http://arxiv.org/abs/2508.15196)|[md](abstracts/2508.15196.md)|
 |**2024-11-22**|**A probabilistic framework for learning non-intrusive corrections to long-time climate simulations from short-time training data**|Benedikt Barthel Sorensen et al.|[2408.02688](http://arxiv.org/abs/2408.02688)|[md](abstracts/2408.02688.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:ML for climate, dynamical systems
 
@@ -705,7 +705,7 @@
 |**2025-04-08**|**CAMulator: Fast Emulation of the Community Atmosphere Model**|William E. Chapman et al.|[2504.06007](http://arxiv.org/abs/2504.06007)|[md](abstracts/2504.06007.md)|
 |**2024-11-10**|**An Analysis of Deep Learning Parameterizations for Ocean Subgrid Eddy Forcing**|Cem Gultekin et al.|[2411.06604](http://arxiv.org/abs/2411.06604)|[md](abstracts/2411.06604.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:PINNs, DeepONet
 
@@ -762,7 +762,7 @@
 |**2025-01-02**|**Operator Learning for Reconstructing Flow Fields from Sparse Measurements: an Energy Transformer Approach**|Qian Zhang et al.|[2501.08339](http://arxiv.org/abs/2501.08339)|[md](abstracts/2501.08339.md)|
 |**2024-12-21**|**KKANs: Kurkova-Kolmogorov-Arnold Networks and Their Learning Dynamics**|Juan Diego Toscano et al.|[2412.16738](http://arxiv.org/abs/2412.16738)|[md](abstracts/2412.16738.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:SINDy, data-driven dynamics
 
@@ -789,7 +789,7 @@
 |**2024-12-16**|**Data-Driven Modeling for On-Demand Flow Prescription in Fan-Array Wind Tunnels**|Alejandro A. Stefan-Zavala et al.|[2412.12309](http://arxiv.org/abs/2412.12309)|[md](abstracts/2412.12309.md)|
 |**2024-11-13**|**Data-Driven Discovery of a New Ginzburg-Landau Reduced-Order Model for Vortex Shedding**|Joseph J. Williams et al.|[2411.08277](http://arxiv.org/abs/2411.08277)|[md](abstracts/2411.08277.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:data-driven dynamical systems
 
@@ -831,7 +831,7 @@
 |**2025-02-04**|**Statistical Mechanics of Dynamical System Identification**|Andrei A. Klishin et al.|[2403.01723](http://arxiv.org/abs/2403.01723)|[md](abstracts/2403.01723.md)|
 |**2024-11-13**|**Data-Driven Discovery of a New Ginzburg-Landau Reduced-Order Model for Vortex Shedding**|Joseph J. Williams et al.|[2411.08277](http://arxiv.org/abs/2411.08277)|[md](abstracts/2411.08277.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:geometric deep learning
 
@@ -852,7 +852,7 @@
 |**2024-12-11**|**Sequence-Augmented SE(3)-Flow Matching For Conditional Protein Backbone Generation**|Guillaume Huguet et al.|[2405.20313](http://arxiv.org/abs/2405.20313)|[md](abstracts/2405.20313.md)|
 |**2024-11-29**|**OpenQDC: Open Quantum Data Commons**|Cristian Gabellini et al.|[2411.19629](http://arxiv.org/abs/2411.19629)|[md](abstracts/2411.19629.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:neural operators, multi-scale
 
@@ -867,7 +867,7 @@
 |**2025-02-13**|**Comprehensive Study of $k$-essence Model: Dynamical System Analysis and Observational Constraints from Latest Type Ia Supernova and BAO Observations**|Saddam Hussain et al.|[2406.07179](http://arxiv.org/abs/2406.07179)|[md](abstracts/2406.07179.md)|
 |**2024-12-03**|**Learning constitutive relations from experiments: 1. PDE constrained optimization**|Andrew Akerson et al.|[2412.02864](http://arxiv.org/abs/2412.02864)|[md](abstracts/2412.02864.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:graph networks for physics simulation
 
@@ -893,7 +893,7 @@
 |**2025-03-19**|**Euclid Quick Data Release (Q1). The Strong Lensing Discovery Engine D -- Double-source-plane lens candidates**|Euclid Collaboration et al.|[2503.15327](http://arxiv.org/abs/2503.15327)|[md](abstracts/2503.15327.md)|
 |**2025-03-19**|**Euclid Quick Data Release (Q1). The Strong Lensing Discovery Engine E -- Ensemble classification of strong gravitational lenses: lessons for Data Release 1**|Euclid Collaboration et al.|[2503.15328](http://arxiv.org/abs/2503.15328)|[md](abstracts/2503.15328.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:PINNs co-author
 
@@ -906,7 +906,7 @@
 |**2026-01-20**|**Physics-Informed Machine Learning Regulated by Finite Element Analysis for Simulation Acceleration of Laser Powder Bed Fusion**|R. Sharma et al.|[2506.20537](http://arxiv.org/abs/2506.20537)|[md](abstracts/2506.20537.md)|
 |**2025-04-12**|**ELPINN: Eulerian Lagrangian Physics-Informed Neural Network**|Sukirt Thakur et al.|[2504.09053](http://arxiv.org/abs/2504.09053)|[md](abstracts/2504.09053.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:neural operators
 
@@ -923,7 +923,7 @@
 |**2025-07-26**|**Geometric Operator Learning with Optimal Transport**|Xinyi Li et al.|[2507.20065](http://arxiv.org/abs/2507.20065)|[md](abstracts/2507.20065.md)|
 |**2025-06-03**|**Ensemble Kalman Diffusion Guidance: A Derivative-free Method for Inverse Problems**|Hongkai Zheng et al.|[2409.20175](http://arxiv.org/abs/2409.20175)|[md](abstracts/2409.20175.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:Koopman operator theory
 
@@ -932,7 +932,7 @@
 |**2025-11-07**|**An overview of Koopman-based control: From error bounds to closed-loop guarantees**|Robin Strässer et al.|[2509.02839](http://arxiv.org/abs/2509.02839)|[md](abstracts/2509.02839.md)|
 |**2025-10-16**|**Two Roads to Koopman Operator Theory for Control: Infinite Input Sequences and Operator Families**|Masih Haseli et al.|[2510.15166](http://arxiv.org/abs/2510.15166)|[md](abstracts/2510.15166.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:equivariant neural networks
 
@@ -941,4 +941,4 @@
 |**2026-03-04**|**UMA: A Family of Universal Models for Atoms**|Brandon M. Wood et al.|[2506.23971](http://arxiv.org/abs/2506.23971)|[md](abstracts/2506.23971.md)|
 |**2025-12-09**|**What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity**|Alexis Audran-Reiss et al.|[2511.15593](http://arxiv.org/abs/2511.15593)|[md](abstracts/2511.15593.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>

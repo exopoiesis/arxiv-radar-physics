@@ -5,9 +5,9 @@ title: "Physics arxiv-radar"
 
 # Physics arxiv-radar
 
-_Updated 2026-12-04._
+_Updated 2026-12-05._
 
-**21478** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**21483** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -19,6 +19,12 @@ _Updated 2026-12-04._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04756.html">Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks</a></div></td>
 <td>Pablo Rivas</td>
 <td><a href="http://arxiv.org/abs/2612.04756">2612.04756</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04798.html">The Promise and Challenges of Quantum Computing Potential Energy Surfaces</a></div><div class="paper-tags"><a href="tag/electronic-structure-30d.html">electronic-structure</a></div></td>
+<td>Bryan Clark et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04798">2612.04798</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -43,6 +49,12 @@ _Updated 2026-12-04._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05082.html">LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors</a></div><div class="paper-tags"><a href="tag/anomaly-detection-30d.html">anomaly-detection</a></div></td>
 <td>Ziqi Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05082">2612.05082</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05139.html">The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
+<td>Smita Chaturvedi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05139">2612.05139</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -100,6 +112,12 @@ _Updated 2026-12-04._
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div></td>
+<td>Nancy Semwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05582.html">Exploring the interplay between focused tests and neural simulation-based inference in particle physics</a></div></td>
 <td>Chandramauli Agrawal et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05582">2612.05582</a></td>
@@ -109,6 +127,12 @@ _Updated 2026-12-04._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05640.html">Reservoir computing with fast-slow separation for robustly reconstructing bifurcations</a></div><div class="paper-tags"><a href="tag/dynamical-systems-30d.html">dynamical-systems</a></div></td>
 <td>Satoshi Oishi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05640">2612.05640</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05675.html">Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</a></div></td>
+<td>Tong Zheng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05675">2612.05675</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -169,29 +193,5 @@ _Updated 2026-12-04._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06159.html">RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model</a></div></td>
 <td>Chenhui Dong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06159">2612.06159</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06208.html">GRAVITAX: testing gravity with a differentiable Boltzmann code</a></div><div class="paper-tags"><a href="tag/ai4science-30d.html">ai4science</a></div></td>
-<td>Alessio Spurio Mancini</td>
-<td><a href="http://arxiv.org/abs/2612.06208">2612.06208</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06245.html">Interpretability in Quantum Machine Learning</a></div><div class="paper-tags"><a href="tag/quantum-machine-learning-30d.html">quantum-machine-learning</a></div></td>
-<td>Michael Montgomery et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06245">2612.06245</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06265.html">Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling</a></div></td>
-<td>Benjamin Hernandez et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06265">2612.06265</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02991.html">Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits</a></div><div class="paper-tags"><a href="tag/variational-quantum-algorithms-30d.html">variational-quantum-algorithms</a></div></td>
-<td>Sheng-Chieh Tseng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02991">2612.02991</a></td>
 </tr>
 </tbody></table>

@@ -2632,6 +2632,31 @@
   ],
   "updated": "2026-12-03"
  },
+ "2612.04798": {
+  "abstract": "Machine learned interatomic potentials (MLIPs) are now accurate enough that their errors are often smaller than those of the density functional theory data used to train them. Further progress requires more accurate reference data, and quantum computers have been proposed as a source. We frame this proposal as an error budget: quantum data offer advantage for generating potentials only if their total error, including basis set, statistical, and hardware errors, is smaller than that of the best classical method affordable for the same system, and only if enough data can be produced. We review the main quantum algorithms and recent demonstrations of potentials trained on quantum data in this light. The machine learning side of the workflow is ready: sparse, noisy data combined with transfer learning yield usable potentials. The electronic structure side - quantum data produced by quantum hardware - is not yet competitive, since current hardware demonstrations treat systems that classical methods already solve virtually exactly, in basis sets too small to be useful at this time. Nevertheless, we write this commentary so that researchers can evaluate the use of quantum data for MLIPs as quantum hardware continues to improve, hopefully to the point of advantage.",
+  "authors": [
+   "Bryan Clark",
+   "Lucas K. Wagner",
+   "Brenda M. Rubenstein"
+  ],
+  "categories": [
+   "quant-ph",
+   "physics.chem-ph"
+  ],
+  "comment": "7 pages",
+  "first_author": "Bryan Clark",
+  "pdf_url": "http://arxiv.org/pdf/2612.04798",
+  "primary_category": "quant-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "electronic-structure"
+  ],
+  "title": "The Promise and Challenges of Quantum Computing Potential Energy Surfaces",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-03"
+ },
  "2612.04912": {
   "abstract": "Generative modeling aims to learn high-dimensional probability distributions. Tensor train (TT) representations provide an efficient low-rank framework for modeling such distributions. Building on the probabilistic interpretation of quantum states, discrete TT-based generative models have been developed for high-dimensional discrete distributions, while their extension to continuous distributions remains less explored. We propose Born-FTT, a continuous quantum-inspired density estimation framework that represents a wavefunction as a neural functional tensor train (FTT), whose TT-core functions are parameterized by neural networks. The density is obtained by Born's rule: squaring the FTT representation and dividing by a normalization factor. This guarantees nonnegativity, tractable normalization, direct sampling and calculations of marginal distributions. We establish a Jensen-Shannon divergence bound that explicitly captures the dependence on the FTT rank, dimension, and smoothness through its TT-truncation term, along with an arbitrarily small network-approximation term. Experiments on density estimation, real-world data, PDEs, and statistical mechanics show that Born-FTT achieves competitive performance compared against related generative models.",
   "authors": [
@@ -2737,6 +2762,30 @@
   "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
   "topics": [
    "Particle & High Energy Physics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05139": {
+  "abstract": "Transition metal oxides (TMOs) are attractive materials for mechanical energy harvesting because of their strong electromechanical properties, tunable surface chemistry, high dielectric permittivity and compatibility with flexible substrates. This review covers TMO-based piezoelectric (PENG) and triboelectric (TENG) nanogenerators, including TiO$_2$, ZnO, BaTiO$_3$, Fe$_2$O$_3$/Fe$_3$O$_4$, MnO$_2$, SnO$_2$, Zn$_3$V$_2$O$_8$, WO$_3$, CoFe$_2$O$_4$@BaTiO$_3$, SrTiO$_3$, BNT, CBTO, BiFeO$_3$, V$_2$O$_5$, NiO/NiO-CuO and double perovskites, among others. The review first sets out cross-cutting engineering strategies (nanostructure control, surface functionalization, polymer composites and domain engineering) that govern performance across all TMO systems, and then discusses individual materials. Working mechanisms, performance metrics and application demonstrations are covered, including wearable health monitoring, self-powered sensing, drug delivery, corrosion protection and luminescent devices. Comparative tables summarise materials parameters, device performance, synthesis routes, durability and figures of merit as a design reference. Challenges and future directions are assessed, including humidity stability, scalable manufacturing, biocompatibility and machine-learning-guided materials discovery.",
+  "authors": [
+   "Smita Chaturvedi",
+   "Shivshankar Jokare",
+   "Shruti Kharadkar"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "14 figures",
+  "first_author": "Smita Chaturvedi",
+  "pdf_url": "http://arxiv.org/pdf/2612.05139",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "materials-discovery"
+  ],
+  "title": "The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications",
+  "topics": [
+   "Materials Science & Condensed Matter"
   ],
   "updated": "2026-12-03"
  },
@@ -2985,6 +3034,30 @@
   ],
   "updated": "2026-12-03"
  },
+ "2612.05566": {
+  "abstract": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature. Grand-canonical Monte Carlo simulations are an established method for obtaining adsorption properties of MOFs and recently, machine-learning interatomic potentials (MLIPs) have been aiming to bring first-principles energetics to these simulations at a fraction of the cost. Universal MLIPs are trained on broad, diverse chemistry and their pretrained weights already encode transferable physics, but none is specialised to a given system. Fine-tuning pretrained models is a proven machine learning practice for improving accuracy in a specific domain with less data and compute when compared with training from scratch. In this work, we fine-tune the foundational models UMA-S and UMA-M on a Density Functional Theory (DFT) dataset for CO$_2$ in Mg-MOF-74 and evaluate their energies, forces and adsorption predictions. Fine-tuning substantially reduces interaction-energy and adsorbate-force errors for both models, improves agreement with experimental uptake, and brings the predicted heat of adsorption closer to experiment. Both models capture Mg-MOF-74's signature open metal sites which are the driver behind its exemplary low-pressure uptake. To assess the amount of reference data needed to achieve these improvements, we fine-tune UMA-S on nested subsets of different sizes spanning a range of CO$_2$ loadings. These subsets recover much of the improvement in adsorption predictions using fewer trajectories than the full dataset. The proposed methodology once again demonstrates the efficacy of targeted fine tuning and can be extended to more such host-guest pairs.",
+  "authors": [
+   "Nancy Semwal",
+   "Utkarsh Bhardwaj",
+   "Manoj Warrier"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Nancy Semwal",
+  "pdf_url": "http://arxiv.org/pdf/2612.05566",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-03"
+ },
  "2612.05582": {
   "abstract": "Neural simulation-based inference (NSBI) and focused test statistics (FTS) have each been shown to improve the sensitivity of frequentist composite hypothesis tests, such as those underlying measurements at collider experiments, but they act on different parts of the inference pipeline. NSBI builds the test statistic directly from high-dimensional, per-event data, replacing lossy low-dimensional histogram summaries with a learned likelihood ratio. FTS instead replaces the likelihood-ratio statistic (LRS) with one that concentrates statistical power in physics-motivated regions of parameter space, without sacrificing frequentist coverage. It is neither obvious whether FTS offers complementary gains once an analysis has been optimized with NSBI, nor how the two interact computationally. We study these questions in the context of an off-shell Higgs boson measurement, and compare all four combinations of histogram or NSBI analysis with the LRS or FTS. We find that the gains are meaningfully complementary: the NSBI-based FTS analysis yields $16\\%$ shorter $95\\%$ confidence intervals than NSBI-based LRS, and $18\\%$ shorter intervals than the histogram-based FTS analysis in our studied settings. Between the NSBI analyses, the Neyman construction for the FTS adds only a small computational cost relative to that for the LRS, and it automatically accounts for any biases in the learned density-ratio estimate.",
   "authors": [
@@ -3030,6 +3103,42 @@
   "title": "Reservoir computing with fast-slow separation for robustly reconstructing bifurcations",
   "topics": [
    "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05675": {
+  "abstract": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \\textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the \\emph{open-book} setting and without access to those databases in the \\emph{closed-book} setting. The best agents, Fable 5.2, achieve a mean GDT\\_TS of 56.9 in the open-book setting and 24.1 in the closed-book setting. With database access, agents approach AlphaFold~3 on targets with close structural templates, while their mean GDT\\_TS falls below half of AlphaFold~3's on targets for which template search finds no match. We also find that the feedback from \\textit{Rosetta} and the traditional force field barely outperforms random guessing when selecting the better of two attempts by the same agent during a session. Together, these results show that we have totally underestimated the power of coding agents on protein folding.",
+  "authors": [
+   "Tong Zheng",
+   "Yanshuo Chen",
+   "Xidong Wu",
+   "Zheng Zhang",
+   "Ruoqiao Wei",
+   "Meiqi Guo",
+   "Huiwen Bao",
+   "Rui Liu",
+   "Yisi Liu",
+   "Hance Su",
+   "Kelin Yu",
+   "Mingtian Tan",
+   "Tianxin Wei",
+   "Guannan Qu",
+   "Xinwu Cheng",
+   "Heng Huang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "14 pages",
+  "first_author": "Tong Zheng",
+  "pdf_url": "http://arxiv.org/pdf/2612.05675",
+  "primary_category": "cs.AI",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+  "topics": [
+   "Materials Science & Condensed Matter"
   ],
   "updated": "2026-12-03"
  },
@@ -3348,7 +3457,8 @@
   ],
   "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
   "topics": [
-   "Generative Models & Discovery"
+   "Generative Models & Discovery",
+   "Materials Science & Condensed Matter"
   ],
   "updated": "2026-12-03"
  },
@@ -3372,7 +3482,8 @@
   ],
   "title": "A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals",
   "topics": [
-   "Generative Models & Discovery"
+   "Generative Models & Discovery",
+   "Materials Science & Condensed Matter"
   ],
   "updated": "2026-12-03"
  },
@@ -3522,6 +3633,32 @@
   "title": "Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling",
   "topics": [
    "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06300": {
+  "abstract": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures. Here, we take a complementary perspective and investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state. We focus on the Shannon entropy of randomized Pauli measurement outcomes, termed the randomized measurement entropy (RME), which is directly linked to the compressibility of the data. We show that the RME of ground states signals phase transitions in transverse-field Ising and Heisenberg XXZ Hamiltonians. We derive lower bounds relating the RME to the entanglement within a quantum state and show that, for pure states, the RME can also certify entanglement. To study the RME directly from measurement records, we propose two data-driven approaches: a proxy based on lossless data compression and an estimator based on generative neural networks, which we connect through arithmetic coding. Finally, we study the classical Fisher information of the randomized measurement records as a complementary diagnostic of phase transitions. Together, these results connect the compressibility of classical measurement records to quantum entanglement, opening new avenues for probing quantum many-body phenomena directly from randomized measurement data.",
+  "authors": [
+   "Zahra Farahmand",
+   "Nicola Togni",
+   "Anna Dawid",
+   "Juan Carrasquilla"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.dis-nn"
+  ],
+  "comment": "21 pages, 11 figures",
+  "first_author": "Zahra Farahmand",
+  "pdf_url": "http://arxiv.org/pdf/2612.06300",
+  "primary_category": "quant-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "phase-transitions"
+  ],
+  "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+  "topics": [
+   "Materials Science & Condensed Matter"
   ],
   "updated": "2026-12-03"
  }

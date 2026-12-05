@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">464 papers</span>
+  <span class="paper-count">462 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2786,17 +2786,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10123.html">A Model-Guided Neural Network Method for the Inverse Scattering Problem</a></div></td>
 <td>Olivia Tsang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10123">2512.10123</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08331.html">Bi^2MAC: Bimodal Bi-Adaptive Mask-Aware Convolution for Remote Sensing Pansharpening</a></div></td>
-<td>Xianghong Xiao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08331">2512.08331</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09115.html">SuperF: Neural Implicit Fields for Multi-Image Super-Resolution</a></div></td>
-<td>Sander Riisøen Jyhne et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09115">2512.09115</a></td>
 </tr>
 </tbody></table>

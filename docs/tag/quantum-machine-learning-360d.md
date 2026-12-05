@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">463 papers</span>
+  <span class="paper-count">462 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2786,11 +2786,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09586.html">Graph-Based Bayesian Optimization for Quantum Circuit Architecture Search with Uncertainty Calibrated Surrogates</a></div></td>
 <td>Prashant Kumar Choudhary et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09586">2512.09586</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08603.html">Pulse Shape Discrimination for Germanium Detectors using Variational Quantum Circuits</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a> · <a href="qml-360d.html">qml</a></div></td>
-<td>Fabrizio Napolitano</td>
-<td><a href="http://arxiv.org/abs/2512.08603">2512.08603</a></td>
 </tr>
 </tbody></table>

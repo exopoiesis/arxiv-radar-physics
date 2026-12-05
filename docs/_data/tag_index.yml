@@ -4,11 +4,11 @@
   total: 1094
   group: scientific-machine-learning
 - name: partial-differential-equations
-  count: 44
+  count: 43
   total: 1400
   group: dynamical-systems
 - name: neural-operators
-  count: 41
+  count: 39
   total: 695
   group: scientific-machine-learning
 - name: pinns
@@ -16,19 +16,19 @@
   total: 1042
   group: scientific-machine-learning
 - name: dynamical-systems
-  count: 37
+  count: 35
   total: 1176
   group: dynamical-systems
 - name: uncertainty-quantification
-  count: 35
+  count: 33
   total: 931
   group: generative-models
 - name: diffusion-models
-  count: 33
+  count: 32
   total: 1020
   group: generative-models
 - name: remote-sensing
-  count: 33
+  count: 32
   total: 1021
   group: climate
 - name: quantum-machine-learning
@@ -36,51 +36,51 @@
   total: 937
   group: quantum-physics
 - name: bayesian-inference
-  count: 24
+  count: 23
   total: 720
   group: generative-models
 - name: scientific-discovery
-  count: 22
+  count: 21
   total: 819
   group: generative-models
-- name: mlip
-  count: 20
-  total: 243
-  group: materials-science
 - name: materials-discovery
+  count: 20
+  total: 417
+  group: materials-science
+- name: mlip
   count: 19
-  total: 416
+  total: 243
   group: materials-science
 - name: inverse-problems
   count: 18
   total: 712
   group: generative-models
-- name: anomaly-detection
-  count: 17
-  total: 544
-  group: particle
-- name: data-assimilation
-  count: 17
-  total: 277
-  group: climate
-- name: operator-learning
-  count: 17
-  total: 445
-  group: scientific-machine-learning
 - name: cosmology
   count: 16
   total: 351
   group: astrophysics
+- name: data-assimilation
+  count: 16
+  total: 277
+  group: climate
+- name: operator-learning
+  count: 16
+  total: 445
+  group: scientific-machine-learning
+- name: anomaly-detection
+  count: 15
+  total: 544
+  group: particle
 - name: dark-matter
   count: 15
   total: 376
   group: astrophysics
 - name: symbolic-regression
-  count: 15
+  count: 14
   total: 337
   group: generative-models
 - name: computational-fluid-dynamics
-  count: 14
+  count: 13
   total: 315
   group: fluid-dynamics
 - name: deeponet
@@ -95,10 +95,6 @@
   count: 12
   total: 319
   group: climate
-- name: inductive-bias
-  count: 11
-  total: 253
-  group: scientific-machine-learning
 - name: scientific-machine-learning
   count: 11
   total: 337
@@ -109,8 +105,12 @@
   group: fluid-dynamics
 - name: electronic-structure
   count: 10
-  total: 213
+  total: 214
   group: materials-science
+- name: inductive-bias
+  count: 10
+  total: 253
+  group: scientific-machine-learning
 - name: astrophysics
   count: 9
   total: 233
@@ -123,22 +123,10 @@
   count: 9
   total: 252
   group: materials-science
-- name: surrogate-modeling
-  count: 8
-  total: 254
-  group: dynamical-systems
 - name: black-holes
   count: 7
   total: 168
   group: astrophysics
-- name: equation-discovery
-  count: 7
-  total: 74
-  group: generative-models
-- name: force-fields
-  count: 7
-  total: 181
-  group: materials-science
 - name: particle-physics
   count: 7
   total: 191
@@ -151,6 +139,10 @@
   count: 7
   total: 101
   group: dynamical-systems
+- name: surrogate-modeling
+  count: 7
+  total: 254
+  group: dynamical-systems
 - name: variational-quantum-algorithms
   count: 7
   total: 106
@@ -159,30 +151,30 @@
   count: 6
   total: 81
   group: materials-science
+- name: force-fields
+  count: 6
+  total: 181
+  group: materials-science
 - name: normalizing-flows
   count: 6
   total: 155
   group: generative-models
 - name: phase-transitions
   count: 6
-  total: 279
+  total: 280
   group: materials-science
-- name: qaoa
-  count: 6
-  total: 59
-  group: quantum-physics
-- name: hydrology
+- name: equation-discovery
   count: 5
-  total: 47
-  group: climate
+  total: 74
+  group: generative-models
 - name: mhd
   count: 5
   total: 72
   group: fluid-dynamics
-- name: navier-stokes-equations
+- name: qaoa
   count: 5
-  total: 155
-  group: fluid-dynamics
+  total: 59
+  group: quantum-physics
 - name: tensor-networks
   count: 5
   total: 97
@@ -191,26 +183,26 @@
   count: 4
   total: 42
   group: generative-models
-- name: chaotic-systems
-  count: 4
-  total: 107
-  group: dynamical-systems
 - name: detector-simulation
   count: 4
   total: 31
   group: particle
-- name: hep
+- name: hydrology
   count: 4
-  total: 86
-  group: particle
-- name: quantum-error-correction
+  total: 47
+  group: climate
+- name: navier-stokes-equations
   count: 4
-  total: 93
-  group: quantum-physics
+  total: 155
+  group: fluid-dynamics
 - name: vqe
   count: 4
   total: 61
   group: quantum-physics
+- name: chaotic-systems
+  count: 3
+  total: 107
+  group: dynamical-systems
 - name: cosmological-simulations
   count: 3
   total: 51
@@ -223,6 +215,10 @@
   count: 3
   total: 135
   group: astrophysics
+- name: hep
+  count: 3
+  total: 86
+  group: particle
 - name: koopman-operator
   count: 3
   total: 149
@@ -231,6 +227,10 @@
   count: 3
   total: 44
   group: particle
+- name: quantum-error-correction
+  count: 3
+  total: 93
+  group: quantum-physics
 - name: reduced-order-modeling
   count: 3
   total: 75

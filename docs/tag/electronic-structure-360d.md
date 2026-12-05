@@ -17,6 +17,12 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04798.html">The Promise and Challenges of Quantum Computing Potential Energy Surfaces</a></div></td>
+<td>Bryan Clark et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04798">2612.04798</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06053.html">A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals</a></div><div class="paper-tags"><a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
 <td>Andreas Riedmiller et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06053">2612.06053</a></td>
@@ -728,11 +734,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.21368.html">Efficient Exploration of Chemical Kinetics</a></div></td>
 <td>Rohit Goswami</td>
 <td><a href="http://arxiv.org/abs/2510.21368">2510.21368</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.02581.html">Automated Construction of Artificial Lattice Structures with Designer Electronic States</a></div></td>
-<td>Ganesh Narasimha et al.</td>
-<td><a href="http://arxiv.org/abs/2508.02581">2508.02581</a></td>
 </tr>
 </tbody></table>

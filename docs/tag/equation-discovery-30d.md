@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>equation-discovery — 30d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><a href="equation-discovery-7d.html">7d</a> <strong>30d</strong> <a href="equation-discovery-90d.html">90d</a> <a href="equation-discovery-360d.html">360d</a> <a href="equation-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,17 +44,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14949.html">RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
 <td>Binghang Lu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.14949">2611.14949</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05780.html">Discovering like a scientist: Literature-informed dimensionless learning for physical closure of data-driven equations</a></div></td>
-<td>Hao Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.05780">2611.05780</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.07215.html">Fractional physics-informed neural networks to model social media virality</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
-<td>Alex Koong et al.</td>
-<td><a href="http://arxiv.org/abs/2611.07215">2611.07215</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06300.html">Compressibility of randomized quantum measurement records reveals entanglement and criticality</a></div></td>
+<td>Zahra Farahmand et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06300">2612.06300</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03137.html">Bayesian Optimal Experimental Design for Time-zero determination</a></div><div class="paper-tags"><a href="uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
 <td>Samuel Klein et al.</td>
@@ -44,11 +50,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09138.html">Deep Learning Theory through the Lens of Statistical Physics: A Topical Review</a></div></td>
 <td>Wei Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.09138">2611.09138</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.08527.html">Transformer-Based Characterization of Criticality in Directed Percolation</a></div></td>
-<td>Bozheng Dou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.08527">2611.08527</a></td>
 </tr>
 </tbody></table>

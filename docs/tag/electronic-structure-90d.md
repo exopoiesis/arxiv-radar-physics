@@ -17,6 +17,12 @@ current_window: 90d
 <tbody>
 <tr class="paper">
 <td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04798.html">The Promise and Challenges of Quantum Computing Potential Energy Surfaces</a></div></td>
+<td>Bryan Clark et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04798">2612.04798</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06053.html">A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals</a></div><div class="paper-tags"><a href="symbolic-regression-90d.html">symbolic-regression</a></div></td>
 <td>Andreas Riedmiller et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06053">2612.06053</a></td>
@@ -200,11 +206,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12616.html">Fast and Accurate Excitation Energies from Density Matrix Renormalization Group Calculations Improved by Machine Learning</a></div></td>
 <td>Pavlo Golub et al.</td>
 <td><a href="http://arxiv.org/abs/2609.12616">2609.12616</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06159.html">Altermagnetism from the viewpoint of chemistry</a></div><div class="paper-tags"><a href="materials-discovery-90d.html">materials-discovery</a></div></td>
-<td>Nayana Devaraj et al.</td>
-<td><a href="http://arxiv.org/abs/2609.06159">2609.06159</a></td>
 </tr>
 </tbody></table>

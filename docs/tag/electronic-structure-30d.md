@@ -17,6 +17,12 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04798.html">The Promise and Challenges of Quantum Computing Potential Energy Surfaces</a></div></td>
+<td>Bryan Clark et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04798">2612.04798</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06053.html">A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
 <td>Andreas Riedmiller et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06053">2612.06053</a></td>
@@ -68,11 +74,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09153.html">From local learning to global electronic properties in large-scale systems</a></div></td>
 <td>Yu Cheng et al.</td>
 <td><a href="http://arxiv.org/abs/2611.09153">2611.09153</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.06779.html">Machine Learning the Complete Active-Space Wavefunction Reconstruction</a></div></td>
-<td>Aniruddha Seal et al.</td>
-<td><a href="http://arxiv.org/abs/2611.06779">2611.06779</a></td>
 </tr>
 </tbody></table>

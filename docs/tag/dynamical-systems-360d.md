@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">639 papers</span>
+  <span class="paper-count">637 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3836,17 +3836,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09572.html">Lazy Diffusion: Mitigating spectral collapse in generative diffusion-based stable autoregressive emulation of turbulent flows</a></div></td>
 <td>Anish Sambamurthy et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09572">2512.09572</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.03915.html">Asynchronous Stochastic Approximation with Applications to Average-Reward Reinforcement Learning</a></div></td>
-<td>Huizhen Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2409.03915">2409.03915</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04263.html">Polynomiogram: An Integrated Framework for Root Visualization and Generative Art</a></div></td>
-<td>Hoang Duc Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04263">2512.04263</a></td>
 </tr>
 </tbody></table>

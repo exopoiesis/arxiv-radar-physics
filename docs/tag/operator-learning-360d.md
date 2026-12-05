@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>operator-learning — 360d</h1>
-  <span class="paper-count">278 papers</span>
+  <span class="paper-count">277 papers</span>
   <nav class="window-nav"><a href="operator-learning-7d.html">7d</a> <a href="operator-learning-30d.html">30d</a> <a href="operator-learning-90d.html">90d</a> <strong>360d</strong> <a href="operator-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1676,11 +1676,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.08009.html">Deep Operator Learning for High-Fidelity Fluid Flow Field Reconstruction from Sparse Sensor Measurements</a></div></td>
 <td>Hiep Vo Dang et al.</td>
 <td><a href="http://arxiv.org/abs/2412.08009">2412.08009</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09165.html">Spectral Embedding via Chebyshev Bases for Robust DeepONet Approximation</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="inductive-bias-360d.html">inductive-bias</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
-<td>Muhammad Abid et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09165">2512.09165</a></td>
 </tr>
 </tbody></table>

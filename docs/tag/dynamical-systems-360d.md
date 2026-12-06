@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">637 papers</span>
+  <span class="paper-count">635 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3824,17 +3824,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.15881.html">T-SHRED: Symbolic Regression for Regularization and Model Discovery with Transformer Shallow Recurrent Decoders</a></div><div class="paper-tags"><a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
 <td>Alexey Yermakov et al.</td>
 <td><a href="http://arxiv.org/abs/2506.15881">2506.15881</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.18309.html">Efficient Transformed Gaussian Process State-Space Models for Non-Stationary High-Dimensional Dynamical Systems</a></div><div class="paper-tags"><a href="normalizing-flows-360d.html">normalizing-flows</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Zhidi Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2503.18309">2503.18309</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09572.html">Lazy Diffusion: Mitigating spectral collapse in generative diffusion-based stable autoregressive emulation of turbulent flows</a></div></td>
-<td>Anish Sambamurthy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09572">2512.09572</a></td>
 </tr>
 </tbody></table>

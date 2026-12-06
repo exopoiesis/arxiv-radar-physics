@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">535 papers</span>
+  <span class="paper-count">533 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3212,17 +3212,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10581.html">Unleashing Degradation-Carrying Features in Symmetric U-Net: Simpler and Stronger Baselines for All-in-One Image Restoration</a></div></td>
 <td>Wenlong Jiao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10581">2512.10581</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18665.html">SpotLight: Shadow-Guided Object Relighting via Diffusion</a></div></td>
-<td>Frédéric Fortier-Chouinard et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18665">2411.18665</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09617.html">FROMAT: Multiview Material Appearance Transfer via Few-Shot Self-Attention Adaptation</a></div></td>
-<td>Hubert Kompanowski et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09617">2512.09617</a></td>
 </tr>
 </tbody></table>

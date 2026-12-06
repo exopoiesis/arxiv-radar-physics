@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">747 papers</span>
+  <span class="paper-count">746 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4490,11 +4490,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11138.html">The Vekua Layer: Exact Physical Priors for Implicit Neural Representations via Generalized Analytic Functions</a></div></td>
 <td>Vladimer Khasia</td>
 <td><a href="http://arxiv.org/abs/2512.11138">2512.11138</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09202.html">Tensor-Compressed and Fully-Quantized Training of Neural PDE Solvers</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Jinming Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09202">2512.09202</a></td>
 </tr>
 </tbody></table>

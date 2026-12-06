@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">462 papers</span>
+  <span class="paper-count">456 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2750,41 +2750,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12142.html">MeltwaterBench: Deep learning for spatiotemporal downscaling of surface meltwater</a></div></td>
 <td>Björn Lütjens et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12142">2512.12142</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.03166.html">RingMoE: Mixture-of-Modality-Experts Multi-Modal Foundation Models for Universal Remote Sensing Image Interpretation</a></div></td>
-<td>Hanbo Bi et al.</td>
-<td><a href="http://arxiv.org/abs/2504.03166">2504.03166</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.06485.html">WGAST: Weakly-Supervised Generative Network for Daily 10 m Land Surface Temperature Estimation via Spatio-Temporal Fusion</a></div></td>
-<td>Sofiane Bouaziz et al.</td>
-<td><a href="http://arxiv.org/abs/2508.06485">2508.06485</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.00718.html">VFM-ISRefiner: Towards Better Adapting Vision Foundation Models for Interactive Segmentation of Remote Sensing Images</a></div></td>
-<td>Deliang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.00718">2512.00718</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09251.html">GLACIA: Instance-Aware Positional Reasoning for Glacial Lake Segmentation via Multimodal Large Language Model</a></div></td>
-<td>Lalit Maurya et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09251">2512.09251</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09576.html">Seeing Soil from Space: Towards Robust and Scalable Remote Soil Nutrient Analysis</a></div></td>
-<td>David Seu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09576">2512.09576</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10123.html">A Model-Guided Neural Network Method for the Inverse Scattering Problem</a></div></td>
-<td>Olivia Tsang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10123">2512.10123</a></td>
 </tr>
 </tbody></table>

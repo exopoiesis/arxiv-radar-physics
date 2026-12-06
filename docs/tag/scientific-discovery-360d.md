@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">517 papers</span>
+  <span class="paper-count">516 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3110,11 +3110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11114.html">In-Context Multi-Objective Optimization</a></div></td>
 <td>Xinyu Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11114">2512.11114</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09370.html">Optimizing Data Extraction from Materials Science Literature: A Study of Tools Using Large Language Models</a></div></td>
-<td>Wenkai Ning et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09370">2512.09370</a></td>
 </tr>
 </tbody></table>

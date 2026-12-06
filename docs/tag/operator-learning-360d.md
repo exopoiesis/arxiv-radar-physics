@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>operator-learning — 360d</h1>
-  <span class="paper-count">277 papers</span>
+  <span class="paper-count">276 papers</span>
   <nav class="window-nav"><a href="operator-learning-7d.html">7d</a> <a href="operator-learning-30d.html">30d</a> <a href="operator-learning-90d.html">90d</a> <strong>360d</strong> <a href="operator-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1670,11 +1670,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12236.html">Resolution-Independent Neural Operators for Multi-Rate Sparse-View CT</a></div></td>
 <td>Aujasvit Datta et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12236">2512.12236</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.08009.html">Deep Operator Learning for High-Fidelity Fluid Flow Field Reconstruction from Sparse Sensor Measurements</a></div></td>
-<td>Hiep Vo Dang et al.</td>
-<td><a href="http://arxiv.org/abs/2412.08009">2412.08009</a></td>
 </tr>
 </tbody></table>

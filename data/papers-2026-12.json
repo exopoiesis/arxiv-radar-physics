@@ -3661,5 +3661,1028 @@
    "Materials Science & Condensed Matter"
   ],
   "updated": "2026-12-03"
+ },
+ "2612.06380": {
+  "abstract": "Generative AI models, particularly diffusion models, have made it possible to produce increasingly realistic images. However, determining the origin and authenticity of generated content remains a challenge. This paper presents a post-quantum secure in-generation watermarking framework for diffusion-based image synthesis. Unlike conventional watermarking methods that modify an image after generation, the proposed approach embeds watermark information directly into the generation process. The framework uses the Discrete Cosine Transform (DCT) to represent the watermark, while Reed-Solomon error correction coding (ECC) provides redundancy for payload recovery and integrity verification. The watermark payload is encrypted using ML-KEM-768 to protect it against potential attacks from both classical and quantum computers. The encrypted bits are embedded in the Fourier domain of the diffusion model latent using a differential tree-ring strategy. Each bit is represented through a comparison between frequency-domain signal groups and corresponding reference groups, allowing blind extraction using a secret key. Experimental evaluation shows a peak PSNR of 41.67 dB and an SSIM of 0.97. The framework also demonstrates low bit error rates and consistent error correction verification across different signal processing and geometric attacks, indicating its ability to preserve watermark information and support image ownership verification.",
+  "authors": [
+   "Khushi Dixit",
+   "Siba Sundar Panda",
+   "Vishakha Bhandari",
+   "Vinsha Shaik",
+   "Priyanka Singh"
+  ],
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Khushi Dixit",
+  "pdf_url": "http://arxiv.org/pdf/2612.06380",
+  "primary_category": "cs.CR",
+  "published": "2026-12-03",
+  "tags": [
+   "diffusion-models"
+  ],
+  "title": "Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06445": {
+  "abstract": "The James Webb Space Telescope (JWST) has greatly advanced our understanding of exoplanetary atmospheres, particularly thanks to transmission spectroscopy data, which provided unprecedented insights into atmospheric composition, structure, and chemistry. However, the inference approach adopted to date to interpret these data, known as atmospheric retrieval, is compute-intensive. Until now, machine learning approaches to accelerate these analyses have been either restricted to synthetic data or require retraining for individual observations, severely limiting their time-saving benefits. We introduce Amortised Retrievals of Exoplanets in Transmission (AmoRET), a multi-target, amortised simulation-based inference retrieval framework capable of analysing diverse hot Jupiter observations from the same instrument without the need for retraining. Applying this code to six transmission spectra from the JWST BOWIE-ALIGN survey, encompassing a variety of planetary radii, temperatures, and compositions, we present the largest fully amortised machine-learning analysis of observed exoplanetary transmission spectra. After a one-off training cost of 45 minutes, AmoRET reduces the time required to analyse a transmission spectrum to just 50 milliseconds on a single NVIDIA V100 GPU. We demonstrate that AmoRET delivers marginal parameter constraints consistent with likelihood-based Bayesian analyses using nested sampling, and allows for the detailed exploration of parameter degeneracies. Because our framework scales to an arbitrarily large number of planets with almost no additional compute, it removes a critical computational bottleneck, thus enabling the large-scale population studies required to fully exploit data from JWST and from the upcoming Ariel mission.",
+  "authors": [
+   "Matthias Heim",
+   "Konstantin Karchev",
+   "Anna Lueber",
+   "Jake Taylor",
+   "Chloe Fisher",
+   "Roberto Trotta",
+   "Kevin Heng"
+  ],
+  "categories": [
+   "astro-ph.EP",
+   "astro-ph.IM"
+  ],
+  "comment": "22 pages, 15 figures, 3 tables. Submitted to MNRAS",
+  "first_author": "Matthias Heim",
+  "pdf_url": "http://arxiv.org/pdf/2612.06445",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "AmoRET: Amortised Multi-Target Retrievals of hot Jupiters with Simulation-Based Inference",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06461": {
+  "abstract": "Machine learning surrogates offer a computationally efficient alternative to physics-based solar wind simulations. However, autoregressive models can accumulate errors because their predictions become inputs to subsequent steps. In this work, we investigate push-forward training for an autoregressive Spherical Fourier Neural Operator (SFNO) that propagates steady-state solar wind radial velocity from $30\\,R_{\\odot}$ to $\\approx 1$ AU. Unlike teacher forcing, which uses ground-truth inputs during training, push-forward training progressively exposes the model to its own predictions. Experiments using the Magnetohydrodynamics Algorithm outside a Sphere (MAS) model's simulation data show that push-forward training substantially reduces prediction error and improves spatial agreement compared with teacher forcing and the physics-reduced baseline model, Heliospheric Upwinding eXtrapolation (HUX). The results demonstrate that training with model-generated inputs can improve the stability of autoregressive neural surrogates for long-range solar wind propagation. The source code and additional visual results are available at https://github.com/rezmansouri/pf-sfno.",
+  "authors": [
+   "Reza Mansouri",
+   "Vignesh Kumar Pandian Sathia",
+   "Sukirti Bhattarai",
+   "Dustin Kempton",
+   "Pete Riley",
+   "Rafal Angryk"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CE"
+  ],
+  "comment": "6 pages, 7 figures. To be published in the 2026 IEEE International Conference on Big Data (BigData)",
+  "first_author": "Reza Mansouri",
+  "pdf_url": "http://arxiv.org/pdf/2612.06461",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "magnetohydrodynamics"
+  ],
+  "title": "Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06548": {
+  "abstract": "The background error covariance matrix, $\\mathbf{B}$, is central to variational data assimilation, as it determines how information from observations is spread in space and between variables, and so ensures that the analysis is physically consistent. However, $\\mathbf{B}$ cannot be estimated directly, since the true state can never be observed, and even if it could, the matrix would be far too large to store or apply explicitly. Instead, $\\mathbf{B}$ is often modelled using the control variable transform method through hand-crafted operators, which are calibrated on surrogate data such as forecast differences or ensembles of background forecasts. Here, we investigate a machine learning approach in which an autoencoder is used to learn a flow dependent control variable transform in 2 parts. First, the covariance of ensembles of background forecasts is estimated in the autoencoder's latent space. And then, this latent space covariance is mapped to model space using the Jacobian of the decoder. Through single observation experiments we show that the resulting $\\mathbf{B}$ captures physically plausible background error structures, such as approximate geostrophic balance, and that these structures depend on the background state. However, we also show that the autoencoder has a limited ability to represent the differences between ensemble members, which is likely to restrict how accurately background error structures can be learned from ensemble data. These results show that the approach has promise, but that learning a representation suited to background error perturbations, rather than only to atmospheric states, remains a key challenge.",
+  "authors": [
+   "Liam Adams",
+   "Yannick Trémolet",
+   "François Hébert",
+   "Clémentine Hardy Gas",
+   "Thomas Auligné",
+   "Dale M. Barker"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "19 pages, 10 figures",
+  "first_author": "Liam Adams",
+  "pdf_url": "http://arxiv.org/pdf/2612.06548",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "Autoencoder-based Background Error Covariance Model",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06590": {
+  "abstract": "Physics-informed neural networks (PINNs) minimise the residuals of partial differential equations and are known to struggle with stiff problems, such as the weakly compressible regime of the Euler equations at small Mach number $\\varepsilon$. We propose an asymptotic-preserving PINN (AP-PINN) for the barotropic Euler equations, built on the low Mach number expansion $(ρ, \\mathbf{u}) = (ρ_0, \\mathbf{u}_0) + \\varepsilon^2(ρ_2, \\mathbf{u}_2) + \\mathcal{O}(\\varepsilon^3)$. The leading-order velocity is a neural network followed by an exact discrete Leray projection; the pressure and density corrections and the curl-free part of $\\mathbf{u}_2$ follow from spectral elliptic solves; and only the solenoidal part of $\\mathbf{u}_2$ is learned, from a vorticity closure which we derive. Hence, one trained network serves every $\\varepsilon$, and $\\operatorname{div}_x\\mathbf{u}/\\varepsilon^2$ is independent of $\\varepsilon$ by construction. On the Taylor--Green vortex, the AP-PINN has velocity errors below $2\\%$ and reproduces the divergence of the compressible correction within about $1\\%$, uniformly for $\\varepsilon$ from $10^{-3}$ to $10^{-1}$, whereas vanilla PINNs of the compressible equations deteriorate as $\\varepsilon$ decreases. On the Kelvin--Helmholtz instability, neither the AP-PINN nor a vanilla PINN reproduces the roll-up from the residuals alone. With four reference snapshots per Mach number as data, the AP-PINN is the most accurate method tested between the snapshots, with errors up to three times smaller than vanilla PINNs with the same data and two to six times smaller than a data-only network. No method extrapolates reliably beyond the last snapshot, although larger networks reduce the error of the AP-PINN there, unlike that of the vanilla PINNs.",
+  "authors": [
+   "Megala Anandan"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG",
+   "math-ph"
+  ],
+  "comment": null,
+  "first_author": "Megala Anandan",
+  "pdf_url": "http://arxiv.org/pdf/2612.06590",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-03",
+  "tags": [
+   "partial-differential-equations",
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06593": {
+  "abstract": "Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-dependent analyses without requiring difficult, explicit background-error covariance estimation. We evaluate CRPS-Var on several nonlinear dynamical systems, including Euler, shear flow, and shallow-water equations, and compare against variational baselines and architecture-matched diffusion- and flow-based baselines. In sparse and noisy regimes, CRPS-Var achieves the lowest analysis RMSE in 10 of 15 settings, surpassed only by FlowDAS on PlanetSWE, where FlowDAS has a substantially stronger forecast prior. CRPS-Var remains competitive at higher observation densities, with stable analyses over long autoregressive rollouts.",
+  "authors": [
+   "Anastasia Georgiou",
+   "Levente Klein",
+   "Juan Nathaniel",
+   "Gabby Nyirjesy",
+   "Viatcheslav Gurev",
+   "Aishwarya Raman",
+   "Björn Lütjens",
+   "Udaysankar Nair",
+   "Sujit Roy",
+   "Johannes Schmude",
+   "Campbell Watson",
+   "Manil Maskey",
+   "Juan Bernabe Moreno",
+   "Rahul Ramachandran"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Anastasia Georgiou",
+  "pdf_url": "http://arxiv.org/pdf/2612.06593",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "data-assimilation",
+   "dynamical-systems"
+  ],
+  "title": "CRPS-Var: Variational data assimilation of noisy and extremely sparse observations",
+  "topics": [
+   "Climate, Weather & Geophysics",
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06594": {
+  "abstract": "Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill and computational cost of regional weather forecasts, but ML training requires km-scale (re-)analysis datasets that are unavailable across much of the world. So, km-scale emulators only exist in a few regions. We propose a km-scale emulator that can generalize outside of its training region. In a \"zero-shot\" setting the emulator has never seen the test regions during training and can simulate mesoscale atmospheric phenomena, match a weather model's (HRRRv1) mean surface forecasting skill, and resolve mountain winds better than most global ML weather emulators (represented by ERA5). In a \"few-shot\" setting in which limited km-scale reanalysis data over the test regions is available, we show that pretraining on other regions can reduce data requirements by up to 97% in comparison to training a region-specific emulator from scratch. We achieved these results by pretraining our emulator, Prithvi-WxCv2, on randomly sampled tiles from km-scale WRF data in North and South America, replacing lat-lon encodings with boundary forcings, and introducing a hemisphere flip augmentation. Our results demonstrate that emulators can learn internal representations of atmospheric dynamics that generalize to a new region -- even across hemispheres -- taking a step towards km-scale forecasts anywhere in the world.",
+  "authors": [
+   "Björn Lütjens",
+   "Paolo Giani",
+   "Campbell D Watson",
+   "Sujit Roy",
+   "Johannes Jakubik",
+   "Ildar Khabibrakhamanov",
+   "Juan Bernabé-Moreno",
+   "Rahul Ramachandran",
+   "Johannes Schmude"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "cs.AI",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Björn Lütjens",
+  "pdf_url": "http://arxiv.org/pdf/2612.06594",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Km-scale weather forecasts in regions with little to no data",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06640": {
+  "abstract": "Fourier neural operators (FNOs) are a standard tool for learning surrogates of partial differential equations, yet training them is limited by GPU memory and memory bandwidth rather than arithmetic. Every spectral layer moves several full-resolution tensors through high-bandwidth memory (HBM), and automatic differentiation keeps full-resolution activations of every layer until the backward pass. We observe that the gradient of a truncated spectral layer is itself a truncated spectral computation: the adjoint of the truncated real DFT is the truncated inverse DFT and vice versa, up to a diagonal Hermitian weight on the retained modes. The backward pass can therefore stay in the truncated spectrum and leave it only inside tiles held in on-chip memory. We build DFD on this observation: fused GPU kernels in which the truncated transforms are FP16 matrix products on Tensor Cores, the forward and backward passes share the same tiled transforms, only truncated spectra and layer inputs are stored, and spatial pre-activations are recomputed tile by tile on chip. On the nine 2D datasets of The Well, on A100 and H200 GPUs, DFD is 2.4-3.5x faster than the neuraloperator library. Frequency residency and the fused adjoint backward make the Fourier layers 1.54-1.58x faster than the same transforms under automatic differentiation and cut the memory they keep for the backward pass from 7.1 to 4.2 activation sizes. On four stacked Fourier layers at $1024^2$, a DFD training step is 16x faster with 22x less memory than FP32 PyTorch; fusion accounts for 2.5x of the time and 6x of the memory. With head-only checkpointing, DFD trains the full model 2.3-3.3x faster than neuraloperator in FP32 with 3.5-3.8x less memory, and fits 3.4-3.8x larger batches. On 2D Navier-Stokes, DFD matches the final test error of FP32 training to within 0.2% on three seeds and reaches it 3.7x sooner in wall-clock time.",
+  "authors": [
+   "Xinyang Wen"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.DC",
+   "cs.PF"
+  ],
+  "comment": "21 pages, 4 figures, 10 tables",
+  "first_author": "Xinyang Wen",
+  "pdf_url": "http://arxiv.org/pdf/2612.06640",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "neural-operators",
+   "partial-differential-equations"
+  ],
+  "title": "Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06659": {
+  "abstract": "Learning to make reliable decisions in physical systems is challenging when observations are costly, delayed, and selectively acquired. Measurement decisions then determine not only immediate costs but also the information available for future learning, creating a feedback loop for prediction and control. We study this loop in virtual metrology for plasma etching, where each wafer's etch-depth map is either predicted from sensor data and observable chamber states or physically measured at a cost. A two-stage online Bayesian learning model predicts wafer-level mean etch depth and then its spatial map, updating its beliefs as physical measurements become available. We extend adaptive conformal inference to delayed, policy-selected feedback through inverse-propensity weighting. We prove that, under any measurement policy with bounded delay, the long-run miscoverage rate over $T$ wafers exceeds its target by at most $O(1/\\sqrt{T})$ with high probability. Measurement policies built on this belief explore the trade-off between the cost of metrology and the risk of undetected prediction deviations. On a public etch dataset processed in time order, the proposed model predicts the testing wafers effectively, and its prediction intervals narrow while learning online from delayed measurements. For a given measurement cost, the belief-driven policies measure fewer wafers while keeping prediction accuracy close to that of measuring all wafers. The proposed framework connects statistical learning, uncertainty quantification, and sequential decision making in physical systems where observations themselves are controlled actions.",
+  "authors": [
+   "Ziyan Li",
+   "Alex Carroll",
+   "Elenna Dugundji",
+   "Duane Boning"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": null,
+  "first_author": "Ziyan Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.06659",
+  "primary_category": "eess.SY",
+  "published": "2026-12-04",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06660": {
+  "abstract": "Reliable geological carbon storage requires accurate monitoring of subsurface CO2 plume evolution to ensure long-term containment and storage integrity. While time-lapse seismic imaging is central to CO2 monitoring, seismic observations alone are often insufficient to fully constrain multiphase flow under uncertainty in reservoir properties and rock-physics models. Digital Shadows provide a data-driven Bayesian framework for uncertainty-aware forecasting of CO2 saturation and pressure by learning nonlinear prior-to-posterior mappings from simulated ensembles. However, Digital Shadow predictions are sensitive to assumed rock-physics models, and mismatch can lead to biased plume estimates. In this work, we introduce a sensitivity-aware Digital Twin framework based on context-conditioned amortized Bayesian inference, which accounts for rock-physics uncertainty without requiring retraining. Rock-physics parameters are supplied as conditioning inputs during training and inference, allowing a single trained model to produce posterior distributions under different rock-physics settings. We further investigate the impact of seismic image-domain representations on the proposed Digital Twin, with a focus on pressure prediction using angle-dependent information derived from Radon-transformed subsurface offset gathers. Our results show that extended image gathers improve the joint prediction of CO2 saturation and pressure relative to reverse-time migrated images, with the combined subsurface-offset and angle-domain representation producing the largest gains for pressure. The proposed framework provides context-conditioned posterior distributions for CO2 saturation and pressure and quantifies how these distributions depend on the supplied rock-physics assumptions.",
+  "authors": [
+   "Abhinav Prakash Gahlot",
+   "Felix J. Herrmann"
+  ],
+  "categories": [
+   "physics.geo-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "Submitted to Geophysical Journal International (GJI)",
+  "first_author": "Abhinav Prakash Gahlot",
+  "pdf_url": "http://arxiv.org/pdf/2612.06660",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-04",
+  "tags": [
+   "bayesian-inference"
+  ],
+  "title": "Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06674": {
+  "abstract": "Dense and reliable depth is essential for 3D scene understanding in intelligent vehicles and provides geometric conditioning for novel-view synthesis (NVS) from limited observations. However, recovering dense depth from a single image and sparse automotive range measurements remains challenging due to sparsity, noise, and multipath interference, particularly in radar. We propose PhyMulti3D, a training-free, physics-guided framework that reconstructs depth from a single image and sparse radar or LiDAR measurements through explicit geometric modeling rather than a trained network. PhyMulti3D filters sparse measurements, partitions the scene into semantic segments, and fits class-specific geometric priors using positivity-constrained planes or constant-depth models, which it then refines through a segmentation-gated local Gaussian process using only measurements from the same segment. We evaluate PhyMulti3D on 50 autonomous driving scenes from the View of Delft dataset, assessing both raw depth accuracy and downstream NVS quality. It achieves mean absolute errors (MAEs) of 5.42 m with radar and 3.08 m with only 1,000 LiDAR points per scene, reducing the MAE relative to RadarCamDepth and CompletionFormer by 7.7% and 44.4% with radar and by 54.2% and 17.3% with sparse LiDAR. For the downstream task of NVS, conditioning the GEN3C video diffusion model on its geometry improves PSNR and SSIM by 22.8% and 11.7% and reduces LPIPS, FID, and temporal LPIPS by 32.3%, 58.8%, and 61.5%, respectively, compared with monocular depth conditioning. Furthermore, we show that using only a single image and sparse radar measurements, PhyMulti3D outperforms NVS conditioning on ten multi-view RGB images collected across space and time.",
+  "authors": [
+   "Chi-Shiang Gau",
+   "Konstantinos D. Polyzos",
+   "Amirhosein Javadi",
+   "Tara Javidi"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Chi-Shiang Gau",
+  "pdf_url": "http://arxiv.org/pdf/2612.06674",
+  "primary_category": "cs.CV",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06717": {
+  "abstract": "Enhancing reconstruction performance on real data is essential for driving the practical deployment of CASSI in real-world scenes. Existing methods are mainly developed and evaluated under compression-only simulation protocols with limited noise modeling, leaving key imaging-induced degradations in real systems insufficiently considered, which results in a substantial simulation-to-real performance gap. To narrow this gap, we first develop a real-world degradation pipeline that jointly models both compression- and imaging-induced degradations. Building upon this, we introduce RealCASSI, a physics-guided generative unfolding framework that formulates measurement prior and physics structural prior within a learnable optimization. In detail, physics structural prior is derived from a one-step Stable Diffusion model to embody RealCASSI with delicate and realistic structures. Furthermore, we design a Physics-Guided Structural Fusion module that leverages the physical coded mask to adaptively fuse diffusion-based structural details and spectral correlations. In addition, an Unfolding-aware Perceptual Optimization strategy is introduced to progressively enhance each unfolding stage. Finally, we construct RealCASSI-Benchmark based on this pipeline to enable controlled evaluation under realistic CASSI degradations. Extensive indoor and outdoor experiments in both the spatial and spectral domains demonstrate that RealCASSI achieves high-fidelity reconstruction on real measurements, while RealCASSI-Benchmark provides a reliable evaluation protocol and reproducible baselines for future real-world CASSI research.",
+  "authors": [
+   "Yihong Leng",
+   "Siming Zheng",
+   "Jinwei Chen",
+   "Bo Li",
+   "Jiaojiao Li",
+   "Peng-Tao Jiang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project page: https://superiorleo.github.io/RealCASSI/ (code, benchmark, and dataset)",
+  "first_author": "Yihong Leng",
+  "pdf_url": "http://arxiv.org/pdf/2612.06717",
+  "primary_category": "cs.CV",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06736": {
+  "abstract": "Subseasonal precipitation forecasts guide reservoir, drought and water allocation decisions. AI weather models produce large ensembles cheaply, but at weeks 3 to 6 their raw precipitation is biased and has too little spread. We compare eight statistical, neural and generative calibration methods, from quantile mapping and ensemble model output statistics (EMOS) to flow matching, for a 64 member HENS-SFNO ensemble over the contiguous United States. Methods are judged against a calibrated climatology and checked on a second truth product and four held out seasons. In summer, calibration removes the 12 % CRPS loss of raw forecasts and raises the spread ratio from 0.58 to 0.94. For basin totals, EMOS has significant skill over climatology in the held out winters. Flow matching predicts heavy weeks better than quantile mapping and produces more realistic summer fields. The framework, with a seam test for tiled generative models, applies to any AI ensemble.",
+  "authors": [
+   "Mohammad G. Torghabeh",
+   "Mohammad Khanjani"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Mohammad G. Torghabeh",
+  "pdf_url": "http://arxiv.org/pdf/2612.06736",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06754": {
+  "abstract": "Neural operators provide fast surrogates for partial differential equation (PDE) simulations, but they typically need large amounts of simulation data and degrade sharply when the initial state departs from the training distribution, suggesting that they fit trajectories rather than learn the underlying evolution law. Here we introduce the decoupled neural operator (DNO), whose layers separate linear spatial operators, with kernels generated by coordinate networks, from a pointwise nonlinear map. This design provides a structural prior for learning PDE dynamics while preserving the capacity to represent complex nonlinear interactions. We evaluate DNO on progressively more complex fluid flows, up to three-dimensional turbulence, from initial states increasingly far from the training data. In three-dimensional Rayleigh-Taylor turbulence, training on a single trajectory yields accurate long-term predictions for initial perturbations whose characteristic scales span more than an order of magnitude. We find that DNO exhibits markedly higher data efficiency and out-of-distribution generalization than leading neural operators.",
+  "authors": [
+   "Huiyu Yang",
+   "Zhongxin Yang",
+   "Yuntian Chen",
+   "Jianchun Wang"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Huiyu Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06754",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-04",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Learning PDE evolution laws from few trajectories with a decoupled neural operator",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06760": {
+  "abstract": "Autonomous high-speed interception with aerial robots is vital for security-critical applications. However, achieving fast and reliable interception with onboard monocular vision remains challenging, as it requires coordinating perception and high-speed control under partial observability and target uncertainty. In this article, we propose Proximal Utility-Guided Flow Optimization (PUFO), a flow-based online reinforcement learning framework for high-speed visual interception. PUFO models the action distribution using a conditional continuous normalizing flow that transforms Gaussian noise into actions conditioned on onboard observations, and updates the policy through a velocity-field proximal surrogate. To further shape the flow policy toward desirable behavior, we introduce a utility-guided matching mechanism to prioritize actions sampled from a reference policy using a utility critic and a behavioral proximity penalty. This mechanism guides policy improvement during training without adding deployment overhead. Extensive simulations demonstrate that PUFO outperforms state-of-the-art baselines in interception success, efficiency, and generalization under both in-distribution and out-of-distribution target motions. Outdoor flight experiments further validate zero-shot deployment on a physical quadrotor against moving ground and aerial targets, including interception of a cruising aerial target at 17.63 m/s.",
+  "authors": [
+   "Zhongkai Chen",
+   "Xiaojia Xiang",
+   "Jiali Liu",
+   "Chao Yan",
+   "Han Zhou",
+   "Jie Jiang"
+  ],
+  "categories": [
+   "cs.RO"
+  ],
+  "comment": null,
+  "first_author": "Zhongkai Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.06760",
+  "primary_category": "cs.RO",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "PUFO: Proximal Utility-Guided Flow Optimization for High-Speed Visual Interception",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06821": {
+  "abstract": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which information evolves continuously, like a physical system. The thesis provides fast ways to compute the range of answers such a model can give, and a verification tool that checks a safety requirement automatically. The tool was experimented on the vision system of an underwater vehicle in Norway that recognizes plankton in images, keeping only those whose identification it can guarantee.",
+  "authors": [
+   "Abdelrahman Sayed Sayed"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.RO",
+   "eess.SY",
+   "math.DS"
+  ],
+  "comment": "Doctoral thesis, Laboratoire ESTAS, Université Gustave Eiffel 2026. 190 pages",
+  "first_author": "Abdelrahman Sayed Sayed",
+  "pdf_url": "http://arxiv.org/pdf/2612.06821",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06822": {
+  "abstract": "Generative models could accelerate the discovery of metal-organic frameworks (MOFs), but generating a MOF atom by atom requires many coupled bonding decisions to agree, and errors compound in unit cells of hundreds of atoms. We introduce LoopMOF, a two-stage all-atom model in which a small causal transformer writes the composition and cell and a looped diffusion model places the atoms. Within each sampling step, a weight-tied network loops four times over the atoms and an explicit bond graph. Each loop revises the bonds proposed by the previous one before the sampler commits them. We use this model to build the LoopMOF database of 300,000 distinct unconditionally generated structures of up to 500 atoms, each with its relaxed structure and computed properties. After relaxation, 73.4% of these structures pass 15 MOFChecker validity checks, 50.3% also keep their bond graph (strict validity) and 37.0% are chemically plausible. Strict validity remains 47.4% in cells of more than 150 atoms. LoopMOF also rediscovers three QMOF structures that were held out from training and correspond to experimentally synthesised frameworks in the Cambridge Structural Database, demonstrating the model can generate real materials rather than merely imagined ones. The LoopMOF database offers a new pool of reasonable candidate materials, both for screening and for training the next generation of generative models.",
+  "authors": [
+   "Fengxu Yang",
+   "Jack D. Evans"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "19 pages, 6 figures",
+  "first_author": "Fengxu Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06822",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06876": {
+  "abstract": "Neural networks hold great promise as nonlinear approximations for partial differential equations, but still lag behind traditional linear discretisations. A major bottleneck is training, a non-convex and highly ill-conditioned optimisation problem. Gauss--Newton and natural gradient methods are accurate, but solve at every iteration a symmetric positive semidefinite system, severely ill-conditioned on its range and dense for a single network. We address this bottleneck with domain decomposition, for weak-form losses like Ritz energies and residual dual norms. A sum of local networks on overlapping subdomains, weighted by a partition of unity, makes the Gauss--Newton matrix block-sparse. Conjugate gradients solve this system with a two-level preconditioner in parameter space, its coarse space spanned by preimages of the partition of unity. For symmetric coercive problems, we bound the preconditioned condition number independently of the number of subdomains and parameters, up to two local tangent-space constants. Weak scalability tests with finite element interpolated neural networks on 2D Poisson and convection--diffusion--reaction problems reach 3072 processes on the Gadi supercomputer, 4.9 million degrees of freedom and 125,952 parameters (463,872 with two hidden layers). About 20 conjugate gradient iterations suffice for any number of subdomains, mesh resolution and depth, and a Gauss--Newton iteration takes 0.15 seconds on the Poisson problem with one hidden layer. With at most two hidden layers of 10 neurons, the $H^{1}$ error decays approximately as $h^{2}$, against $h$ for bilinear finite elements, a thousandfold reduction on the largest problem. The method outperforms the quasi-Newton methods BFGS and SSBroyden in accuracy, cost and scalability.",
+  "authors": [
+   "Santiago Badia",
+   "Alberto F. Martín"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Santiago Badia",
+  "pdf_url": "http://arxiv.org/pdf/2612.06876",
+  "primary_category": "math.NA",
+  "published": "2026-12-04",
+  "tags": [
+   "partial-differential-equations"
+  ],
+  "title": "A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07002": {
+  "abstract": "Weather ensembles are usually verified against a gridded analysis, but it remains unclear how much this choice affects the results for extremes. We evaluate warm extremes of 2 m temperature over the contiguous United States for GenCast and the ECMWF ensemble (IFS-ENS) in 2020, and for AIFS-ENS and IFS-ENS from July 2025 to May 2026. Each system is verified against reanalysis, the ECMWF analysis and station observations at the same locations and times. At a lead time of 1 day, the ratio of observed to predicted exceedances of the local 99th percentile changes by a factor of up to 1.7 between references for the same forecast. In 2025-26, IFS-ENS appears calibrated against its own analysis, but against stations it predicts 45% fewer exceedances than were observed. The data-driven systems predict more exceedances than IFS-ENS against every reference. However, the system that appears better calibrated depends on the reference, and each system appears better calibrated against the analysis related to it. For GenCast in 2020, the difference between the two analyses comes mainly from their thresholds and not from the observed exceedance rates. We recommend that such comparisons verify all systems against the same references, including stations, and report the source of the thresholds.",
+  "authors": [
+   "Mohammad G. Torghabeh",
+   "M. Reza Alizadeh"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Mohammad G. Torghabeh",
+  "pdf_url": "http://arxiv.org/pdf/2612.07002",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "The verifying reference decides which weather ensemble looks calibrated for warm extremes",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07070": {
+  "abstract": "Spatial transcriptomics (ST) provides profound insights into the tissue microenvironment by profiling gene expression with spatial context. Predicting ST from routine H&E-stained images offers a highly scalable and cost-effective alternative. However, current slide-based prediction models face critical bottlenecks: they predominantly rely on homogeneous graphs that capture local physical proximity only, failing to model the multi-faceted interactions within tissue microenvironments (e.g., morphologically similar but spatially distant regions). Furthermore, without explicit regularization to preserve gene co-expression dependencies, their predictions are susceptible to spatial noise, and the lack of predictive uncertainty quantification limits their reliability for clinical use.To address these challenges, we propose HeteroST, a unified heterogeneous graph framework for spatial omics prediction. HeteroST constructs a heterogeneous graph that integrates spatial adjacency with long-range morphological similarity, explicitly modeling structural and functional dependencies across the tissue. We further introduce Masked Gene Modeling (MGM) as a self-supervised regularizer that preserves spatial co-expression dependencies, and optimize a Gaussian likelihood objective, enabling accurate molecular predictions alongside interpretable aleatoric uncertainty maps. Extensive experiments show that HeteroST achieves state-of-the-art performance, outperforming the strongest competing methods by 12.8% and 5.3% in average PCC on the high resolution Visium HD and cell-level Xenium benchmarks, respectively (up to 18.8% on individual datasets), while also generalizing to spatial metabolomics and proteomics. The resulting uncertainty maps highlight chaotic biological microenvironments such as tumor edges, offering a practical confidence signal for downstream interpretation.",
+  "authors": [
+   "Bai Sun",
+   "Jingkun Yu",
+   "Haoyang Li"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CV",
+   "q-bio.QM"
+  ],
+  "comment": null,
+  "first_author": "Bai Sun",
+  "pdf_url": "http://arxiv.org/pdf/2612.07070",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07111": {
+  "abstract": "Structured, non-Euclidean data arise throughout scientific modeling and data analysis, with observations taking the form of probability distributions, networks, or symmetric positive-definite matrices. When these objects vary over time or space, the aim is to predict their trajectories from functional predictors while respecting the geometry of the response space. We introduce Barycentric DeepONet (BDON) for regression with functional predictors and metric-space-valued functional responses. BDON multiplies features from separate predictor and query encoders to compute weights over a shared dictionary of complete response trajectories. At each query, the predicted response is the weighted Fréchet mean of the dictionary values at that location, so it belongs to the response space without post-hoc projection. We can use the same architecture to predict weights and each space's metric to compute the mean. Under suitable conditions, we establish continuity of the predicted trajectories and uniform universal approximation of continuous regression operators. For a fixed dictionary, we bound the uniform and integrated squared errors of suitable BDON predictors using the maximum distance from a target response trajectory to its nearest dictionary trajectory. As dictionaries of independently sampled trajectories grow, the proposed BDON can achieve arbitrarily small approximation errors almost surely, with rates under additional coverage conditions. In simulations with distribution-valued response fields and trajectories of positive-definite covariance matrices, BDON achieves lower mean prediction errors than query-concatenated end-to-end metric regression (E2M) with shared dictionaries and decoders. This advantage over E2M is also observed when forecasting aerosol size distributions from recent station measurements and predicting local output-voltage covariances from applied voltage waveforms.",
+  "authors": [
+   "Wenhao Yuan",
+   "Yin Xia"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG",
+   "stat.ME"
+  ],
+  "comment": null,
+  "first_author": "Wenhao Yuan",
+  "pdf_url": "http://arxiv.org/pdf/2612.07111",
+  "primary_category": "stat.ML",
+  "published": "2026-12-04",
+  "tags": [
+   "deeponet"
+  ],
+  "title": "Barycentric DeepONet for Regression with Functional Predictors and Metric-Space-Valued Functional Responses",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07217": {
+  "abstract": "Data-driven methods for radar applications such as human sensing need data across diverse targets and environments, and the cost of collecting these data motivates research on raw complex radar data generation. Existing approaches mainly fall into two categories: direct generation of raw complex radar data and generation of intermediate representations. Direct generation involves learning the relationship between target conditions and the high-dimensional physical information in complex radar data. Intermediate representations, however, may omit information needed to reconstruct the original data. The challenge is to reduce learning task complexity while preserving as much of the physical information in the raw data as possible. To address this challenge, we propose RaDiGen, a radar data generation framework based on multi-channel conditional diffusion. The framework uses a domain transformation to facilitate learning. It also investigates the conditions for recovering data in the original signal domain. It consists of three modules: preprocessing, conditional generation, and complex radar data reconstruction. First, preprocessing applies the short-time Fourier transform (STFT) along slow time separately in each range bin to preserve range information in the intermediate representation. Then, a multi-channel conditional diffusion model with a U-Net denoiser jointly generates data for all range channels under a shared condition label. Finally, the reconstruction module uses inverse transforms to estimate complex radar data and examines the information needed for recovery. On human motion data, the generated intermediate representations achieve a mean structural similarity index (SSIM) of 0.8149. This work offers a new approach to radar data generation, with potential to supplement measured data for underrepresented target conditions.",
+  "authors": [
+   "Anming Bai",
+   "Wei Ren",
+   "Huageng Liu",
+   "Shaoqiang Chang",
+   "Quanhua Liu"
+  ],
+  "categories": [
+   "cs.AR",
+   "eess.SP"
+  ],
+  "comment": "14 pages, 10 figures, 8 tables",
+  "first_author": "Anming Bai",
+  "pdf_url": "http://arxiv.org/pdf/2612.07217",
+  "primary_category": "cs.AR",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "RaDiGen: Radar Data Generation via Multi-Channel Conditional Diffusion",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07252": {
+  "abstract": "Generative-model likelihood is often implicitly interpreted as a global measure of sample quality. Yet, a puzzling observation is that equally valid samples from different regions of a data distribution often have systematically different likelihoods, breaking the correspondence between likelihood and quality. We show that this is generally expected whenever data-space regions carrying comparable probability mass have different accessible volumes. Raw likelihood therefore conflates sample quality with local multiplicity of plausible states. Framing this phenomenon in a statistical physics perspective, we propose an entropy-corrected likelihood score, which is naturally interpretable as a local, pointwise free-energy. We show that this score improves the selection of high-quality samples, in energy-based, autoregressive, and diffusion models, across images, text and protein datasets, whereas likelihood-based ranking prefers samples in low-entropy regions, regardless of their quality. In all cases, valid samples fall along an approximately linear energy-entropy band. Our work thus provides a simple, broadly applicable and interpretable approach to the difference between sample quality and likelihood in generative models.",
+  "authors": [
+   "Francesco Calvanese",
+   "Jorge Fernandez-de-Cossio-Diaz",
+   "Lorenzo Rosset",
+   "Martin Weigt",
+   "Francesco Zamponi"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted at AAAI-27. Extended version with appendices",
+  "first_author": "Francesco Calvanese",
+  "pdf_url": "http://arxiv.org/pdf/2612.07252",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "diffusion-models"
+  ],
+  "title": "Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07328": {
+  "abstract": "In science, measurements are often modeled by stochastic numerical simulators whose randomness is non-Gaussian and whose likelihood and gradients are rarely available. Diffusion posterior sampling usually assumes all three, which rules these simulators out. We introduce Kalman Posterior Sampling (KPS), a sampler in which the diffusion prior and a statistical linearization of the likelihood defined by the simulator enter a common Kalman update through their moments, using simulations alone or gradients when the simulator is differentiable. An inner Gibbs loop keeps the iterates consistent with the diffusion process, preventing errors from accumulating across steps. On latent fluid dynamics and scientific inverse problem benchmarks, KPS outperforms state-of-the-art samplers in accuracy with as few as 16 particles, delivers close-to-calibrated uncertainty, and captures multimodal posteriors even from black-box simulators.",
+  "authors": [
+   "Gérôme Andry",
+   "Thomas Savary",
+   "François Rozet",
+   "Gilles Louppe"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Gérôme Andry",
+  "pdf_url": "http://arxiv.org/pdf/2612.07328",
+  "primary_category": "stat.ML",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07341": {
+  "abstract": "The force required to slide a drop over a surface is important in many everyday phenomena and technical applications. Therefore, it is desirable to have equations that describe drop friction. Here we explore the potential of equation discovery to describe the frictional force acting on liquid drops sliding down a tilted plate, $F_f$. Equation discovery is an automated AI method that can search for the most simple equation in an unbiased way. As input parameters for the equation-discovery model we used drop velocity, velocity-dependent contact angles, drop widths $w$, lengths $d$, and the height of the averaged geometric center point of the drops. Additionally, the liquids and surfaces were varied. The identified equations achieved an accuracy comparable to existing, more complex models, yet are remarkably simple. The best-performing equation was $F_f = F_0 \\cdot d/w$, where $F_0$ is a constant dependent on the liquid and the surface. This equation can be used to calculate friction forces. However, it does not reveal the physical origin of energy dissipation in drops. Instead, it describes the consequences of energy dissipation: the elongation of the drop opposing surface tensional forces.",
+  "authors": [
+   "Jannis Brugger",
+   "Yassin Riyazi",
+   "Sajjad Shumaly",
+   "Leonard Ries",
+   "Xiaomei Li",
+   "Mira Mezini",
+   "Hans-Jürgen Butt",
+   "Stefan Kramer",
+   "Rüdiger Berger"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG"
+  ],
+  "comment": "24 pages, 7 figures (incl. supporting information). Code: https://github.com/wwjbrugger/EquationDiscoveryDropFriction",
+  "first_author": "Jannis Brugger",
+  "pdf_url": "http://arxiv.org/pdf/2612.07341",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-04",
+  "tags": [
+   "equation-discovery"
+  ],
+  "title": "Exploring AI Methods from Equation Discovery for Characterizing Drop Friction",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07394": {
+  "abstract": "Geometry-aware transformer neural operators such as GeoTransolver, increasingly used as fast flow surrogates on complex geometries, encode local geometry at fixed radii, identically at every point, and so overlook where the prediction actually fails. We show that the error concentrates where the wall bends: on DrivAerNet++ cars, the 44% of surface points marked by a bending indicator carry 84-87% of the validation squared error, against 42% for point density. We therefore introduce the curvature switch, a new method for pointwise scale selection in multi-scale encoding. The switch uses local geometry alone to determine where a finer encoding scale is needed. A normal-based bending indicator on the full-resolution mesh, thresholded by Otsu's method, selects the bent points; there, small full-mesh neighbourhoods replace the redundant coarse scales of GeoTransolver or are added to the tokens of Transolver, while all other points keep their inputs. On four datasets of external and internal flows, cars (CarBench), aircraft (SHIFT-Wing, BlendedNet++) and an axial fan (faNN), against Transolver and AB-UPT trained identically, a switched model is the most accurate in 14 of 15 dataset-channel pairs. In GeoTransolver the switch lowers the relative L2 error by 7.8-31.4% for all six fields on faNN, by 1.4-11.7% for aircraft skin friction and by 3.4% on CarBench, the best result under the benchmark protocol for a full-geometry variant; in Transolver it lowers every error on BlendedNet++ by 20-25%. The switch thus offers a simple, transferable route to more efficient flow prediction for complex engineering design.",
+  "authors": [
+   "Zhihui Li",
+   "Yuling Han",
+   "Zhibin Yu"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cs.CV"
+  ],
+  "comment": "Submitted to Computer Methods in Applied Mechanics and Engineering",
+  "first_author": "Zhihui Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.07394",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-04",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Where local geometry matters: a curvature-gated neighbourhood switch for transformer neural operators on complex geometries",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07495": {
+  "abstract": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized families of partial differential equations (PDEs) that share a common form yet span heterogeneous parameter regimes, requiring models to rapidly adapt and generalize to unseen parameter settings. We study physics-informed meta-learning with just-in-time physics adaptation, where a task-specific linear output head is solved by ridge least squares, yielding a stable and differentiable closed-form adaptation. A central challenge arises under multi-regime task distributions: widely separated regimes induce distinct solution structures and adaptation geometries, such that naive pooling can cause severe negative transfer. We show that (i) training on a single regime fails to transfer across regimes, and (ii) a shared meta-learner trained on multiple regimes can degrade on all regimes. While mixture-of-experts is a natural regime-adaptive strategy, it requires explicit expert selection and tends to be brittle when regime boundaries are ambiguous or continuous. To overcome these challenges, we propose a regime-adaptive physics-informed meta-learning framework that avoids expert selection and explicit regime clustering by conditioning the representation on a learned task embedding through a nonlinear fusion network, followed by just-in-time physics adaptation. We introduce two geometry-aware measures: PDE-constraint compatibility characterizes within-task PDE-constraint interaction, and adaptation-geometry divergence captures cross-task adaptation mismatch through the task-specific least-squares geometry. Our evaluations on benchmark datasets demonstrate improved cross-regime generalization of our framework and provide interpretable regime separation analyses and ablation studies.",
+  "authors": [
+   "Lefei Zhang",
+   "Jian Cheng Wong",
+   "Chin Chun Ooi",
+   "Yew-Soon Ong",
+   "Ivor W. Tsang",
+   "Masashi Sugiyama"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": "35 pages, 3 figures. Accepted at ACML 2026 (Journal Track), to appear in Machine Learning. Project page: https://github.com/zhlfmyzhh/RAML",
+  "first_author": "Lefei Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.07495",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "partial-differential-equations"
+  ],
+  "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07547": {
+  "abstract": "Hybrid quantum machine-learning models pass the measured outputs of a small quantum circuit to a classical network. Such models are almost always developed on noiseless simulators, but real quantum computers return noisy measurements, so a model that does well in simulation can fail on hardware. We show that this failure can be anticipated before any hardware is used, using a single number quickly computable on a laptop: the gain, which measures how strongly the classical readout magnifies errors in the circuit's measurements. A first-order error-propagation argument bounds the error that hardware adds to any such model by the gain times the measurement error, independent of the task. We test this on quantum physics-informed neural networks (QPINNs), which solve differential equations and allow exact error measurement. Across 61 evaluations of 22 trained models on four backends, including the real IonQ Forte and IBM Marrakesh quantum processors, hardware error follows the gain as a power law, err $\\approx 19\\,G^{0.45}$, with $R^2 = 0.86$, while accuracy in noiseless simulation does not: a model with 0.84% simulated error but gain 36 returned 93-97% error on both machines, while one with 1.70% simulated error and gain 3.7 returned 33-38%. Encodings that let the input reach the circuit flexibly produce low-gain models that transfer to hardware. The fitted constants are specific to our protocol, and testing the relation on other hybrid architectures and tasks is the natural next step. We make no claim of quantum advantage. Our claim is narrower but practical: before paying for quantum hardware, measure the gain.",
+  "authors": [
+   "Pranav Nagendra Bykampadi",
+   "Shabnam Jabeen"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "comment": "22 pages, 13 figures, 9 tables",
+  "first_author": "Pranav Nagendra Bykampadi",
+  "pdf_url": "http://arxiv.org/pdf/2612.07547",
+  "primary_category": "quant-ph",
+  "published": "2026-12-04",
+  "tags": [
+   "physics-informed-neural-networks"
+  ],
+  "title": "Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07610": {
+  "abstract": "Reservoir computing (RC) has emerged as a powerful machine learning paradigm for processing time-series data from dynamical systems. RC models have been shown to accurately forecast chaotic dynamics, reproduce their long-term statistics, and capture a wide range of dynamical behaviors, with the main advantage that training is computationally highly efficient because the learning process reduces to linear regression. This reliance on linear optimization is both one of RC's greatest strengths and one of its main limitations: the nonlinear features are fixed before training, and the readout can only combine them linearly. Here, we extend the standard RC learning paradigm by a rational readout inspired by Padé approximants. Although the readout is rational in the features, it can still be trained by linear regression, so the model gains expressivity while retaining efficient linear-regression training, the hallmark of RC. We demonstrate enhanced short-term forecasting performance, improved reproduction of statistical properties, and importantly, more stable long-term rollouts across a range of architectures and nonlinear dynamical systems.",
+  "authors": [
+   "Joel Steinegger",
+   "Christoph Räth",
+   "Michael A. Klatt"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.dis-nn",
+   "nlin.CD"
+  ],
+  "comment": null,
+  "first_author": "Joel Steinegger",
+  "pdf_url": "http://arxiv.org/pdf/2612.07610",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "dynamical-systems"
+  ],
+  "title": "Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07616": {
+  "abstract": "HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy mean absolute errors of 4.57 meV/angstrom and 0.357 meV/atom at 15 times the speed of DPA4-Pro. As of 3 December 2026, Mat-Pro-V1.5 ranks first overall on Matbench Discovery with a combined performance score of 0.938, and Mat-Flash-V1.5 has the shortest DynaMat runtime. HyFF also runs a 100 ns simulation of a 58,560-atom membrane protein system and follows bond rearrangement in an enzyme. Code and model weights are available at https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff.",
+  "authors": [
+   "Zihan Wang"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "q-bio.QM"
+  ],
+  "comment": "16 pages, 8 figures",
+  "first_author": "Zihan Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.07616",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "ai4science"
+  ],
+  "title": "HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07667": {
+  "abstract": "Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state estimation, training generative models directly can be prohibitively expensive. The standard alternative is to compose models with short time horizons at inference. Existing composition methods, however, fail to sample from the target assimilation distribution, either due to approximations or intrinsic flaws. Drawing from the Gibbs sampling and graphical model literature, we introduce GiBBS, an iterative method for composing Markov-local generative models that provably converges to the target distribution under reasonable assumptions. We validate and ablate our method on the classical Ornstein-Uhlenbeck system, before scaling it to high-dimensional Kuramoto-Sivashinsky and turbulent Navier-Stokes systems. Across these experiments, GiBBS consistently and substantially improves upon its initial guess in few (1-16) cycles, highlighting its potential for operational assimilation.",
+  "authors": [
+   "Fanny Bodart",
+   "Gérôme Andry",
+   "François Rozet",
+   "Gilles Louppe"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Fanny Bodart",
+  "pdf_url": "http://arxiv.org/pdf/2612.07667",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "Chromatic Gibbs Sampling for Long-Range Data Assimilation",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07683": {
+  "abstract": "This paper presents a novel equivalent-medium approach for locating multiple disjoint obstacles in two-dimensional acoustic scattering from far-field data generated by a single incident wave. The approach replaces the unknown obstacles with a penetrable medium that produces the same far-field pattern, thereby reformulating the inverse obstacle scattering problem as an inverse medium problem on a fixed computational domain. Under suitable assumptions, we establish the existence of equivalent media whose contrasts are supported within the union of the obstacles and prove that the filled-in support of an equivalent contrast must intersect the closure of each individual obstacle. For numerical implementation, we employ a physics-informed neural network enhanced with Fourier features to reconstruct an equivalent medium. The spatial distribution of the recovered contrast is then used to infer obstacle locations and obtain preliminary shape information. Numerical experiments demonstrate the effectiveness of the proposed approach in identifying single and multiple obstacles without prior knowledge of their number or boundary conditions, including cases with noisy and limited-aperture far-field data.",
+  "authors": [
+   "Siya Wang",
+   "Juan Liu"
+  ],
+  "categories": [
+   "math.NA",
+   "math-ph"
+  ],
+  "comment": "Preprint. Submitted for publication",
+  "first_author": "Siya Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.07683",
+  "primary_category": "math.NA",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Equivalent-Medium Approach to Inverse Obstacle Scattering with a Single Incident Wave",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07719": {
+  "abstract": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibration and inference data without changing scene semantics: covariate shift. To study such integrated sensor-AI systems we turn to conformal prediction, which returns a set of labels rather than a point prediction and carries a finite-sample, distribution-free coverage guarantee: the true label lies in the prediction set with probability at least $1-α$, provided calibration and test data are exchangeable. Distribution shift breaks exactly this condition. This work proposes a label-free framework that restores it. A first-order perturbation analysis identifies two quantities governing how far a prediction can move: the magnitude of the corruption, measured by the reconstruction error of a frozen autoencoder, together with the local sensitivity of the model, measured by its input-output Jacobian. Their product defines an ordinal score that partitions the input space into separately calibrated groups, a conformal Mondrian construction, so that the shift is absorbed among groups rather than corrected by density ratios. The framework requires no labels, no access to the test inputs and no retraining, reducing to one threshold per group. Across five remote sensing datasets spanning hyperspectral, multispectral and aerial imagery, three tasks, four CNN and foundation models and four corruption types, it attains the $1-α$ level in up to 89% of configurations against 41% for weighted conformal prediction, the standard baseline under shift. It is optimal in the undercoverage versus set size trade-off in eight of ten dataset and severity pairs, with the most stable coverage across methods and provides operating limits at deployment.",
+  "authors": [
+   "Luis Marchante Arjona",
+   "Protim Bhattacharjee",
+   "Peter Jung"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CV",
+   "eess.IV"
+  ],
+  "comment": null,
+  "first_author": "Luis Marchante Arjona",
+  "pdf_url": "http://arxiv.org/pdf/2612.07719",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07744": {
+  "abstract": "Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. However, steering such trans-dimensional processes with reinforcement learning (RL) requires accounting for actions that can change the state's dimension along the generative trajectory, such as insertions and deletions. We introduce Transdimensional Flow Policy Optimization (TFPO), formulating RL finetuning of flexible-size generative models as a parameterized-action Markov decision process, in which discrete structural decisions select an action-space component and where variables such as continuous positions and discrete atom types and bonds are sampled conditionally within it. We instantiate TFPO on Morph, a trans-dimensional 3D molecular generator, and derive its corresponding per-step policy density. Across three settings, we evaluate TFPO and show through controlled ablations that directly optimizing dimension-changing decisions benefits both explicit size control and downstream property optimization. On QM9, we steer the model far beyond the pretraining size support, generating viable structures 4 times larger than the training support mean. On GEOM-Drugs, RL with verifiable rewards increases strict validity from 93.1% to 98.2% while decreasing the strain energy and preserving the pretrained distribution. For pocket-conditioned ligand generation, fine-tuning the structural policy improves binding efficiency and successfully adapts ligand size to the target protein pocket.",
+  "authors": [
+   "Adrien Goldszal",
+   "Malte Franke",
+   "Andreas Krause"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Adrien Goldszal",
+  "pdf_url": "http://arxiv.org/pdf/2612.07744",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "scientific-discovery"
+  ],
+  "title": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07765": {
+  "abstract": "Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO. PINO predicts trap occupancies and polarization fields after retention, using TCAD-derived trap capture-emission and polarization equations as training constraints. These constraints, applied up to $10^5$ s, improve threshold-voltage prediction at retention times beyond the $10^3$-s TCAD training range. A separately trained current-voltage (I-V) model converts the predicted state into transfer curves. In blind tests where TCAD retention results were excluded from training, the combined model gives mean absolute threshold-voltage errors of 7.1 mV for erased (ERS) and 6.8 mV for programmed (PGM) states. Data-only Fourier neural operator (FNO) predictions lead to large threshold errors or thresholds outside the read range. GPU prediction provides a speedup of $>10^6$ over TCAD retention-and-read simulations. A Verilog-A implementation reproduces the I-V model predictions in a SPICE simulator. This framework provides a faster route to retention analysis in early-stage FeNAND studies.",
+  "authors": [
+   "Gyujun Jeong",
+   "Sungwon Cho",
+   "Minji Shon",
+   "Namhoon Kim",
+   "Prasanna Venkatesan",
+   "Woohyun Hwang",
+   "Kwangyou Seo",
+   "Suhwan Lim",
+   "Wanki Kim",
+   "Daewon Ha",
+   "Rishikesh Ranade",
+   "Kihang Youn",
+   "Ram Cherukuri",
+   "Yiyi Wang",
+   "Suman Datta",
+   "Asif Khan",
+   "Shimeng Yu"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cs.AI",
+   "cs.ET",
+   "cs.LG"
+  ],
+  "comment": "8 pages, 6 figures, submitted to the IEEE Journal of the Electron Devices Society",
+  "first_author": "Gyujun Jeong",
+  "pdf_url": "http://arxiv.org/pdf/2612.07765",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07781": {
+  "abstract": "The choice of molecular representation introduces an inductive bias that can influence the ability of machine learning methods to predict molecular properties. Since the ground-state electron density is determined by the nuclei for a given electronic state, its explicit representation does not in principle provide additional information. However, representing this information in terms of the electron density may facilitate learning, particularly in the low-data regimes characteristic of drug discovery. Here we introduce ANNEE (Autoencoding Neural Network for Embedding Electron density), a Vision Transformer trained jointly to reconstruct electron densities calculated by density functional theory and to predict molecular properties from the resulting embeddings. These embeddings exhibit approximate rotational invariance and enable accurate prediction of quantum mechanical properties. Despite being trained exclusively on QM9 molecules, ANNEE transfers to a substantially larger and more diverse chemical space, predicting aqueous solubility on AqSolDB with a mean absolute error of 0.99, outperforming Morgan fingerprints (1.33) and approaching Uni-Mol2 (0.88). To remove the cost of electronic structure calculations at inference, we introduce GRANNEE (Graph-ANNEE), a graph neural network distilled to reproduce ANNEE embeddings directly from molecular graphs. Although distillation improves the prediction of selected quantum mechanical properties from molecular graphs, the resulting embeddings do not yet offer a systematic advantage over Morgan fingerprints or conventional graph representations in the prediction of ADMET properties. Our results indicate that electron density can provide a useful inductive bias for the prediction of quantum mechanical properties, and motivate further investigations into its use for the prediction of molecular properties relevant to drug discovery.",
+  "authors": [
+   "Ellis Baker",
+   "Shriya Peruri",
+   "Timothy Somerset",
+   "Hilbert Yuen In Lam",
+   "Josef Hanke",
+   "Sebastian Pujalte Ojeda",
+   "Michaela Brezinova",
+   "Shengyu Zhang",
+   "Michele Vendruscolo"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Ellis Baker",
+  "pdf_url": "http://arxiv.org/pdf/2612.07781",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-04",
+  "tags": [
+   "electronic-structure",
+   "inductive-bias"
+  ],
+  "title": "Electron Density as an Inductive Bias for Molecular Representation Learning",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07839": {
+  "abstract": "We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one low-rank factorization of the weighted ensemble, whose physical and stochastic bases adapt within every block action. Paired enrichment adds the directions that are new in both bases, which one-sided basis updates miss within a splitting substep. Dissipative and Hamiltonian blocks keep the decay or conservation of their generators after recompression, up to explicit tolerances. For Hamiltonian blocks, cotangent enrichment and a minimum-norm skew correction reduce the mismatch between the reduced and Galerkin fields. We prove a first-order finite-horizon error bound that separates the block approximation, closure, mismatch, integration, and recompression errors. On Allen-Cahn, Burgers, and advection-diffusion-reaction problems with up to $60$ random dimensions, two frozen generators give terminal state errors below $0.9\\%$ relative to the full ensemble in the three rollout comparisons, lower terminal errors than Fourier neural operator and DeepONet time-steppers trained for each problem, and speedups of $5.04$-$19.2\\times$. In the Allen-Cahn sample-size study, peak GPU memory is reduced by factors of $4.14$-$6.30$.",
+  "authors": [
+   "Cindy Xiangrui Kong",
+   "Yueqi Wang",
+   "Guang Lin"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Cindy Xiangrui Kong",
+  "pdf_url": "http://arxiv.org/pdf/2612.07839",
+  "primary_category": "math.NA",
+  "published": "2026-12-04",
+  "tags": [
+   "deeponet",
+   "partial-differential-equations"
+  ],
+  "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07850": {
+  "abstract": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due to cost and logistical constraints. Satellite-only approaches, in contrast, have more frequent revisits. However, it has coarser resolution and requires rigorous data cleaning, bias correction, and spatial alignment. Recent advances in remote sensing foundation models, such as Google's AlphaEarth Foundations (AEF), have generated dense multimodal embeddings that can mitigate this gap by accounting for heterogeneous data from various sources, but their effectiveness in discriminating tree species or genus remains unexplored. We benchmark AEF embeddings on NEON field inventories from several ecologically diverse U.S. sites, probing (i) cross-site consistency of species-specific embeddings, (ii) the effect of different classifier heads, (iii) performance relative to conventional multi-sensor satellite inputs, (iv) the usefulness of AEF alone for site-specific genus classification, (v) the benefit of adding tree-structure information, (vi) the effect of higher-spatial-purity pure-pixel subsets, (vii) transferability from GBIF occurrence records, and (viii) the effect of restricting the prediction set using prior information on locally occurring taxa. The results show that AEF embeddings provide useful species or genus information when labels are sufficient locally. We show that AEF embeddings outperform traditional multisensor baselines and adding supplementary structural information or finer-resolution pixel selections only adds a modest improvement. However, transferring this information to large scale regions requires substantially better spatial and temporal sampling.",
+  "authors": [
+   "Patrick N. Hadinata",
+   "Zachary Crennen",
+   "Rodman R. Linn",
+   "Adam Atchley",
+   "Ertugrul Taciroglu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Patrick N. Hadinata",
+  "pdf_url": "http://arxiv.org/pdf/2612.07850",
+  "primary_category": "cs.CV",
+  "published": "2026-12-04",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07965": {
+  "abstract": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
+  "authors": [
+   "Myron Theocharakis",
+   "Hannah Lange",
+   "Tizian Blatz",
+   "Annabelle Bohrdt"
+  ],
+  "categories": [
+   "cond-mat.str-el"
+  ],
+  "comment": null,
+  "first_author": "Myron Theocharakis",
+  "pdf_url": "http://arxiv.org/pdf/2612.07965",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+  "topics": [
+   "Generative Models & Discovery"
+  ],
+  "updated": "2026-12-04"
  }
 }

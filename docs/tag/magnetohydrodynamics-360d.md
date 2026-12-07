@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>magnetohydrodynamics — 360d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="magnetohydrodynamics-7d.html">7d</a> <a href="magnetohydrodynamics-30d.html">30d</a> <a href="magnetohydrodynamics-90d.html">90d</a> <strong>360d</strong> <a href="magnetohydrodynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06461.html">Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates</a></div></td>
+<td>Reza Mansouri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06461">2612.06461</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33961.html">AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes</a></div></td>

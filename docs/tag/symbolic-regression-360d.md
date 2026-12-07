@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>symbolic-regression — 360d</h1>
-  <span class="paper-count">200 papers</span>
+  <span class="paper-count">198 papers</span>
   <nav class="window-nav"><a href="symbolic-regression-7d.html">7d</a> <a href="symbolic-regression-30d.html">30d</a> <a href="symbolic-regression-90d.html">90d</a> <strong>360d</strong> <a href="symbolic-regression-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1202,17 +1202,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15920.html">Introduction to Symbolic Regression in the Physical Sciences</a></div><div class="paper-tags"><a href="equation-discovery-360d.html">equation-discovery</a> · <a href="scientific-discovery-360d.html">scientific-discovery</a></div></td>
 <td>Deaglan J. Bartlett et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15920">2512.15920</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.15881.html">T-SHRED: Symbolic Regression for Regularization and Model Discovery with Transformer Shallow Recurrent Decoders</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Alexey Yermakov et al.</td>
-<td><a href="http://arxiv.org/abs/2506.15881">2506.15881</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10849.html">Bayesian Symbolic Regression via Posterior Sampling</a></div><div class="paper-tags"><a href="scientific-discovery-360d.html">scientific-discovery</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Geoffrey F. Bomarito et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10849">2512.10849</a></td>
 </tr>
 </tbody></table>

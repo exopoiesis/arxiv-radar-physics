@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07610.html">Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost</a></div></td>
+<td>Joel Steinegger et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07610">2612.07610</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05640.html">Reservoir computing with fast-slow separation for robustly reconstructing bifurcations</a></div></td>
 <td>Satoshi Oishi et al.</td>
@@ -26,6 +32,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06148.html">Revisiting Machine Learning for Koopman Operator Methods</a></div><div class="paper-tags"><a href="koopman-operator-30d.html">koopman-operator</a></div></td>
 <td>João Böger et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06148">2612.06148</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06593.html">CRPS-Var: Variational data assimilation of noisy and extremely sparse observations</a></div><div class="paper-tags"><a href="data-assimilation-30d.html">data-assimilation</a></div></td>
+<td>Anastasia Georgiou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06593">2612.06593</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -200,17 +212,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10563.html">Confronting Uncertainty in Mechanism-AI Coupled Dynamical Systems via Optimal Transport and Information Geometry: Part I. Distribution Learning</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a> · <a href="uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
 <td>Pengfei Song et al.</td>
 <td><a href="http://arxiv.org/abs/2611.10563">2611.10563</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09317.html">Stable probabilistic emulation of partially observed dynamical systems</a></div><div class="paper-tags"><a href="weather-forecasting-30d.html">weather-forecasting</a></div></td>
-<td>Mario Massy et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09317">2611.09317</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09767.html">From PAC bounds on the generalization error to PAC bounds on the parameter estimation error</a></div></td>
-<td>Mihaly Petreczky et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09767">2611.09767</a></td>
 </tr>
 </tbody></table>

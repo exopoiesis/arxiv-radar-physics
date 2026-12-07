@@ -16,6 +16,24 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06876.html">A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations</a></div></td>
+<td>Santiago Badia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06876">2612.06876</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07495.html">Just-in-Time Physics Adaptation: Regime-Adaptive PINNs</a></div></td>
+<td>Lefei Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07495">2612.07495</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07839.html">Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
+<td>Cindy Xiangrui Kong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07839">2612.07839</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05316.html">Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion</a></div><div class="paper-tags"><a href="weather-forecasting-360d.html">weather-forecasting</a></div></td>
 <td>Erik Jansson et al.</td>
@@ -26,6 +44,18 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05493.html">Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
 <td>Ange Valli</td>
 <td><a href="http://arxiv.org/abs/2612.05493">2612.05493</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06590.html">Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
+<td>Megala Anandan</td>
+<td><a href="http://arxiv.org/abs/2612.06590">2612.06590</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06640.html">Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
+<td>Xinyang Wen</td>
+<td><a href="http://arxiv.org/abs/2612.06640">2612.06640</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -4460,35 +4490,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12001.html">HWF-PIKAN: A Multi-Resolution Hybrid Wavelet-Fourier Physics-Informed Kolmogorov-Arnold Network for solving Collisionless Boltzmann Equation</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
 <td>Mohammad E. Heravifard et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12001">2512.12001</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.06158.html">ENMA: Tokenwise Autoregression for Generative Neural PDE Operators</a></div><div class="paper-tags"><a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
-<td>Armand Kassaï Koupaï et al.</td>
-<td><a href="http://arxiv.org/abs/2506.06158">2506.06158</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.14348.html">Enforcing hidden physics in physics-informed neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Nanxi Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2511.14348">2511.14348</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10439.html">HypeR Adaptivity: Joint $hr$-Adaptive Meshing via Hypergraph Multi-Agent Deep Reinforcement Learning</a></div></td>
-<td>Niccolò Grillo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10439">2512.10439</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10873.html">Physics-informed Polynomial Chaos Expansion with Enhanced Constrained Optimization Solver and D-optimal Sampling</a></div><div class="paper-tags"><a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Qitian Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10873">2512.10873</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11138.html">The Vekua Layer: Exact Physical Priors for Implicit Neural Representations via Generalized Analytic Functions</a></div></td>
-<td>Vladimer Khasia</td>
-<td><a href="http://arxiv.org/abs/2512.11138">2512.11138</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>hamiltonian-neural-networks — 360d</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">22 papers</span>
   <nav class="window-nav"><a href="hamiltonian-neural-networks-7d.html">7d</a> <a href="hamiltonian-neural-networks-30d.html">30d</a> <a href="hamiltonian-neural-networks-90d.html">90d</a> <strong>360d</strong> <a href="hamiltonian-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -146,11 +146,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.16827.html">Identification of Port-Hamiltonian Differential-Algebraic Equations from Input-Output Data</a></div></td>
 <td>N. Hagelaars et al.</td>
 <td><a href="http://arxiv.org/abs/2601.16827">2601.16827</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10424.html">Neural Hamiltonian Deformation Fields for Dynamic Scene Rendering</a></div></td>
-<td>Hai-Long Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10424">2512.10424</a></td>
 </tr>
 </tbody></table>

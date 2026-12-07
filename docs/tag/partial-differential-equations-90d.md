@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 90d</h1>
-  <span class="paper-count">128 papers</span>
+  <span class="paper-count">129 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <strong>90d</strong> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06876.html">A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations</a></div></td>
+<td>Santiago Badia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06876">2612.06876</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07495.html">Just-in-Time Physics Adaptation: Regime-Adaptive PINNs</a></div></td>
+<td>Lefei Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07495">2612.07495</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07839.html">Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks</a></div><div class="paper-tags"><a href="deeponet-90d.html">deeponet</a></div></td>
+<td>Cindy Xiangrui Kong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07839">2612.07839</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05316.html">Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion</a></div><div class="paper-tags"><a href="weather-forecasting-90d.html">weather-forecasting</a></div></td>
@@ -26,6 +44,18 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05493.html">Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
 <td>Ange Valli</td>
 <td><a href="http://arxiv.org/abs/2612.05493">2612.05493</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06590.html">Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
+<td>Megala Anandan</td>
+<td><a href="http://arxiv.org/abs/2612.06590">2612.06590</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06640.html">Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a></div></td>
+<td>Xinyang Wen</td>
+<td><a href="http://arxiv.org/abs/2612.06640">2612.06640</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -758,29 +788,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09268.html">Reconstructing fluid velocity fields from sparse sensors using a variational quantum algorithm</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-90d.html">variational-quantum-algorithms</a></div></td>
 <td>Nhat-Quang Nguyen et al.</td>
 <td><a href="http://arxiv.org/abs/2609.09268">2609.09268</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07437.html">A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
-<td>Xing Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07437">2609.07437</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07752.html">Local gradient neural operator</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a> · <a href="neural-operators-90d.html">neural-operators</a></div></td>
-<td>Baiming Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07752">2609.07752</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07983.html">Solving the Elastic Wave Equation with Physics-Informed Neural Networks: A Robust and Critical Assessment</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
-<td>Davide Staub et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07983">2609.07983</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08034.html">Two-Scale Localized PCA-Net: Coarse-Global and Local-Residual Representations for Artifact-Reduced PDE Operator Learning</a></div><div class="paper-tags"><a href="operator-learning-90d.html">operator-learning</a></div></td>
-<td>Mrigank Dhingra et al.</td>
-<td><a href="http://arxiv.org/abs/2609.08034">2609.08034</a></td>
 </tr>
 </tbody></table>

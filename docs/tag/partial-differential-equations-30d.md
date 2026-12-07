@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 30d</h1>
-  <span class="paper-count">41 papers</span>
+  <span class="paper-count">45 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <strong>30d</strong> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06876.html">A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations</a></div></td>
+<td>Santiago Badia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06876">2612.06876</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07495.html">Just-in-Time Physics Adaptation: Regime-Adaptive PINNs</a></div></td>
+<td>Lefei Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07495">2612.07495</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07839.html">Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks</a></div><div class="paper-tags"><a href="deeponet-30d.html">deeponet</a></div></td>
+<td>Cindy Xiangrui Kong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07839">2612.07839</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05316.html">Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion</a></div><div class="paper-tags"><a href="weather-forecasting-30d.html">weather-forecasting</a></div></td>
@@ -26,6 +44,18 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05493.html">Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
 <td>Ange Valli</td>
 <td><a href="http://arxiv.org/abs/2612.05493">2612.05493</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06590.html">Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="pinns-30d.html">pinns</a></div></td>
+<td>Megala Anandan</td>
+<td><a href="http://arxiv.org/abs/2612.06590">2612.06590</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06640.html">Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a></div></td>
+<td>Xinyang Wen</td>
+<td><a href="http://arxiv.org/abs/2612.06640">2612.06640</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -254,11 +284,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12954.html">Physics2Weight: Direct Neural Network Architecture and Weight Generation from Physical Laws Using Large Language Models</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
 <td>Shogo Sato et al.</td>
 <td><a href="http://arxiv.org/abs/2611.12954">2611.12954</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.08912.html">SSF-Net: A Spatial-Spectral Fusion Network for Accurate PDE Operator Learning</a></div></td>
-<td>Siqi Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.08912">2611.08912</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dynamical-systems — 90d</h1>
-  <span class="paper-count">106 papers</span>
+  <span class="paper-count">107 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <strong>90d</strong> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07610.html">Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost</a></div></td>
+<td>Joel Steinegger et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07610">2612.07610</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05640.html">Reservoir computing with fast-slow separation for robustly reconstructing bifurcations</a></div></td>
@@ -26,6 +32,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06148.html">Revisiting Machine Learning for Koopman Operator Methods</a></div><div class="paper-tags"><a href="koopman-operator-90d.html">koopman-operator</a></div></td>
 <td>João Böger et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06148">2612.06148</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06593.html">CRPS-Var: Variational data assimilation of noisy and extremely sparse observations</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a></div></td>
+<td>Anastasia Georgiou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06593">2612.06593</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -644,11 +656,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09434.html">Tensor-Train Weak SINDy: Identifying High-Dimensional Nonlinear Dynamics</a></div></td>
 <td>Will Houser et al.</td>
 <td><a href="http://arxiv.org/abs/2609.09434">2609.09434</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07752.html">Local gradient neural operator</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a> · <a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
-<td>Baiming Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07752">2609.07752</a></td>
 </tr>
 </tbody></table>

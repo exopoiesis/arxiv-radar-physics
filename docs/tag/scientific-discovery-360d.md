@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">516 papers</span>
+  <span class="paper-count">514 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07744.html">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</a></div></td>
+<td>Adrien Goldszal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07744">2612.07744</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04936.html">Copanion: Towards a Trustworthy Autonomous Research Agent</a></div></td>
@@ -3092,23 +3098,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12076.html">SigTime: Learning and Visually Explaining Time Series Signatures</a></div></td>
 <td>Yu-Chia Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12076">2512.12076</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.01538.html">AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge</a></div></td>
-<td>You-Le Fang et al.</td>
-<td><a href="http://arxiv.org/abs/2504.01538">2504.01538</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10849.html">Bayesian Symbolic Regression via Posterior Sampling</a></div><div class="paper-tags"><a href="symbolic-regression-360d.html">symbolic-regression</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Geoffrey F. Bomarito et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10849">2512.10849</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11114.html">In-Context Multi-Objective Optimization</a></div></td>
-<td>Xinyu Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11114">2512.11114</a></td>
 </tr>
 </tbody></table>

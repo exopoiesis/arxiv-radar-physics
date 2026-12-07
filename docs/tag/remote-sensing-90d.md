@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>remote-sensing — 90d</h1>
-  <span class="paper-count">72 papers</span>
+  <span class="paper-count">73 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <strong>90d</strong> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07719.html">Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction</a></div></td>
+<td>Luis Marchante Arjona et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07719">2612.07719</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07850.html">Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer</a></div></td>
+<td>Patrick N. Hadinata et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07850">2612.07850</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05229.html">Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers</a></div></td>
@@ -440,11 +452,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13283.html">Multimodal-Multiresolution Foundation Model for Lunar Remote Sensing</a></div></td>
 <td>Paolo Fraccaro et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13283">2609.13283</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06962.html">DPSF-Net: A Dual-Prior Spatial-Frequency Network for Real-World Remote Sensing Image Dehazing</a></div></td>
-<td>Mei Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.06962">2609.06962</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>black-holes — 360d</h1>
-  <span class="paper-count">92 papers</span>
+  <span class="paper-count">90 papers</span>
   <nav class="window-nav"><a href="black-holes-7d.html">7d</a> <a href="black-holes-30d.html">30d</a> <a href="black-holes-90d.html">90d</a> <strong>360d</strong> <a href="black-holes-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -554,17 +554,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11981.html">Multimessenger Probes of the Supermassive Black Hole Binary Population: The Role of Pulsar Timing Arrays</a></div><div class="paper-tags"><a href="astrophysics-360d.html">astrophysics</a> · <a href="bayesian-inference-360d.html">bayesian-inference</a> · <a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
 <td>Nima Laal et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11981">2512.11981</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09635.html">The impact of AGN environmental effects on testing general relativity with space-borne gravitational wave detector</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
-<td>Xiangyu Lyu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09635">2512.09635</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11162.html">Classifying High-Energy Celestial Objects with Machine Learning Methods</a></div></td>
-<td>Alexis Mathis et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11162">2512.11162</a></td>
 </tr>
 </tbody></table>

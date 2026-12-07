@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>qaoa — 360d</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">38 papers</span>
   <nav class="window-nav"><a href="qaoa-7d.html">7d</a> <a href="qaoa-30d.html">30d</a> <a href="qaoa-90d.html">90d</a> <strong>360d</strong> <a href="qaoa-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -242,11 +242,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.10086.html">On the role of overparametrization in Quantum Approximate Optimization</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-360d.html">variational-quantum-algorithms</a></div></td>
 <td>Daniil Rabinovich et al.</td>
 <td><a href="http://arxiv.org/abs/2508.10086">2508.10086</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10813.html">Quantum Approaches to Urban Logistics: From Core QAOA to Clustered Scalability</a></div></td>
-<td>F. Picariello et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10813">2512.10813</a></td>
 </tr>
 </tbody></table>

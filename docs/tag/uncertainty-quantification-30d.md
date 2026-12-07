@@ -16,6 +16,18 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06659.html">Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching</a></div></td>
+<td>Ziyan Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06659">2612.06659</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07070.html">Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</a></div></td>
+<td>Bai Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07070">2612.07070</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03137.html">Bayesian Optimal Experimental Design for Time-zero determination</a></div><div class="paper-tags"><a href="phase-transitions-30d.html">phase-transitions</a></div></td>
 <td>Samuel Klein et al.</td>
@@ -188,17 +200,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10563.html">Confronting Uncertainty in Mechanism-AI Coupled Dynamical Systems via Optimal Transport and Information Geometry: Part I. Distribution Learning</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a> · <a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
 <td>Pengfei Song et al.</td>
 <td><a href="http://arxiv.org/abs/2611.10563">2611.10563</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09325.html">Physics Informed Priors for Machine Learning Interatomic Potentials with Uncertainty Quantification</a></div><div class="paper-tags"><a href="machine-learning-interatomic-potentials-30d.html">machine-learning-interatomic-potentials</a></div></td>
-<td>George I. Simmons et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09325">2611.09325</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10210.html">Laplace approximation of the parameter posterior with embedded error for efficient uncertainty quantification of expensive model calibrations</a></div></td>
-<td>Reese E. Jones et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10210">2611.10210</a></td>
 </tr>
 </tbody></table>

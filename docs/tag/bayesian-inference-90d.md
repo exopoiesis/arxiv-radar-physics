@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>bayesian-inference — 90d</h1>
-  <span class="paper-count">78 papers</span>
+  <span class="paper-count">76 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <strong>90d</strong> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06660.html">Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty</a></div></td>
+<td>Abhinav Prakash Gahlot et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06660">2612.06660</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05433.html">Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays</a></div><div class="paper-tags"><a href="gravitational-waves-90d.html">gravitational-waves</a></div></td>
@@ -464,23 +470,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10080.html">Stochastic Lanczos Quadrature for Computational Uncertainty in Linear Algebra</a></div></td>
 <td>Hassan Fifen et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10080">2609.10080</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07660.html">Thermodynamic Cyclic Processes with Markov Samplers in Bayesian Inference</a></div><div class="paper-tags"><a href="cosmology-90d.html">cosmology</a></div></td>
-<td>Heinrich von Campe et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07660">2609.07660</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07686.html">Approximating the statistics of a gravitational wave background</a></div></td>
-<td>Mikel Falxa</td>
-<td><a href="http://arxiv.org/abs/2609.07686">2609.07686</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07858.html">An Approximate Bayesian Deep Learning Approach for Uncertainty-aware Differential Emission Measure Estimates in the Solar Corona from the SDO</a></div><div class="paper-tags"><a href="uncertainty-quantification-90d.html">uncertainty-quantification</a></div></td>
-<td>N. Balodhi et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07858">2609.07858</a></td>
 </tr>
 </tbody></table>

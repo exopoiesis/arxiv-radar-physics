@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 30d</h1>
-  <span class="paper-count">49 papers</span>
+  <span class="paper-count">48 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <strong>30d</strong> <a href="physics-informed-neural-networks-90d.html">90d</a> <a href="physics-informed-neural-networks-360d.html">360d</a> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07547.html">Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers</a></div></td>
+<td>Pranav Nagendra Bykampadi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07547">2612.07547</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05493.html">Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
 <td>Ange Valli</td>
 <td><a href="http://arxiv.org/abs/2612.05493">2612.05493</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06590.html">Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="pinns-30d.html">pinns</a></div></td>
+<td>Megala Anandan</td>
+<td><a href="http://arxiv.org/abs/2612.06590">2612.06590</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -290,23 +302,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12954.html">Physics2Weight: Direct Neural Network Architecture and Weight Generation from Physical Laws Using Large Language Models</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
 <td>Shogo Sato et al.</td>
 <td><a href="http://arxiv.org/abs/2611.12954">2611.12954</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.08910.html">Task-Contribution Dynamics of Adam in Physics-Informed Neural Networks: Slow-Manifold Analysis and Gradient Modulation</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Enzhan Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.08910">2611.08910</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09053.html">Equidistribution of Solution Gradients in Physics-Informed Neural Networks via Coordinate Transformations</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Tianchi Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09053">2611.09053</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09339.html">A scaled TW-PINN framework for soliton solutions of the Korteweg--de Vries equation</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Seungwan Han et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09339">2611.09339</a></td>
 </tr>
 </tbody></table>

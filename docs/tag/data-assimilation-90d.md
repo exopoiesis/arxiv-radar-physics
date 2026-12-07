@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>data-assimilation — 90d</h1>
-  <span class="paper-count">46 papers</span>
+  <span class="paper-count">48 papers</span>
   <nav class="window-nav"><a href="data-assimilation-7d.html">7d</a> <a href="data-assimilation-30d.html">30d</a> <strong>90d</strong> <a href="data-assimilation-360d.html">360d</a> <a href="data-assimilation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,28 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07667.html">Chromatic Gibbs Sampling for Long-Range Data Assimilation</a></div></td>
+<td>Fanny Bodart et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07667">2612.07667</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05495.html">IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors</a></div></td>
 <td>Simone Raciti et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05495">2612.05495</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06548.html">Autoencoder-based Background Error Covariance Model</a></div></td>
+<td>Liam Adams et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06548">2612.06548</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06593.html">CRPS-Var: Variational data assimilation of noisy and extremely sparse observations</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a></div></td>
+<td>Anastasia Georgiou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06593">2612.06593</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>
@@ -284,11 +302,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10497.html">Dynamic Reduced-Order Data Assimilation from Sparse Velocity Measurements</a></div></td>
 <td>Mauricio Portilla et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10497">2609.10497</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07861.html">Physics-informed neural networks for viscoelastic fluid flows around a cylinder in a two-dimensional channel</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a> · <a href="inverse-problems-90d.html">inverse-problems</a> · <a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
-<td>Midhuna Suresh et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07861">2609.07861</a></td>
 </tr>
 </tbody></table>

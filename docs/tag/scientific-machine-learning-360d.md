@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-machine-learning — 360d</h1>
-  <span class="paper-count">201 papers</span>
+  <span class="paper-count">199 papers</span>
   <nav class="window-nav"><a href="scientific-machine-learning-7d.html">7d</a> <a href="scientific-machine-learning-30d.html">30d</a> <a href="scientific-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="scientific-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1208,17 +1208,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.16172.html">Physics-Informed Inference Time Scaling for Solving High-Dimensional PDE via Defect Correction</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="pinns-360d.html">pinns</a></div></td>
 <td>Zexi Fan et al.</td>
 <td><a href="http://arxiv.org/abs/2504.16172">2504.16172</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11776.html">The Adaptive Vekua Cascade: A Differentiable Spectral-Analytic Solver for Physics-Informed Representation</a></div></td>
-<td>Vladimer Khasia</td>
-<td><a href="http://arxiv.org/abs/2512.11776">2512.11776</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20643.html">Forecasting N-Body Dynamics: A Comparative Study of Neural Ordinary Differential Equations and Universal Differential Equations</a></div><div class="paper-tags"><a href="astrophysics-360d.html">astrophysics</a></div></td>
-<td>Suriya R S et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20643">2512.20643</a></td>
 </tr>
 </tbody></table>

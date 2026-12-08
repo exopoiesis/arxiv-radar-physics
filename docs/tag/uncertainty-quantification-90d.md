@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 90d</h1>
-  <span class="paper-count">102 papers</span>
+  <span class="paper-count">100 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <strong>90d</strong> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -614,17 +614,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10190.html">pyeCE: A Python Implementation of the Embedded Cluster Expansion</a></div></td>
 <td>Yann L. Müller et al.</td>
 <td><a href="http://arxiv.org/abs/2609.10190">2609.10190</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08620.html">Flexible Spectral-Normalized Neural Gaussian Process for Dynamic Aperture Prediction</a></div></td>
-<td>Yousra El-Bachir et al.</td>
-<td><a href="http://arxiv.org/abs/2609.08620">2609.08620</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08866.html">Bayesian palaeoclimate reconstruction from zero-inflated count-compositional pollen data: A case study of Lago Grande di Monticchio in southern Italy</a></div></td>
-<td>André F. B. Menezes et al.</td>
-<td><a href="http://arxiv.org/abs/2609.08866">2609.08866</a></td>
 </tr>
 </tbody></table>

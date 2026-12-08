@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">533 papers</span>
+  <span class="paper-count">529 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3188,29 +3188,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13729.html">Composite Classifier-Free Guidance for Multi-Modal Conditioning in Wind Dynamics Super-Resolution</a></div><div class="paper-tags"><a href="weather-forecasting-360d.html">weather-forecasting</a></div></td>
 <td>Jacob Schnell et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13729">2512.13729</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.06215.html">Fine-grained Defocus Blur Control for Generative Image Models</a></div></td>
-<td>Ayush Shrivastava et al.</td>
-<td><a href="http://arxiv.org/abs/2510.06215">2510.06215</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.12148.html">Probabilistic Super-Resolution for Urban Micrometeorology via a Schrödinger Bridge</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Yuki Yasuda et al.</td>
-<td><a href="http://arxiv.org/abs/2510.12148">2510.12148</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23181.html">Introducing physics-informed generative models for targeting structural novelty in the exploration of chemical space</a></div><div class="paper-tags"><a href="crystal-structure-prediction-360d.html">crystal-structure-prediction</a></div></td>
-<td>Andrij Vasylenko et al.</td>
-<td><a href="http://arxiv.org/abs/2510.23181">2510.23181</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11792.html">Structure From Tracking: Distilling Structure-Preserving Motion for Video Generation</a></div></td>
-<td>Yang Fei et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11792">2512.11792</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10394.html">PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</a></div></td>
+<td> PhyTS Collaboration et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10394">2612.10394</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10020.html">Measurement of the antiproton yields from $190\,\mathrm{GeV}/c$ proton collisions in a liquid $^4$He target with the AMBER experiment</a></div></td>
+<td> The AMBER Collaboration et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10020">2612.10020</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03222.html">Effective-model approach to exotic heating with the 21-cm power spectrum</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a></div></td>
 <td>Daniela Montes-Doria et al.</td>
@@ -986,17 +998,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12272.html">Accurate de novo sequencing of the modified proteome with OmniNovo</a></div></td>
 <td>Yuhan Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12272">2512.12272</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.12530.html">Reconstruction of Dark Matter and Baryon Density From Galaxies: A Comparison of Linear, Halo Model and Machine Learning-Based Methods</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
-<td>Jordan Krywonos et al.</td>
-<td><a href="http://arxiv.org/abs/2507.12530">2507.12530</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11795.html">Solving the Cosmological Vlasov-Poisson Equations with Physics-Informed Kolmogorov-Arnold Networks</a></div></td>
-<td>Nicolas Cerardi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11795">2512.11795</a></td>
 </tr>
 </tbody></table>

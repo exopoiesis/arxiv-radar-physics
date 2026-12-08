@@ -4684,5 +4684,724 @@
    "Generative Models & Discovery"
   ],
   "updated": "2026-12-04"
+ },
+ "2612.08463": {
+  "abstract": "Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest in using them for climate prediction. Unlike weather prediction, however, climate prediction requires a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal location information, with physical constraints removing a drift in global mass. Adding a positional embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet. Our results highlight the role that idealized tests can play in probing the learned physics of MLWP models alongside real world evaluations.",
+  "authors": [
+   "William Yik",
+   "Dale Durran",
+   "Akshay Subramaniam",
+   "Clément Bouvier"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "24 pages, 9 figures, 1 table",
+  "first_author": "William Yik",
+  "pdf_url": "http://arxiv.org/pdf/2612.08463",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-05",
+  "tags": [
+   "weather-forecasting"
+  ],
+  "title": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.08722": {
+  "abstract": "Understanding the QCD phase structure at low temperature and high baryon density is an open problem in modern physics. In this paper, we synthesize recent progress on this problem through data-driven equation-of-state inference and numerical-relativity simulations of binary neutron star mergers. By formulating non-parametric inference as a variational problem, constructing the statistical equation of state continuously from the nuclear crust to the perturbative QCD regime is straightforward. Supporting $\\sim 2\\,M_\\odot$ neutron stars while reaching the asymptotically soft quark limit requires a sound-speed peak followed by extended softening, naturally producing a generalized quark--hadron crossover. Multi-messenger observations strongly favor this crossover over two-phase Maxwell matching in microscopic parity-doublet and NJL models (with a log Bayes factor $Δ\\ln\\mathcal{Z} \\equiv \\ln\\mathcal{Z}_{\\mathrm{crossover}} - \\ln\\mathcal{Z}_{\\mathrm{Maxwell}} = +7.20 \\pm 0.28$)), yielding physically reasonable parameters, with a large chiral-invariant nucleon mass ($M_0 \\sim 830\\,\\mathrm{MeV}$) and a moderate pairing gap ($Δ_{\\mathrm{CFL}} \\sim 90\\,\\mathrm{MeV}$). Although the maximum mass of a non-rotating neutron star strongly affects the stiffness of matter near and beyond the neutron-star core density, it cannot be directly measured by observations. Instead, its dynamical effects appear in binary neutron star mergers. Post-merger kilohertz gravitational waves can resolve degeneracies in the core, suggesting that rapid stiffening from the crossover lowers the dominant peak frequency $f_2$, in contrast to the softening from strong first-order transitions.",
+  "authors": [
+   "Yong-Jia Huang"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "nucl-th"
+  ],
+  "comment": "7 pages, 5 figures, Talk at QCS2026 (Tokai, Japan, 29 April-2 May, 2026)",
+  "first_author": "Yong-Jia Huang",
+  "pdf_url": "http://arxiv.org/pdf/2612.08722",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-05",
+  "tags": [
+   "gravitational-waves"
+  ],
+  "title": "Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.08729": {
+  "abstract": "Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability. To address this challenge, we introduce a machine learning framework for GHI bias correction. The method uses a Random Forest model trained on ground measurements from 21 African sites. By integrating multi-scale satellite GHI estimates (NASA CERES, CAMS) alongside atmospheric and topographical variables (MERRA-2) as input features, the model directly predicts local GHI, effectively overriding the systematic biases of the raw satellite data. Validated on an independent network of 53 Ugandan stations, the bias-corrected GHI substantially outperforms uncorrected products. The model achieved an RMSE of $0.582\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$, compared with $0.713\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$ (NASA CERES), representing an 18.4\\% error reduction. These results confirm that machine learning correction strengthens the reliability of satellite-based solar resource assessments in data-scarce regions.",
+  "authors": [
+   "Rogers Mukiibi",
+   "Jan Mikelson"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "physics.ao-ph"
+  ],
+  "comment": "6 pages, 3 figures. Presented at the IEEE Region 8 Student Paper Contest 2026 (held with ENERGYCON 2026)",
+  "first_author": "Rogers Mukiibi",
+  "pdf_url": "http://arxiv.org/pdf/2612.08729",
+  "primary_category": "cs.AI",
+  "published": "2026-12-05",
+  "tags": [],
+  "title": "A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.09432": {
+  "abstract": "We study gray swan regime transitions in a diffusion emulator of the Holton-Mass stratospheric model, a rough proxy for sudden stratospheric warming state transitions. If the emulator is trained without data in the transition region, it cannot produce transitions through direct sampling (rollout) or initial condition optimization. We show that it is possible to force the emulator to produce gray swan transitions by minimizing the Onsager-Machlup action over a trajectory. In the transition region the optimized path resembles true trajectories, with some expected deviation given that it was not trained there. Our results suggest that minimizing the Onsager--Machlup action can be used to generate plausible gray swan events in a diffusion emulator, although their physical fidelity will be somewhat limited in regions with limited training data. This method should be applicable to diffusion-based operational atmospheric emulators.",
+  "authors": [
+   "Moein Darman",
+   "Dorian S. Abbot",
+   "Ashesh Chattopadhyay"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "cs.LG"
+  ],
+  "comment": "27 pages (14 main + 13 SI), 4 figures. Submitted to Geophysical Research Letters",
+  "first_author": "Moein Darman",
+  "pdf_url": "http://arxiv.org/pdf/2612.09432",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "Test-time steering of AI models to out-of-distribution gray-swan extremes",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09470": {
+  "abstract": "Photospheric vector magnetograms provide essential information for understanding solar magnetic structures and solar eruptive events. However, continuous observations of transverse magnetic fields are limited by instrumental limitations, particularly in early observatories. In this work, we propose DeepMag, a new deep learning model for reconstructing transverse magnetic field components Bx, By of solar active regions (ARs) close to the disk center using line-of-sight (LOS) magnetograms and H-alpha observations with uncertainty estimation in the Helioprojective Cartesian (HPC) coordinate system, where Bz represents the LOS magnetogram. First, we train DeepMag using the Helioseismic and Magnetic Imager (HMI) Bz magnetograms and the Kanzelhoehe Solar Observatory (KSO) H-alpha observations, and test it on the Michelson Doppler Imager (MDI) LOS magnetograms. Then, we investigate the generalization capability of DeepMag by testing it on additional data from the Mees Solar Observatory, the Big Bear Solar Observatory, and the Global Oscillation Network Group. Finally, we pursue physics-based analysis of DeepMag-generated data by calculating physical parameters and performing nonlinear force-free field extrapolation on the generated data, comparing the results with those obtained from the corresponding observed/true data. To encourage our model to learn physically meaningful knowledge from Bz magnetograms and H-alpha observations, we design a neural network architecture dedicated to vector magnetic field reconstruction and adopt a physics-guided loss function for model optimization. Extensive experiments demonstrate the effectiveness and generalizability of the DeepMag model, suggesting that it is a feasible tool for reconstructing vector magnetic fields of solar ARs.",
+  "authors": [
+   "Chunhui Xu",
+   "Yan Xu",
+   "Jason T. L. Wang",
+   "Haimin Wang",
+   "Manolis K. Georgoulis",
+   "Ying Wang",
+   "Haodi Jiang",
+   "Jialiang Li"
+  ],
+  "categories": [
+   "astro-ph.SR",
+   "cs.LG"
+  ],
+  "comment": "21 pages, 11 figures",
+  "first_author": "Chunhui Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.09470",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09865": {
+  "abstract": "Coupled climate emulators permit long integrations and large ensembles at low computational cost, but their apparent predictability depends on the variability they reproduce. We assess El Niño-Southern Oscillation (ENSO) predictability in the CM4-trained SamudrACE, an atmosphere-ocean emulator trained on preindustrial GFDL CM4 output. Model-analog forecasts are evaluated against CERA-20C, across models, and within each model's dynamics. Against CERA-20C, SamudrACE- and CM4-based forecasts have similar anomaly correlations through about seven months, lower for SamudrACE at 8-12 months and beyond about 28 months. With CM4 as the target, SamudrACE analog forecasts fall below climatology beyond about nine months. Perfect-model SamudrACE forecasts have higher skill and a weaker spring predictability barrier than perfect-model CM4. This contrast is associated with weaker high-frequency Niño-3.4 variability, a narrower ENSO spectral peak, and more regular ENSO evolution. High perfect-model skill in a coupled emulator can thus accompany altered variability without improving forecasts of a shared target.",
+  "authors": [
+   "Jia-Rui Shi",
+   "Laure Zanna",
+   "Alistair Adcroft"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "26 pages, 4 figures; Supporting Information with 6 figures included",
+  "first_author": "Jia-Rui Shi",
+  "pdf_url": "http://arxiv.org/pdf/2612.09865",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.10020": {
+  "abstract": "We report a measurement of the double-differential prompt antiproton yields in $\\mathrm{p}-^4\\mathrm{He}$ collisions at a beam momentum of $190\\,\\mathrm{GeV}/c$ ($\\sqrt{s}=18.9\\,\\mathrm{GeV}$), performed with the AMBER spectrometer at the CERN SPS M2 beam line. The measurement covers antiprotons with laboratory momenta between $13$ and $60\\,\\mathrm{GeV}/c$ and transverse momenta between $0$ and $2.5\\,\\mathrm{GeV}/c$. Beam protons are tagged with differential Cherenkov counters (CEDARs), while final-state hadrons are identified with a RICH detector using a data-driven particle identification response matrix. The spectra are corrected for acceptance, contamination, trigger effects, and inelastic-event normalization using a GEANT4-based simulation of the full experimental setup and PYTHIA 8, Epos-LHC, and QGSJETII-04 as inelastic interaction models. The results provide new input for calculations of the secondary cosmic-ray antiproton flux and constrain hadron interaction models used in indirect dark matter searches.",
+  "authors": [
+   " The AMBER Collaboration",
+   "F. Afzal",
+   "J. Agarwala",
+   "G. Alexeev",
+   "M. Alexeev",
+   "C. Alice",
+   "A. Amoroso",
+   "V. Andrieux",
+   "C. G. Argos",
+   "K. Augsten",
+   "C. D. R. Azevedo",
+   "B. Badelek",
+   "M. Ballina Escobar",
+   "R. Beck",
+   "V. Benesova",
+   "J. Berenguer Antequera",
+   "J. C. Bernauer",
+   "B. Blankenship",
+   "Ž. Brenčič",
+   "A. Bressan",
+   "K. T. Brinkmann",
+   "A. Buchowicz",
+   "B. Chaminda",
+   "C. Chatterjee",
+   "A. Chatterjee",
+   "M. Chiosso",
+   "A. Cicuttin",
+   "E. Cline",
+   "G. Cotto",
+   "M. Crespo",
+   "S. Dalla Torre",
+   "S. S. Dasgupta",
+   "M. Dehpour",
+   "F. Delcarro",
+   "O. Denisov",
+   "S. Diehl",
+   "N. Doshita",
+   "K. Dygnarowicz",
+   "Z. O. Earnshaw",
+   "K. Eichhorn",
+   "H. Fischer",
+   "K. J. Floethner",
+   "J. M. Friedrich",
+   "V. Frolov",
+   "G. Galinski",
+   "L. Garcia Ordonez",
+   "O. Gavrishchuk",
+   "S. Gerassimov",
+   "D. Giordano",
+   "A. Gondadze",
+   "A. Gridin",
+   "S. Groote",
+   "A. Grossi Bassi",
+   "M. Gruener",
+   "A. Guskov",
+   "D. Hamilton",
+   "M. Hariegel",
+   "P. Henkel",
+   "N. Herrmann",
+   "M. Hoffmann",
+   "P. Hurck",
+   "T. Iwata",
+   "V. Jary",
+   "R. Joosten",
+   "E. -M. Kabuß",
+   "D. Keller",
+   "A. Kerbizi",
+   "B. Ketzer",
+   "O. Kiselev",
+   "T. Klasek",
+   "I. Konorov",
+   "A. Kotzinian",
+   "O. Kouznetsov",
+   "A. Koval",
+   "K. Kurek",
+   "R. Kurjata",
+   "A. Kveton",
+   "M. Labiche",
+   "C. Leo",
+   "S. Levorato",
+   "J. Lichtenstadt",
+   "K. Liu",
+   "M. X. Liu",
+   "M. Losekamm",
+   "F. Maas",
+   "A. Maggiora",
+   "G. Mallot",
+   "A. Maltsev",
+   "L. M. Marcellino",
+   "A. Martin",
+   "J. Marzec",
+   "N. Masi",
+   "J. Matousek",
+   "T. Matsuda",
+   "G. Mazza",
+   "C. Menezes Pires",
+   "P. Mereu",
+   "M. Mihovilovic",
+   "Y. Miyachi",
+   "R. Montgomery",
+   "A. Moretti",
+   "M. Naeem",
+   "J. Novy",
+   "F. Nozzoli",
+   "A. Oliva",
+   "M. Ostrick",
+   "D. Panzieri",
+   "B. Parsamyan",
+   "S. Paschalis",
+   "J. Paschek",
+   "G. Pastuszak",
+   "S. Paul",
+   "H. Pekeler",
+   "T. Pöschl",
+   "P. Pucci",
+   "L. Quadrani",
+   "C. Quintans",
+   "L. Rose",
+   "A. Rychter",
+   "A. Sandacz",
+   "S. Sarkar",
+   "G. Sbrizzai",
+   "H. Schmieden",
+   "B. Seitz",
+   "S. Seryubin",
+   "S. Sirca",
+   "D. B. Spuelbeck",
+   "M. Stolarski",
+   "H. Suzuki",
+   "S. Tessaro",
+   "F. Tessarotto",
+   "A. Thiel",
+   "A. Thomas",
+   "R. Tietgen",
+   "F. Tosello",
+   "S. Trombetta",
+   "B. M. Veit",
+   "J. F. C. A. Veloso",
+   "J. Vesic",
+   "M. Virius",
+   "R. Wheadon",
+   "K. Zagar",
+   "S. Zahorec",
+   "K. Zaremba",
+   "H. G. Zaunick",
+   "M. Ziembicki",
+   "P. Zuccon"
+  ],
+  "categories": [
+   "hep-ex"
+  ],
+  "comment": null,
+  "first_author": " The AMBER Collaboration",
+  "pdf_url": "http://arxiv.org/pdf/2612.10020",
+  "primary_category": "hep-ex",
+  "published": "2026-12-06",
+  "tags": [
+   "dark-matter"
+  ],
+  "title": "Measurement of the antiproton yields from $190\\,\\mathrm{GeV}/c$ proton collisions in a liquid $^4$He target with the AMBER experiment",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.10087": {
+  "abstract": "Many scientific instruments produce structured noise that contaminates the signal of interest and cannot be observed in isolation, ruling out standard supervised denoising. We propose BEAM (Background Estimation via Additive Modeling), a generative framework for modeling complex noise in these settings. As ground truth noise observations are unavailable, BEAM learns a generative model of the clean signal and uses it to score candidate noise estimates by how plausible the underlying signal looks. Score matching on signal data gives the gradient of this likelihood, which drives Langevin dynamics that refine a coarse classical estimate of the noise into a more accurate one. We further show that when metadata governing the noise is known in advance, a separate conditional flow model predicts the noise from that metadata alone, enabling pre-observation forecasting of the noise. We instantiate BEAM on stray light in NASA's Transiting Exoplanet Survey Satellite (TESS), where contamination from the Earth and Moon obscures stellar signals. BEAM produces cleaner stray light estimates than the filtering tool used in current TESS pipelines. Using only spacecraft-Earth-Moon geometry, BEAM also forecasts the stray-light pattern across the TESS observing window for the interstellar comet 3I/ATLAS before the observations were taken; the forecast informed the pointing used by the mission. These results support prospective scheduling of time-critical observations and a path to recovering faint signals that current pipelines discard.",
+  "authors": [
+   "Drew Tufto",
+   "Daniel Muthukrishna"
+  ],
+  "categories": [
+   "cs.LG",
+   "astro-ph.EP",
+   "astro-ph.IM"
+  ],
+  "comment": "Accepted at NeurIPS 2026 Main Track. 18 pages, 9 figures",
+  "first_author": "Drew Tufto",
+  "pdf_url": "http://arxiv.org/pdf/2612.10087",
+  "primary_category": "cs.LG",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "Reversing the Roles of Signal and Noise: Modeling Noise in Astronomical Images without Paired Data",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.10394": {
+  "abstract": "We introduce PhyTS, a benchmark suite of precision physics time series datasets for machine learning, spanning experiments in gravitational-wave detection, dark matter searches, neutrino mass determination, and stellar variability detection. Despite their diverse physics goals, these domains share a common challenge: recovering weak, structured signals and estimating underlying physical parameters from noise-dominated measurements. Unlike standard sequence modeling benchmarks such as audio and speech, these data exhibit non-Gaussian and non-stationary noise, long-range temporal correlations, detector-specific systematics, irregular sampling, and signals that are sparse, weak, or only partially modeled. As a result, they provide a challenging testbed for evaluating whether modern AI methods can support downstream scientific inference. We provide standardized tasks, data splits, and evaluation protocols for denoising, signal recovery, and parameter inference across physics domains, along with baseline results. By unifying diverse weak-signal inference problems under a common framework, this benchmark aims to enable reproducible evaluation and accelerate the development of more robust, interpretable, and physically grounded methods for physics time series analysis.",
+  "authors": [
+   " PhyTS Collaboration",
+   "Benedict Armstrong",
+   "Jeroen Audenaert",
+   "Hannah P. Binney",
+   "Alice Cheng",
+   "Maarten De Vos",
+   "Luis Felipe Koehler Domingues",
+   "Allison Eto",
+   "Mary Feliz",
+   "Joseph Formaggio",
+   "Jessica T. Fry",
+   "Philip Harris",
+   "Ilay Kamai",
+   "Erik Katsavounidis",
+   "Mykyta Kliapets",
+   "Konstantinos Kontras",
+   "Aobo Li",
+   "Paul Pu Liang",
+   "Daniel Muthukrishna",
+   "Christina Reissel",
+   "Daniela Rus",
+   "T. Konstantin Rusch",
+   "Avi Shporer",
+   "Penny L. Slocum",
+   "Talia E. Weiss",
+   "Lindley A. Winslow",
+   "Kyungseop Yoon"
+  ],
+  "categories": [
+   "cs.LG",
+   "astro-ph.IM",
+   "gr-qc",
+   "hep-ex",
+   "nucl-ex"
+  ],
+  "comment": "Accepted at NeurIPS 2026 (Evaluations and Datasets Track). 24 pages, 3 figures, 14 tables",
+  "first_author": " PhyTS Collaboration",
+  "pdf_url": "http://arxiv.org/pdf/2612.10394",
+  "primary_category": "cs.LG",
+  "published": "2026-12-07",
+  "tags": [
+   "dark-matter"
+  ],
+  "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10544": {
+  "abstract": "AI coding agents can build predictive models with little supervision, but low test error alone does not establish that their models respect known physics or that their error estimates are reliable. We study these questions using black-hole recoil, the kick a remnant receives when gravitational waves carry away momentum during a merger. We ask agents to predict recoil speeds from simulations of binaries with spins along the orbital axis or tilted away from it. We use expert-written code to score the submitted models on held-out simulations and check them against known physical constraints. We assess the agents' error estimates against the measured test errors. Across 209 sessions with 15 language models, we compare agents working without skills, with scientific skills that package domain knowledge, code, and instructions, and with skills plus an expert-designed validation loop that checks candidate models before selection. We find that models with similar test errors can differ substantially in which physical checks they pass. For binaries with spins along the orbital axis, combining skills with the validation loop reduces typical prediction errors by 57 to 64\\% across the three language models in this comparison, and all nine resulting recoil models pass every physical check. For binaries with tilted spins, the gains from skills are small compared with the run-to-run variation in the prediction error under the same conditions. On this task, agents given skills underestimate their errors less often, but the skills also advise them to report slightly higher errors. Raising the estimates from agents without skills by 10\\% produces the same number of underestimates as giving agents the full skills. Our results show how scientific guidance can improve agent-built models in gravitational-wave astronomy.",
+  "authors": [
+   "Tousif Islam",
+   "Digvijay Wadekar"
+  ],
+  "categories": [
+   "gr-qc",
+   "astro-ph.IM"
+  ],
+  "comment": "Accepted in Proc. 2026 IEEE International Conference on Big Data (IEEE BigData), 1st Workshop on AI for Autonomous Experimental Science; Basic tutorial is given in https://github.com/tousifislam/kickbench-tutorial/",
+  "first_author": "Tousif Islam",
+  "pdf_url": "http://arxiv.org/pdf/2612.10544",
+  "primary_category": "gr-qc",
+  "published": "2026-12-02",
+  "tags": [
+   "gravitational-waves"
+  ],
+  "title": "Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.10599": {
+  "abstract": "Vision-language models (VLMs) have shown promising capabilities in understanding remote sensing imagery, but disaster response requires more than visual recognition or question answering. Turning complete visual evidence into verifiable, rule-constrained decisions remains difficult because current supervision rarely records how evidence is grounded, computed, and converted into actions. To address this gap, we introduce DisasterSAGE, an Evidence-to-Action (E2A) framework for disaster reasoning. DisasterSAGE-Agent first constructs verified E2A traces by integrating mask-complete evidence, documented professional knowledge, and deterministic execution. From these traces, we build DisasterSAGE-Bench, which provides 75,843 image-conditioned tasks from 42 real-world events and 13 terrestrial and marine disaster types, with 245 executable templates spanning 5 levels from area and count to optimization and cost. The benchmark requires models to preserve visual grounding while performing rule-based numerical, spatial, graph, and optimization operations. We therefore develop DisasterSAGE-7B, a 7B vision-code model initialized through task-vector merging and aligned with E2A supervised fine-tuning, Grounding reinforcement learning, and Action reinforcement learning. Experiments reveal substantial limitations of open-source VLMs on higher-level E2A tasks. On the fixed test split, DisasterSAGE-7B improves the five-level macro score from 10.79 to 66.41 and the disaster-type macro score from 19.61 to 67.80.",
+  "authors": [
+   "Yuhang Yan",
+   "Xuning Tan",
+   "Junsheng Yao",
+   "Bokang Yang",
+   "Qingyu Li"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Accepted to AAAI 2027, Special Track on AI for Social Impact. 9 pages, 5 figures, 5 tables",
+  "first_author": "Yuhang Yan",
+  "pdf_url": "http://arxiv.org/pdf/2612.10599",
+  "primary_category": "cs.CV",
+  "published": "2026-12-07",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10627": {
+  "abstract": "Very-high-energy gamma rays are important probes of the origin, acceleration and propagation of high-energy cosmic rays. Traditional gamma-ray/hadron separation and direction reconstruction methods for ground-based water Cherenkov detector arrays rely on hand-engineered features and empirical selections, limiting their use of hit-level shower information. We develop LHAASO-MoE, a physics-guided deep learning model that incorporates spatial hit relationships, region-specific shower features, and energy-reconstruction information. Using simulated LHAASO-WCDA data, we systematically evaluate its performance. LHAASO-MoE improves background rejection by about a factor of 2.5 and the angular resolution by factors of 1.6-2.0 relative to the traditional method, while maintaining stable performance for showers with cores inside and outside the array. To the best of our knowledge, this is the first demonstration that physics-guided AI can deliver such a substantial performance and sensitivity gain in the very-high-energy regime from about 100 GeV to tens of TeV. These improvements are expected to substantially enhance the survey sensitivity of LHAASO-WCDA, which is crucial for discovering and studying very-high-energy emission from astrophysical sources and, in particular, for advancing time-domain astronomy.",
+  "authors": [
+   "Bingke Zhu",
+   "Xiaoxiao Wang",
+   "Shicong Hu",
+   "Yunxiang Bai",
+   "Yingying Chen",
+   "Jinqiao Wang"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.IM",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Bingke Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.10627",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Enhanced Background Rejection and Direction Reconstruction for LHAASO-WCDA Using Physics-Guided Deep Learning",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10974": {
+  "abstract": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jointly over five domains; remote sensing is one of them, but as aerial \\emph{photogrammetry}: no aerial LiDAR is in its pretraining mixture, and neither benchmark used here appears in it. Is a domain-specific encoder still necessary? Keeping Utonia's 137\\,M-parameter Point Transformer~v3 \\emph{frozen} and training only a linear probe, decoder probe, or LoRA, we measure how well it segments two large-scale aerial LiDAR (ALS) benchmarks from different countries and sensors, DALES and FRACTAL, and what that saves in labels. On FRACTAL we reach \\textbf{0.807 mIoU / 0.963 OA} on the full official test split using \\textbf{3.6\\,\\% of the training area}, exceeding the published fully-supervised RandLA-Net baseline (0.772 mIoU/ 0.961 OA); on DALES, with the full training area, we match KPConv's published mIoU (0.815 vs 0.811).",
+  "authors": [
+   "Nischal Singh"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "NeurIPS 2026 at REO-2 Workshop",
+  "first_author": "Nischal Singh",
+  "pdf_url": "http://arxiv.org/pdf/2612.10974",
+  "primary_category": "cs.CV",
+  "published": "2026-12-07",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11057": {
+  "abstract": "3D cloud properties underpin efforts to characterize cloud-radiation interactions and understand weather systems. Active satellite sensors provide cloud vertical structure but have limited coverage, whereas passive geostationary sensors offer broader coverage but limited profiling capability. Obtaining spatiotemporally continuous 3D cloud properties therefore remains challenging. Here, we develop a conditional diffusion model (DaYu-3DCloudRet) for retrieving 3D cloud properties using dual-geostationary observations from the Advanced Geostationary Radiation Imager (AGRI) aboard Fengyun-4B (FY-4B) and the Advanced Himawari Imager (AHI) aboard Himawari-8/9, together with ERA5 reanalysis fields. Trained using the EarthCARE cloud product as a reference, the model learns the relationship between multi-angle radiances and cloud vertical structure. It retrieves cloud phase (CLP) and cloud effective radius (CER) from 0 to 16 km altitude at horizontal and vertical grid spacings of 4 km and 200 m, respectively. Evaluation against independent EarthCARE profiles shows that DaYu-3DCloudRet achieves an overall CLP classification accuracy of 87.35% and an F1-score of 0.78, with a CER mean absolute error of 23.06 $μ$m. The corresponding mean absolute errors for cloud-top and cloud-base heights are 1.12 and 1.32 km, respectively. Ablation experiments demonstrate that combining observations from both geostationary satellites improves cloud-height estimates over single-satellite configurations. Permutation feature importance reveals that shortwave-infrared channels dominate CER retrieval, with substantial contributions from visible and thermal-infrared channels, while visible, shortwave-infrared, water-vapor, and thermal-infrared channels jointly contribute to CLP classification. The resulting 3D cloud properties support studies of cloud-radiation interactions and monitoring of weather system evolution.",
+  "authors": [
+   "Haixia Xiao",
+   "Feng Zhang"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Haixia Xiao",
+  "pdf_url": "http://arxiv.org/pdf/2612.11057",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11187": {
+  "abstract": "Pretrained AI weather models rival numerical weather prediction on medium-range forecasts, yet long autoregressive rollouts can drift seasonally, weaken ageostrophic circulations, damp small-scale kinetic energy, or blow up. Retraining with physical losses is costly, and gradient fine-tuning with practical short-horizon backpropagation struggles to suppress slow drift. We introduce Physics-Guided Mechanistic Weight Editing, realized by Weight-Space Programming (), a backpropagation-free framework in which LLM agents localize and repair dynamical mismatches inside frozen models. Using linear probes and controlled forward perturbations on interior activations, builds compact edits that are screened against ERA5 interannual variability, WeatherBench 2 short-range skill, and constant-twin shortcut checks. On held-out 2020 data, reduces the annual climate errors of SFNO and Pangu-Weather by up to 76% and their storm-track variance error by up to 85%, and extends the stable rollout of FourCastNet from 7.9 to 101.6 days, while lowering the mean day-5 RMSE of all three models. Ablations show that the agents' structure keeps gradient-trained modules stable and skilful, whereas generic adapters either diverge or trade short-range skill for stability, and that a closed-form write-back fitted to the short-range target alone is less consistent over the year. Code is available at github.com/AGI-2030/WSP-Weather.",
+  "authors": [
+   "Xiang Zheng",
+   "Ning Xu"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "physics.ao-ph"
+  ],
+  "comment": "27 pages, 10 figures",
+  "first_author": "Xiang Zheng",
+  "pdf_url": "http://arxiv.org/pdf/2612.11187",
+  "primary_category": "cs.LG",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11253": {
+  "abstract": "For a Gaussian random field, all information accessible to two-point statistics is encoded in the power spectrum; radial windows therefore provide alternative projections rather than new physical content. The late-time galaxy field, however, is a discrete sampling of a non-Gaussian density field shaped by nonlinear evolution, tracer bias, mode coupling, and shot noise. Different windows can consequently exhibit different sensitivities to these effects and to cosmological parameters when measurements are compressed into finite data vectors. Using the Hermes algorithm, we perform a generalized full-shape analysis of the real-space two-point correlation function, treating the radial window as a flexible component of the statistic. We consider a finite-width shell, a quasi-Gaussian window, and a cosine-based window. Their predictions are modelled with Gaussian-process emulators trained on the Kun simulation suite, while mock measurements and covariances are derived from the Jiutian simulation. The three windows have distinct Fourier-space responses and yield appreciably different cosmological constraints. Joint analyses further tighten the constraints after inclusion of the full cross-covariance, showing that the windowed statistics are not fully redundant within the adopted sampling and compression scheme. For a finite catalogue and a limited number of radial measurements, combining multiple windows can extract the available two-point clustering information more effectively. This framework has promising applications to reconstructed real-space clustering in upcoming galaxy surveys, provided that reconstruction uncertainties are adequately controlled.",
+  "authors": [
+   "Jiawei Li",
+   "Xin Sun",
+   "Xu Xiao",
+   "Longlong Feng",
+   "Tengpeng Xu",
+   "Xiao-Dong Li",
+   "Weishan Zhu",
+   "Zhao Chen",
+   "Yu Yu"
+  ],
+  "categories": [
+   "astro-ph.CO"
+  ],
+  "comment": "Accepted for publication in MNRAS",
+  "first_author": "Jiawei Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.11253",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Cosmological Constraints from Two-Point Clustering Statistics with Multiple Radial Binning Windows",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11413": {
+  "abstract": "Large-scale remote sensing (RS) foundation model training can consume substantial computational resources before model failures or limits on downstream utility become apparent. We present an in-training evaluation framework that provides periodic checkpoint-level visibility into model behavior throughout training. The framework evaluates intermediate checkpoints, monitors optimization and validation trends across independently seeded runs, and assists with the identification of unstable training behavior. The evaluation pipeline measures representation quality on remote sensing downstream tasks before completion of a full training run. The pipeline features object detection, semantic segmentation, image classification, and reconstruction, including datasets from GEO-Bench, as well as DIOR-R and fMoW. We apply the framework to Vision Transformer models ranging from ViT-B through ViT-G, and to training configurations informed by compute-scaling principles. By coupling training diagnostics with recurring downstream evaluation, the framework helps distinguish promising training configurations from runs that warrant early investigation. This capability supports more informed and efficient comparison of model architectures, token budgets, and dataset choices under data and compute constraints. The proposed approach provides a reusable evaluation capability for improving the reliability, observability, and resource efficiency of remote sensing foundation model development.",
+  "authors": [
+   "Shivangi Sarkar",
+   "Heidys Cabrera",
+   "Charith Wickrema",
+   "Eliza Mace",
+   "Nicole Lape",
+   "Sravya Kotamraju",
+   "Eric Hughes",
+   "Guido Zarrella"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Shivangi Sarkar",
+  "pdf_url": "http://arxiv.org/pdf/2612.11413",
+  "primary_category": "cs.CV",
+  "published": "2026-12-07",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Automated Evaluation Framework for Training Remote Sensing Foundation Models",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11516": {
+  "abstract": "Satellite Image Time Series (SITS) provide rich temporal information for a wide range of remote sensing (RS) applications. Although recent Geospatial Foundation Models (GFMs) have demonstrated strong representation learning capabilities through large-scale self-supervised pretraining, their adaptation to SITS remains challenging due to their limited capability to model temporal content. To address this challenge, in this letter, we introduce a novel backbone-agnostic adaptation framework that extends pretrained GFMs to semantic segmentation of SITS. The proposed framework combines a foundation model branch that uses a lightweight temporal adaptation module to extract transferable spatial and spectral features with a temporal modeling branch that captures long-range dependencies. The complementary features extracted by both branches are integrated through a learnable feature fusion module and jointly optimized during fine-tuning. Due to its modular design, the proposed framework can incorporate different pretrained GFMs that process single-date images or SITS. Extensive experiments on the PASTIS and Sen4AgriNet benchmark datasets using three state-of-the-art GFMs demonstrate that the proposed framework consistently improves segmentation performance across different pretrained backbones, while introducing additional computational overhead. The code of the proposed framework is publicly available at https://git.tu-berlin.de/rsim/gfm-rs.",
+  "authors": [
+   "Jan Philipps",
+   "Barış Büyüktaş",
+   "Begüm Demir"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Accepted at the IEEE Geoscience and Remote Sensing Letters",
+  "first_author": "Jan Philipps",
+  "pdf_url": "http://arxiv.org/pdf/2612.11516",
+  "primary_category": "cs.CV",
+  "published": "2026-12-07",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11600": {
+  "abstract": "Pulsar associations constitute the most numerous class of Galactic TeV sources, with pulsar wind nebulae (PWNe) and pulsar halos playing a crucial role in high-energy astrophysics and being major targets of next-generation Cherenkov observatories. Their formation and evolution is strongly connected to pulsar birth properties and spin-down mechanisms, and it remains unclear whether halos are a common feature of middle-aged pulsars, or a product of a particular subgroup. In order to provide a fast framework to study signatures of pulsar physics on pulsar association populations, we build a population synthesis pipeline to model pulsar wind nebula and halo evolution starting from a stellar population evolved with the code COMPAS. We adopt a dipole spin-down model with exponential field decay for pulsar evolution, and attach it to models for radius and 1-10 TeV luminosity evolution of pulsar wind nebulae and halos. We treat halos with a one-zone diffusion model for radial expansion, and compute the gamma-ray spectrum with GAMERA. We scale the population with the measured Galactic star formation rate and model selection with approximate HAWC and SWGO responses. By comparing population sizes and properties to known sources in the 1-10 TeV band, we find a preference for birth magnetic field intensities between $10^{12}$ and $10^{15}$ G over lower ranges. This preferred model predicts that SWGO should detect about twice as many pulsar associations as HAWC, or roughly as many, for our most pessimistic model. Our analysis demonstrates the feasibility of studying pulsar associations with techniques from fast population synthesis, which could provide a further means to constrain pulsar physics, and to forecast products of future facilities.",
+  "authors": [
+   "L. M. de Sá",
+   "G. Cozzolongo",
+   "T. Wach",
+   "A. M. W. Mitchell"
+  ],
+  "categories": [
+   "astro-ph.HE"
+  ],
+  "comment": "32 pages, 9 figures, 8 tables, submitted to JCAP. Comments welcome",
+  "first_author": "L. M. de Sá",
+  "pdf_url": "http://arxiv.org/pdf/2612.11600",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-07",
+  "tags": [
+   "astrophysics"
+  ],
+  "title": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11637": {
+  "abstract": "Comprehensive Earth System Models (ESMs) take person-millennia to develop and validate, limiting the variety of models available, incorporation of new science, and adaptation to advances in computing. Deep learning neural network models for weather and climate are being developed to speed up these processes, but they have a long way to go before they are trustworthy. Here we demonstrate the creation of a full-fledged physics-based ESM in less than a year by a small team via targeted, systematic use of agentic AI. We demonstrate that this model can produce seasonal forecasts with skill and run times comparable to existing physics-based models. Agentic ESM development cannot replace large modeling teams, but rather relies on and complements their work, greatly expanding the research and education missions that Earth System Modeling can accomplish.",
+  "authors": [
+   "Travis A. O'Brien",
+   "Ben Kravitz",
+   "Paul W. Staten",
+   "David A. Lilien",
+   "Chanh Kieu"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Travis A. O'Brien",
+  "pdf_url": "http://arxiv.org/pdf/2612.11637",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11680": {
+  "abstract": "The discovery of Gaia BH15, a $37\\, M_{\\rm \\odot}$ dormant black hole (BH) with a $0.8\\, M_{\\rm \\odot}$ giant companion, was recently announced by the Gaia Collaboration. We conduct a joint dynamical, chemical, and temporal analysis of the system to determine its origin within the Milky Way. We use the present-day kinematics to compute the Galactic orbit of this BH through the Milky Way with Gala. We find that the orbit is highly radial, has low orbital energy and has a generally halo-like orbit in other kinematics (eccentricity, $e=0.87\\pm0.05$) and action space. For the luminous companion of BH15, a data-driven model trained on SDSS-V DR19 APOGEE stellar parameters and applied to its Gaia RVS spectrum yields [M/H]$= -1.62 \\pm 0.11$, [$α$/M]$= 0.34 \\pm 0.02$, and [(C+N)/M]$ = 0.00 \\pm 0.06$. We infer a minimum age of $11.5$ Gyr for BH15 based on the present-day properties of its stellar companion. From comparing BH15's dynamics, chemistry, and age with known accreted and in-situ Milky Way populations, we find that BH15 is most likely associated with the oldest stellar populations formed in the Milky Way, the in-situ proto-Galaxy. Future follow-up observations of BH15's stellar companion with high-resolution spectroscopy would provide interesting data to chemically characterize this intriguing system in more detail.",
+  "authors": [
+   "Tom Wagg",
+   "Danny Horta",
+   "Adrian M. Price-Whelan",
+   "Andrew R. Casey",
+   "Alexander Ji",
+   "Vedant Chandra"
+  ],
+  "categories": [
+   "astro-ph.GA",
+   "astro-ph.HE",
+   "astro-ph.SR"
+  ],
+  "comment": "11 pages, 3 figures, comments very welcome! Submitted to ApJ Letters",
+  "first_author": "Tom Wagg",
+  "pdf_url": "http://arxiv.org/pdf/2612.11680",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11708": {
+  "abstract": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure and computational cost remain open problems for future detectors, and by the observation that a BBH population model defines a Bayesian network on a directed acyclic graph (DAG). We prove that, under regularity conditions, hierarchical Bayesian inference of a BBH population with selection effects admits an exact spectral representation: the posterior factors through a spectral embedding, an explicit bijection maps it to a spectral posterior, hyperparameter values are indistinguishable by the data exactly when their spectral coordinates coincide, and the singular values measure the information carried by the data. This opens a new direction in the mathematics of Bayesian networks and provides a new way to do BBH population inference. Population models differ either by their CPDs on a fixed DAG (Level A) or by the DAG itself (Level B), and eliminating the per-event microphysics of population-synthesis models yields a subalgebra of their operator algebra. We present, to our knowledge, the first comprehensive classification of BBH population models, from parametric to population-synthesis models, and we show that formation-channel fractions are spectral coordinates whose identifiability and information content are set by the singular values of the forward operator, including when such fractions cannot be distinguished by the data. Numerical applications to BBH catalogs are deferred to a companion paper.",
+  "authors": [
+   "Nathan Steinle",
+   "Aaron Rossi",
+   "Pablo Misael Contreras Barron",
+   "Margherita Maria Ferrari",
+   "Samar Safi-Harb"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.CO",
+   "gr-qc",
+   "math-ph",
+   "math.FA",
+   "math.OA"
+  ],
+  "comment": null,
+  "first_author": "Nathan Steinle",
+  "pdf_url": "http://arxiv.org/pdf/2612.11708",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-07",
+  "tags": [
+   "bayesian-inference"
+  ],
+  "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-07"
  }
 }

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">746 papers</span>
+  <span class="paper-count">741 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4460,35 +4460,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12402.html">DeepVekua: Geometric-Spectral Representation Learning for Physics-Informed Fields</a></div></td>
 <td>Vladimer Khasia</td>
 <td><a href="http://arxiv.org/abs/2512.12402">2512.12402</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04822.html">M2NO: An Efficient Multi-Resolution Operator Framework for Dynamic Multi-Scale PDE Solvers</a></div></td>
-<td>Zhihao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04822">2406.04822</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.19452.html">Geometry-Informed Neural Operator Transformer</a></div></td>
-<td>Qibang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2504.19452">2504.19452</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.00731.html">iPINNER: An Iterative Physics-Informed Neural Network with Ensemble Kalman Filter</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Binghang Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2506.00731">2506.00731</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.01492.html">On the optimality of dimension truncation error rates for a class of parametric partial differential equations</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Philipp A. Guth et al.</td>
-<td><a href="http://arxiv.org/abs/2511.01492">2511.01492</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12001.html">HWF-PIKAN: A Multi-Resolution Hybrid Wavelet-Fourier Physics-Informed Kolmogorov-Arnold Network for solving Collisionless Boltzmann Equation</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Mohammad E. Heravifard et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12001">2512.12001</a></td>
 </tr>
 </tbody></table>

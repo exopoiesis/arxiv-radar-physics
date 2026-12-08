@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>schr-dinger-equation — 90d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="schr-dinger-equation-7d.html">7d</a> <a href="schr-dinger-equation-30d.html">30d</a> <strong>90d</strong> <a href="schr-dinger-equation-360d.html">360d</a> <a href="schr-dinger-equation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.07013.html">A numerical and efficient model for thermo-field electron emission calculations</a></div></td>
 <td>Salvador Barranco Cárceles et al.</td>
 <td><a href="http://arxiv.org/abs/2610.07013">2610.07013</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09047.html">Bottomonium suppression with a machine-learning-informed Debye mass</a></div></td>
-<td>Ajaharul Islam et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09047">2609.09047</a></td>
 </tr>
 </tbody></table>

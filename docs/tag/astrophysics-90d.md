@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11600.html">Generating a synthetic population of gamma-ray pulsar wind nebulae and halos</a></div></td>
+<td>L. M. de Sá et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11600">2612.11600</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04532.html">ContrAst: Factorized Representation Learning for Multimodal Astronomical Data</a></div></td>
 <td>Radha Mastandrea et al.</td>
@@ -182,11 +188,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13301.html">Astrophysics in the Era of Artificial Intelligence powered by Large Language Models</a></div></td>
 <td>A. R. Rao</td>
 <td><a href="http://arxiv.org/abs/2609.13301">2609.13301</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09102.html">TILING I: Field-level Bayesian reconstruction of cosmological initial conditions during the epoch of reionization</a></div><div class="paper-tags"><a href="cosmology-90d.html">cosmology</a></div></td>
-<td>Nikolaos Triantafyllou et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09102">2609.09102</a></td>
 </tr>
 </tbody></table>

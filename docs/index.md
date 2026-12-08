@@ -5,15 +5,141 @@ title: "Physics arxiv-radar"
 
 # Physics arxiv-radar
 
-_Updated 2026-12-07._
+_Updated 2026-12-08._
 
-**21522** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**21544** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10394.html">PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</a></div><div class="paper-tags"><a href="tag/dark-matter-30d.html">dark-matter</a></div></td>
+<td> PhyTS Collaboration et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10394">2612.10394</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10599.html">DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
+<td>Yuhang Yan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10599">2612.10599</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10627.html">Enhanced Background Rejection and Direction Reconstruction for LHAASO-WCDA Using Physics-Guided Deep Learning</a></div></td>
+<td>Bingke Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10627">2612.10627</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10974.html">Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
+<td>Nischal Singh</td>
+<td><a href="http://arxiv.org/abs/2612.10974">2612.10974</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11057.html">DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model</a></div></td>
+<td>Haixia Xiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11057">2612.11057</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11187.html">Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs</a></div></td>
+<td>Xiang Zheng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11187">2612.11187</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11253.html">Cosmological Constraints from Two-Point Clustering Statistics with Multiple Radial Binning Windows</a></div></td>
+<td>Jiawei Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11253">2612.11253</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11413.html">Automated Evaluation Framework for Training Remote Sensing Foundation Models</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
+<td>Shivangi Sarkar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11413">2612.11413</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11516.html">Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
+<td>Jan Philipps et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11516">2612.11516</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11600.html">Generating a synthetic population of gamma-ray pulsar wind nebulae and halos</a></div><div class="paper-tags"><a href="tag/astrophysics-30d.html">astrophysics</a></div></td>
+<td>L. M. de Sá et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11600">2612.11600</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11637.html">A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year</a></div></td>
+<td>Travis A. O&#x27;Brien et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11637">2612.11637</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11680.html">Gaia BH15: an ancient, massive, proto-Milky Way black hole</a></div></td>
+<td>Tom Wagg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11680">2612.11680</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11708.html">Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification</a></div><div class="paper-tags"><a href="tag/bayesian-inference-30d.html">bayesian-inference</a></div></td>
+<td>Nathan Steinle et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11708">2612.11708</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09432.html">Test-time steering of AI models to out-of-distribution gray-swan extremes</a></div></td>
+<td>Moein Darman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09432">2612.09432</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09470.html">A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation</a></div></td>
+<td>Chunhui Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09470">2612.09470</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09865.html">High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill</a></div></td>
+<td>Jia-Rui Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09865">2612.09865</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10020.html">Measurement of the antiproton yields from $190\,\mathrm{GeV}/c$ proton collisions in a liquid $^4$He target with the AMBER experiment</a></div><div class="paper-tags"><a href="tag/dark-matter-30d.html">dark-matter</a></div></td>
+<td> The AMBER Collaboration et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10020">2612.10020</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10087.html">Reversing the Roles of Signal and Noise: Modeling Noise in Astronomical Images without Paired Data</a></div></td>
+<td>Drew Tufto et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10087">2612.10087</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08463.html">A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test</a></div><div class="paper-tags"><a href="tag/weather-forecasting-30d.html">weather-forecasting</a></div></td>
+<td>William Yik et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08463">2612.08463</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08722.html">Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves</a></div><div class="paper-tags"><a href="tag/gravitational-waves-30d.html">gravitational-waves</a></div></td>
+<td>Yong-Jia Huang</td>
+<td><a href="http://arxiv.org/abs/2612.08722">2612.08722</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08729.html">A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa</a></div></td>
+<td>Rogers Mukiibi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08729">2612.08729</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06659.html">Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching</a></div><div class="paper-tags"><a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
@@ -67,131 +193,5 @@ _Updated 2026-12-07._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06822.html">LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks</a></div></td>
 <td>Fengxu Yang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06822">2612.06822</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06876.html">A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations</a></div><div class="paper-tags"><a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Santiago Badia et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06876">2612.06876</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07002.html">The verifying reference decides which weather ensemble looks calibrated for warm extremes</a></div></td>
-<td>Mohammad G. Torghabeh et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07002">2612.07002</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07070.html">Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</a></div><div class="paper-tags"><a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
-<td>Bai Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07070">2612.07070</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07111.html">Barycentric DeepONet for Regression with Functional Predictors and Metric-Space-Valued Functional Responses</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a></div></td>
-<td>Wenhao Yuan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07111">2612.07111</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07217.html">RaDiGen: Radar Data Generation via Multi-Channel Conditional Diffusion</a></div></td>
-<td>Anming Bai et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07217">2612.07217</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07252.html">Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins</a></div><div class="paper-tags"><a href="tag/diffusion-models-30d.html">diffusion-models</a></div></td>
-<td>Francesco Calvanese et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07252">2612.07252</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07328.html">Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods</a></div></td>
-<td>Gérôme Andry et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07328">2612.07328</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07341.html">Exploring AI Methods from Equation Discovery for Characterizing Drop Friction</a></div><div class="paper-tags"><a href="tag/equation-discovery-30d.html">equation-discovery</a></div></td>
-<td>Jannis Brugger et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07341">2612.07341</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07394.html">Where local geometry matters: a curvature-gated neighbourhood switch for transformer neural operators on complex geometries</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
-<td>Zhihui Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07394">2612.07394</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07495.html">Just-in-Time Physics Adaptation: Regime-Adaptive PINNs</a></div><div class="paper-tags"><a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Lefei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07495">2612.07495</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07547.html">Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
-<td>Pranav Nagendra Bykampadi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07547">2612.07547</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07610.html">Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost</a></div><div class="paper-tags"><a href="tag/dynamical-systems-30d.html">dynamical-systems</a></div></td>
-<td>Joel Steinegger et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07610">2612.07610</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07616.html">HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier</a></div><div class="paper-tags"><a href="tag/ai4science-30d.html">ai4science</a></div></td>
-<td>Zihan Wang</td>
-<td><a href="http://arxiv.org/abs/2612.07616">2612.07616</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07667.html">Chromatic Gibbs Sampling for Long-Range Data Assimilation</a></div><div class="paper-tags"><a href="tag/data-assimilation-30d.html">data-assimilation</a></div></td>
-<td>Fanny Bodart et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07667">2612.07667</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07683.html">Equivalent-Medium Approach to Inverse Obstacle Scattering with a Single Incident Wave</a></div></td>
-<td>Siya Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07683">2612.07683</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07719.html">Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
-<td>Luis Marchante Arjona et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07719">2612.07719</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07744.html">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</a></div><div class="paper-tags"><a href="tag/scientific-discovery-30d.html">scientific-discovery</a></div></td>
-<td>Adrien Goldszal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07744">2612.07744</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07765.html">Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction</a></div></td>
-<td>Gyujun Jeong et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07765">2612.07765</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07781.html">Electron Density as an Inductive Bias for Molecular Representation Learning</a></div><div class="paper-tags"><a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/inductive-bias-30d.html">inductive-bias</a></div></td>
-<td>Ellis Baker et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07781">2612.07781</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07839.html">Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a> · <a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Cindy Xiangrui Kong et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07839">2612.07839</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07850.html">Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
-<td>Patrick N. Hadinata et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07850">2612.07850</a></td>
 </tr>
 </tbody></table>

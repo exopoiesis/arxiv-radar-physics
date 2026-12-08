@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dark-matter — all</h1>
-  <span class="paper-count">376 papers</span>
+  <span class="paper-count">378 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <a href="dark-matter-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10394.html">PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</a></div></td>
+<td> PhyTS Collaboration et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10394">2612.10394</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10020.html">Measurement of the antiproton yields from $190\,\mathrm{GeV}/c$ proton collisions in a liquid $^4$He target with the AMBER experiment</a></div></td>
+<td> The AMBER Collaboration et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10020">2612.10020</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03222.html">Effective-model approach to exotic heating with the 21-cm power spectrum</a></div><div class="paper-tags"><a href="particle-physics-all.html">particle-physics</a></div></td>

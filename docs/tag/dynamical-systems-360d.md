@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">636 papers</span>
+  <span class="paper-count">634 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3818,17 +3818,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.17547.html">Edge of Many-Body Quantum Chaos in Quantum Reservoir Computing</a></div></td>
 <td>Kaito Kobayashi et al.</td>
 <td><a href="http://arxiv.org/abs/2506.17547">2506.17547</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.14073.html">Convex computation of regions of attraction from data using Sums-of-Squares programming</a></div></td>
-<td>Oumayma Khattabi et al.</td>
-<td><a href="http://arxiv.org/abs/2507.14073">2507.14073</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11750.html">LUCID: Learning-Enabled Uncertainty-Aware Certification of Stochastic Dynamical Systems</a></div></td>
-<td>Ernesto Casablanca et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11750">2512.11750</a></td>
 </tr>
 </tbody></table>

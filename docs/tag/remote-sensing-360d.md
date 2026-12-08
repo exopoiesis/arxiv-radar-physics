@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">458 papers</span>
+  <span class="paper-count">462 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10599.html">DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing</a></div></td>
+<td>Yuhang Yan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10599">2612.10599</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10974.html">Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR</a></div></td>
+<td>Nischal Singh</td>
+<td><a href="http://arxiv.org/abs/2612.10974">2612.10974</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11413.html">Automated Evaluation Framework for Training Remote Sensing Foundation Models</a></div></td>
+<td>Shivangi Sarkar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11413">2612.11413</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11516.html">Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series</a></div></td>
+<td>Jan Philipps et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11516">2612.11516</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07719.html">Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction</a></div></td>

@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08463.html">A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test</a></div></td>
+<td>William Yik et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08463">2612.08463</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05316.html">Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
 <td>Erik Jansson et al.</td>
@@ -68,11 +74,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15266.html">DaYu-TC: a global-regional nested AI system for tropical cyclone forecasting</a></div></td>
 <td>Runzepu Hou et al.</td>
 <td><a href="http://arxiv.org/abs/2611.15266">2611.15266</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10861.html">SWXAI: A Unified Multimodal Explainability Library for Space Weather Forecasting and Heliophysics</a></div><div class="paper-tags"><a href="scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
-<td>Benedict Antonio Mervyn et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10861">2611.10861</a></td>
 </tr>
 </tbody></table>

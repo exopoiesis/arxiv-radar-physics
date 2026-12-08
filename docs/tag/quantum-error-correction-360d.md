@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-error-correction — 360d</h1>
-  <span class="paper-count">48 papers</span>
+  <span class="paper-count">47 papers</span>
   <nav class="window-nav"><a href="quantum-error-correction-7d.html">7d</a> <a href="quantum-error-correction-30d.html">30d</a> <a href="quantum-error-correction-90d.html">90d</a> <strong>360d</strong> <a href="quantum-error-correction-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -296,11 +296,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14543.html">Physics-Informed Neural Networks with Adaptive Constraints for Multi-Qubit Quantum Tomography</a></div></td>
 <td>Changchun Feng et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14543">2512.14543</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11307.html">QGEC : Quantum Golay Code Error Correction</a></div></td>
-<td>Hideo Mukai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11307">2512.11307</a></td>
 </tr>
 </tbody></table>

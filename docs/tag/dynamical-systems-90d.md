@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dynamical-systems — 90d</h1>
-  <span class="paper-count">107 papers</span>
+  <span class="paper-count">104 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <strong>90d</strong> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -638,23 +638,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09739.html">Dynamics Creation through Neural Dynamical Transfer Learning</a></div></td>
 <td>He Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2609.09739">2609.09739</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08740.html">PAC-Bayesian Bounds for Learning Partially Observed Stochastic Linear Time-Invariant State-Space Systems with Inputs and Sub-Gaussian Noise</a></div></td>
-<td>Mihaly Petreczky et al.</td>
-<td><a href="http://arxiv.org/abs/2609.08740">2609.08740</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09116.html">When Does Scale-Invariant Optimization Become Unstable? An Exact Schedule Law with Weight Decay</a></div></td>
-<td>Hasan Amin et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09116">2609.09116</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09434.html">Tensor-Train Weak SINDy: Identifying High-Dimensional Nonlinear Dynamics</a></div></td>
-<td>Will Houser et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09434">2609.09434</a></td>
 </tr>
 </tbody></table>

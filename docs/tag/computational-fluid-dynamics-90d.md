@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>computational-fluid-dynamics — 90d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="computational-fluid-dynamics-7d.html">7d</a> <a href="computational-fluid-dynamics-30d.html">30d</a> <strong>90d</strong> <a href="computational-fluid-dynamics-360d.html">360d</a> <a href="computational-fluid-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12770.html">Duet: Physics-Inspired Dual-Stream Recurrent Learning for Coupled Pressure-Velocity Fields</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a></div></td>
+<td>Xigui Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12770">2612.12770</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13489.html">Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes</a></div><div class="paper-tags"><a href="operator-learning-90d.html">operator-learning</a> · <a href="variational-quantum-algorithms-90d.html">variational-quantum-algorithms</a></div></td>
+<td>Sergio Bengoechea et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13489">2612.13489</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11151.html">Multiobjective Aerodynamic DesignOptimization Across Operating Conditions with Decoupled Evaluations</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a> · <a href="rans-90d.html">rans</a></div></td>
+<td>Peter Bachman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11151">2612.11151</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11233.html">Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a></div></td>
+<td>Alankar Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11233">2612.11233</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09377.html">Geometry-Conditioned Anchored-Branched Transformers for Multi-Field Pipe-Flow Surrogate Modeling</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a></div></td>
+<td>Yi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09377">2612.09377</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35835.html">Inductive and learning biases of a geometry- and physics-encoded Fourier neural operator for turbulent airfoil flow prediction from sparse data</a></div></td>
@@ -194,11 +224,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15104.html">Physics Informed Neural Network model for the dynamical study of Abdominal Aortic Aneurysm</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a> · <a href="pinns-90d.html">pinns</a></div></td>
 <td>Adrián Robles Arques et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15104">2609.15104</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09711.html">VFNet: Multi-View Spatio-Temporal Model for Void Fraction Estimation in Gas-Liquid Two-Phase Flow</a></div><div class="paper-tags"><a href="cfd-90d.html">cfd</a></div></td>
-<td>Md Adnan Faisal Hossain et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09711">2609.09711</a></td>
 </tr>
 </tbody></table>

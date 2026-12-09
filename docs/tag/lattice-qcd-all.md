@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>lattice-qcd — all</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">64 papers</span>
   <nav class="window-nav"><a href="lattice-qcd-7d.html">7d</a> <a href="lattice-qcd-30d.html">30d</a> <a href="lattice-qcd-90d.html">90d</a> <a href="lattice-qcd-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07954.html">Transverse momentum dependent distributions: phenomenology</a></div></td>
+<td>Alexei Prokudin</td>
+<td><a href="http://arxiv.org/abs/2612.07954">2612.07954</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13117.html">Reconstruction of pion polarizabilities in lattice QCD with machine learning</a></div></td>

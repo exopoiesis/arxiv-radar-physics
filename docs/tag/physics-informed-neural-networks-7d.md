@@ -16,6 +16,30 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11428.html">Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
+<td>Haoyou Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11428">2612.11428</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09340.html">Physics-informed neural networks with fourth-order locally linearized Runge-Kutta integration for parameter estimation in nonlinear dynamical systems</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
+<td>Fumikazu Miwakeichi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09340">2612.09340</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08615.html">Adaptive Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a> · <a href="pinns-7d.html">pinns</a></div></td>
+<td>Assaf Zimand et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08615">2612.08615</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08706.html">Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a> · <a href="uncertainty-quantification-7d.html">uncertainty-quantification</a></div></td>
+<td>Yifei Zong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08706">2612.08706</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07547.html">Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers</a></div></td>
 <td>Pranav Nagendra Bykampadi et al.</td>
@@ -38,29 +62,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03349.html">Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a> · <a href="pinns-7d.html">pinns</a></div></td>
 <td>Aina Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.03349">2612.03349</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00845.html">Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Brandon Cerón Vega et al.</td>
-<td><a href="http://arxiv.org/abs/2612.00845">2612.00845</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00900.html">A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Congying Chang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.00900">2612.00900</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01432.html">A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a> · <a href="rom-7d.html">rom</a></div></td>
-<td>Hassaan Idrees et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01432">2612.01432</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02184.html">Ultra-weak separable physics-informed neural networks</a></div></td>
-<td>Bruno Jacob et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02184">2612.02184</a></td>
 </tr>
 </tbody></table>

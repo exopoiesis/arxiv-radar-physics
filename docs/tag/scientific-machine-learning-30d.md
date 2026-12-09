@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09571.html">Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a> · <a href="operator-learning-30d.html">operator-learning</a> · <a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Bingcheng Hu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09571">2612.09571</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04178.html">Stepwise Benchmarking on Real-World, Data-Scarce Groundwater Problems</a></div></td>
 <td>Julia Pelzer et al.</td>
@@ -56,11 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23321.html">Error Analysis of Deep Learning</a></div></td>
 <td>Yuling Jiao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23321">2611.23321</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11252.html">ALETHEIA: A Multi-Frequency Eddy Current Pulsed Thermography Dataset for Neural Operator Learning in Nondestructive Testing</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a> · <a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Changbin Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2611.11252">2611.11252</a></td>
 </tr>
 </tbody></table>

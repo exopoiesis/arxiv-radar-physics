@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">462 papers</span>
+  <span class="paper-count">460 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12318.html">Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</a></div></td>
+<td>Siddharth Sachdeva et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12318">2612.12318</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13625.html">FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning</a></div></td>
+<td>Yunqi Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13625">2612.13625</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10599.html">DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing</a></div></td>
@@ -2762,29 +2774,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12941.html">UAGLNet: Uncertainty-Aggregated Global-Local Fusion Network with Cooperative CNN-Transformer for Building Extraction</a></div></td>
 <td>Siyuan Yao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12941">2512.12941</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.05444.html">U-NetMN and SegNetMN: Modified U-Net and SegNet models for bimodal SAR image segmentation</a></div></td>
-<td>Marwane Kzadri et al.</td>
-<td><a href="http://arxiv.org/abs/2506.05444">2506.05444</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.07935.html">DiffRegCD: Integrated Registration and Change Detection with Diffusion Features</a></div></td>
-<td>Seyedehanita Madani et al.</td>
-<td><a href="http://arxiv.org/abs/2511.07935">2511.07935</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09817.html">Geospatial Soil Quality Analysis: A Roadmap for Integrated Systems</a></div></td>
-<td>Habiba Ben Abderrahmane et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09817">2512.09817</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12142.html">MeltwaterBench: Deep learning for spatiotemporal downscaling of surface meltwater</a></div></td>
-<td>Björn Lütjens et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12142">2512.12142</a></td>
 </tr>
 </tbody></table>

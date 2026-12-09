@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>remote-sensing — 90d</h1>
-  <span class="paper-count">76 papers</span>
+  <span class="paper-count">77 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <strong>90d</strong> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12318.html">Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</a></div></td>
+<td>Siddharth Sachdeva et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12318">2612.12318</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13625.html">FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning</a></div></td>
+<td>Yunqi Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13625">2612.13625</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10599.html">DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing</a></div></td>
@@ -464,11 +476,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13332.html">Global-Local Contextual Progressive Expansion Network for Martian Landslide Segmentation in Multimodal Remote Sensing Imagery</a></div></td>
 <td>Leo Thomas Ramos et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13332">2609.13332</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10156.html">ScopeMamba-YOLO: Widening the Perceptual Scope Inward and Outward for Small Object Detection in Remote Sensing Imagery</a></div></td>
-<td>Junjie Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10156">2609.10156</a></td>
 </tr>
 </tbody></table>

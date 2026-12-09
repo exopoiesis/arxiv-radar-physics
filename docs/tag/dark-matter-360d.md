@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dark-matter — 360d</h1>
-  <span class="paper-count">164 papers</span>
+  <span class="paper-count">165 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <strong>360d</strong> <a href="dark-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13657.html">Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders</a></div></td>
+<td>Yong Sheng Koay et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13657">2612.13657</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10394.html">PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</a></div></td>
 <td> PhyTS Collaboration et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10394">2612.10394</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11993.html">Modeling the accidental coincidence background for low-energy nuclear-recoil searches with the LUX-ZEPLIN experiment</a></div></td>
+<td>Ruben Coronel et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11993">2612.11993</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>
@@ -992,11 +1004,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13574.html">Fermionic versus Bosonic Dark Matter in Neutron Stars: A Bayesian Study with Multi-Density Constraints</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
 <td>Payaswinee Arvikar et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13574">2512.13574</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12272.html">Accurate de novo sequencing of the modified proteome with OmniNovo</a></div></td>
-<td>Yuhan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12272">2512.12272</a></td>
 </tr>
 </tbody></table>

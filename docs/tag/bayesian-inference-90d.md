@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>bayesian-inference — 90d</h1>
-  <span class="paper-count">77 papers</span>
+  <span class="paper-count">78 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <strong>90d</strong> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13556.html">Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System</a></div></td>
+<td>Daniel Williams et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13556">2612.13556</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10784.html">Simultaneous multipath estimation and physical cluster identification for distributed MIMO channel characterization</a></div></td>
+<td>Yingjie Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10784">2612.10784</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11708.html">Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification</a></div></td>
@@ -470,11 +482,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12061.html">BAQARO: Tracing Stochastic Black Hole Growth Histories and Quasar Lightcurves in a Cosmological Context</a></div><div class="paper-tags"><a href="black-holes-90d.html">black-holes</a></div></td>
 <td>Elia Pizzati et al.</td>
 <td><a href="http://arxiv.org/abs/2609.12061">2609.12061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10080.html">Stochastic Lanczos Quadrature for Computational Uncertainty in Linear Algebra</a></div></td>
-<td>Hassan Fifen et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10080">2609.10080</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>vqe — 30d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><a href="vqe-7d.html">7d</a> <strong>30d</strong> <a href="vqe-90d.html">90d</a> <a href="vqe-360d.html">360d</a> <a href="vqe-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22118.html">Variational Relevance-Informed Sparsification of Term Measurements for Variational Quantum Algorithms</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-30d.html">variational-quantum-algorithms</a></div></td>
 <td>Yifeng Peng et al.</td>
 <td><a href="http://arxiv.org/abs/2611.22118">2611.22118</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21663.html">Multicore Quantum Architecture for Scalable and Energy-Aware Green IoT Computing</a></div><div class="paper-tags"><a href="qaoa-30d.html">qaoa</a></div></td>
-<td>Seham Al Abdul Wahid et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21663">2611.21663</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>diffusion-models — all</h1>
-  <span class="paper-count">1022 papers</span>
+  <span class="paper-count">1028 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13490.html">Approximate Bayesian inversion of geophysical data using flow maps</a></div><div class="paper-tags"><a href="seismic-inversion-all.html">seismic-inversion</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
+<td>Lin Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13490">2612.13490</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10992.html">PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion</a></div></td>
+<td>Dohun Lim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10992">2612.10992</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11920.html">Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models</a></div></td>
+<td>Federico Melis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11920">2612.11920</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12040.html">Kinodynamic Motion Diffusion via Temporal-Difference Learning</a></div></td>
+<td>Firas Al-Hafez et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12040">2612.12040</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10004.html">DiffOps: Efficiently Solving Diffusion Inverse Problems with Operator-Aware Optimization</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a></div></td>
+<td>Hao Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10004">2612.10004</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07252.html">Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins</a></div></td>
@@ -50,6 +80,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02062.html">Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models</a></div><div class="paper-tags"><a href="phase-transitions-all.html">phase-transitions</a></div></td>
 <td>McKinley K. Paul</td>
 <td><a href="http://arxiv.org/abs/2612.02062">2612.02062</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div></td>
+<td>Tai Dang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11813">2612.11813</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-27</td>

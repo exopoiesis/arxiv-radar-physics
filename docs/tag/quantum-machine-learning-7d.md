@@ -16,27 +16,27 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10469.html">Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-7d.html">qml</a></div></td>
+<td>Arturo Loaiza-Bonilla et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10469">2612.10469</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11949.html">Gate-Level Permutation-Protected DFS Logical Computation</a></div></td>
+<td>Richard D. P. East et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11949">2612.11949</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06245.html">Interpretability in Quantum Machine Learning</a></div></td>
 <td>Michael Montgomery et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06245">2612.06245</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01114.html">KQT-Med: Medical Question Answering via Knowledge Quantum Transformers</a></div></td>
-<td>Peng Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01114">2612.01114</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01141.html">LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026</a></div></td>
-<td>Sebastian Senge</td>
-<td><a href="http://arxiv.org/abs/2612.01141">2612.01141</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02666.html">Adaptive Quantum Kernels for Small-Data Classification</a></div></td>
-<td>Dario Melegari et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02666">2612.02666</a></td>
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06503.html">Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding</a></div></td>
+<td>Rana Saad et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06503">2612.06503</a></td>
 </tr>
 </tbody></table>

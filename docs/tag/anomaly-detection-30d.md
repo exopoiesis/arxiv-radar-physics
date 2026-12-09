@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>anomaly-detection — 30d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <strong>30d</strong> <a href="anomaly-detection-90d.html">90d</a> <a href="anomaly-detection-360d.html">360d</a> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,28 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11664.html">PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection</a></div></td>
+<td>Jayanth Shreekumar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11664">2612.11664</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05082.html">LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors</a></div></td>
 <td>Ziqi Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05082">2612.05082</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06478.html">O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding</a></div></td>
+<td>Qi Long et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06478">2612.06478</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06583.html">CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving</a></div></td>
+<td>Konstantin Kirchheim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06583">2612.06583</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>

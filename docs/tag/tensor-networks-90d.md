@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12603.html">Quantum-inspired media data processing</a></div></td>
+<td>Daniel J. Spencer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12603">2612.12603</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31867.html">A machine learning architecture for scaling of holographic quantum circuits</a></div></td>
 <td>Cliff Sun et al.</td>
@@ -62,11 +68,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13057.html">Benign Loss Landscapes Can Coexist with Worst-Case Hardness</a></div></td>
 <td>Zach Furman et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13057">2609.13057</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09718.html">Enhancing Pauli Correlation Encoding for quantum optimization via systematic expressivity analysis</a></div></td>
-<td>Riku Usuki et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09718">2609.09718</a></td>
 </tr>
 </tbody></table>

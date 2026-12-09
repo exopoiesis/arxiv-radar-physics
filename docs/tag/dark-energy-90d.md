@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12707.html">Simulation-Based Expectation-Maximization with Diffusion Models for Inferring Structured Backgrounds in Astronomical Images</a></div></td>
+<td>Gabriel Alfonso Patron Herrera et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12707">2612.12707</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01044.html">The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)</a></div></td>
 <td>Emma E. Yu et al.</td>
@@ -164,11 +170,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12038.html">Impact of galaxy intrinsic alignments on non-Gaussian weak lensing statistics for modified gravity</a></div><div class="paper-tags"><a href="cosmology-90d.html">cosmology</a></div></td>
 <td>Mehar Chawla et al.</td>
 <td><a href="http://arxiv.org/abs/2609.12038">2609.12038</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10665.html">Aletheia: Emulating the halo mass function with evolution mapping</a></div></td>
-<td>Andrea Fiorilli et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10665">2609.10665</a></td>
 </tr>
 </tbody></table>

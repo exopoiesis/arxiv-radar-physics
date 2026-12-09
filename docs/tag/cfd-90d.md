@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>cfd — 90d</h1>
-  <span class="paper-count">46 papers</span>
+  <span class="paper-count">49 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <a href="cfd-30d.html">30d</a> <strong>90d</strong> <a href="cfd-360d.html">360d</a> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12770.html">Duet: Physics-Inspired Dual-Stream Recurrent Learning for Coupled Pressure-Velocity Fields</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-90d.html">computational-fluid-dynamics</a></div></td>
+<td>Xigui Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12770">2612.12770</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11151.html">Multiobjective Aerodynamic DesignOptimization Across Operating Conditions with Decoupled Evaluations</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-90d.html">computational-fluid-dynamics</a> · <a href="rans-90d.html">rans</a></div></td>
+<td>Peter Bachman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11151">2612.11151</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11233.html">Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-90d.html">computational-fluid-dynamics</a></div></td>
+<td>Alankar Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11233">2612.11233</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09377.html">Geometry-Conditioned Anchored-Branched Transformers for Multi-Field Pipe-Flow Surrogate Modeling</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-90d.html">computational-fluid-dynamics</a></div></td>
+<td>Yi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09377">2612.09377</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09591.html">Improving an Explicit Algebraic Reynolds Stress Model (EARSM)Using Physics Informed Neural Network (PINN) and Neural Network (NN)</a></div></td>
+<td>Lars Davidson</td>
+<td><a href="http://arxiv.org/abs/2612.09591">2612.09591</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36651.html">Multifidelity Graph Neural Networks for 3D Flow Prediction in Aircraft Design Optimization</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-90d.html">computational-fluid-dynamics</a> · <a href="rans-90d.html">rans</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
@@ -278,17 +308,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.11111.html">A Novel Multi-fidelity Surrogate for Turbomachinery Design Optimization</a></div></td>
 <td>Qineng Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.11111">2609.11111</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09711.html">VFNet: Multi-View Spatio-Temporal Model for Void Fraction Estimation in Gas-Liquid Two-Phase Flow</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-90d.html">computational-fluid-dynamics</a></div></td>
-<td>Md Adnan Faisal Hossain et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09711">2609.09711</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09997.html">A Multi-Model Non-Intrusive Reduced-Order Framework for Parametric Erosion Prediction via Kinematic Cross-Moment Compression</a></div></td>
-<td>Animesh Yadav et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09997">2609.09997</a></td>
 </tr>
 </tbody></table>

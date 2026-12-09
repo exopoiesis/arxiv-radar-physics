@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dark-matter — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <a href="dark-matter-360d.html">360d</a> <a href="dark-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13657.html">Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders</a></div></td>
+<td>Yong Sheng Koay et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13657">2612.13657</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10394.html">PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</a></div></td>
 <td> PhyTS Collaboration et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10394">2612.10394</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11993.html">Modeling the accidental coincidence background for low-energy nuclear-recoil searches with the LUX-ZEPLIN experiment</a></div></td>
+<td>Ruben Coronel et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11993">2612.11993</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>
@@ -44,11 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03968.html">Agentic program search for primordial black hole models in single-field inflation</a></div><div class="paper-tags"><a href="cosmology-7d.html">cosmology</a></div></td>
 <td>Ze-Yu Peng et al.</td>
 <td><a href="http://arxiv.org/abs/2612.03968">2612.03968</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02576.html">The DREAMS Mass-Varied Suite: Reconstructing Full-Box Scaling Relations Using only Zoom-in Simulations</a></div><div class="paper-tags"><a href="astrophysics-7d.html">astrophysics</a> · <a href="cosmology-7d.html">cosmology</a></div></td>
-<td>Alex M. Garcia et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02576">2612.02576</a></td>
 </tr>
 </tbody></table>

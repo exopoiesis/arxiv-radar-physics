@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hamiltonian-learning — all</h1>
-  <span class="paper-count">67 papers</span>
+  <span class="paper-count">69 papers</span>
   <nav class="window-nav"><a href="hamiltonian-learning-7d.html">7d</a> <a href="hamiltonian-learning-30d.html">30d</a> <a href="hamiltonian-learning-90d.html">90d</a> <a href="hamiltonian-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10242.html">Learning Structure and Parameters of Periodically Modulated Hamiltonians</a></div></td>
+<td>Chunxia Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10242">2612.10242</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11329.html">Learning from the classical part of quantum echoes</a></div></td>
+<td>Namit Anand et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11329">2612.11329</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16832.html">Certifying Majorana persistence through Hamiltonian learning from boundary measurements</a></div></td>

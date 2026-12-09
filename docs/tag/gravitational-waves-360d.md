@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gravitational-waves — 360d</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">62 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <a href="gravitational-waves-90d.html">90d</a> <strong>360d</strong> <a href="gravitational-waves-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -386,11 +386,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14650.html">Search for Gravitational Wave Memory in PPTA and EPTA Data: A Complete Signal Model</a></div></td>
 <td>Sharon Mary Tomson et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14650">2512.14650</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12399.html">Hybrid algorithm combining matched filtering and convolutional neural networks for searching gravitational waves from binary black hole mergers</a></div></td>
-<td>Takahiro S. Yamamoto et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12399">2512.12399</a></td>
 </tr>
 </tbody></table>

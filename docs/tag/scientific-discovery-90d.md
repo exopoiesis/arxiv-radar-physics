@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>scientific-discovery — 90d</h1>
-  <span class="paper-count">103 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <strong>90d</strong> <a href="scientific-discovery-360d.html">360d</a> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11203.html">A Task-Level Analysis of Terminal-Bench-Science</a></div></td>
+<td>Jiahao Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11203">2612.11203</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12532.html">MOSAIC: Mars-Oriented Semantic Adaptive Image Compression Transmission via Feature Calibration</a></div></td>
+<td>Junjie Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12532">2612.12532</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13458.html">Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC</a></div><div class="paper-tags"><a href="ai4science-90d.html">ai4science</a></div></td>
+<td>Yiyi Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13458">2612.13458</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09490.html">AI Scientists&#x27; Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery</a></div></td>
+<td>Gan Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09490">2612.09490</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08735.html">When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization</a></div></td>
+<td>Sukwon Yun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08735">2612.08735</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09154.html">Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories</a></div></td>
+<td>Sergei V. Kalinin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09154">2612.09154</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07744.html">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</a></div></td>
@@ -626,11 +662,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.11042.html">T1: Terminal Agent Reinforcement Learning for Long-Horizon Tasks</a></div></td>
 <td>Junyao Yang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.11042">2609.11042</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10109.html">Enabling New Discoveries with Machine Learning</a></div><div class="paper-tags"><a href="anomaly-detection-90d.html">anomaly-detection</a></div></td>
-<td>Michelle Lochner</td>
-<td><a href="http://arxiv.org/abs/2609.10109">2609.10109</a></td>
 </tr>
 </tbody></table>

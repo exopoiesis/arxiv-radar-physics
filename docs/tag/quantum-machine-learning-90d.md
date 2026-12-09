@@ -16,10 +16,28 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10469.html">Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-90d.html">qml</a></div></td>
+<td>Arturo Loaiza-Bonilla et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10469">2612.10469</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11949.html">Gate-Level Permutation-Protected DFS Logical Computation</a></div></td>
+<td>Richard D. P. East et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11949">2612.11949</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06245.html">Interpretability in Quantum Machine Learning</a></div></td>
 <td>Michael Montgomery et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06245">2612.06245</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06503.html">Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding</a></div></td>
+<td>Rana Saad et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06503">2612.06503</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>
@@ -572,23 +590,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.11333.html">Quantum Random Access Memory Implementation Using Photon-Photon Interaction in Rydberg Atomic Ensemble</a></div></td>
 <td>Avirup Chakraborty et al.</td>
 <td><a href="http://arxiv.org/abs/2609.11333">2609.11333</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05702.html">Characterizing Privacy Risks of Quantum Machine Learning with Emergent Quantum-Native Access</a></div><div class="paper-tags"><a href="qml-90d.html">qml</a></div></td>
-<td>Liou Tang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.05702">2609.05702</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10089.html">Hybrid Quantum-Classical NLP Classification with Compact Semantic Representations: An Experimental Analysis of Representation Compression</a></div><div class="paper-tags"><a href="qml-90d.html">qml</a></div></td>
-<td>Ali Hassan et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10089">2609.10089</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10729.html">A Quantum-Inspired Dequantization Method for Diagonally Weighted Matrix Functions: Application to Learning with Optimized Random Features</a></div></td>
-<td>Natsuto Isogai et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10729">2609.10729</a></td>
 </tr>
 </tbody></table>

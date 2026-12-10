@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03968.html">Agentic program search for primordial black hole models in single-field inflation</a></div><div class="paper-tags"><a href="dark-matter-7d.html">dark-matter</a></div></td>
-<td>Ze-Yu Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03968">2612.03968</a></td>
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15432.html">Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing</a></div></td>
+<td>Despoina Farakou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15432">2612.15432</a></td>
 </tr>
 </tbody></table>

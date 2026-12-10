@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>ai4science — 90d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><a href="ai4science-7d.html">7d</a> <a href="ai4science-30d.html">30d</a> <strong>90d</strong> <a href="ai4science-360d.html">360d</a> <a href="ai4science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,11 +68,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28458.html">Differentiable astrophysics at scale: solving and differentiating ODE ensembles on the GPU</a></div><div class="paper-tags"><a href="black-holes-90d.html">black-holes</a> · <a href="cosmology-90d.html">cosmology</a></div></td>
 <td>A. Spurio Mancini</td>
 <td><a href="http://arxiv.org/abs/2609.28458">2609.28458</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.11117.html">Overview of the NLPCC 2026 Shared Task 11: Agent-Based Experiment Reproduction from Scientific Papers</a></div></td>
-<td>Hanhua Hong et al.</td>
-<td><a href="http://arxiv.org/abs/2609.11117">2609.11117</a></td>
 </tr>
 </tbody></table>

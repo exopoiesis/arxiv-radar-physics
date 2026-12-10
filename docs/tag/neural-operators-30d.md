@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15344.html">Semigroup-Consistent Neural Operators for Long-Horizon Prediction</a></div></td>
+<td>Muhammad Waasif Nadeem et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15344">2612.15344</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12568.html">Resolvent-memory learning for neural operators</a></div></td>
 <td>Zhizhong Zhang et al.</td>
@@ -224,11 +230,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13991.html">Universal Approximation Theorem for Metaplectic Neural Operators</a></div></td>
 <td>Ahmed Abdeljawad et al.</td>
 <td><a href="http://arxiv.org/abs/2611.13991">2611.13991</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11805.html">Operator Learning of Microstructure-Dependent Internal-Variable Models for Inelastic Homogenization: Approximation and Complexity</a></div></td>
-<td>Lianghao Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.11805">2611.11805</a></td>
 </tr>
 </tbody></table>

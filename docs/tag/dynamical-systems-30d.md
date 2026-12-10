@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dynamical-systems — 30d</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <strong>30d</strong> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14356.html">Koopman Flow Maps: Mode Structure for Flow Map Matching</a></div><div class="paper-tags"><a href="inductive-bias-30d.html">inductive-bias</a></div></td>
+<td>Dhruv Shah et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14356">2612.14356</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13356.html">Self-Attention Dynamics in Transformers: An overview from a dynamical systems perspective</a></div></td>
@@ -188,23 +194,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17503.html">Multifidelity Operator Inference for Dynamical Systems</a></div><div class="paper-tags"><a href="rom-30d.html">rom</a></div></td>
 <td>Vignesh Sella et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17503">2611.17503</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11921.html">An Evaluation of Tabular Foundation Models as Training-Free World Models</a></div></td>
-<td>Xian Yeow Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2611.11921">2611.11921</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12156.html">The balance between feature learning and collapse in dynamical systems-based generative models</a></div></td>
-<td>Julian Brandon et al.</td>
-<td><a href="http://arxiv.org/abs/2611.12156">2611.12156</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12401.html">Data-Driven Conservation Laws for Newtonian Systems: Physics-Informed Neural Networks and Eisenhart-Duval Geometry</a></div></td>
-<td>Andronikos Paliathanasis</td>
-<td><a href="http://arxiv.org/abs/2611.12401">2611.12401</a></td>
 </tr>
 </tbody></table>

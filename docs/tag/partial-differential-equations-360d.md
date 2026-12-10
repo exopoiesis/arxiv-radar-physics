@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">746 papers</span>
+  <span class="paper-count">745 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14753.html">Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
+<td>Xinyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14753">2612.14753</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13032.html">Two-level preconditioning with Matrix-free NGOs</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
@@ -4478,17 +4484,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13419.html">Estimating parameters of the diffusion model via asymptotic expansions</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
 <td>Konstantinos Kalimeris et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13419">2512.13419</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.10253.html">PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics</a></div></td>
-<td>Han Wan et al.</td>
-<td><a href="http://arxiv.org/abs/2503.10253">2503.10253</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12666.html">Differentiation methods as a systematic uncertainty source in equation discovery</a></div><div class="paper-tags"><a href="equation-discovery-360d.html">equation-discovery</a></div></td>
-<td>Maria Khilchuk et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12666">2512.12666</a></td>
 </tr>
 </tbody></table>

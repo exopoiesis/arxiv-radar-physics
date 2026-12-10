@@ -22,6 +22,12 @@ current_window: 90d
 <td><a href="http://arxiv.org/abs/2612.13657">2612.13657</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14067.html">Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS</a></div></td>
+<td>Ian DSouza et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14067">2612.14067</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10394.html">PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</a></div></td>
 <td> PhyTS Collaboration et al.</td>
@@ -230,11 +236,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14494.html">NICER neutron stars with dark energy and dark matter: effects on the inferred equation of state</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="dark-energy-90d.html">dark-energy</a> · <a href="particle-physics-90d.html">particle-physics</a></div></td>
 <td>Nathan Rutherford et al.</td>
 <td><a href="http://arxiv.org/abs/2609.14494">2609.14494</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.11692.html">Hunting the Unseen: Deep Learning Analysis for Semi-Visible Jet Tagging</a></div></td>
-<td>Miguel A. Avendaño-Bernal et al.</td>
-<td><a href="http://arxiv.org/abs/2609.11692">2609.11692</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 30d</h1>
-  <span class="paper-count">51 papers</span>
+  <span class="paper-count">49 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <strong>30d</strong> <a href="physics-informed-neural-networks-90d.html">90d</a> <a href="physics-informed-neural-networks-360d.html">360d</a> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14368.html">Universal linear scaling of sub-shock formation in a binary mixture of polyatomic gases: A linear extrapolation approach via shock-fitting PINNs</a></div></td>
+<td>Eisei Mogi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14368">2612.14368</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14753.html">Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="pinns-30d.html">pinns</a></div></td>
+<td>Xinyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14753">2612.14753</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11428.html">Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
@@ -296,29 +308,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14240.html">Beyond Accuracy: Physics-Informed Evaluation of ANN-based Power Flow Solvers under System Shift</a></div></td>
 <td>Dong Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.14240">2611.14240</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11905.html">On the Global Convergence of Stochastic Adam for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Yihang Gao</td>
-<td><a href="http://arxiv.org/abs/2611.11905">2611.11905</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12424.html">Physics-informed neural networks in the small-data regime: A controlled comparison with classical PDE surrogates</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Kirill Katsuba et al.</td>
-<td><a href="http://arxiv.org/abs/2611.12424">2611.12424</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13231.html">Block-Sparse Gauss-Newton Optimization of Finite Basis Physics-Informed Neural Networks: Sparse Automatic Differentiation Approach</a></div></td>
-<td>Denis Korolev et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13231">2611.13231</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13340.html">Modal-Augmented Chebyshev Physics-Informed Kolmogorov-Arnold Networks for Power Systems</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Komeil Nosrati et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13340">2611.13340</a></td>
 </tr>
 </tbody></table>

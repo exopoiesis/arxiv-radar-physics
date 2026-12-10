@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>diffusion-models — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,11 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06380.html">Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding</a></div></td>
 <td>Khushi Dixit et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06380">2612.06380</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04622.html">Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
-<td>Bongseok Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04622">2612.04622</a></td>
 </tr>
 </tbody></table>

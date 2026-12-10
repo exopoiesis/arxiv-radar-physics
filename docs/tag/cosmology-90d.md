@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15432.html">Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing</a></div></td>
+<td>Despoina Farakou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15432">2612.15432</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03968.html">Agentic program search for primordial black hole models in single-field inflation</a></div><div class="paper-tags"><a href="dark-matter-90d.html">dark-matter</a></div></td>
 <td>Ze-Yu Peng et al.</td>
@@ -254,11 +260,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16209.html">Gravitational Wave Bias in IllustrisTNG300 from Machine-Learned Population-Synthesis Calibrated Merger Rates</a></div><div class="paper-tags"><a href="astrophysics-90d.html">astrophysics</a> · <a href="galaxy-formation-90d.html">galaxy-formation</a></div></td>
 <td>Dorsa Sadat Hosseini et al.</td>
 <td><a href="http://arxiv.org/abs/2609.16209">2609.16209</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12038.html">Impact of galaxy intrinsic alignments on non-Gaussian weak lensing statistics for modified gravity</a></div><div class="paper-tags"><a href="dark-energy-90d.html">dark-energy</a></div></td>
-<td>Mehar Chawla et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12038">2609.12038</a></td>
 </tr>
 </tbody></table>

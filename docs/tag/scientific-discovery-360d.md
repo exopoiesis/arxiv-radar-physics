@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">517 papers</span>
+  <span class="paper-count">515 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3104,17 +3104,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13978.html">Evaluating Frontier LLMs on PhD-Level Mathematical Reasoning: A Benchmark on a Textbook in Theoretical Computer Science about Randomized Algorithms</a></div></td>
 <td>Yang Cao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13978">2512.13978</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.16931.html">OmniScientist: Toward a Co-evolving Ecosystem of Human and AI Scientists</a></div></td>
-<td>Chenyang Shao et al.</td>
-<td><a href="http://arxiv.org/abs/2511.16931">2511.16931</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12760.html">Intelligent Scientific Literature Explorer using Machine Learning (ISLE)</a></div></td>
-<td>Sina Jani et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12760">2512.12760</a></td>
 </tr>
 </tbody></table>

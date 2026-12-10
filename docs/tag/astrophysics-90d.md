@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>astrophysics — 90d</h1>
-  <span class="paper-count">30 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="astrophysics-7d.html">7d</a> <a href="astrophysics-30d.html">30d</a> <strong>90d</strong> <a href="astrophysics-360d.html">360d</a> <a href="astrophysics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15198.html">Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions</a></div></td>
+<td>Tian-Yang Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15198">2612.15198</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12893.html">KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction</a></div></td>
 <td>Jonas Verhellen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.12893">2612.12893</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13838.html">Machine learning methods for astronomical time series analysis</a></div></td>
+<td>Laurent Eyer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13838">2612.13838</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -188,11 +200,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13514.html">Operational Range Bounding in Spectroscopy: A Safety Cage Framework for Machine Learning Models</a></div><div class="paper-tags"><a href="uncertainty-quantification-90d.html">uncertainty-quantification</a></div></td>
 <td>Nikki Grens et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13514">2609.13514</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13301.html">Astrophysics in the Era of Artificial Intelligence powered by Large Language Models</a></div></td>
-<td>A. R. Rao</td>
-<td><a href="http://arxiv.org/abs/2609.13301">2609.13301</a></td>
 </tr>
 </tbody></table>

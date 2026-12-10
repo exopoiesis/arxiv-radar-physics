@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>anomaly-detection — 360d</h1>
-  <span class="paper-count">273 papers</span>
+  <span class="paper-count">271 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <strong>360d</strong> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1640,17 +1640,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13787.html">Look everywhere effects in anomaly detection</a></div><div class="paper-tags"><a href="collider-physics-360d.html">collider-physics</a></div></td>
 <td>Marie Hein et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13787">2512.13787</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12689.html">FiD-QAE: A Fidelity-Driven Quantum Autoencoder for Credit Card Fraud Detection</a></div><div class="paper-tags"><a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
-<td>Mansour El Alami et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12689">2512.12689</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13735.html">DARTs: A Dual-Path Robust Framework for Anomaly Detection in High-Dimensional Multivariate Time Series</a></div></td>
-<td>Xuechun Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13735">2512.13735</a></td>
 </tr>
 </tbody></table>

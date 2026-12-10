@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14302.html">Adaptive Bayesian Learning of Linear Operators</a></div></td>
+<td>Jiaheng Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14302">2612.14302</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13261.html">Neural Operator-Assisted Full Waveform Inversion With Auxiliary Consistency Constraints and Its Application</a></div></td>
 <td>Fansheng Xiong et al.</td>
@@ -326,11 +332,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13798.html">Resolution-Independent Analysis of Encoder--Decoder Operator Learning via Limiting Kernels</a></div></td>
 <td>Lei Shi et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13798">2609.13798</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.11376.html">Deep operator learning for efficient sampling from invariant measures of stochastic differential equations</a></div></td>
-<td>Ling Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2609.11376">2609.11376</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">395 papers</span>
+  <span class="paper-count">394 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2378,11 +2378,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13835.html">Microwave-free vector magnetometry and crystal orientation determination with Nitrogen-Vacancy centers using Bayesian inference</a></div></td>
 <td>Hilario Espinós et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13835">2512.13835</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.20062.html">Assessing signal cross talk between extreme-mass-ratio inspirals and Galactic binaries in LISA data</a></div></td>
-<td>Sviatoslav Khukhlaev et al.</td>
-<td><a href="http://arxiv.org/abs/2509.20062">2509.20062</a></td>
 </tr>
 </tbody></table>

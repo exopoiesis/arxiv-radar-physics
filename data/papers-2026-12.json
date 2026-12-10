@@ -8492,5 +8492,438 @@
    "Particle & High Energy Physics"
   ],
   "updated": "2026-12-08"
+ },
+ "2612.13838": {
+  "abstract": "One way to understand and unveil the mysteries of the Universe is to observe the same set of sources several times. It has indeed proved to be very useful, as celestial sources can vary on time scales commensurate with human ones. In this review, we examine the time-varying signals that are common in astrophysics and the various techniques used to analyse them, with a particular focus on the use of machine learning techniques for the analysis of time series photometry. We highlight some major multi-epoch surveys that have driven this analysis into the big data era, and describe how they address various challenges in improving our understanding of the observed celestial sources.   The discussion is viewed mostly through the lens of the Gaia mission, a multi-epoch, multi-instrument survey that repeatedly observed more than 2 billions sources over a decade. With this rich set of data, the Gaia consortium has produced some of the largest catalogues of variable sources in the field over the whole sky.",
+  "authors": [
+   "Laurent Eyer",
+   "Nicholas Chornay"
+  ],
+  "categories": [
+   "astro-ph.IM",
+   "astro-ph.SR"
+  ],
+  "comment": "73 pages, 12 figures, to be published in \"The Astronomy and Astrophysics Review\"",
+  "first_author": "Laurent Eyer",
+  "pdf_url": "http://arxiv.org/pdf/2612.13838",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-08",
+  "tags": [
+   "astrophysics"
+  ],
+  "title": "Machine learning methods for astronomical time series analysis",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13970": {
+  "abstract": "Pinn's nested recurrence $D(n)=D(D(n-1))+D(n-1-D(n-2))$ is chaotic when it starts from $1,1$. We show that the same recurrence started from $1,2,1$ defines a sequence $R(n)$ for every $n$, that $R(n)/n\\to 1/2$, and that $R(n)-n/2$ has the exact order $n/\\sqrt{\\log n}$, and we compute the limsup and the liminf of $(R(n)/n-1/2)\\sqrt{\\log_2 n}$. For the last two results we identify the arches of $R(n)-n/2$ with those of Mantovanelli's perturbation of Hofstadter's sequence.",
+  "authors": [
+   "Benoit Cloitre"
+  ],
+  "categories": [
+   "math.NT"
+  ],
+  "comment": "17 pages, 2 figures",
+  "first_author": "Benoit Cloitre",
+  "pdf_url": "http://arxiv.org/pdf/2612.13970",
+  "primary_category": "math.NT",
+  "published": "2026-12-08",
+  "tags": [],
+  "title": "A Regular Cousin of Pinn's Sequence",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.14043": {
+  "abstract": "This work introduces the concept of embodied flow devices, systems that learn to interact with the flow as their environment, having perception and action built into the device itself. Processes carried out in flow devices are governed by transport structures that form and decay at scales beyond the reach of sensors, yet these devices are still operated through bulk variables and lumped models. Our architecture treats the fluid as the domain to be predicted and manipulated, and the actuators and sensors as a body interacting with it. The system consists of an action-conditioned neural operator that forecasts the internal flow at the same pace as the process itself effectively acting as a world model. The latter is coupled with a response model that maps commanded to delivered actions and with a planner that selects interventions based on objectives defined on the internal fields. As the device accumulates operational experience, the response model and the predictive models are updated, and each update is retained only if it reduces prediction error on held-out data. The concept is demonstrated by two configurations of a boundary-actuated flow cell. In the first, the device tracks a prescribed liquid level while maximising the model-predicted root-mean-square (r.m.s.) vorticity within a segregated region of the cell. In the second, iron salt solutions were fed into the system and reacted to form iron oxide particles, to preferentially direct the solid towards a selected outlet while maintaining a prescribed liquid level. The estimated share of collected product delivered to the designated receiver increased from 0.47 to 0.89 over experiments. The developed architecture offers a route for flow devices to act on their internal transport, from product routing and mixing to thermal hot spots.",
+  "authors": [
+   "Paolo Guida",
+   "Elia Colleoni",
+   "Sylvain Michaux",
+   "Nico Residori",
+   "Giorgio Vilardi",
+   "William L. Roberts"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "17 pages, 4 figures",
+  "first_author": "Paolo Guida",
+  "pdf_url": "http://arxiv.org/pdf/2612.14043",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-08",
+  "tags": [],
+  "title": "Embodied flow devices",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.14067": {
+  "abstract": "We present a mock analysis of the diffuse gamma-ray background (DGRB) using neural posterior estimation (NPE), a form of simulation-based inference. The aim is to separate the contribution of unresolved point sources, here dark matter annihilation in Milky Way subhalos, from Poisson-distributed emission, including when the two have similar spectra. To generate the simulated data used to train and test the networks, we introduce AEGIS, the Astrophysical Event Generator for Integration with Simulation-based inference. Using histograms of the photon counts in pixels, binned in energy, NPE recovers the input parameters, and its credible regions have coverage consistent with the expected levels. Energy information reduces the posterior widths by a factor of about 3 when the dark matter and background spectra differ, and by more than 20% when they are similar. In the latter case, a previous analysis using approximate Bayesian computation (ABC) found no improvement from adding energy information. When the dark matter mass is also inferred, NPE constrains the dark matter normalization and mass about 6 times more tightly than ABC did for a similar mock setup.",
+  "authors": [
+   "Ian DSouza",
+   "Katharena Christy",
+   "Eric J. Baxter",
+   "Chris Gordon",
+   "Jason Kumar"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.CO",
+   "astro-ph.IM"
+  ],
+  "comment": "19 pages, 5 figures",
+  "first_author": "Ian DSouza",
+  "pdf_url": "http://arxiv.org/pdf/2612.14067",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-08",
+  "tags": [
+   "dark-matter"
+  ],
+  "title": "Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.14123": {
+  "abstract": "Compute-in-Memory (CiM) has shown immense promise for Deep Neural Network (DNN) accelerators, but hardware non-idealities arising from parasitic resistances, device nonlinearities, variability, and drift can impair inference accuracy. Optimizing CiM designs, therefore, requires extensive cross-layer design space exploration (DSE), demanding fast and accurate evaluation tools. Existing non-ideality evaluation frameworks for current-based CiM offer either speed or rigor, but not both. To address this gap, this work presents PHASE, a physics-based hybrid analytical-neural framework for fast and accurate evaluation of crossbar non-idealities, enabling rapid DSE of current-based CiM. PHASE centers on a sensitivity-based analytical framework (SCOPE), initialized using a data-free, reduced-order Physics-Informed Neural Network with analytical reconstruction (ROPE). PHASE avoids iterative circuit simulations and labeled training data while capturing layout-aware interconnect parasitics and nonlinear memory-cell behavior. Comprehensive validation for SRAM-, RRAM- and FeFET-based arrays shows that PHASE closely matches the rigorous framework of [1], while achieving a 24.5x average DNN inference speedup and outperforming alternative modeling approaches in accuracy and runtime. Leveraging its computational efficiency, we demonstrate the capabilities of PHASE in enabling rapid cross-layer DSE across operating conditions, layout choices, and memory technologies, including process variations, conductance drift, and multilevel storage.",
+  "authors": [
+   "Saptashwa Bhattacharjee",
+   "Sumeet Kumar Gupta"
+  ],
+  "categories": [
+   "cs.AR",
+   "cs.PF"
+  ],
+  "comment": "14 pages",
+  "first_author": "Saptashwa Bhattacharjee",
+  "pdf_url": "http://arxiv.org/pdf/2612.14123",
+  "primary_category": "cs.AR",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Physics-based Analytical+Neural Model of Current-based CiM Arrays for Rapid DNN Accuracy Evaluation and Design Space Exploration",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14302": {
+  "abstract": "This paper studies the learning of bounded linear operators between Sobolev spaces from a Bayesian perspective. We first establish posterior contraction rates under a natural Gaussian prior on operators, quantifying the effect of prior--truth regularity mismatch. We then construct a multiscale hierarchical prior whose posterior adapts to unknown regularity parameters and contracts at the minimax rate. These rates are two-sided analogues of those in nonparametric regression, and our results therefore contribute to bringing together operator learning and Bayesian nonparametrics.",
+  "authors": [
+   "Jiaheng Chen",
+   "Wenwen Li",
+   "Daniel Sanz-Alonso"
+  ],
+  "categories": [
+   "math.ST",
+   "stat.ML"
+  ],
+  "comment": "56 pages, including appendices",
+  "first_author": "Jiaheng Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.14302",
+  "primary_category": "math.ST",
+  "published": "2026-12-09",
+  "tags": [
+   "operator-learning"
+  ],
+  "title": "Adaptive Bayesian Learning of Linear Operators",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14347": {
+  "abstract": "Power system dynamic surrogate models that have an accurate dynamic safety prediction under given system topology may fail to generalize to a new topology. We propose a composition framework by using Newton iteration to overcome this gap by considering causality-aware DeepONet and composing via topology. This model is trained with local information to learn the dynamic response of grid-forming IBR and data center load, which does not rely on topology, with the input and output predicted through model and network algebraic equations. Our method is compared with Graph Convolutional Network and Graph Attention Network on IEEE 9-bus and 39-bus systems. Our method shows a higher voltage, current, and rotor angular speed deviation prediction accuracy, as well as a superior generalization capability in unseen topologies.",
+  "authors": [
+   "Zongqi Hu",
+   "Ahmed Mesfer Alkhudaydi",
+   "Bai Cui"
+  ],
+  "categories": [
+   "eess.SY",
+   "cs.LG"
+  ],
+  "comment": "11 pages, 17 figures",
+  "first_author": "Zongqi Hu",
+  "pdf_url": "http://arxiv.org/pdf/2612.14347",
+  "primary_category": "eess.SY",
+  "published": "2026-12-09",
+  "tags": [
+   "deeponet"
+  ],
+  "title": "Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14356": {
+  "abstract": "We exploit the connection between dynamical systems and few-step generative models to introduce Koopman Flow Maps (KFMs), a structured parametrization for flow map matching obtained from a Koopman mode decomposition. KFMs can be trained from scratch and possess several structural advantages. We characterize the class of flow maps that can be represented exactly using a Koopman representation. We show that the standard (Lagrangian, Eulerian, Progressive) loss functions used to train unstructured flow maps all arise from the same self-consistency metric when written through the KFM parametrization. This self-consistency metric closely mirrors the invariance-based objectives minimized in data-driven Koopman approximations of dynamical systems. Empirically, with matched training budgets and backbone architectures, KFMs outperform their unstructured counterparts on image generation, suggesting that the Koopman structure provides a better inductive bias for building few-step generative models. Finally, as in the Koopman analysis of fluid flows, the learned modes and eigenvalues of a KFM decompose a few-step generative model into interpretable components.",
+  "authors": [
+   "Dhruv Shah",
+   "Jorge Cortes"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "eess.SY"
+  ],
+  "comment": null,
+  "first_author": "Dhruv Shah",
+  "pdf_url": "http://arxiv.org/pdf/2612.14356",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "dynamical-systems",
+   "inductive-bias"
+  ],
+  "title": "Koopman Flow Maps: Mode Structure for Flow Map Matching",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14368": {
+  "abstract": "Sub-shock formation in a binary polyatomic gas mixture involves a sonic singularity where continuous profiles break down above a critical Mach number. Using shock-fitting physics-informed neural networks with conserved first integrals and two-stage Adam--self-scaled Broyden optimization, we resolve this stiff regime without numerical diffusion. We reveal that the nascent sub-shock amplitude exhibits a universal linear scaling across a robust asymptotic window. Exploiting this property, we accurately determine the elusive critical Mach number via linear extrapolation from computable domains, establishing a general framework for singular transitions in coupled hyperbolic balance laws.",
+  "authors": [
+   "Eisei Mogi",
+   "Haruka Matsumoto",
+   "Shigeru Taniguchi"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "6 pages, 4 figures",
+  "first_author": "Eisei Mogi",
+  "pdf_url": "http://arxiv.org/pdf/2612.14368",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-09",
+  "tags": [
+   "physics-informed-neural-networks"
+  ],
+  "title": "Universal linear scaling of sub-shock formation in a binary mixture of polyatomic gases: A linear extrapolation approach via shock-fitting PINNs",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14462": {
+  "abstract": "High-throughput structure elucidation via tandem mass spectrometry (MS/MS) is a prerequisite for deciphering complex biological systems. Despite the promise of contrastive learning, existing methods operate predominantly at a coarse-grained global level. This limitation engenders a fundamental granularity mismatch, where the absence of physical fragmentation guidance obscures the causal dependencies between spectral peaks and molecular substructures. To bridge this gap, we propose Physics-Informed Fine-Grained Alignment (PiFA), a unified framework that synergizes topological semantics with fragmentation logic. Specifically, PiFA explicitly disentangles associations between spectral peaks and local cleavage substructures by reconstructing Peak-Fragment Associations. To anchor this reconstruction in chemical reality, we leverage a physics-based simulator to derive explicit peak--fragment relationships and integrate them as a Physically-Grounded Inductive Bias, which softly guides attention alignment toward chemically valid dissociation and mitigates spurious correlations. Crucially, this prior is used only during training; and since we treat it as weak, corrigible supervision rather than ground truth, PiFA degrades gracefully rather than catastrophically when the prior is noisy, incomplete, or absent. Empirical results on the MassSpecGym benchmark demonstrate state-of-the-art performance, and controlled ablations confirm that the gains stem from fine-grained alignment itself rather than added supervision or model capacity. Its extension to peptide identification demonstrates its applicability across distinct molecular representations and fragmentation patterns within MS/MS.",
+  "authors": [
+   "Wentao Wei",
+   "Xichen Sun",
+   "Xinye Yang",
+   "Yu Wang",
+   "Jiahua Rao",
+   "Yuedong Yang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Wentao Wei",
+  "pdf_url": "http://arxiv.org/pdf/2612.14462",
+  "primary_category": "cs.AI",
+  "published": "2026-12-09",
+  "tags": [
+   "inductive-bias"
+  ],
+  "title": "Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14578": {
+  "abstract": "Emission estimates from surfaces with large flux variations on small horizontal scales ($\\sim 1\\,\\mathrm{m}$), such as areas in the Arctic with gaseous methane hotspots, are often biased and lack proper uncertainty quantification. Using drone-based atmospheric measurements, we estimate the surface methane flux from an open-system pingo, a known high-Arctic methane hotspot, in Moskus Lagoon in Adventdalen, Svalbard. By formulating a Bayesian inverse problem, we quantify uncertainty in parameters related to surface flux and atmospheric conditions. The approximate posterior was computed with the unscented Kalman inversion (UKI) scheme, using a forward model in which gas dispersion is represented by a stationary advection-diffusion equation. Therein, we use generalised expectation-maximisation (GEM) to calibrate hyperparameters related to the prior and observation error. We show that this GEM-UKI workflow provides a robust and efficient approximate solution to a hierarchical Bayesian inverse problem, demonstrating that methane hotspots can be quantified using drone-based atmospheric measurements despite low background-signal contrast and a low signal-to-noise ratio. The inferred methane source rates $\\sim 1-100 \\, \\mathrm{g}\\, \\mathrm{h}^{-1}$, which are $10^3-10^6$ times higher than the flux we estimated from floating chamber measurements and roughly $10$ times higher than diffusive fluxes previously reported at the site. While the drone measurements were able to capture ebullition, capturing the much weaker but constant diffusive flux was inhibited by its small contribution to the atmospheric concentration. Thus, our results demonstrate the potential of complementing established techniques with drone-based atmospheric measurements, and that representative methane flux estimates require combining measurement techniques apt for specific emission processes.",
+  "authors": [
+   "Johan Fredrik Agerup",
+   "Kristoffer Aalstad",
+   "Geert Hensgens",
+   "Andrew Hodson",
+   "Mathias Hudoba de Badyn",
+   "Norbert Pirk"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "cs.LG"
+  ],
+  "comment": "57 pages, 10 figures in main paper and 3 in appendices, 7 tables in main paper and 1 in appendices, 1 algorithm in appendices",
+  "first_author": "Johan Fredrik Agerup",
+  "pdf_url": "http://arxiv.org/pdf/2612.14578",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14689": {
+  "abstract": "Pretrained weather models such as WeatherNext 2 can be understood as generative graph transformers that sample ensembles for thousands of locations. We use these samples in a multi-regional energy system model that sets one operating reserve per region by stochastic optimization. For regionalization, we use attention rollout, a common summary of attention across layers, as a similarity graph between locations and partition it by spectral clustering. We then use decision-focused saliency, a gradient-based attribution, to show which parts of the weather model's internal state drove each region's reserve. We score regions by decision regret, which is approximately the weighted spread of each location's own optimal reserve within its region when costs are smooth. On a U.S. winter after the weather model's training period, attention-rollout regions had 8 to 9% lower regret than states and census divisions of equal number on high-stress days. At the first forecast step, nearly half of the positive saliency was outside the contiguous United States on average, while rollout fields were very similar across regions.",
+  "authors": [
+   "Keunwoo Lim"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.OC"
+  ],
+  "comment": null,
+  "first_author": "Keunwoo Lim",
+  "pdf_url": "http://arxiv.org/pdf/2612.14689",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14753": {
+  "abstract": "Physics-Informed Neural Networks (PINNs) have achieved remarkable progress in solving partial differential equations (PDEs). However, their performance on challenging problems such as reaction-diffusion and wave-dominated equations remains limited due to the complex multiscale oscillatory structures of their solutions. Existing approaches mainly improve spectral representation by enhancing the network's ability to capture multiscale frequency components. Nevertheless, under soft-constraint training, stronger representational capacity does not necessarily translate into higher prediction accuracy and may even degrade performance. We attribute this drawback to a representation-optimization mismatch, arising from 1) limited spectral information integration and 2) severe optimization conflicts. To address these challenges, we propose a novel plug-and-play Spectrum-Aware Feasible Manifold Learning (SFML) framework, which integrates a Backbone-Decoupled Spectral Router (BSR) with Feasible Manifold Reparameterization (FMR). BSR introduces an independent gated routing pathway that learns task-adaptive multiscale spectral signals without modifying the native solver, enabling more flexible and effective spectral information integration. FMR embeds the BSR-enhanced prediction into a learnable feasible manifold that enforces prescribed conditions by construction through reparameterization. Together, these two components enhance spectral expressivity while mitigating optimization conflicts, bridge representation and optimization, and hence consistently improve prediction accuracy. Extensive experiments on eight representative PDE benchmarks demonstrate the broad applicability of SFML across diverse equation types. On the 1D Wave benchmark, SFML reduces the rMAE of KAN from $0.0437$ to $0.0026$, achieving a $94.1\\%$ error reduction.",
+  "authors": [
+   "Xinyi Zhang",
+   "Yuange Liu",
+   "Lincen Yang",
+   "Tianrui Hui",
+   "Yimin Liu",
+   "Qi Zang",
+   "Nan Pu",
+   "Wenjing Li",
+   "Zhun Zhong"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted at AAAI 2027 (Main Technical Track)",
+  "first_author": "Xinyi Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.14753",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "partial-differential-equations",
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15103": {
+  "abstract": "Hamiltonian neural networks typically require both positions and momenta as inputs. In many practical settings, however, only position trajectories are observed. To recover the velocities and accelerations required by a Hamiltonian formulation we fit a natural cubic spline to each observed trajectory and evaluate its first and second derivatives at interior knots. In addition, the great majority of classical Hamiltonian systems are separable and possess linear momenta, so that the kinetic energy is completely determined by a small set of constant masses. We therefore introduce Potential-only Hamiltonian Neural Networks (P-HNNs), in which those masses are treated as fixed parameters and a neural network is used solely to represent the potential energy. The network is trained by matching the accelerations implied by Hamilton's equations to the spline-derived target accelerations. Because the kinetic energy is analytic, the model contains far fewer parameters than a full or fully networked separable Hamiltonian network, yet it retains the long-horizon energy conservation characteristic of Hamiltonian models. Experiments on standard synthetic benchmarks confirm that the resulting P-HNNs preserve energy over long horizons while remaining accurate under position-only observations. Code is available at https://github.com/cnruster/potential-only-hnn",
+  "authors": [
+   "Yiping Cheng"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "9 pages, 6 figures",
+  "first_author": "Yiping Cheng",
+  "pdf_url": "http://arxiv.org/pdf/2612.15103",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "hamiltonian-neural-networks"
+  ],
+  "title": "Learning Potential-Only Hamiltonian Neural Networks from Position-Only Data",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15198": {
+  "abstract": "Fast radio bursts probe cosmic baryons through their dispersion measures, but the inference depends on models of the free-electron columns in host galaxies and the intergalactic medium. Standard analyses prescribe the functional forms of these contributions, but how best to model their dispersion measures remains an open question. We use a multi-agent framework based on large language models to search for models beyond those prescribed forms. One proposes equations informed by the literature, and the other checks their physical interpretation and suggests revisions. Fits to the burst catalogue guide subsequent proposals. For 120 localized bursts, replacing the intergalactic distribution in the IllustrisTNG-calibrated reference with a redshift-dependent asymmetric distribution increases the log evidence by $7.69\\pm0.13$. With that intergalactic distribution, allowing an asymmetric host distribution raises the log evidence by a further $0.99\\pm0.14$. By turning physical reasoning into mathematical models that can be tested against observations, large language models open a new avenue for data-driven model discovery in astrophysics.",
+  "authors": [
+   "Tian-Yang Sun",
+   "Ji-Guo Zhang",
+   "Wan-Peng Sun",
+   "Tian-Nuo Li",
+   "He Wang",
+   "Jing-Fei Zhang",
+   "Xin Zhang"
+  ],
+  "categories": [
+   "astro-ph.CO"
+  ],
+  "comment": "15 pages, 5 figures, 3 tables",
+  "first_author": "Tian-Yang Sun",
+  "pdf_url": "http://arxiv.org/pdf/2612.15198",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-09",
+  "tags": [
+   "astrophysics"
+  ],
+  "title": "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15344": {
+  "abstract": "Neural operators for time-dependent PDEs are commonly deployed through autoregressive rollout, repeatedly applying a learned one-step map to generate long trajectories. Although such models may achieve low one-step error, their predictions can drift over long rollouts, a failure that has been observed across architectures and datasets. We identify the source of this drift: the true solution operator of an autonomous evolution PDE obeys a semigroup law, so a prediction over a long interval must agree with the same prediction built by composing shorter steps. We show that this composition defect is provably independent of one-step error and compounds under rollout, even when one-step predictions are accurate. Penalizing this defect directly, however, admits trivial solutions, since the semigroup law can be enforced against the operator's own predictions. We therefore introduce anchored semigroup-consistency training, which grounds each composition in observed trajectories instead. The objective admits two instantiations selected by operator class: a data anchor for step-conditioned operators and a physics-augmented hybrid anchor for fixed-step operators, neither of which requires modification to the model architecture or data pipeline. Across six PDEBench tasks and a range of neural-operator backbones, our objective attains lower long-horizon rollout error than state-of-the-art rollout-stabilization methods such as the pushforward trick and PDE-Refiner.",
+  "authors": [
+   "Muhammad Waasif Nadeem",
+   "Jephte Abijuru",
+   "Mayank Nagda",
+   "Phil Ostheimer",
+   "Yannick Werner",
+   "Akashdeep Kamra",
+   "Artur Widera",
+   "Marius Kloft",
+   "Sophie Fellenz"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted at AAAI-27 (Main Technical Track). Extended version with appendices. 26 pages, 6 figures. Code: https://github.com/waasifnadeem/Semigroup-Consistent-Neural-Operators",
+  "first_author": "Muhammad Waasif Nadeem",
+  "pdf_url": "http://arxiv.org/pdf/2612.15344",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15432": {
+  "abstract": "We present an analysis of weak lensing observables using the two-loop Effective Field Theory of Large Scale Structure (EFTofLSS), using previously created emulators for the individual integral loop contributions, evaluated independently of their counterterm coefficients. We couple these loop emulators to a new, cosmology-dependent symbolic emulator for the EFT breakdown scale $k_{\\rm fail}$, within a fully differentiable, JAX-based inference pipeline. Validated against mock nonlinear matter power spectra, the recovered counterterms show mild sensitivity to the assumed dark-energy dynamics $Λ$CDM versus $w_0w_a$CDM) and shift systematically under baryonic feedback, indicating a partial degeneracy between the two effects. Applied to cosmic microwave background (CMB) lensing from Planck, Atacama Cosmology Telescope, and South Pole Telescope combined with Planck $TT$, $TE$, $EE$, and to DES Year 3 cosmic shear, we measure the amplitude of the EFT counterterms, with constraints largely driven by the cosmic shear data. The corresponding constraints on $S_8$ are $0.8129^{+0.0162}_{-0.0148}$ for CMB TTTEEE+Lensing, $0.7546^{+0.0342}_{-0.0368}$ for DES, and $0.8270^{+0.0090}_{-0.0091}$ for their joint combination.",
+  "authors": [
+   "Despoina Farakou",
+   "Rodrigo Calderon",
+   "David Alonso",
+   "Constantinos Skordis"
+  ],
+  "categories": [
+   "astro-ph.CO"
+  ],
+  "comment": "24 pages, 17 figures",
+  "first_author": "Despoina Farakou",
+  "pdf_url": "http://arxiv.org/pdf/2612.15432",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-09",
+  "tags": [
+   "cosmology"
+  ],
+  "title": "Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-09"
  }
 }

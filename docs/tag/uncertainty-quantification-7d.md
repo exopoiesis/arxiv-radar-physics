@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14578.html">Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements</a></div></td>
+<td>Johan Fredrik Agerup et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14578">2612.14578</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13490.html">Approximate Bayesian inversion of geophysical data using flow maps</a></div><div class="paper-tags"><a href="diffusion-models-7d.html">diffusion-models</a> · <a href="seismic-inversion-7d.html">seismic-inversion</a></div></td>
 <td>Lin Zhou et al.</td>
@@ -50,11 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07070.html">Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</a></div></td>
 <td>Bai Sun et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07070">2612.07070</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03137.html">Bayesian Optimal Experimental Design for Time-zero determination</a></div><div class="paper-tags"><a href="phase-transitions-7d.html">phase-transitions</a></div></td>
-<td>Samuel Klein et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03137">2612.03137</a></td>
 </tr>
 </tbody></table>

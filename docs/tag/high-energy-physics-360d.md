@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>high-energy-physics — 360d</h1>
-  <span class="paper-count">30 papers</span>
+  <span class="paper-count">29 papers</span>
   <nav class="window-nav"><a href="high-energy-physics-7d.html">7d</a> <a href="high-energy-physics-30d.html">30d</a> <a href="high-energy-physics-90d.html">90d</a> <strong>360d</strong> <a href="high-energy-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -188,11 +188,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15998.html">Surrogate Neural Architecture Codesign Package (SNAC-Pack)</a></div></td>
 <td>Jason Weitz et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15998">2512.15998</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07149.html">Transformers for Charged Particle Track Reconstruction in High Energy Physics</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a></div></td>
-<td>Samuel Van Stroud et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07149">2411.07149</a></td>
 </tr>
 </tbody></table>

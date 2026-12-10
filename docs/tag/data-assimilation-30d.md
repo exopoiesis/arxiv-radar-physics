@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>data-assimilation — 30d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="data-assimilation-7d.html">7d</a> <strong>30d</strong> <a href="data-assimilation-90d.html">90d</a> <a href="data-assimilation-360d.html">360d</a> <a href="data-assimilation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18393.html">WeatherDreamer: Learning a World Model from Multimodal Earth Observations</a></div></td>
 <td>Kate Duffy et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18393">2611.18393</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11918.html">Ensemble Covariance Propagation with Machine Learning Weather Prediction Models in a Realistic Data Assimilation System</a></div></td>
-<td>Simon Toedtli et al.</td>
-<td><a href="http://arxiv.org/abs/2611.11918">2611.11918</a></td>
 </tr>
 </tbody></table>

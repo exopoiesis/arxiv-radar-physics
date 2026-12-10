@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>remote-sensing — 7d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -80,23 +80,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05330.html">Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs</a></div></td>
 <td>Pan Yin et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05330">2612.05330</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03025.html">Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing</a></div></td>
-<td>Charith Wickrema et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03025">2612.03025</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03305.html">Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data</a></div></td>
-<td>Jeffrey D. Michler et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03305">2612.03305</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03538.html">SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation</a></div></td>
-<td>Zaiyan Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03538">2612.03538</a></td>
 </tr>
 </tbody></table>

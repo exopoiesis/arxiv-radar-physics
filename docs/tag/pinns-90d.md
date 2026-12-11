@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16617.html">Improving physics-informed reconstruction of unsteady flows with time-varying normalization</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
+<td>Shengbo Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16617">2612.16617</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14753.html">Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning</a></div><div class="paper-tags"><a href="partial-differential-equations-90d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
 <td>Xinyi Zhang et al.</td>
@@ -674,11 +680,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07061.html">PhysSAE: Mechanistic Interpretability of PINNs with Sparse Autoencoders</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
 <td>Nandita N. Patil et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07061">2609.07061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12301.html">PDE-constrained inverse problems at the $\sqrt{n}$ rate via debiased physics-informed neural networks</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="inverse-problems-90d.html">inverse-problems</a> · <a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
-<td>Yves Atchade et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12301">2609.12301</a></td>
 </tr>
 </tbody></table>

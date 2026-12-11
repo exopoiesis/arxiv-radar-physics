@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>hamiltonian-learning — 90d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="hamiltonian-learning-7d.html">7d</a> <a href="hamiltonian-learning-30d.html">30d</a> <strong>90d</strong> <a href="hamiltonian-learning-360d.html">360d</a> <a href="hamiltonian-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13846.html">Quantum Nature Import</a></div></td>
+<td>Shunji Matsuura et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13846">2612.13846</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10242.html">Learning Structure and Parameters of Periodically Modulated Hamiltonians</a></div></td>

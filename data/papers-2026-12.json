@@ -8493,6 +8493,30 @@
   ],
   "updated": "2026-12-08"
  },
+ "2612.13777": {
+  "abstract": "Spatially heterogeneous models can capture complex transmission patterns, but pose challenges to theoretical analysis and data integration, whereas homogeneous models may lose accuracy. To address this limitation, we introduce the concept of a moving-interface ODE model inspired by the boundary-evolution idea of free-boundary PDEs, in which a finite-dimensional homogeneous system is formulated over a dynamically evolving transmission domain bounded by a moving interface. For infectious disease transmission, we propose a general compartmental model with a general moving interface, where the interface evolution law encompasses three classical free-boundary conditions. Using an SIR model as a case study, we show that, without demographic dynamics, spatio-temporal heterogeneity of susceptibles can reduce both the final epidemic size and the herd immunity threshold. A specific interface evolution law recovers our previous data-driven model, and the consistency between the present theory and earlier empirical findings supports the proposed framework. With demographic dynamics, the basic reproduction number remains the threshold for disease extinction and persistence, with the interface evolution law determining whether persistence leads to a unique stable equilibrium or bistability. Overall, the proposed framework provides a flexible and analytically tractable approach for incorporating spatio-temporal heterogeneity into homogeneous models, with potential applications beyond infectious disease transmission.",
+  "authors": [
+   "Yi Lu",
+   "Yanni Xiao",
+   "Zhen Jin",
+   "Biao Tang"
+  ],
+  "categories": [
+   "q-bio.PE",
+   "math.DS"
+  ],
+  "comment": null,
+  "first_author": "Yi Lu",
+  "pdf_url": "http://arxiv.org/pdf/2612.13777",
+  "primary_category": "q-bio.PE",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "Moving-Interface ODE model: Modeling Spatio-Temporal Heterogeneity in Infectious Disease Transmission",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-06"
+ },
  "2612.13838": {
   "abstract": "One way to understand and unveil the mysteries of the Universe is to observe the same set of sources several times. It has indeed proved to be very useful, as celestial sources can vary on time scales commensurate with human ones. In this review, we examine the time-varying signals that are common in astrophysics and the various techniques used to analyse them, with a particular focus on the use of machine learning techniques for the analysis of time series photometry. We highlight some major multi-epoch surveys that have driven this analysis into the big data era, and describe how they address various challenges in improving our understanding of the observed celestial sources.   The discussion is viewed mostly through the lens of the Gaia mission, a multi-epoch, multi-instrument survey that repeatedly observed more than 2 billions sources over a decade. With this rich set of data, the Gaia consortium has produced some of the largest catalogues of variable sources in the field over the whole sky.",
   "authors": [
@@ -8514,6 +8538,57 @@
   "title": "Machine learning methods for astronomical time series analysis",
   "topics": [
    "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13846": {
+  "abstract": "Importing quantum states directly from nature into quantum computers would open new possibilities for the natural sciences. Yet the microscopic degrees of freedom of natural systems are generally inaccessible to direct control and measurement. We introduce Quantum Nature Import (QNI), a framework for coherently transferring unknown quantum states from natural systems to quantum processors using only probe access, and show that such a transfer is possible. The key is the combination of probe-based Hamiltonian learning with a recovery protocol that needs no gates or measurements on the natural system, so that the learned dynamics suffices to transfer the state. As a realization, we combine a new Hamiltonian-learning method, infinite-temperature autocorrelation matching (iTAM), with Hayden--Preskill--Yoshida--Kitaev (HPYK) recovery. For a fixed pure input state, we derive exact expressions for the acceptance probability and conditional fidelity in terms of the reduced natural-system dynamics, which reduce to the known trade-off under strong scrambling and reveal limits set by symmetries and incomplete scrambling. Amplification acts as a spectral filter of the Choi state of the reduced dynamics and can raise acceptance without generally preserving fidelity or overcoming symmetry-imposed ceilings. We prove stability bounds linear in the Hamiltonian fitting error, with explicit dependence on the number of amplification rounds and, for fidelity, the acceptance probability. Benchmarks on the Dicke model and two others show that learned decoders match exact-Hamiltonian decoders for noiseless data, leaving the natural dynamics as the dominant limitation in the tested regimes, and we quantify robustness against measurement noise.",
+  "authors": [
+   "Shunji Matsuura",
+   "Yoji Kawamura",
+   "Joseph Salfi",
+   "Franco Nori",
+   "Eloïse Baril",
+   "Satoshi Iso"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.mtrl-sci",
+   "hep-th"
+  ],
+  "comment": "72 pages, 18 figures",
+  "first_author": "Shunji Matsuura",
+  "pdf_url": "http://arxiv.org/pdf/2612.13846",
+  "primary_category": "quant-ph",
+  "published": "2026-12-08",
+  "tags": [
+   "hamiltonian-learning"
+  ],
+  "title": "Quantum Nature Import",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.13887": {
+  "abstract": "Quantum information protocols are often developed under assumptions of ideal and perfect resources, while realistic systems operate within finite settings and noise. This thesis investigates how these limitations affect quantum information processing, using complex networks as a unifying framework. First, we study entanglement percolation in heterogeneous quantum networks. We demonstrate that classical entanglement percolation with independently and identically distributed link entanglement is equivalent to homogeneous percolation at the average singlet-conversion probability. Conversely, quantum preprocessing suffers from entanglement losses that is due to heterogeneity removing its advantage even when the noise is weak. Polarization-dependent loss in photonic quantum networks provides a physical example of such heterogeneity. Second, we investigate finite-shot training in quantum machine learning with fixed quantum dynamics, including quantum extreme learning machines and quantum reservoir computing. We show that conventional pseudoinverse training has a systematic bias and fix it by introducing Online Training, a detector-tomography-inspired method that removes the finite-shot error plateau, enables incremental learning without storing the training history, and reduces computational costs. Finally, we use mutual information networks to characterize quantum reservoirs in an image classification task. We establish a relationship between reservoir performance and correlation heterogeneity, introducing the quantum Gini coefficient to quantify it. Together, these results show that the complex networks approach can help us see which features matter for a given quantum task. Once finite and imperfect resources are taken into account, the best protocol can change, and recovering a quantum advantage requires using those resources in a more clever way.",
+  "authors": [
+   "Alessandro Romancino"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "PhD thesis, University of Palermo, Italy. Defended on December 1, 2026. Supervisor: Prof. G. Massimo Palma. 119 pages, 33 figures",
+  "first_author": "Alessandro Romancino",
+  "pdf_url": "http://arxiv.org/pdf/2612.13887",
+  "primary_category": "quant-ph",
+  "published": "2026-12-08",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
+  "topics": [
+   "Quantum Physics & Information"
   ],
   "updated": "2026-12-08"
  },
@@ -8658,6 +8733,7 @@
   ],
   "title": "Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies",
   "topics": [
+   "Dynamical Systems & PDE Learning",
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-09"
@@ -8684,6 +8760,7 @@
   ],
   "title": "Koopman Flow Maps: Mode Structure for Flow Map Matching",
   "topics": [
+   "Dynamical Systems & PDE Learning",
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-09"
@@ -8712,6 +8789,28 @@
   ],
   "updated": "2026-12-09"
  },
+ "2612.14419": {
+  "abstract": "Invariant-based constructions guarantee polyconvexity by composing prescribed polyconvex coordinates with a convex isotone outer function. This architecture provides a sufficient construction of objective, material-symmetric, and polyconvex energies, but its expressivity, that is, whether it can approximate every energy in this target class, is less evident.   Orbit-separating invariant systems permit arbitrary invariant energies to factor through the invariants. However, deciding whether a given energy admits such a convex isotone factorization through a given invariant system is difficult, because the space of admissible outer functions is infinite-dimensional. Moreover, the outer function need not be unique.   The present work develops explicit finite-dimensional conditions which reveal non-expressivity of a given invariant system. The underlying idea is to exploit isotonicity and convexity to derive a Jensen-type inequality which every admissible outer factorization must satisfy. A violation of this inequality excludes every convex isotone factorization and yields a positive lower bound for the compact-uniform approximation error.   We apply these conditions to classical invariant systems and several recent neural network architectures for constitutive modeling in hyperelasticity and obtain explicit witnesses of non-expressivity.",
+  "authors": [
+   "Matti Schneider"
+  ],
+  "categories": [
+   "cs.CE",
+   "cs.LG",
+   "math.AP"
+  ],
+  "comment": "31 pages",
+  "first_author": "Matti Schneider",
+  "pdf_url": "http://arxiv.org/pdf/2612.14419",
+  "primary_category": "cs.CE",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Explicit criteria for non-expressivity in invariant-based polyconvex hyperelasticity",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-09"
+ },
  "2612.14462": {
   "abstract": "High-throughput structure elucidation via tandem mass spectrometry (MS/MS) is a prerequisite for deciphering complex biological systems. Despite the promise of contrastive learning, existing methods operate predominantly at a coarse-grained global level. This limitation engenders a fundamental granularity mismatch, where the absence of physical fragmentation guidance obscures the causal dependencies between spectral peaks and molecular substructures. To bridge this gap, we propose Physics-Informed Fine-Grained Alignment (PiFA), a unified framework that synergizes topological semantics with fragmentation logic. Specifically, PiFA explicitly disentangles associations between spectral peaks and local cleavage substructures by reconstructing Peak-Fragment Associations. To anchor this reconstruction in chemical reality, we leverage a physics-based simulator to derive explicit peak--fragment relationships and integrate them as a Physically-Grounded Inductive Bias, which softly guides attention alignment toward chemically valid dissociation and mitigates spurious correlations. Crucially, this prior is used only during training; and since we treat it as weak, corrigible supervision rather than ground truth, PiFA degrades gracefully rather than catastrophically when the prior is noisy, incomplete, or absent. Empirical results on the MassSpecGym benchmark demonstrate state-of-the-art performance, and controlled ablations confirm that the gains stem from fine-grained alignment itself rather than added supervision or model capacity. Its extension to peptide identification demonstrates its applicability across distinct molecular representations and fragmentation patterns within MS/MS.",
   "authors": [
@@ -8736,6 +8835,53 @@
   "title": "Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry",
   "topics": [
    "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14471": {
+  "abstract": "High-dimensional problems often become tractable once the right representation is found, such as a separable product, a cancelling substitution, or an ansatz that collapses a nonlocal term. We develop an autonomous reasoning mechanism for finding such representations and an AI system that implements it. Starting only from the problem statement, with no reference solution values, the system proposes candidate representations, derives a consequence of each that can be checked, such as energies that add across coordinates, and reviews each candidate against the equation and its constraints. Across 34 problems in up to 100 dimensions, including elliptic, transport, nonlinear Schrödinger, committor, nonlocal jump, and eigenvalue equations, the system recovers exact formulas or reductions to one-dimensional integrals in all but three cases, and each candidate comes with the argument that produced it. For a 100-dimensional jump-diffusion equation, a quadratic ansatz reduces the jump term to a second moment. For a ten-dimensional double well, the eigenfunctions factor across coordinates, and comparing one-dimensional spectral gaps explains which coordinate carries the first excitation. These representations both solve the problems and explain why they simplify.",
+  "authors": [
+   "Jianda Du",
+   "Youran Sun",
+   "Haizhao Yang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "28 pages, 1 figure. Code and data: https://github.com/Daviddjddu/autosr-pde-benchmarks",
+  "first_author": "Jianda Du",
+  "pdf_url": "http://arxiv.org/pdf/2612.14471",
+  "primary_category": "cs.AI",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14476": {
+  "abstract": "Existing data-driven physical-layer methods often show limited generalization across different scenarios. Most primarily learn the statistical dependencies present in channel state information (CSI) and cannot explicitly model how user mobility through the propagation geometry drives channel dynamics. This paper presents the Wireless World Model (WWM), a multimodal foundation model that jointly encodes CSI, user trajectories, and point clouds. The WWM combines a multimodal mixture-of-experts (MMoE) encoder with a Joint-Embedding Predictive Architecture (JEPA) to predict latent representations of masked multimodal tokens. This objective is designed to suppress nuisance variations not explained by geometry and motion while emphasizing factors shared across the three modalities, steering WWM toward geometry- and mobility-dependent channel dynamics. To mitigate representation collapse, we develop electromagnetic sketched isotropic Gaussian regularization (EM-SIGReg). EM-SIGReg whitens latent temporal states with a propagation-dependent electromagnetic kernel, thereby aligning latent temporal statistics with the corresponding propagation conditions. We further use dense predictive loss and deep self-supervision to preserve fine-grained spatial and temporal structure. Pretrained on a large ray-traced multimodal dataset, WWM supports channel prediction, CSI feedback, beam prediction, localization, and wireless environment reconstruction. Across these tasks, WWM achieves state-of-the-art performance and generalizes well to unseen channel environments, velocities, and frequencies. These results suggest that WWM can serve as a common backbone for AI-native air interfaces, in which AI is fundamentally integrated into core physical-layer functions.",
+  "authors": [
+   "Yuhang Zhou",
+   "Xiaoran Liu",
+   "Xiaoying Zhang",
+   "Jun Xiong",
+   "Haitao Zhao"
+  ],
+  "categories": [
+   "eess.SP"
+  ],
+  "comment": null,
+  "first_author": "Yuhang Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2612.14476",
+  "primary_category": "eess.SP",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
   ],
   "updated": "2026-12-09"
  },
@@ -8817,6 +8963,7 @@
   ],
   "title": "Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning",
   "topics": [
+   "Dynamical Systems & PDE Learning",
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-09"
@@ -8897,7 +9044,36 @@
   ],
   "title": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
   "topics": [
+   "Dynamical Systems & PDE Learning",
    "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15362": {
+  "abstract": "Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixed reservoir extracts features from the noisy input and the diffusion time step, and a trained classical ridge readout estimates the clean representation. To assess this approach, we consider annealing-based reservoirs, using simulated quantum annealing and a D-Wave quantum processor, and simulated digital reservoirs. The benchmarks cover direct reconstruction of pure and thermal mixed quantum states from corrupted Pauli representations and iterative latent-space generation of Fashion-MNIST and BloodMNIST images. The results demonstrate the feasibility of quantum reservoir computing as a denoiser for quantum-state reconstruction and image generation, with training confined to a classical linear readout. A simulated digital reservoir with multi-basis encoding and a full Pauli readout improves on the classical ridge baseline in every benchmark. Experiments on a D-Wave processor further show that both tasks can be performed on current quantum annealing hardware, with hardware-derived features improving the mean reconstruction fidelity over the classical baseline for most quantum-state families.",
+  "authors": [
+   "Giovanni S. Franco",
+   "Felipe Mahlow",
+   "Rafael Simões do Carmo",
+   "Pedro M. Prado",
+   "Renato Dias de Souza",
+   "Felipe Fernandes Fanchini"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Giovanni S. Franco",
+  "pdf_url": "http://arxiv.org/pdf/2612.15362",
+  "primary_category": "quant-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "diffusion-models"
+  ],
+  "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+  "topics": [
+   "Quantum Physics & Information"
   ],
   "updated": "2026-12-09"
  },
@@ -8925,5 +9101,312 @@
    "Astrophysics & Cosmology"
   ],
   "updated": "2026-12-09"
+ },
+ "2612.15914": {
+  "abstract": "Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET Pregnane X Receptor (PXR) Blind Challenge, which required predicting PXR induction potency ($pEC_{50}$) from given molecular structures. Over an approximately 12-day campaign, our approach coupled an LLM-powered agent with human strategic guidance. Our submission ranked 13th among 100 evaluated entries and was placed in Tier 1, the highest-performing statistical group, with a reported MAE of $0.4221 \\pm 0.0285$ on the 260-compound AS2 set, whose structures were visible but labels remained hidden through submission. In this work, we study the discovery process by illustrating our modeling strategy, highlighting our lessons learned during the challenge and providing post-competition analysis of human-agent interactions. The human authors framed the problem, seeded and prioritized modeling hypotheses, revised evaluation policies, and authorized the final submission, while the agent implemented, orchestrated, and debugged experiments. This case study demonstrates the potential of mixed-initiative human-agent workflows to produce competitive solutions in scientific machine learning while retaining human oversight.",
+  "authors": [
+   "Thibaud Southiratn",
+   "Philippe Schwaller",
+   "Samuel Genheden"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted at the NeurIPS 2026 ML4Molecules Workshop",
+  "first_author": "Thibaud Southiratn",
+  "pdf_url": "http://arxiv.org/pdf/2612.15914",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "scientific-machine-learning"
+  ],
+  "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.16002": {
+  "abstract": "Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and return-phase recovery by 18\\% and 28\\% relative to equal allocation. These directions recurred on a separately generated 1,500-item test set. In angle-PCA with fixed inputs, adding controlled-Z (CZ) gates lowered mean recovery by 5--43\\% relative to no CZ under the standard readout. Adjusting the observables restored no-CZ scores. Half-range product encoding changed clinical breathiness and PPG age $R^2$ by $-0.049$ (95\\% paired interval $[-0.080,-0.018]$) and $-0.064$ ($[-0.127,-0.007]$), approximately 11\\% below raw scores. Angle-PCA lowered these scores by 79\\% and 85\\%. Encoder studies should report rotation range, qubit allocation and measured observables.",
+  "authors": [
+   "Deepak Bolleddu",
+   "Yan Li",
+   "Prabal Datta Barua",
+   "Edward J. Ciaccio",
+   "U Rajendra Acharya"
+  ],
+  "categories": [
+   "cs.LG",
+   "quant-ph"
+  ],
+  "comment": "47 pages, including appendices. Code: https://github.com/DeepakBolleddu/quantum_encoding. Supporting data and analysis results: https://doi.org/10.5281/zenodo.24452217",
+  "first_author": "Deepak Bolleddu",
+  "pdf_url": "http://arxiv.org/pdf/2612.16002",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16017": {
+  "abstract": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.",
+  "authors": [
+   "Tariq Mahmooda",
+   "Alfredo Raya",
+   "Hassab Alla M. A. Mahmoudc",
+   "Aftab Ahmad"
+  ],
+  "categories": [
+   "hep-ph",
+   "hep-ex",
+   "hep-lat",
+   "hep-th"
+  ],
+  "comment": "12 pages, 8 captioned figures, 8 tables",
+  "first_author": "Tariq Mahmooda",
+  "pdf_url": "http://arxiv.org/pdf/2612.16017",
+  "primary_category": "hep-ph",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16121": {
+  "abstract": "Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural representation methods, have recently emerged as a promising approach for geophysical inversion. These methods provide implicit regularization effects, that can complement explicit regularization. Previous studies have focused on effective neural network architectures, but how these methods learn during an inversion has received little attention. Drawing on studies of implicit regularization in supervised learning, we show that the benefits of TTL come not only from the inductive bias of the network but also from the implicit bias of the optimizer. We find that the learning rate can be tuned to control smoothness of boundaries and compactness of target in inverted geophysical models. We compare sharpness values (curvature of the loss landscape at a limit) and show the catapult effect (loss increases at beginning of learning, before decreasing and converging). We find that a larger learning rate tends to cause the optimization to land in a flatter minimum and that flatter minima are associated with sharper boundaries of the recovered target. We argue that the effect of a large learning rate is associated with two-phase learning, which is a process that allows the optimization to escape a sharp region, which is observed and explained in supervised learning methods. We also find that positional encoding introduces an inductive bias that affects the convergence rate and the features recovered. We test our hypotheses using synthetic examples in three-dimensional muon tomography surveys, two-dimensional direct current resistivity surveys, and two-dimensional seismic tomography surveys.",
+  "authors": [
+   "Anran Xu",
+   "Lindsey J. Heagy",
+   "Kamran Karimi",
+   "Doug Schouten"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.geo-ph"
+  ],
+  "comment": null,
+  "first_author": "Anran Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.16121",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "inductive-bias"
+  ],
+  "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16325": {
+  "abstract": "Chaos theory introduced us to the surprising phenomenon: even low-dimensional natural phenomena can exhibit chaotic dynamics. And yet, fleeting coherent phenomena occur in chaotic processes as diverse as turbulent fluid convection and short-time coherent sleep spindles in neurology. They exhibit organized patterns that appear and disappear irregularly into the chaos. We characterize them using frequency-localized Koopman pseudo-eigenfunctions. We define the concept of Koopman Wavelet Modes (KWM), and relate their transient expression to passages near unstable periodic orbits and Cantor sets, and introduce the concept of initial condition-frequency analysis (ICON-FA) for study of coherence in chaotic dynamical systems. The framework connects operator-theoretic functional calculus, wavelet analysis, and dynamical systems, yielding a direct, matrix-free method - the Koopman Wavelet Algorithm (KWA) - for detecting finite-duration organization in chaotic dynamics. Applications include fluid convection and analysis of sleep spindle waves using multi-lead EEG measurements, in which KWA achieved the highest observed event F1 among sixteen implementations, including two pretrained neural networks. With no learned weights, this illustrates how an interpretable, lean computational method can extract short-lived organized activity from complex data.",
+  "authors": [
+   "Igor Mezic"
+  ],
+  "categories": [
+   "nlin.CD"
+  ],
+  "comment": null,
+  "first_author": "Igor Mezic",
+  "pdf_url": "http://arxiv.org/pdf/2612.16325",
+  "primary_category": "nlin.CD",
+  "published": "2026-12-10",
+  "tags": [
+   "dynamical-systems"
+  ],
+  "title": "Fleeting Coherence in Chaotic Dynamics",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16346": {
+  "abstract": "Data-driven weather models typically predict atmospheric variables on fixed grids, and data-driven tropical cyclone (TC) models regress storm attributes directly. Each formulation carries a representation limitation. The fixed grid discards the cylindrical geometry that organizes a translating vortex, so the storm's structural inductive bias cannot be exploited, and the directly regressed targets share no common physical state, so their forecasts can be mutually inconsistent. We introduce DeepAM, a physics-structured learning framework that, to our knowledge, is the first to reformulate 6-24 h TC prediction as the evolution of a storm-centered angular-momentum field. DeepAM couples structured transport with learned residual dynamics to update this field and derives all intensity and structure targets from the same evolving state, which incorporates storm asymmetry directly and guarantees consistency across the predicted targets. At the 12 h lead, DeepAM reduces the intensity MAE by 15.1% relative to the strongest competing learning method, while its four-lead mean RMW MAE and mean $R_{34}$ MAE decrease by 44.3% and 16.6%. These results show that learning in a physics-grounded state space is an effective route to mutually consistent TC intensity and structure prediction.",
+  "authors": [
+   "Xiaoning Yu",
+   "Lei Liu",
+   "Jiahui Huang",
+   "Wuyang Zhang",
+   "Tengyuan Liu",
+   "Bin Li"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted at AAAI-27. Extended version with the supplementary material as an appendix. 13 pages, 6 figures. Code: https://github.com/USTC-AI4EEE/DeepAM",
+  "first_author": "Xiaoning Yu",
+  "pdf_url": "http://arxiv.org/pdf/2612.16346",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "inductive-bias"
+  ],
+  "title": "DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16617": {
+  "abstract": "Variable transformation provides a simple yet effective approach to improving the performance of physics-informed neural networks (PINNs) without incurring additional computational costs. However, existing methods often rely on fixed transformations or problem-specific scaling parameters, which may limit their effectiveness for flows exhibiting pronounced temporal variations. Building on the global normalization (GN) framework developed in our previous work (arXiv:2403.19923), we propose a time-varying normalization (TVN) method for reconstructing unsteady flows. TVN employs time-varying statistics estimated from sparse observations to normalize the flow variables and incorporates the temporal derivatives of the relevant statistics into the transformed governing equations. The proposed method is evaluated on the Beltrami flow, Lamb-Oseen vortex, and cylinder flows with decaying and growing inlet velocities. TVN achieves lower relative $L_2$ errors than both the unnormalized baseline and GN for all evaluated variables. Its advantage over GN is particularly pronounced when field magnitudes are small and generally increases with the degree of temporal variation in the flow. These findings highlight the potential of time-varying variable transformations for improving the performance of PINNs in unsteady flow reconstruction.",
+  "authors": [
+   "Shengbo Li",
+   "Yuanjun Dai",
+   "Dilong Guo",
+   "Dawei Chen",
+   "Prasert Prapamonthon",
+   "Zhenxu Sun"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "29 pages, 9 figures",
+  "first_author": "Shengbo Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.16617",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-10",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Improving physics-informed reconstruction of unsteady flows with time-varying normalization",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16685": {
+  "abstract": "Green hydrogen (GH2) production through proton exchange membrane water electrolysis (PEMWE) is important for low-carbon energy systems, yet accurate hydrogen (H2) output prediction remains challenging across diverse operating conditions and cell configurations. Conventional data-driven neural networks learn nonlinear relationships but do not explicitly incorporate the electrochemical principles governing H2 generation. This study develops a multi-physics-informed neural network (Multi-PINN) framework for H2-flow prediction using an experimentally derived PEMWE dataset. Two physics-guided targets are incorporated during training: H2 production estimated using Faraday's law from direct current and from current density and electrode area. The framework employs multilayer perceptron (MLP) and one-dimensional convolutional neural network (1DCNN) architectures. Reliability is evaluated using independent testing, 5-fold cross-validation, residual and error-distribution analysis, non-parametric statistical tests, bootstrap 95% confidence intervals, inference-time assessment and SHapley Additive exPlanations (SHAP). The 1DCNN-Multi-PINN achieves stronger overall regression performance, with an R2 of 0.99751, MSE of 1152.678, NMSE of 0.00248 and Pearson correlation of 0.99876, while the MLP-Multi-PINN achieves a lower MAE of 8.29369. Cross-validation demonstrates stable predictive behaviour across training-validation partitions. Both models retain millisecond-scale single-sample inference. SHAP identifies power, power density, cell voltage, current and current density as dominant predictors, supporting the physical relevance of the learned relationships. These findings demonstrate the potential of multi-physics-informed learning to combine predictive accuracy, statistical robustness, physical interpretability and computational efficiency for renewable-integrated PEMWE applications.",
+  "authors": [
+   "Mohammad Abdul Baseer",
+   "Alex Alisson Bandeira Santos",
+   "Prashant Kumar",
+   "Erick Giovani Sperandio Nascimento"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "28 pages, 10 figures, 9 tables. Erick Giovani Sperandio Nascimento (Corresponding Author)",
+  "first_author": "Mohammad Abdul Baseer",
+  "pdf_url": "http://arxiv.org/pdf/2612.16685",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16833": {
+  "abstract": "The challenges of nonlinear observer design carry over to the distributed setting, with additional layers of complexity. In both multi-agent systems and systems with distributed sensing, recovering the entire state of the system from local measurements is often infeasible due to lack of observability. In the present paper, we propose a novel distributed observer for interconnected nonlinear systems, in which each local observer combines a nonlinear correction term, driven by its local measurements, with a linear coupling term combining information exchanged from neighboring nodes. The correction terms are designed using a contraction condition at each node, which requires only local data, together with a small-gain-type condition on the interconnections. We show that, under these conditions, the observer achieves exponential omniscience, i.e., every node reconstructs the entire state at an exponential rate, provided that the coupling gain exceeds an explicit threshold. A physics-informed neural network (PINN) is used to learn the observers' correction terms and the associated contraction metrics. Numerical examples on a power grid and a network of Genesio-Tesi chaotic systems illustrate the effectiveness of the proposed observer, including a comparison with a distributed high-gain observer.",
+  "authors": [
+   "Yasmine Marani",
+   "Karl Henrik Johansson"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": null,
+  "first_author": "Yasmine Marani",
+  "pdf_url": "http://arxiv.org/pdf/2612.16833",
+  "primary_category": "eess.SY",
+  "published": "2026-12-10",
+  "tags": [
+   "chaotic-systems"
+  ],
+  "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16952": {
+  "abstract": "Accurate station-level weather forecasting supports renewable energy power forecasting and weather-related disaster warnings. Weather foundation models provide regional gridded forecasts, but station adaptation faces two mismatches: fixed station neighborhoods inadequately capture weather-dependent nonlocal relationships, creating dynamic spatial-relation mismatch, while finite grid resolution limits local detail, creating station-grid scale mismatch. We propose HIAC, an explicit background-correction framework integrating regional encoding with historical innovation-driven residual correction. A low-rank Fourier neural operator captures nonlocal relationships, while directional neighborhood differencing and unconstrained convolutions encode local variations. Weather context and the relative strengths and differences of these features guide their adaptive fusion into station background estimates. Historical observations reveal local variations that regional forecasts may miss; observation-estimate differences define innovations. Future background states guide their selective retrieval and aggregation into lead-time-dependent residual corrections. Across four regions, HIAC reduces wind-component MAE and RMSE by averages of 8.14% and 8.64% relative to a state-of-the-art station forecasting model. Against the same reference, three-region mean wind-speed MAE decreases by over 20% at both extreme-wind thresholds. In Jiangxi, China, HIAC meteorological inputs improve wind and solar power forecasting $R^2$ by up to 15.13% and 2.66%, respectively, compared with Pangu forecasts.",
+  "authors": [
+   "Wuyang Zhang",
+   "Jiahui Hang",
+   "Shuaiqi Niu",
+   "Tengyuan Liu",
+   "XiaoNing Yu",
+   "Hongwei Zhao",
+   "Lei Liu",
+   "Bin Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Wuyang Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.16952",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "weather-forecasting"
+  ],
+  "title": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17043": {
+  "abstract": "We study energy-guided Functional Flow Matching for generating solutions of the Korteweg--de Vries equation. A Fourier Neural Operator parameterizes a velocity field that transports a Gaussian reference measure toward a distribution of soliton solutions. We consider both complete space--time trajectories and joint initial--final state representations. Under explicit measure-theoretic assumptions, we derive an exact guidance identity in function space and a tractable covariance-based approximation for sampling. On the reported two- and three-soliton forecasting benchmarks, FFM with initial-condition guidance achieves lower median trajectory errors and PDE residuals than our DiffusionPDE and FunDPS implementations. Additional invariant guidance reduces momentum and energy drift, while its effect on prediction error depends on the soliton regime. These results distinguish conservation from dynamical accuracy and support guided functional generation as a promising approach to dispersive PDEs.",
+  "authors": [
+   "Alfredo Padilla-Loyola",
+   "Nicolás Valenzuela",
+   "Álvaro Márquez",
+   "Claudio Muñoz"
+  ],
+  "categories": [
+   "math.AP",
+   "stat.ML"
+  ],
+  "comment": "43 pages, 8 figures",
+  "first_author": "Alfredo Padilla-Loyola",
+  "pdf_url": "http://arxiv.org/pdf/2612.17043",
+  "primary_category": "math.AP",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Energy-Guided Functional Flow Matching for Soliton Generation",
+  "topics": [
+   "Dynamical Systems & PDE Learning",
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17053": {
+  "abstract": "Reduced order models based on non-intrusive techniques have numerous applications for parameterized problems, design and optimization of complex engineering systems. This contribution proposes spline-based learning techniques to construct parametric Reduced Order Models (ROMs) for problems with discontinuities. We consider both the Proper Orthogonal Decomposition (POD) to construct a reduced space as well as nonlinear dimension reduction with autoencoders. In order to construct a parametric ROM, we integrate spline-based learning for the approximation of the parameter-to-reduced space map based on: i) spline- activated neural networks and ii) Kolmogorov-Arnold Networks (KANs), where spline parameterizations represent activation functions and weight parameters of the network. This approach is flexible and can be used in conjunction with different non-intrusive ROM techniques once a reduced space is generated. We study problems in fracture mechanics and inhomogeneous elasticity with geometrical and physical parameters of varying complexity and dimensionality of the parameter space. For this purpose, we employ isogeometric discretizations as high-fidelity models to construct the ROMs and assess their performance in terms of accuracy and efficiency. The results show that spline-based ROMs result in higher accuracy with comparatively less trainable parameters.",
+  "authors": [
+   "Viral Paresh Chheda",
+   "Margarita Chasapi"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": "45 pages, 22 Figures, 10 Tables",
+  "first_author": "Viral Paresh Chheda",
+  "pdf_url": "http://arxiv.org/pdf/2612.17053",
+  "primary_category": "cs.CE",
+  "published": "2026-12-10",
+  "tags": [
+   "rom"
+  ],
+  "title": "Reduced order modeling of parameterized problems with discontinuities via spline-based learning",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-10"
  }
 }

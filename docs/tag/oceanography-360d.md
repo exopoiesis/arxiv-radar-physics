@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>oceanography — 360d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><a href="oceanography-7d.html">7d</a> <a href="oceanography-30d.html">30d</a> <a href="oceanography-90d.html">90d</a> <strong>360d</strong> <a href="oceanography-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -62,11 +62,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.19432.html">Advanced Long-term Earth System Forecasting</a></div></td>
 <td>Hao Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2505.19432">2505.19432</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22152.html">Neural ocean forecasting from sparse satellite-derived observations: a case-study for SSH dynamics and altimetry data</a></div></td>
-<td>Daria Botvynko et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22152">2512.22152</a></td>
 </tr>
 </tbody></table>

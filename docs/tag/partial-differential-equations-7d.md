@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 7d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,29 +74,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07839.html">Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a></div></td>
 <td>Cindy Xiangrui Kong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07839">2612.07839</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05316.html">Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion</a></div><div class="paper-tags"><a href="weather-forecasting-7d.html">weather-forecasting</a></div></td>
-<td>Erik Jansson et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05316">2612.05316</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05493.html">Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
-<td>Ange Valli</td>
-<td><a href="http://arxiv.org/abs/2612.05493">2612.05493</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06590.html">Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Megala Anandan</td>
-<td><a href="http://arxiv.org/abs/2612.06590">2612.06590</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06640.html">Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators</a></div><div class="paper-tags"><a href="neural-operators-7d.html">neural-operators</a></div></td>
-<td>Xinyang Wen</td>
-<td><a href="http://arxiv.org/abs/2612.06640">2612.06640</a></td>
 </tr>
 </tbody></table>

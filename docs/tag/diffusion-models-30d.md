@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>diffusion-models — 30d</h1>
-  <span class="paper-count">36 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <strong>30d</strong> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15362.html">Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation</a></div></td>
+<td>Giovanni S. Franco et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15362">2612.15362</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13490.html">Approximate Bayesian inversion of geophysical data using flow maps</a></div><div class="paper-tags"><a href="seismic-inversion-30d.html">seismic-inversion</a> · <a href="uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
@@ -218,17 +224,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15131.html">Duo: A Reciprocal World Model for Full-Duplex Interaction</a></div></td>
 <td>Hengyuan Cao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.15131">2611.15131</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10251.html">TORNADO: Adaptive Latent Stochastic Transport for Calibrated Probabilistic PDE Forecasting</a></div><div class="paper-tags"><a href="uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
-<td>Jorge Mifsut-Benet et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10251">2611.10251</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13389.html">AdjointFlow: Accelerating Scientific Inverse Problems with Physics-Based Transport</a></div><div class="paper-tags"><a href="astrophysics-30d.html">astrophysics</a> · <a href="inverse-problems-30d.html">inverse-problems</a></div></td>
-<td>Ethan Hanold et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13389">2611.13389</a></td>
 </tr>
 </tbody></table>

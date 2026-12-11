@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>remote-sensing — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -62,23 +62,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07850.html">Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer</a></div></td>
 <td>Patrick N. Hadinata et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07850">2612.07850</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05229.html">Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers</a></div></td>
-<td>Bahadır Utku Kesgin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05229">2612.05229</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05239.html">Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification</a></div></td>
-<td>Dubravko Ćulibrk et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05239">2612.05239</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05330.html">Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs</a></div></td>
-<td>Pan Yin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05330">2612.05330</a></td>
 </tr>
 </tbody></table>

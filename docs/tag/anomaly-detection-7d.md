@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>anomaly-detection — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <a href="anomaly-detection-360d.html">360d</a> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,23 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11664.html">PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection</a></div></td>
 <td>Jayanth Shreekumar et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11664">2612.11664</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05082.html">LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors</a></div></td>
-<td>Ziqi Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05082">2612.05082</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06478.html">O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding</a></div></td>
-<td>Qi Long et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06478">2612.06478</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06583.html">CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving</a></div></td>
-<td>Konstantin Kirchheim et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06583">2612.06583</a></td>
 </tr>
 </tbody></table>

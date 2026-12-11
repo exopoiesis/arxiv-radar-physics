@@ -16,27 +16,27 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16002.html">Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</a></div></td>
+<td>Deepak Bolleddu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16002">2612.16002</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10469.html">Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-7d.html">qml</a></div></td>
 <td>Arturo Loaiza-Bonilla et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10469">2612.10469</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13887.html">Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing</a></div></td>
+<td>Alessandro Romancino</td>
+<td><a href="http://arxiv.org/abs/2612.13887">2612.13887</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11949.html">Gate-Level Permutation-Protected DFS Logical Computation</a></div></td>
 <td>Richard D. P. East et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11949">2612.11949</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06245.html">Interpretability in Quantum Machine Learning</a></div></td>
-<td>Michael Montgomery et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06245">2612.06245</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06503.html">Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding</a></div></td>
-<td>Rana Saad et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06503">2612.06503</a></td>
 </tr>
 </tbody></table>

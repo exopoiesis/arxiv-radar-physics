@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 90d</h1>
-  <span class="paper-count">123 papers</span>
+  <span class="paper-count">122 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <a href="physics-informed-neural-networks-30d.html">30d</a> <strong>90d</strong> <a href="physics-informed-neural-networks-360d.html">360d</a> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16617.html">Improving physics-informed reconstruction of unsteady flows with time-varying normalization</a></div><div class="paper-tags"><a href="pinns-90d.html">pinns</a></div></td>
+<td>Shengbo Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16617">2612.16617</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14368.html">Universal linear scaling of sub-shock formation in a binary mixture of polyatomic gases: A linear extrapolation approach via shock-fitting PINNs</a></div></td>
@@ -740,17 +746,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07061.html">PhysSAE: Mechanistic Interpretability of PINNs with Sparse Autoencoders</a></div><div class="paper-tags"><a href="pinns-90d.html">pinns</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
 <td>Nandita N. Patil et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07061">2609.07061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12301.html">PDE-constrained inverse problems at the $\sqrt{n}$ rate via debiased physics-informed neural networks</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="inverse-problems-90d.html">inverse-problems</a> · <a href="pinns-90d.html">pinns</a></div></td>
-<td>Yves Atchade et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12301">2609.12301</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12900.html">Physics-enriched neural solvers for transient ice-flow simulation</a></div></td>
-<td>Thomas Gregov et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12900">2609.12900</a></td>
 </tr>
 </tbody></table>

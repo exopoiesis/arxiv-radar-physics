@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">532 papers</span>
+  <span class="paper-count">531 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15362.html">Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation</a></div></td>
+<td>Giovanni S. Franco et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15362">2612.15362</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13490.html">Approximate Bayesian inversion of geophysical data using flow maps</a></div><div class="paper-tags"><a href="seismic-inversion-360d.html">seismic-inversion</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
@@ -3194,17 +3200,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13987.html">An intercomparison of generative machine learning methods for downscaling precipitation at fine spatial scales</a></div></td>
 <td>Bryn Ward-Leikis et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13987">2512.13987</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13090.html">Multi-Robot Motion Planning from Vision and Language using Heat-Inspired Diffusion</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a></div></td>
-<td>Jebeom Chae et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13090">2512.13090</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13290.html">LINA: Learning INterventions Adaptively for Physical Alignment and Generalization in Diffusion Models</a></div></td>
-<td>Shu Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13290">2512.13290</a></td>
 </tr>
 </tbody></table>

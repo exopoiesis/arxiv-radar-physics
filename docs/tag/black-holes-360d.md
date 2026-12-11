@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>black-holes — 360d</h1>
-  <span class="paper-count">88 papers</span>
+  <span class="paper-count">87 papers</span>
   <nav class="window-nav"><a href="black-holes-7d.html">7d</a> <a href="black-holes-30d.html">30d</a> <a href="black-holes-90d.html">90d</a> <strong>360d</strong> <a href="black-holes-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -536,11 +536,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.12352.html">Predicting stellar collision outcomes of main sequence stars</a></div></td>
 <td>Pau Amaro Seoane</td>
 <td><a href="http://arxiv.org/abs/2509.12352">2509.12352</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26305.html">The role of black hole feedback on galaxy star formation and the degeneracy with halo quenching</a></div></td>
-<td>Hao Fu et al.</td>
-<td><a href="http://arxiv.org/abs/2510.26305">2510.26305</a></td>
 </tr>
 </tbody></table>

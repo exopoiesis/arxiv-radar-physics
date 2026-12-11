@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 30d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <strong>30d</strong> <a href="quantum-machine-learning-90d.html">90d</a> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16002.html">Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</a></div></td>
+<td>Deepak Bolleddu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16002">2612.16002</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10469.html">Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-30d.html">qml</a></div></td>
 <td>Arturo Loaiza-Bonilla et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10469">2612.10469</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13887.html">Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing</a></div></td>
+<td>Alessandro Romancino</td>
+<td><a href="http://arxiv.org/abs/2612.13887">2612.13887</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -182,11 +194,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15241.html">KQML-Liver: Interpretable Hybrid Quantum Machine Learning with Kolmogorov-Arnold Networks for Liver Disease Classification</a></div><div class="paper-tags"><a href="qml-30d.html">qml</a></div></td>
 <td>Nhat-Long Nguyen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.15241">2611.15241</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13815.html">Adaptive Policy-Guided Error Mitigation (APGEM): A Unified Learning-Based Framework for Noise Resilience in Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-30d.html">qml</a> · <a href="variational-quantum-algorithms-30d.html">variational-quantum-algorithms</a></div></td>
-<td>Bisma Majid et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13815">2611.13815</a></td>
 </tr>
 </tbody></table>

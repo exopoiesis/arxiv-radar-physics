@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div></td>
+<td>Thibaud Southiratn et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15914">2612.15914</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-06</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09571.html">Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a> · <a href="operator-learning-90d.html">operator-learning</a> · <a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
 <td>Bingcheng Hu et al.</td>
@@ -194,11 +200,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07061.html">PhysSAE: Mechanistic Interpretability of PINNs with Sparse Autoencoders</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
 <td>Nandita N. Patil et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07061">2609.07061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13569.html">A pullback-corrected scalar auxiliary variable optimizer with momentum and adaptive mobility</a></div></td>
-<td>Jiahao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.13569">2609.13569</a></td>
 </tr>
 </tbody></table>

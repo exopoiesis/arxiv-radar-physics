@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chaotic-systems — all</h1>
-  <span class="paper-count">107 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="chaotic-systems-7d.html">7d</a> <a href="chaotic-systems-30d.html">30d</a> <a href="chaotic-systems-90d.html">90d</a> <a href="chaotic-systems-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16833.html">Distributed learning-based contraction observer for interconnected autonomous nonlinear systems</a></div></td>
+<td>Yasmine Marani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16833">2612.16833</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20112.html">Washout-free synchronization, parameter estimation and uncertainty quantification of echo state networks</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>

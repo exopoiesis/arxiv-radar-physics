@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">514 papers</span>
+  <span class="paper-count">512 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3086,17 +3086,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15862.html">Reusable theory representations for colliders: a demonstrator SMEFT foundation model</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a></div></td>
 <td>Supratim Das Bakshi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15862">2512.15862</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13069.html">Multi-fidelity aerodynamic data fusion by autoencoder transfer learning</a></div></td>
-<td>Javier Nieto-Centenero et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13069">2512.13069</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13875.html">Bond strength uncertainty quantification via confidence intervals for nondestructive evaluation of bonded composites</a></div></td>
-<td>Michael C. Stanley et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13875">2512.13875</a></td>
 </tr>
 </tbody></table>

@@ -16,10 +16,22 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16002.html">Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</a></div></td>
+<td>Deepak Bolleddu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16002">2612.16002</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10469.html">Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-90d.html">qml</a></div></td>
 <td>Arturo Loaiza-Bonilla et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10469">2612.10469</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13887.html">Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing</a></div></td>
+<td>Alessandro Romancino</td>
+<td><a href="http://arxiv.org/abs/2612.13887">2612.13887</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -566,17 +578,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14131.html">Operator Learning with Variational Quantum Circuits</a></div><div class="paper-tags"><a href="deeponet-90d.html">deeponet</a></div></td>
 <td>Jorgen Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2609.14131">2609.14131</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12393.html">Quantum convolutional neural network for predicting nuclear charge radii</a></div></td>
-<td>Jinzhe Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12393">2609.12393</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12500.html">Quantum neural network equipped with backpropagation on a qudit processor</a></div></td>
-<td>Yibo Yuan et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12500">2609.12500</a></td>
 </tr>
 </tbody></table>

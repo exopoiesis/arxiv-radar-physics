@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">745 papers</span>
+  <span class="paper-count">742 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4466,23 +4466,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14610.html">Self-adaptive physics-informed neural network for forward and inverse problems in heterogeneous porous flow</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="pinns-360d.html">pinns</a></div></td>
 <td>Md. Abdul Aziz et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14610">2512.14610</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.07209.html">Enhancing Physics-Informed Neural Networks Through Feature Engineering</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Shaghayegh Fazliani et al.</td>
-<td><a href="http://arxiv.org/abs/2502.07209">2502.07209</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11184.html">On the failure of ReLU activation for physics-informed machine learning</a></div></td>
-<td>Conor Rowan</td>
-<td><a href="http://arxiv.org/abs/2512.11184">2512.11184</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13419.html">Estimating parameters of the diffusion model via asymptotic expansions</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Konstantinos Kalimeris et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13419">2512.13419</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dark-energy — 360d</h1>
-  <span class="paper-count">103 papers</span>
+  <span class="paper-count">102 papers</span>
   <nav class="window-nav"><a href="dark-energy-7d.html">7d</a> <a href="dark-energy-30d.html">30d</a> <a href="dark-energy-90d.html">90d</a> <strong>360d</strong> <a href="dark-energy-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -626,11 +626,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.25419.html">A Unified Photometric Redshift Calibration for Weak Lensing Surveys using the Dark Energy Spectroscopic Instrument</a></div></td>
 <td>Johannes U. Lange et al.</td>
 <td><a href="http://arxiv.org/abs/2510.25419">2510.25419</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13681.html">Bridging Simulations and EFT: A Hybrid Model of the Lyman-Alpha Forest Field</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
-<td>Roger de Belsunce et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13681">2512.13681</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dynamical-systems — 7d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16325.html">Fleeting Coherence in Chaotic Dynamics</a></div></td>
+<td>Igor Mezic</td>
+<td><a href="http://arxiv.org/abs/2612.16325">2612.16325</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14356.html">Koopman Flow Maps: Mode Structure for Flow Map Matching</a></div><div class="paper-tags"><a href="inductive-bias-7d.html">inductive-bias</a></div></td>
@@ -50,23 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08401.html">Unleashing the Intuition Potential of Looped Reasoning Models with Memory-Based Steering</a></div></td>
 <td>Yourong Zang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.08401">2612.08401</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05640.html">Reservoir computing with fast-slow separation for robustly reconstructing bifurcations</a></div></td>
-<td>Satoshi Oishi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05640">2612.05640</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06148.html">Revisiting Machine Learning for Koopman Operator Methods</a></div><div class="paper-tags"><a href="koopman-operator-7d.html">koopman-operator</a></div></td>
-<td>João Böger et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06148">2612.06148</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06593.html">CRPS-Var: Variational data assimilation of noisy and extremely sparse observations</a></div><div class="paper-tags"><a href="data-assimilation-7d.html">data-assimilation</a></div></td>
-<td>Anastasia Georgiou et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06593">2612.06593</a></td>
 </tr>
 </tbody></table>

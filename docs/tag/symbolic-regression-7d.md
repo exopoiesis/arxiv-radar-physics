@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>symbolic-regression — 7d</h1>
-  <span class="paper-count">3 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="symbolic-regression-30d.html">30d</a> <a href="symbolic-regression-90d.html">90d</a> <a href="symbolic-regression-360d.html">360d</a> <a href="symbolic-regression-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,11 +26,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09171.html">Quantum-inspired symbolic regression of flapping-foil thrust</a></div></td>
 <td>Khemraj Shukla et al.</td>
 <td><a href="http://arxiv.org/abs/2612.09171">2612.09171</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06053.html">A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a></div></td>
-<td>Andreas Riedmiller et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06053">2612.06053</a></td>
 </tr>
 </tbody></table>

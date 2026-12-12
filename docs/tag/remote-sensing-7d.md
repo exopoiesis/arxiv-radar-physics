@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>remote-sensing — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16118.html">Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</a></div></td>
+<td>Zhongxiang Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16118">2612.16118</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12318.html">Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</a></div></td>
@@ -50,17 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11516.html">Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series</a></div></td>
 <td>Jan Philipps et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11516">2612.11516</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07719.html">Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction</a></div></td>
-<td>Luis Marchante Arjona et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07719">2612.07719</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07850.html">Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer</a></div></td>
-<td>Patrick N. Hadinata et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07850">2612.07850</a></td>
 </tr>
 </tbody></table>

@@ -5,9 +5,9 @@ title: "Physics arxiv-radar"
 
 # Physics arxiv-radar
 
-_Updated 2026-12-11._
+_Updated 2026-12-12._
 
-**21696** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**21703** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -25,6 +25,12 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16017.html">Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem</a></div></td>
 <td>Tariq Mahmooda et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16017">2612.16017</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16118.html">Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
+<td>Zhongxiang Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16118">2612.16118</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
@@ -58,6 +64,12 @@ _Updated 2026-12-11._
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16758.html">Observation-driven joint forecasts of urban weather and air pollution across China</a></div></td>
+<td>Zhou Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16758">2612.16758</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16833.html">Distributed learning-based contraction observer for interconnected autonomous nonlinear systems</a></div><div class="paper-tags"><a href="tag/chaotic-systems-30d.html">chaotic-systems</a></div></td>
 <td>Yasmine Marani et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16833">2612.16833</a></td>
@@ -79,6 +91,12 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17053.html">Reduced order modeling of parameterized problems with discontinuities via spline-based learning</a></div><div class="paper-tags"><a href="tag/rom-30d.html">rom</a></div></td>
 <td>Viral Paresh Chheda et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17053">2612.17053</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="tag/data-assimilation-30d.html">data-assimilation</a> · <a href="tag/navier-stokes-equations-30d.html">navier-stokes-equations</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Andrew Cleary et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -175,23 +193,5 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15362.html">Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation</a></div><div class="paper-tags"><a href="tag/diffusion-models-30d.html">diffusion-models</a></div></td>
 <td>Giovanni S. Franco et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15362">2612.15362</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15432.html">Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing</a></div><div class="paper-tags"><a href="tag/cosmology-30d.html">cosmology</a></div></td>
-<td>Despoina Farakou et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15432">2612.15432</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div><div class="paper-tags"><a href="tag/scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
-<td>Thibaud Southiratn et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15914">2612.15914</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03400.html">Topologically Decoupled Equivariant Learning of Component-Resolved Non-Covalent Interaction Energies</a></div></td>
-<td>Qiang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03400">2612.03400</a></td>
 </tr>
 </tbody></table>

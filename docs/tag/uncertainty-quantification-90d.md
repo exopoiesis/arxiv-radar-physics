@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 90d</h1>
-  <span class="paper-count">98 papers</span>
+  <span class="paper-count">99 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <strong>90d</strong> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a> · <a href="navier-stokes-equations-90d.html">navier-stokes-equations</a></div></td>
+<td>Andrew Cleary et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14578.html">Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements</a></div></td>
 <td>Johan Fredrik Agerup et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14578">2612.14578</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15799.html">Neural Feature Gaussian Processes for Calibrating a Soil Moisture Model</a></div></td>
+<td>Anis Pakrashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15799">2612.15799</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -596,11 +608,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15583.html">Generalized Parton Distributions: Phenomenology, Extraction, and Hadron Imaging</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="inverse-problems-90d.html">inverse-problems</a> · <a href="lattice-qcd-90d.html">lattice-qcd</a></div></td>
 <td>Simonetta Liuti et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15583">2609.15583</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13864.html">An Uncertainty-Aware Hybrid Mathematical-Machine-Learning Model for Smart Irrigation Decision Support</a></div></td>
-<td>Andrea Scariolo</td>
-<td><a href="http://arxiv.org/abs/2609.13864">2609.13864</a></td>
 </tr>
 </tbody></table>

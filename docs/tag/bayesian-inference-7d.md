@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>bayesian-inference — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11708.html">Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification</a></div></td>
 <td>Nathan Steinle et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11708">2612.11708</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06660.html">Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty</a></div></td>
-<td>Abhinav Prakash Gahlot et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06660">2612.06660</a></td>
 </tr>
 </tbody></table>

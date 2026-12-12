@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>qml — 30d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><a href="qml-7d.html">7d</a> <strong>30d</strong> <a href="qml-90d.html">90d</a> <a href="qml-360d.html">360d</a> <a href="qml-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -80,11 +80,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17913.html">Data re-uploading in Quantum Reservoir Computing</a></div><div class="paper-tags"><a href="time-series-prediction-30d.html">time-series-prediction</a></div></td>
 <td>Saud Čindrak et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17913">2611.17913</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15241.html">KQML-Liver: Interpretable Hybrid Quantum Machine Learning with Kolmogorov-Arnold Networks for Liver Disease Classification</a></div><div class="paper-tags"><a href="quantum-machine-learning-30d.html">quantum-machine-learning</a></div></td>
-<td>Nhat-Long Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15241">2611.15241</a></td>
 </tr>
 </tbody></table>

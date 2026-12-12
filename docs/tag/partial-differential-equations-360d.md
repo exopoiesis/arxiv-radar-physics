@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">742 papers</span>
+  <span class="paper-count">737 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4436,35 +4436,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15997.html">Higher-Order LaSDI: Reduced Order Modeling with Multiple Time Derivatives</a></div></td>
 <td>Robert Stephany et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15997">2512.15997</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12749.html">Flow matching Operators for Residual-Augmented Probabilistic Learning of Partial Differential Equations</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
-<td>Sahil Bhola et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12749">2512.12749</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13336.html">KD-PINN: Knowledge-Distilled PINNs for ultra-low-latency real-time neural PDE solvers</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Karim Bounja et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13336">2512.13336</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14404.html">From STLS to Projection-based Dictionary Selection in Sparse Regression for System Identification</a></div></td>
-<td>Hangjun Cho et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14404">2512.14404</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14596.html">Hybrid Iterative Solvers with Geometry-Aware Neural Preconditioners for Parametric PDEs</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="neural-operators-360d.html">neural-operators</a> · <a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Youngkyu Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14596">2512.14596</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14610.html">Self-adaptive physics-informed neural network for forward and inverse problems in heterogeneous porous flow</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Md. Abdul Aziz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14610">2512.14610</a></td>
 </tr>
 </tbody></table>

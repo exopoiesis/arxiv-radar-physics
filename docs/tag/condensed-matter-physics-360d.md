@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>condensed-matter-physics — 360d</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="condensed-matter-physics-7d.html">7d</a> <a href="condensed-matter-physics-30d.html">30d</a> <a href="condensed-matter-physics-90d.html">90d</a> <strong>360d</strong> <a href="condensed-matter-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,11 +140,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19753.html">QMBench: A Research Level Benchmark for Quantum Materials Research</a></div></td>
 <td>Yanzhen Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19753">2512.19753</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.11964.html">Accelerating the Search for Superconductors Using Machine Learning</a></div></td>
-<td>Suhas Adiga et al.</td>
-<td><a href="http://arxiv.org/abs/2505.11964">2505.11964</a></td>
 </tr>
 </tbody></table>

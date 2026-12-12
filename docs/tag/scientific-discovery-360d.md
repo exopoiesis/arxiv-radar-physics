@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">515 papers</span>
+  <span class="paper-count">514 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3098,11 +3098,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15920.html">Introduction to Symbolic Regression in the Physical Sciences</a></div><div class="paper-tags"><a href="equation-discovery-360d.html">equation-discovery</a> · <a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
 <td>Deaglan J. Bartlett et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15920">2512.15920</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13978.html">Evaluating Frontier LLMs on PhD-Level Mathematical Reasoning: A Benchmark on a Textbook in Theoretical Computer Science about Randomized Algorithms</a></div></td>
-<td>Yang Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13978">2512.13978</a></td>
 </tr>
 </tbody></table>

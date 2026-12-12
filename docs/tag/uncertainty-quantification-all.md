@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>uncertainty-quantification — all</h1>
-  <span class="paper-count">938 papers</span>
+  <span class="paper-count">940 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: all
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a></div></td>
+<td>Andrew Cleary et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14578.html">Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements</a></div></td>
 <td>Johan Fredrik Agerup et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14578">2612.14578</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15799.html">Neural Feature Gaussian Processes for Calibrating a Soil Moisture Model</a></div></td>
+<td>Anis Pakrashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15799">2612.15799</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>

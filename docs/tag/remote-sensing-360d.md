@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">458 papers</span>
+  <span class="paper-count">455 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16118.html">Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</a></div></td>
+<td>Zhongxiang Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16118">2612.16118</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12318.html">Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</a></div></td>
@@ -2738,29 +2744,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15691.html">Multi-Modal Semantic Communication</a></div></td>
 <td>Matin Mortaheb et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15691">2512.15691</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11160.html">A Unified Framework with Multimodal Fine-tuning for Remote Sensing Semantic Segmentation</a></div></td>
-<td>Xianping Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11160">2410.11160</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.10040.html">LWGANet: Addressing Spatial and Channel Redundancy in Remote Sensing Visual Tasks with Light-Weight Grouped Attention</a></div></td>
-<td>Wei Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2501.10040">2501.10040</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14102.html">Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries</a></div></td>
-<td>Emanuele Mezzi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14102">2512.14102</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14312.html">From YOLO to VLMs: Advancing Zero-Shot and Few-Shot Detection of Wastewater Treatment Plants Using Satellite Imagery in MENA Region</a></div></td>
-<td>Akila Premarathna et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14312">2512.14312</a></td>
 </tr>
 </tbody></table>

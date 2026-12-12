@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">573 papers</span>
+  <span class="paper-count">569 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3428,29 +3428,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16175.html">Physics-Informed Neural Networks for Modeling the Martian Induced Magnetosphere</a></div></td>
 <td>Jiawei Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16175">2512.16175</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.23085.html">Beyond Gaussian Initializations: Signal Preserving Weight Initialization for Odd-Sigmoid Activations</a></div></td>
-<td>Hyunwoo Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2509.23085">2509.23085</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13336.html">KD-PINN: Knowledge-Distilled PINNs for ultra-low-latency real-time neural PDE solvers</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Karim Bounja et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13336">2512.13336</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14610.html">Self-adaptive physics-informed neural network for forward and inverse problems in heterogeneous porous flow</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Md. Abdul Aziz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14610">2512.14610</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14941.html">Boundary condition enforcement with PINNs: a comparative study and verification on 3D geometries</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Conor Rowan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14941">2512.14941</a></td>
 </tr>
 </tbody></table>

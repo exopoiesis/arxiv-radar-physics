@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>cfd — 30d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">13 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <strong>30d</strong> <a href="cfd-90d.html">90d</a> <a href="cfd-360d.html">360d</a> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -92,11 +92,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19385.html">Does a completed simulation run mean a usable urban wind result for AI agents?</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-30d.html">computational-fluid-dynamics</a></div></td>
 <td>Zhongke Qu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19385">2611.19385</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16082.html">Gradient-Aware AI Agents for Autonomous Turbulence Model Discovery via Differentiable CFD</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-30d.html">computational-fluid-dynamics</a> · <a href="turbulence-modeling-30d.html">turbulence-modeling</a></div></td>
-<td>Yi Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16082">2611.16082</a></td>
 </tr>
 </tbody></table>

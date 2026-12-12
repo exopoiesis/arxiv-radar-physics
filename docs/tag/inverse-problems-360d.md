@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>inverse-problems — 360d</h1>
-  <span class="paper-count">409 papers</span>
+  <span class="paper-count">404 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <strong>360d</strong> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2438,35 +2438,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.00213.html">An interpretation of the Brownian bridge as a physics-informed prior for the Poisson equation</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
 <td>Alex Alberts et al.</td>
 <td><a href="http://arxiv.org/abs/2503.00213">2503.00213</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.07874.html">Fused $L_{1/2}$ prior for large scale linear inverse problem with Gibbs bouncy particle sampler</a></div></td>
-<td>Xiongwen Ke et al.</td>
-<td><a href="http://arxiv.org/abs/2409.07874">2409.07874</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.12647.html">Inverse determination of light-matter coupling in disordered systems from transmittance spectra</a></div></td>
-<td>Thales F. Macedo et al.</td>
-<td><a href="http://arxiv.org/abs/2511.12647">2511.12647</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14610.html">Self-adaptive physics-informed neural network for forward and inverse problems in heterogeneous porous flow</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Md. Abdul Aziz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14610">2512.14610</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14877.html">Extending the explicit constraint force method to inverse problems</a></div></td>
-<td>Conor Rowan</td>
-<td><a href="http://arxiv.org/abs/2512.14877">2512.14877</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14941.html">Boundary condition enforcement with PINNs: a comparative study and verification on 3D geometries</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Conor Rowan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14941">2512.14941</a></td>
 </tr>
 </tbody></table>

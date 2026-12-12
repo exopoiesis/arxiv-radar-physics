@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16118.html">Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</a></div></td>
+<td>Zhongxiang Xie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16118">2612.16118</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12318.html">Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</a></div></td>
 <td>Siddharth Sachdeva et al.</td>
@@ -464,11 +470,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26809.html">AgroBench: A Reproducible Multimodal Benchmark for Weakly Supervised Crop Yield Learning from County Statistics and Pixel Observations</a></div></td>
 <td>Udaiveer Singh et al.</td>
 <td><a href="http://arxiv.org/abs/2609.26809">2609.26809</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13654.html">Multimodal Foundation Models Adaptation based on Domain-Aware Relaxed Orthogonal Subspace for Remote Sensing</a></div></td>
-<td>Han Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2609.13654">2609.13654</a></td>
 </tr>
 </tbody></table>

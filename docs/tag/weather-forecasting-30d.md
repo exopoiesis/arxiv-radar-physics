@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>weather-forecasting — 30d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <strong>30d</strong> <a href="weather-forecasting-90d.html">90d</a> <a href="weather-forecasting-360d.html">360d</a> <a href="weather-forecasting-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,17 +68,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25119.html">Auditing Learned Dynamics in Weather Models</a></div></td>
 <td>Skylar Gu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25119">2611.25119</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15053.html">PhysXAI: A Theoretical Framework for Diagnosing Physical Hallucinations in Weather Foundation Models</a></div></td>
-<td>Anjan Mahapatra et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15053">2611.15053</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15266.html">DaYu-TC: a global-regional nested AI system for tropical cyclone forecasting</a></div></td>
-<td>Runzepu Hou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15266">2611.15266</a></td>
 </tr>
 </tbody></table>

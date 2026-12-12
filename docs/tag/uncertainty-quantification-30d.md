@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-30d.html">data-assimilation</a> · <a href="navier-stokes-equations-30d.html">navier-stokes-equations</a></div></td>
+<td>Andrew Cleary et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14578.html">Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements</a></div></td>
 <td>Johan Fredrik Agerup et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14578">2612.14578</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15799.html">Neural Feature Gaussian Processes for Calibrating a Soil Moisture Model</a></div></td>
+<td>Anis Pakrashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15799">2612.15799</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -194,17 +206,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17560.html">Generative Design with Real-time Physics Explainability: Towards Product Definition in the Age of AI</a></div></td>
 <td>M. de Campos et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17560">2611.17560</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15829.html">Training Calibrated Conditional Generative Models with a Sample-Only Coverage Loss</a></div><div class="paper-tags"><a href="inverse-problems-30d.html">inverse-problems</a></div></td>
-<td>Benjamin Remy et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15829">2611.15829</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15980.html">Data-driven Correction Reduced-Order Stochastic Collocation Method for the Time-Dependent Navier-Stokes Equations</a></div><div class="paper-tags"><a href="rom-30d.html">rom</a></div></td>
-<td>Md. Abdul Aziz et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15980">2611.15980</a></td>
 </tr>
 </tbody></table>

@@ -9102,6 +9102,109 @@
   ],
   "updated": "2026-12-09"
  },
+ "2612.15734": {
+  "abstract": "AI weather forecast models now rival leading numerical weather prediction (NWP) systems in medium-range skill, yet most still depend on computationally expensive NWP data assimilation for their initial conditions, limiting how quickly new observations can inform their forecasts. HealDA v1 showed that analyses learned from observations alone could initialize independently trained AI forecast models, but its forecasts lost about 12--24 hours of effective lead time relative to ERA5 initialization. HealDA v2 scales this approach toward operationally useful initial conditions in three ways: (1) improving analysis and forecast skill through an expanded observation suite and a redesigned video data-assimilation architecture using $\\approx$200 million observations over 48 hours; (2) broadening forecast-model compatibility by predicting 104 fields natively on a regular $0.25^\\circ$ grid; and (3) training directly on NNJA BUFR archives of operationally available observations. At 06/18 UTC in 2025--2026, when HealDA v2 and ERA5 have the same observation lookahead, HealDA-initialized forecasts gain over 3 hours of lead time relative to ERA5-initialized forecasts across leading AI forecast models (FourCastNet3, Aurora 1.5, and WeatherNext 2) when verified against ERA5. Verification against in situ observations with Aurora 1.5 supports the same conclusion. To our knowledge, this represents the first time a modular AI observation-to-state method has yielded end-to-end medium-range forecast skill exceeding that of ERA5-initialization across multiple independently trained AI forecast models---a milestone toward fully AI-driven weather prediction.",
+  "authors": [
+   "Aayush Gupta",
+   "Alberto Carpentieri",
+   "Nicholas Geneva",
+   "Negin Sobhani",
+   "Mark Veillette",
+   "Karthik Kashinath",
+   "Michael S. Pritchard",
+   "Noah D. Brenowitz"
+  ],
+  "categories": [
+   "physics.ao-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Aayush Gupta",
+  "pdf_url": "http://arxiv.org/pdf/2612.15734",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15752": {
+  "abstract": "Atmospheric aerosols are an important driver of global climate through their effects on radiation transfer and cloud formation. One measure of their contribution is Effective Radiative Forcing, a highly uncertain quantity central to climate projections. One approach to reducing this uncertainty is to constrain the physical parameters governing the radiative effect of aerosols by comparing climate simulator outputs to satellite aerosol observations. However, these simulators are systematically misspecified, which must be accounted for when inferring model parameters. Existing approaches use an additive model discrepancy term, but this does not necessarily capture how we expect many simulators to be misspecified. Misspecification in atmospheric dynamics or meteorology could lead to spatial transport errors, where the simulated structure of a feature is correct overall but displaced in space or distorted in shape. We propose a spatiotemporal framework that models these spatial transport errors as random transport maps defined as the gradient of convex Gaussian processes that preserve the total simulated aerosol content. This results in a challenging inference problem with an intractable likelihood. Nevertheless, we can fit the model by sampling transport maps using Exact Hamiltonian Monte Carlo and using Neural Simulation-based Inference with Telescoping Ratio Estimators. We apply our methodology to the atmosphere-only configuration of the UKESM1 climate model and satellite aerosol observations over Central Africa. Our results show the spatial transport error model (STEM) to be a much better fit than additive-only approaches, and we find that the aerosol parameter constraint regions change significantly depending on the model used. This highlights the importance of more principled approaches for modeling systematic misspecifications for reliable parameter inference in climate models.",
+  "authors": [
+   "Erik A. Bensen",
+   "Victor Alejandro Sanchez",
+   "Hamish Gordon",
+   "Mikael Kuusela"
+  ],
+  "categories": [
+   "stat.AP",
+   "stat.ME",
+   "stat.ML"
+  ],
+  "comment": "44 pages, 25 figures",
+  "first_author": "Erik A. Bensen",
+  "pdf_url": "http://arxiv.org/pdf/2612.15752",
+  "primary_category": "stat.AP",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15754": {
+  "abstract": "Subseasonal-to-seasonal variability of coastal sea level is forced by internal climate variability and sets the stage for extreme sea level events. We use convolutional neural networks and high resolution climate simulations to predict probability distributions and forecasts of opportunity (FOO) for sea level across the California Current System (CCS) at Week 3. In the north, CCS FOO are concentrated in the summer months and are up to 50% more skillful than all predictions; in the south CCS, FOO occur throughout the calendar year and are marginally more skillful. Predictability in the north is enhanced under negative PDO and El Niño respectively, which set background conditions for Week 3 predictions. Phases 8/1 and 4/5 of the Boreal Summer Intraseasonal Oscillation are identified as FOO for the north CCS. Proposed mechanisms for enhanced predictability include thermodynamic expansion of seawater, vertical gradients in ocean buoyancy, and tropical deep convection.",
+  "authors": [
+   "Laura Thapa",
+   "Marybeth Arcodia",
+   "Mu-Ting Chien",
+   "Dillon Amaya",
+   "Elizabeth A. Barnes"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": "Submission to Geophysical Research Letters December 9th, 2026 File contains main text and supplementary figures/tables",
+  "first_author": "Laura Thapa",
+  "pdf_url": "http://arxiv.org/pdf/2612.15754",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "Identifying Sources of Predictability for Coastal Sea Surface Height using a High-Resolution Climate Model and Probabilistic Machine Learning",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15799": {
+  "abstract": "Water balance models (WBMs) are physics-based computer models that simulate high-resolution soil moisture to estimate water availability and evaluate hydrological risks such as floods and droughts. Their utility depends on rigorously calibrating parameters against observations while accounting for uncertainty. However, calibration poses a severe challenge because WBM outputs are high-dimensional, spatio-temporal, and expensive to simulate. Standard Gaussian process (GP) calibration is intractable for such data, while neural posterior estimation (NPE) struggles with uncertainty quantification and scarce training simulations. To resolve this, we introduce a neural-feature Gaussian process (Nf-GP) framework that bridges the flexibility of NPE with the reliable performance and uncertainty quantification of GP in low-sample settings. Nf-GP utilizes deep neural networks to extract essential low-dimensional features from model outputs and observations, which a GP then uses for emulation and Bayesian calibration. Nf-GP succeeds in simulated scenarios where NPE performs poorly and standard GPs are infeasible. We use Nf-GP to calibrate our soil moisture model, providing inference and insights about two important parameters that impact drought and flood risk. Our approach has broad potential applications in environmental science and other disciplines where model simulations are computationally expensive and outputs are high-dimensional.",
+  "authors": [
+   "Anis Pakrashi",
+   "Murali Haran",
+   "Shan Zuidema"
+  ],
+  "categories": [
+   "stat.AP"
+  ],
+  "comment": null,
+  "first_author": "Anis Pakrashi",
+  "pdf_url": "http://arxiv.org/pdf/2612.15799",
+  "primary_category": "stat.AP",
+  "published": "2026-12-09",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Neural Feature Gaussian Processes for Calibrating a Soil Moisture Model",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-09"
+ },
  "2612.15914": {
   "abstract": "Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET Pregnane X Receptor (PXR) Blind Challenge, which required predicting PXR induction potency ($pEC_{50}$) from given molecular structures. Over an approximately 12-day campaign, our approach coupled an LLM-powered agent with human strategic guidance. Our submission ranked 13th among 100 evaluated entries and was placed in Tier 1, the highest-performing statistical group, with a reported MAE of $0.4221 \\pm 0.0285$ on the 260-compound AS2 set, whose structures were visible but labels remained hidden through submission. In this work, we study the discovery process by illustrating our modeling strategy, highlighting our lessons learned during the challenge and providing post-competition analysis of human-agent interactions. The human authors framed the problem, seeded and prioritized modeling hypotheses, revised evaluation policies, and authorized the final submission, while the agent implemented, orchestrated, and debugged experiments. This case study demonstrates the potential of mixed-initiative human-agent workflows to produce competitive solutions in scientific machine learning while retaining human oversight.",
   "authors": [
@@ -9177,6 +9280,36 @@
   "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
   "topics": [
    "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16118": {
+  "abstract": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into \"addition\" and \"removal\" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC evaluation protocol for reference-based object hallucination assessment, complementing conventional captioning metrics. Extensive experiments on LEVIR-CC and WHU-CDC demonstrate that TrustCC achieves competitive scores of 79.79 and 88.91 on the unified captioning metric $S_m^*$, while reducing instance-level $\\mathrm{CHAIR}_i$ to 8.72% and 10.87%, respectively. Code and weights will be available at https://github.com/zxXie-Air/TrustCC after a possible publication.",
+  "authors": [
+   "Zhongxiang Xie",
+   "Shuangxi Miao",
+   "Pinzhou Guan",
+   "Yelu Zeng",
+   "Wei Su",
+   "Jianxi Huang",
+   "Pedram Ghamisi",
+   "Jón Atli Benediktsson",
+   "Jing Yao"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "13 pages, 5 figures, 7 tables",
+  "first_author": "Zhongxiang Xie",
+  "pdf_url": "http://arxiv.org/pdf/2612.16118",
+  "primary_category": "cs.CV",
+  "published": "2026-12-10",
+  "tags": [
+   "remote-sensing"
+  ],
+  "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+  "topics": [
+   "Climate, Weather & Geophysics"
   ],
   "updated": "2026-12-10"
  },
@@ -9308,6 +9441,42 @@
   ],
   "updated": "2026-12-10"
  },
+ "2612.16758": {
+  "abstract": "Timely urban warnings require weather and air-quality forecasts on a common timeline, but operational guidance often comes from separate numerical systems with fixed update cycles. Here we develop an observation-driven residual decomposition graph neural network (RD-GNN) coupling China's meteorological and air-quality station networks to forecast 14 variables at 2,092 locations for the next 24 h. Evaluation against independent observations showed lower aggregate root-mean-square error than the best available numerical forecast for all 12 comparable variables at every lead time, with mean reductions of 24.4-53.2%. Gains persisted across most stations under extreme heat, high relative humidity, elevated ozone and fine particulate matter concentrations, and low visibility. Removing air-quality inputs and prediction targets degraded all seven shared meteorological targets, supporting joint modelling. The framework enables observation-responsive, station-resolved forecasts that complement physics-based models for coordinated urban environmental warnings.",
+  "authors": [
+   "Zhou Yang",
+   "Ke Gui",
+   "Xutao Zhang",
+   "Hengheng Zhao",
+   "Zhaoliang Zeng",
+   "Nanxuan Shang",
+   "Weijie Li",
+   "Yu Zheng",
+   "Lei Li",
+   "Linchang An",
+   "Hailin Gui",
+   "Cong Hua",
+   "Hong Wang",
+   "Zhili Wang",
+   "Yaqiang Wang",
+   "Xiaoye Zhang",
+   "Huizheng Che"
+  ],
+  "categories": [
+   "physics.ao-ph"
+  ],
+  "comment": null,
+  "first_author": "Zhou Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.16758",
+  "primary_category": "physics.ao-ph",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Observation-driven joint forecasts of urban weather and air pollution across China",
+  "topics": [
+   "Climate, Weather & Geophysics"
+  ],
+  "updated": "2026-12-10"
+ },
  "2612.16833": {
   "abstract": "The challenges of nonlinear observer design carry over to the distributed setting, with additional layers of complexity. In both multi-agent systems and systems with distributed sensing, recovering the entire state of the system from local measurements is often infeasible due to lack of observability. In the present paper, we propose a novel distributed observer for interconnected nonlinear systems, in which each local observer combines a nonlinear correction term, driven by its local measurements, with a linear coupling term combining information exchanged from neighboring nodes. The correction terms are designed using a contraction condition at each node, which requires only local data, together with a small-gain-type condition on the interconnections. We show that, under these conditions, the observer achieves exponential omniscience, i.e., every node reconstructs the entire state at an exponential rate, provided that the coupling gain exceeds an explicit threshold. A physics-informed neural network (PINN) is used to learn the observers' correction terms and the associated contraction metrics. Numerical examples on a power grid and a network of Genesio-Tesi chaotic systems illustrate the effectiveness of the proposed observer, including a comparison with a distributed high-gain observer.",
   "authors": [
@@ -9357,6 +9526,7 @@
   ],
   "title": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
   "topics": [
+   "Climate, Weather & Geophysics",
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-10"
@@ -9406,6 +9576,32 @@
   "title": "Reduced order modeling of parameterized problems with discontinuities via spline-based learning",
   "topics": [
    "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17101": {
+  "abstract": "Data assimilation (DA) seeks to interpret sparse observations of a turbulent flow to estimate all the spatio-temporal scales of motion. However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions. To identify these unobservable flow structures, we formulate a novel Navier-Stokes-guided generative diffusion model. The diffusion model samples flow states from a learned prior of the turbulent attractor, conditioned on the available spatio-temporal observations. The conditioning strongly enforces the Navier-Stokes equations to guide the sampling process towards flow states consistent with the observations and the dynamics. We analyse an ensemble of these sampled flow states to identify the unobservable flow structures from coarse-grained measurements of two-dimensional Kolmogorov flow at a moderately high Reynolds number of $Re = 400$. The unobservability of these flow structures is explained by their correlation with regions of strong vorticity-gradient production or slow strain-dominated flow, their lack of influence on the sensors, and their orthogonality to the leading observability and the linear instability modes of the system. We also present the first set of non-unique solutions on the turbulent attractor that are consistent with a single set of available observations. The results demonstrate the potential of learned turbulent priors to design novel measurement strategies informed by flow structure observability, improve reconstruction accuracy and enable uncertainty quantification in high-consequence data assimilation problems.",
+  "authors": [
+   "Andrew Cleary",
+   "Tamer A. Zaki"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Andrew Cleary",
+  "pdf_url": "http://arxiv.org/pdf/2612.17101",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-10",
+  "tags": [
+   "data-assimilation",
+   "navier-stokes-equations",
+   "uncertainty-quantification"
+  ],
+  "title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
+  "topics": [
+   "Climate, Weather & Geophysics"
   ],
   "updated": "2026-12-10"
  }

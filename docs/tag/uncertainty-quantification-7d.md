@@ -16,10 +16,22 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-7d.html">data-assimilation</a> · <a href="navier-stokes-equations-7d.html">navier-stokes-equations</a></div></td>
+<td>Andrew Cleary et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14578.html">Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements</a></div></td>
 <td>Johan Fredrik Agerup et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14578">2612.14578</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15799.html">Neural Feature Gaussian Processes for Calibrating a Soil Moisture Model</a></div></td>
+<td>Anis Pakrashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15799">2612.15799</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -44,17 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08706.html">Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
 <td>Yifei Zong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.08706">2612.08706</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06659.html">Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching</a></div></td>
-<td>Ziyan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06659">2612.06659</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07070.html">Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology</a></div></td>
-<td>Bai Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07070">2612.07070</a></td>
 </tr>
 </tbody></table>

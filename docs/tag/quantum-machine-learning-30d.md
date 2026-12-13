@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 30d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <strong>30d</strong> <a href="quantum-machine-learning-90d.html">90d</a> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,17 +176,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18082.html">Hybrid Krotov gradient descent Optimization for Quantum Machine Learning</a></div></td>
 <td>Maximilian Fröhlich et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18082">2611.18082</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16607.html">Beauty and charm jet identification with end-to-end training on a superconducting quantum processor</a></div></td>
-<td>Lucio Anderlini et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16607">2611.16607</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16903.html">Uncertainty-aware quantum machine learning based on Dempster-Shafer theory</a></div></td>
-<td>Marie Kempkes et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16903">2611.16903</a></td>
 </tr>
 </tbody></table>

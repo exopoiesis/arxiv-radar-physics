@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">529 papers</span>
+  <span class="paper-count">527 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3176,17 +3176,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13107.html">Diffusion-Based Restoration for Multi-Modal 3D Object Detection in Adverse Weather</a></div></td>
 <td>Zhijian He et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13107">2512.13107</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.06637.html">Control-Augmented Autoregressive Diffusion for Data Assimilation</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Prakhar Srivastava et al.</td>
-<td><a href="http://arxiv.org/abs/2510.06637">2510.06637</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15071.html">Arbitrage-Free Pricing with Diffusion-Dependent Jumps</a></div></td>
-<td>Hamza Virk et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15071">2512.15071</a></td>
 </tr>
 </tbody></table>

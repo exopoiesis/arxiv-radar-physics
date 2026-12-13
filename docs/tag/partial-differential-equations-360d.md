@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">737 papers</span>
+  <span class="paper-count">733 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4412,29 +4412,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16430.html">Multi-Fidelity Delayed Acceptance: hierarchical MCMC sampling for Bayesian inverse problems combining multiple solvers through deep neural networks</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Filippo Zacchei et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16430">2512.16430</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.03303.html">Machine Learning and Control: Foundations, Advances, and Perspectives</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Enrique Zuazua</td>
-<td><a href="http://arxiv.org/abs/2510.03303">2510.03303</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.06637.html">Control-Augmented Autoregressive Diffusion for Data Assimilation</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a> · <a href="diffusion-models-360d.html">diffusion-models</a></div></td>
-<td>Prakhar Srivastava et al.</td>
-<td><a href="http://arxiv.org/abs/2510.06637">2510.06637</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15086.html">PIP$^2$ Net: Physics-informed Partition Penalty Deep Operator Network</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Hongjin Mi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15086">2512.15086</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15997.html">Higher-Order LaSDI: Reduced Order Modeling with Multiple Time Derivatives</a></div></td>
-<td>Robert Stephany et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15997">2512.15997</a></td>
 </tr>
 </tbody></table>

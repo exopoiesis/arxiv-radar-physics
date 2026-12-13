@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dynamical-systems — 30d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <strong>30d</strong> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -182,23 +182,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18978.html">Bayesian Learning of Uncertain Linear System Behaviours</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a></div></td>
 <td>Noreen Abdelwahab et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18978">2611.18978</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17005.html">An Integrated Architecture for Data-Efficient Real-Time Neural Imitation of Nonlinear Time-Optimal Model Predictive Control</a></div></td>
-<td>Maarten De Baecke et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17005">2611.17005</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17301.html">DiSKO: Distribution Steering for Nonlinear Systems using the Koopman Operator</a></div><div class="paper-tags"><a href="koopman-operator-30d.html">koopman-operator</a></div></td>
-<td>Dimitrios Moustroufis et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17301">2611.17301</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17503.html">Multifidelity Operator Inference for Dynamical Systems</a></div><div class="paper-tags"><a href="rom-30d.html">rom</a></div></td>
-<td>Vignesh Sella et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17503">2611.17503</a></td>
 </tr>
 </tbody></table>

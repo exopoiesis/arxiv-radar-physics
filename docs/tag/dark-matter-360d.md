@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dark-matter — 360d</h1>
-  <span class="paper-count">164 papers</span>
+  <span class="paper-count">163 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <strong>360d</strong> <a href="dark-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -992,11 +992,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24350.html">Self-Gravitating Scalar Field Configurations, Ultra Light Dark Matter and Galactic Scale Observations</a></div></td>
 <td>Bihag Dave</td>
 <td><a href="http://arxiv.org/abs/2512.24350">2512.24350</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.00091.html">Deep learning optimal molecular scintillators for dark matter direct detection</a></div></td>
-<td>Cameron Cook et al.</td>
-<td><a href="http://arxiv.org/abs/2501.00091">2501.00091</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>neural-operators — 360d</h1>
-  <span class="paper-count">446 papers</span>
+  <span class="paper-count">443 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <strong>360d</strong> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2672,23 +2672,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16409.html">Geometric Laplace Neural Operator</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Hao Tang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16409">2512.16409</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.03965.html">BubbleOKAN: A Physics-Informed Interpretable Neural Operator for High-Frequency Bubble Dynamics</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
-<td>Yunhao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2508.03965">2508.03965</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15085.html">AI-Accelerated Operator Learning Framework for Rarefied Microflows</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Ehsan Roohi</td>
-<td><a href="http://arxiv.org/abs/2512.15085">2512.15085</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15694.html">Physics-informed Neural Operators for Predicting 3D Electromagnetic Fields Transformed by Metasurfaces</a></div></td>
-<td>Orkun Furat et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15694">2512.15694</a></td>
 </tr>
 </tbody></table>

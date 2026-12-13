@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>inductive-bias — 360d</h1>
-  <span class="paper-count">191 papers</span>
+  <span class="paper-count">190 papers</span>
   <nav class="window-nav"><a href="inductive-bias-7d.html">7d</a> <a href="inductive-bias-30d.html">30d</a> <a href="inductive-bias-90d.html">90d</a> <strong>360d</strong> <a href="inductive-bias-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1154,11 +1154,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17696.html">Spatially-informed transformers: Injecting geostatistical covariance biases into self-attention for spatio-temporal forecasting</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Yuri Calleo</td>
 <td><a href="http://arxiv.org/abs/2512.17696">2512.17696</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15493.html">Soft Geometric Inductive Bias for Object Centric Dynamics</a></div></td>
-<td>Hampus Linander et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15493">2512.15493</a></td>
 </tr>
 </tbody></table>

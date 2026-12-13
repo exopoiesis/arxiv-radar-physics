@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>anomaly-detection — 360d</h1>
-  <span class="paper-count">269 papers</span>
+  <span class="paper-count">267 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <strong>360d</strong> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1616,17 +1616,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17048.html">Another Fit Bites the Dust: Conformal Prediction as a Calibration Standard for Machine Learning in High-Energy Physics</a></div><div class="paper-tags"><a href="collider-physics-360d.html">collider-physics</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Jack Y. Araz et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17048">2512.17048</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15286.html">Quantum Machine Learning for Cybersecurity: A Taxonomy and Future Directions</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
-<td>Siva Sai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15286">2512.15286</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15862.html">Reusable theory representations for colliders: a demonstrator SMEFT foundation model</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Supratim Das Bakshi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15862">2512.15862</a></td>
 </tr>
 </tbody></table>

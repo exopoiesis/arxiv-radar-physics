@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">457 papers</span>
+  <span class="paper-count">454 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2738,23 +2738,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20654.html">Q-RUN: Quantum-Inspired Data Re-uploading Networks</a></div></td>
 <td>Wenbo Qiao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20654">2512.20654</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02782.html">Robust and optimal loading of general classical data into quantum computers</a></div></td>
-<td>Xiao-Ming Zhang</td>
-<td><a href="http://arxiv.org/abs/2411.02782">2411.02782</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.20728.html">Improving Variational Quantum Circuit Optimization via Hybrid Algorithms and Random Axis Initialization</a></div></td>
-<td>Joona V. Pankkonen et al.</td>
-<td><a href="http://arxiv.org/abs/2503.20728">2503.20728</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15286.html">Quantum Machine Learning for Cybersecurity: A Taxonomy and Future Directions</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a> · <a href="qml-360d.html">qml</a></div></td>
-<td>Siva Sai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15286">2512.15286</a></td>
 </tr>
 </tbody></table>

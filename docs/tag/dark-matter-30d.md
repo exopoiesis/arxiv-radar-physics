@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dark-matter — 30d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <strong>30d</strong> <a href="dark-matter-90d.html">90d</a> <a href="dark-matter-360d.html">360d</a> <a href="dark-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -104,17 +104,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18487.html">Precise Deep-Learning Reconstruction of Galaxy Cluster Mass Maps and Substructures from Optical Observations</a></div></td>
 <td>Atulit Srivastava et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18487">2611.18487</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16785.html">Bayesian Inference of Fermionic Dark Matter Admixed Neutron Stars Informed by Galaxy Cluster Constraints</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a></div></td>
-<td>H. C. Das et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16785">2611.16785</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17425.html">Augmenting Galaxy Catalogues using Machine Learning in the FLAMINGO Simulations</a></div></td>
-<td>Elliot Scott et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17425">2611.17425</a></td>
 </tr>
 </tbody></table>

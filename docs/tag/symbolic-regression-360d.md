@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>symbolic-regression — 360d</h1>
-  <span class="paper-count">200 papers</span>
+  <span class="paper-count">197 papers</span>
   <nav class="window-nav"><a href="symbolic-regression-7d.html">7d</a> <a href="symbolic-regression-30d.html">30d</a> <a href="symbolic-regression-90d.html">90d</a> <strong>360d</strong> <a href="symbolic-regression-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1196,23 +1196,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.22469.html">Data-driven Augmentation of a Turbulence Model in Three-dimensional Separated Flows</a></div></td>
 <td>Chenyu Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2510.22469">2510.22469</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.03631.html">Scientific Machine Learning of Chaotic Systems Discovers Governing Equations for Neural Populations</a></div><div class="paper-tags"><a href="chaotic-systems-360d.html">chaotic-systems</a> · <a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Anthony G. Chesebro et al.</td>
-<td><a href="http://arxiv.org/abs/2507.03631">2507.03631</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13389.html">The PAU Survey: Uncovering the connection between intrinsic and observed galaxy properties using symbolic regression</a></div></td>
-<td>Adarsh Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13389">2512.13389</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15920.html">Introduction to Symbolic Regression in the Physical Sciences</a></div><div class="paper-tags"><a href="equation-discovery-360d.html">equation-discovery</a> · <a href="scientific-discovery-360d.html">scientific-discovery</a></div></td>
-<td>Deaglan J. Bartlett et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15920">2512.15920</a></td>
 </tr>
 </tbody></table>

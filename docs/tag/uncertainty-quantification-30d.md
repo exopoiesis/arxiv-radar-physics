@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 30d</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <strong>30d</strong> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -194,17 +194,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18241.html">Extended Bayesian Estimation for In-flight Calibration of Space-based Instruments</a></div></td>
 <td>Soham Das et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18241">2611.18241</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14462.html">Accurate predictions of properties of energetic materials with tabular foundation models</a></div></td>
-<td>Vagn Krister Nes Glomsrud et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14462">2611.14462</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17560.html">Generative Design with Real-time Physics Explainability: Towards Product Definition in the Age of AI</a></div></td>
-<td>M. de Campos et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17560">2611.17560</a></td>
 </tr>
 </tbody></table>

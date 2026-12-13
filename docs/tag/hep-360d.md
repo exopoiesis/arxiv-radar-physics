@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>hep — 360d</h1>
-  <span class="paper-count">46 papers</span>
+  <span class="paper-count">45 papers</span>
   <nav class="window-nav"><a href="hep-7d.html">7d</a> <a href="hep-30d.html">30d</a> <a href="hep-90d.html">90d</a> <strong>360d</strong> <a href="hep-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -284,11 +284,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.06584.html">Softly Induced Functional Simplicity: Implications for Neural Network Generalisation, Robustness, and Distillation</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a></div></td>
 <td>Maciej Glowacki</td>
 <td><a href="http://arxiv.org/abs/2601.06584">2601.06584</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15867.html">HEPTAPOD: Orchestrating High Energy Physics Workflows Towards Autonomous Agency</a></div></td>
-<td>Tony Menzo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15867">2512.15867</a></td>
 </tr>
 </tbody></table>

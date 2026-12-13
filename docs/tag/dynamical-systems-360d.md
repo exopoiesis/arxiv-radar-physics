@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">636 papers</span>
+  <span class="paper-count">633 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3812,23 +3812,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16763.html">Pattern recognition in complex systems via vector-field representations of spatio-temporal data</a></div></td>
 <td>Ingrid Amaranta Membrillo Solis et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16763">2512.16763</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.03631.html">Scientific Machine Learning of Chaotic Systems Discovers Governing Equations for Neural Populations</a></div><div class="paper-tags"><a href="chaotic-systems-360d.html">chaotic-systems</a> · <a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
-<td>Anthony G. Chesebro et al.</td>
-<td><a href="http://arxiv.org/abs/2507.03631">2507.03631</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.03303.html">Machine Learning and Control: Foundations, Advances, and Perspectives</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Enrique Zuazua</td>
-<td><a href="http://arxiv.org/abs/2510.03303">2510.03303</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16000.html">Information theory and discriminative sampling for model discovery</a></div><div class="paper-tags"><a href="chaotic-systems-360d.html">chaotic-systems</a></div></td>
-<td>Yuxuan Bao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16000">2512.16000</a></td>
 </tr>
 </tbody></table>

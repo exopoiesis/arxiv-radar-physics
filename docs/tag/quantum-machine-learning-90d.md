@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 90d</h1>
-  <span class="paper-count">93 papers</span>
+  <span class="paper-count">92 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <strong>90d</strong> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -566,11 +566,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.17789.html">QiT: Quantum-Inspired Transformer for Visual Recognition Task</a></div></td>
 <td>Badri N. Patro et al.</td>
 <td><a href="http://arxiv.org/abs/2609.17789">2609.17789</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14529.html">Parameter-Efficient Quantum NLP for Paraphrase Detection: Performance, Robustness, and Entanglement</a></div></td>
-<td>Farha Nausheen et al.</td>
-<td><a href="http://arxiv.org/abs/2609.14529">2609.14529</a></td>
 </tr>
 </tbody></table>

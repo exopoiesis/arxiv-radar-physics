@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>chaotic-systems — 360d</h1>
-  <span class="paper-count">59 papers</span>
+  <span class="paper-count">57 papers</span>
   <nav class="window-nav"><a href="chaotic-systems-7d.html">7d</a> <a href="chaotic-systems-30d.html">30d</a> <a href="chaotic-systems-90d.html">90d</a> <strong>360d</strong> <a href="chaotic-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -356,17 +356,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00172.html">Sequential Reservoir Computing for Efficient High-Dimensional Spatiotemporal Forecasting</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
 <td>Ata Akbari Asanjan et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00172">2601.00172</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.03631.html">Scientific Machine Learning of Chaotic Systems Discovers Governing Equations for Neural Populations</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a> · <a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
-<td>Anthony G. Chesebro et al.</td>
-<td><a href="http://arxiv.org/abs/2507.03631">2507.03631</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16000.html">Information theory and discriminative sampling for model discovery</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Yuxuan Bao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16000">2512.16000</a></td>
 </tr>
 </tbody></table>

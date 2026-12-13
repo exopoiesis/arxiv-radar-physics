@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">455 papers</span>
+  <span class="paper-count">452 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2726,23 +2726,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.01225.html">Core-Set Selection for Data-efficient Land Cover Segmentation</a></div></td>
 <td>Keiller Nogueira et al.</td>
 <td><a href="http://arxiv.org/abs/2505.01225">2505.01225</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.20045.html">History-Augmented Contrastive Learning With Soft Mixture of Experts for Blind Super-Resolution of Planetary Remote Sensing Images</a></div></td>
-<td>Hui-Jia Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2511.20045">2511.20045</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15531.html">An Efficient and Effective Encoder Model for Vision and Language Tasks in the Remote Sensing Domain</a></div></td>
-<td>João Daniel Silva et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15531">2512.15531</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15691.html">Multi-Modal Semantic Communication</a></div></td>
-<td>Matin Mortaheb et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15691">2512.15691</a></td>
 </tr>
 </tbody></table>

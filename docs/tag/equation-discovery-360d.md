@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>equation-discovery — 360d</h1>
-  <span class="paper-count">51 papers</span>
+  <span class="paper-count">50 papers</span>
   <nav class="window-nav"><a href="equation-discovery-7d.html">7d</a> <a href="equation-discovery-30d.html">30d</a> <a href="equation-discovery-90d.html">90d</a> <strong>360d</strong> <a href="equation-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -314,11 +314,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00088.html">Dynamic Bayesian Optimization Framework for Instruction Tuning in Partial Differential Equation Discovery</a></div></td>
 <td>Junqi Qu et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00088">2601.00088</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15920.html">Introduction to Symbolic Regression in the Physical Sciences</a></div><div class="paper-tags"><a href="scientific-discovery-360d.html">scientific-discovery</a> · <a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
-<td>Deaglan J. Bartlett et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15920">2512.15920</a></td>
 </tr>
 </tbody></table>

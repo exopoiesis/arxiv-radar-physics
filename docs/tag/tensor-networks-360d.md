@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>tensor-networks — 360d</h1>
-  <span class="paper-count">54 papers</span>
+  <span class="paper-count">53 papers</span>
   <nav class="window-nav"><a href="tensor-networks-7d.html">7d</a> <a href="tensor-networks-30d.html">30d</a> <a href="tensor-networks-90d.html">90d</a> <strong>360d</strong> <a href="tensor-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -332,11 +332,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17090.html">How to Square Tensor Networks and Circuits Without Squaring Them</a></div></td>
 <td>Lorenzo Loconte et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17090">2512.17090</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15875.html">Tree Tensor Networks Methods for Efficient Calculation of Molecular Vibrational Spectra</a></div></td>
-<td>Shuo Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15875">2512.15875</a></td>
 </tr>
 </tbody></table>

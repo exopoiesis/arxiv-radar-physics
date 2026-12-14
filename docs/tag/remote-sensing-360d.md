@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">452 papers</span>
+  <span class="paper-count">450 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2714,17 +2714,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17224.html">Any-Optical-Model: A Universal Foundation Model for Optical Remote Sensing</a></div></td>
 <td>Xuyang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17224">2512.17224</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.18953.html">PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Yihang She et al.</td>
-<td><a href="http://arxiv.org/abs/2405.18953">2405.18953</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.01225.html">Core-Set Selection for Data-efficient Land Cover Segmentation</a></div></td>
-<td>Keiller Nogueira et al.</td>
-<td><a href="http://arxiv.org/abs/2505.01225">2505.01225</a></td>
 </tr>
 </tbody></table>

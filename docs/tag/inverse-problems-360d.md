@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>inverse-problems — 360d</h1>
-  <span class="paper-count">403 papers</span>
+  <span class="paper-count">400 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <strong>360d</strong> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2414,23 +2414,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18120.html">Learning Generalizable Neural Operators for Inverse Problems</a></div></td>
 <td>Adam J. Thorpe et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18120">2512.18120</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.18953.html">PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation</a></div><div class="paper-tags"><a href="remote-sensing-360d.html">remote-sensing</a></div></td>
-<td>Yihang She et al.</td>
-<td><a href="http://arxiv.org/abs/2405.18953">2405.18953</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.16330.html">Ultra fast, event-by-event heavy-ion simulations for next generation experiments</a></div><div class="paper-tags"><a href="detector-simulation-360d.html">detector-simulation</a> · <a href="diffusion-models-360d.html">diffusion-models</a></div></td>
-<td>Manjunath Omana Kuttan et al.</td>
-<td><a href="http://arxiv.org/abs/2502.16330">2502.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16430.html">Multi-Fidelity Delayed Acceptance: hierarchical MCMC sampling for Bayesian inverse problems combining multiple solvers through deep neural networks</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Filippo Zacchei et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16430">2512.16430</a></td>
 </tr>
 </tbody></table>

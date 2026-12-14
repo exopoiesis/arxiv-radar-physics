@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">454 papers</span>
+  <span class="paper-count">453 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2732,11 +2732,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17800.html">Domain-Aware Quantum Circuit for QML</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a></div></td>
 <td>Gurinder Singh et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17800">2512.17800</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20654.html">Q-RUN: Quantum-Inspired Data Re-uploading Networks</a></div></td>
-<td>Wenbo Qiao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20654">2512.20654</a></td>
 </tr>
 </tbody></table>

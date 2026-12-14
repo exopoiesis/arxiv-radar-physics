@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>cosmology — 30d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <strong>30d</strong> <a href="cosmology-90d.html">90d</a> <a href="cosmology-360d.html">360d</a> <a href="cosmology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,17 +98,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23639.html">Searching the Pareto Front: Multi-Objective Retrieval for Heterogeneous Scientific Modalities</a></div></td>
 <td>Song Young Oh et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23639">2611.23639</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18211.html">Cubic Galileon Gravity on Nonlinear Scales with \texttt{Hi-COLA} for LSST Year 1</a></div></td>
-<td>C. M. A. Zanoletti et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18211">2611.18211</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18281.html">bihalofit-JAX: A Differentiable Code for the Nonlinear Matter Bispectrum and its Projected Statistics</a></div></td>
-<td>Alexander Roskill et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18281">2611.18281</a></td>
 </tr>
 </tbody></table>

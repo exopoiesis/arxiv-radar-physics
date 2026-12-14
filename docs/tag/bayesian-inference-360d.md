@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">390 papers</span>
+  <span class="paper-count">388 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2342,17 +2342,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17626.html">Surrogate-Accelerated Bayesian Inversion for Exoplanet Interior Characterization</a></div></td>
 <td>Tijn De Wringer et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17626">2512.17626</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16169.html">Bayesian Smooth-Fit Extrapolation of the $^{12}\mathrm{C}+{}^{12}\mathrm{C}$ Astrophysical $S$ Factor</a></div></td>
-<td>A. M. Mukhamedzhanov</td>
-<td><a href="http://arxiv.org/abs/2512.16169">2512.16169</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17001.html">Mr.MSTE: Multi-robot Multi-Source Term Estimation with Wind-Aware Coverage Control</a></div></td>
-<td>Rohit V. Nanavati et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17001">2512.17001</a></td>
 </tr>
 </tbody></table>

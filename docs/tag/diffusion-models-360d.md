@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">527 papers</span>
+  <span class="paper-count">523 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3152,29 +3152,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17859.html">InfinityEBSD : Metrics-Guided Infinite-Size EBSD Map Generation With Diffusion Models</a></div></td>
 <td>Sterley Labady et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17859">2512.17859</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.07796.html">WildFit: Autonomous In-situ Model Adaptation for Resource-Constrained IoT Systems</a></div></td>
-<td>Mohammad Mehdi Rastikerdar et al.</td>
-<td><a href="http://arxiv.org/abs/2409.07796">2409.07796</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.16330.html">Ultra fast, event-by-event heavy-ion simulations for next generation experiments</a></div><div class="paper-tags"><a href="detector-simulation-360d.html">detector-simulation</a> · <a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Manjunath Omana Kuttan et al.</td>
-<td><a href="http://arxiv.org/abs/2502.16330">2502.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.10432.html">How to use score-based diffusion in earth system science: A satellite nowcasting example</a></div></td>
-<td>Randy J. Chase et al.</td>
-<td><a href="http://arxiv.org/abs/2505.10432">2505.10432</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13107.html">Diffusion-Based Restoration for Multi-Modal 3D Object Detection in Adverse Weather</a></div></td>
-<td>Zhijian He et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13107">2512.13107</a></td>
 </tr>
 </tbody></table>

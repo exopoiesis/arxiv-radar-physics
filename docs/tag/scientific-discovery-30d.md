@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>scientific-discovery — 30d</h1>
-  <span class="paper-count">20 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <strong>30d</strong> <a href="scientific-discovery-90d.html">90d</a> <a href="scientific-discovery-360d.html">360d</a> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -122,17 +122,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19794.html">Eliciting Research Taste in LLMs through Future Research Direction Choice</a></div></td>
 <td>Dhruv Trehan et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19794">2611.19794</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17608.html">Neural Simulation-Based Inference for Computational Cognitive Models: A Tutorial</a></div></td>
-<td>Ti-Fen Pan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17608">2611.17608</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18114.html">Interpretable weight-space programming builds transparent transformers and brain encoding models</a></div></td>
-<td>Yash Mehta et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18114">2611.18114</a></td>
 </tr>
 </tbody></table>

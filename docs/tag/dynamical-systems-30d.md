@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dynamical-systems — 30d</h1>
-  <span class="paper-count">28 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <strong>30d</strong> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,11 +176,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19676.html">Score-Based Stochastic Closure Modeling via Offline Indirect Learning and Online Data Assimilation</a></div><div class="paper-tags"><a href="data-assimilation-30d.html">data-assimilation</a> · <a href="diffusion-models-30d.html">diffusion-models</a> · <a href="reduced-order-modeling-30d.html">reduced-order-modeling</a></div></td>
 <td>Xinghao Dong et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19676">2611.19676</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18978.html">Bayesian Learning of Uncertain Linear System Behaviours</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a></div></td>
-<td>Noreen Abdelwahab et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18978">2611.18978</a></td>
 </tr>
 </tbody></table>

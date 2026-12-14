@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">569 papers</span>
+  <span class="paper-count">568 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3422,11 +3422,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17607.html">More Consistent Accuracy PINN via Alternating Easy-Hard Training</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
 <td>Zhaoqian Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17607">2512.17607</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16175.html">Physics-Informed Neural Networks for Modeling the Martian Induced Magnetosphere</a></div></td>
-<td>Jiawei Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16175">2512.16175</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>turbulence-modeling — 360d</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><a href="turbulence-modeling-7d.html">7d</a> <a href="turbulence-modeling-30d.html">30d</a> <a href="turbulence-modeling-90d.html">90d</a> <strong>360d</strong> <a href="turbulence-modeling-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -122,11 +122,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.04898.html">Uncertainty quantification and stability of neural operators for prediction of three-dimensional turbulence</a></div><div class="paper-tags"><a href="les-360d.html">les</a> · <a href="neural-operators-360d.html">neural-operators</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a> · <a href="sciml-360d.html">sciml</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Xintong Zou et al.</td>
 <td><a href="http://arxiv.org/abs/2506.04898">2506.04898</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16351.html">Survey of Mathematical Models of and Numerical Methods for Fluid Dynamics Water Engineering</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a> · <a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a> · <a href="data-assimilation-360d.html">data-assimilation</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Anshu Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16351">2512.16351</a></td>
 </tr>
 </tbody></table>

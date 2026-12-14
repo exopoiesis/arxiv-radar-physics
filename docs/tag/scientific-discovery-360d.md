@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">509 papers</span>
+  <span class="paper-count">507 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3056,17 +3056,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.08713.html">The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems</a></div></td>
 <td>Ziming Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2509.08713">2509.08713</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16447.html">Towards AI-Supported Research: a Vision of the TIB AIssistant</a></div></td>
-<td>Sören Auer et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16447">2512.16447</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16969.html">Probing Scientific General Intelligence of LLMs with Scientist-Aligned Workflows</a></div></td>
-<td>Wanghan Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16969">2512.16969</a></td>
 </tr>
 </tbody></table>

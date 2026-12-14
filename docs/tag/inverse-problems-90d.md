@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>inverse-problems — 90d</h1>
-  <span class="paper-count">78 papers</span>
+  <span class="paper-count">74 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <strong>90d</strong> <a href="inverse-problems-360d.html">360d</a> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -458,29 +458,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.22321.html">Toward Well-Posed Problems in the Social Sciences: Hadamard&#x27;s Criteria as Epistemic Guardrails</a></div></td>
 <td>Don Li</td>
 <td><a href="http://arxiv.org/abs/2609.22321">2609.22321</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14926.html">Linearized PINN with pretrained nonlinear layers</a></div><div class="paper-tags"><a href="pinns-90d.html">pinns</a></div></td>
-<td>Wenhao Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2609.14926">2609.14926</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15536.html">Physics-Guided Conditional Flow Matching with Energy Regularization for Robust PDE Inverse Problems</a></div></td>
-<td>Yongsheng Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2609.15536">2609.15536</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15583.html">Generalized Parton Distributions: Phenomenology, Extraction, and Hadron Imaging</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="lattice-qcd-90d.html">lattice-qcd</a> · <a href="uncertainty-quantification-90d.html">uncertainty-quantification</a></div></td>
-<td>Simonetta Liuti et al.</td>
-<td><a href="http://arxiv.org/abs/2609.15583">2609.15583</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15702.html">Backward SDEs-based Diffusion for Physics-Constrained Generation</a></div><div class="paper-tags"><a href="diffusion-models-90d.html">diffusion-models</a></div></td>
-<td>Zihao Wang</td>
-<td><a href="http://arxiv.org/abs/2609.15702">2609.15702</a></td>
 </tr>
 </tbody></table>

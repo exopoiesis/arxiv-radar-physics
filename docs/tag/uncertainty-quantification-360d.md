@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">512 papers</span>
+  <span class="paper-count">508 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3062,29 +3062,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23725.html">RUL-QMoE: Multiple Non-crossing Quantile Mixture-of-Experts for Probabilistic Remaining Useful Life Predictions of Varying Battery Materials</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a></div></td>
 <td>Sel Ly et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23725">2512.23725</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16344.html">AI Needs Physics More Than Physics Needs AI</a></div></td>
-<td>Peter Coveney et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16344">2512.16344</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16351.html">Survey of Mathematical Models of and Numerical Methods for Fluid Dynamics Water Engineering</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a> · <a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a> · <a href="data-assimilation-360d.html">data-assimilation</a> · <a href="turbulence-modeling-360d.html">turbulence-modeling</a></div></td>
-<td>Anshu Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16351">2512.16351</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16430.html">Multi-Fidelity Delayed Acceptance: hierarchical MCMC sampling for Bayesian inverse problems combining multiple solvers through deep neural networks</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Filippo Zacchei et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16430">2512.16430</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17048.html">Another Fit Bites the Dust: Conformal Prediction as a Calibration Standard for Machine Learning in High-Energy Physics</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a> · <a href="collider-physics-360d.html">collider-physics</a></div></td>
-<td>Jack Y. Araz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17048">2512.17048</a></td>
 </tr>
 </tbody></table>

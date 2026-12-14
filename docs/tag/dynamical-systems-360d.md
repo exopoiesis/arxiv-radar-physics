@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">633 papers</span>
+  <span class="paper-count">632 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3806,11 +3806,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17899.html">Distributionally Robust Imitation Learning: Layered Control Architecture for Certifiable Autonomy</a></div></td>
 <td>Aditya Gahlawat et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17899">2512.17899</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16763.html">Pattern recognition in complex systems via vector-field representations of spatio-temporal data</a></div></td>
-<td>Ingrid Amaranta Membrillo Solis et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16763">2512.16763</a></td>
 </tr>
 </tbody></table>

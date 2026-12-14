@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>bayesian-inference — 30d</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <strong>30d</strong> <a href="bayesian-inference-90d.html">90d</a> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,17 +140,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20738.html">Simultaneous tests of post-Newtonian inspiral using GW250114 and GW250207</a></div><div class="paper-tags"><a href="black-holes-30d.html">black-holes</a></div></td>
 <td>Saurabh Kumar et al.</td>
 <td><a href="http://arxiv.org/abs/2611.20738">2611.20738</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18329.html">Efficient Parameter Estimation through Quantum Extreme Learning</a></div></td>
-<td>Dingwei Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18329">2611.18329</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18978.html">Bayesian Learning of Uncertain Linear System Behaviours</a></div><div class="paper-tags"><a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
-<td>Noreen Abdelwahab et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18978">2611.18978</a></td>
 </tr>
 </tbody></table>

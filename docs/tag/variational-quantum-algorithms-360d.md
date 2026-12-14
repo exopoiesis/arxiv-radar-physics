@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>variational-quantum-algorithms — 360d</h1>
-  <span class="paper-count">62 papers</span>
+  <span class="paper-count">61 papers</span>
   <nav class="window-nav"><a href="variational-quantum-algorithms-7d.html">7d</a> <a href="variational-quantum-algorithms-30d.html">30d</a> <a href="variational-quantum-algorithms-90d.html">90d</a> <strong>360d</strong> <a href="variational-quantum-algorithms-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -380,11 +380,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18995.html">DeepQuantum: A PyTorch-based Software Platform for Quantum Machine Learning and Photonic Quantum Computing</a></div><div class="paper-tags"><a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
 <td>Jun-Jie He et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18995">2512.18995</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.22604.html">Enhanced Variational Quantum Kolmogorov-Arnold Network</a></div></td>
-<td>Hikaru Wakaura et al.</td>
-<td><a href="http://arxiv.org/abs/2503.22604">2503.22604</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>diffusion-models — 30d</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <strong>30d</strong> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -200,11 +200,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19440.html">Few-Shot Visual Concept Extraction for Steering Diffusion Transformers</a></div></td>
 <td>Nabyl Quignon et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19440">2611.19440</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18078.html">TelePhysica: Agentic Reconstruction of Physically Interactive Scenes</a></div></td>
-<td>Ruiqi Shu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18078">2611.18078</a></td>
 </tr>
 </tbody></table>

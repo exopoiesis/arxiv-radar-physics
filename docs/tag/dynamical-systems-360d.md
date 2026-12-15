@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">632 papers</span>
+  <span class="paper-count">631 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19956.html">Trajectory-Consistent Dropout for Uncertainty Decomposition in Hamiltonian Neural Networks</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-360d.html">hamiltonian-neural-networks</a></div></td>
+<td>Yuki Tachibana et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19956">2612.19956</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16325.html">Fleeting Coherence in Chaotic Dynamics</a></div></td>
@@ -3794,17 +3800,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18389.html">Neural Proofs for Sound Verification and Control of Complex Systems</a></div></td>
 <td>Alessandro Abate</td>
 <td><a href="http://arxiv.org/abs/2512.18389">2512.18389</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17598.html">A Systems-Theoretic View on the Convergence of Algorithms under Disturbances</a></div></td>
-<td>Guner Dilsad Er et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17598">2512.17598</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17899.html">Distributionally Robust Imitation Learning: Layered Control Architecture for Certifiable Autonomy</a></div></td>
-<td>Aditya Gahlawat et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17899">2512.17899</a></td>
 </tr>
 </tbody></table>

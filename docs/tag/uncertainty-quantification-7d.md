@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18115.html">Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-7d.html">hamiltonian-neural-networks</a></div></td>
+<td>Matthis R. Vosberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18115">2612.18115</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-7d.html">data-assimilation</a> · <a href="navier-stokes-equations-7d.html">navier-stokes-equations</a></div></td>
 <td>Andrew Cleary et al.</td>
@@ -44,11 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13593.html">Automated extraction of the Curie temperature and critical exponents within a standardised global scaling optimisation framework</a></div></td>
 <td>Zhaojie Cheng et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13593">2612.13593</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10672.html">MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a> · <a href="neural-operators-7d.html">neural-operators</a> · <a href="operator-learning-7d.html">operator-learning</a></div></td>
-<td>Haoguang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10672">2612.10672</a></td>
 </tr>
 </tbody></table>

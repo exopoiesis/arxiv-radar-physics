@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>rans — 30d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><a href="rans-7d.html">7d</a> <strong>30d</strong> <a href="rans-90d.html">90d</a> <a href="rans-360d.html">360d</a> <a href="rans-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -62,11 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17108.html">LazyWeights: Decode-on-Demand Edge LLMs</a></div></td>
 <td>Arnab Sanyal et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17108">2611.17108</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19344.html">Delay-Aware Reinforcement Learning for O-RAN Control under Stochastic Reward Feedback</a></div></td>
-<td>Xingqi Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19344">2611.19344</a></td>
 </tr>
 </tbody></table>

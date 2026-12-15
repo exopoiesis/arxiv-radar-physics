@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>remote-sensing — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,29 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13625.html">FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning</a></div></td>
 <td>Yunqi Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13625">2612.13625</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10599.html">DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing</a></div></td>
-<td>Yuhang Yan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10599">2612.10599</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10974.html">Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR</a></div></td>
-<td>Nischal Singh</td>
-<td><a href="http://arxiv.org/abs/2612.10974">2612.10974</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11413.html">Automated Evaluation Framework for Training Remote Sensing Foundation Models</a></div></td>
-<td>Shivangi Sarkar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11413">2612.11413</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11516.html">Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series</a></div></td>
-<td>Jan Philipps et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11516">2612.11516</a></td>
 </tr>
 </tbody></table>

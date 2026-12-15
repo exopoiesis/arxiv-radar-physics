@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17851.html">A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number</a></div><div class="paper-tags"><a href="les-360d.html">les</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
+<td>Bogdan Teaca</td>
+<td><a href="http://arxiv.org/abs/2612.17851">2612.17851</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16121.html">Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective</a></div></td>
 <td>Anran Xu et al.</td>
@@ -1148,11 +1154,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22192.html">Frequency Regularization: Unveiling the Spectral Inductive Bias of Deep Neural Networks</a></div></td>
 <td>Jiahao Lu</td>
 <td><a href="http://arxiv.org/abs/2512.22192">2512.22192</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17696.html">Spatially-informed transformers: Injecting geostatistical covariance biases into self-attention for spatio-temporal forecasting</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Yuri Calleo</td>
-<td><a href="http://arxiv.org/abs/2512.17696">2512.17696</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">508 papers</span>
+  <span class="paper-count">505 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18115.html">Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-360d.html">hamiltonian-neural-networks</a></div></td>
+<td>Matthis R. Vosberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18115">2612.18115</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a> · <a href="navier-stokes-equations-360d.html">navier-stokes-equations</a></div></td>
@@ -3038,29 +3044,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18815.html">Controllable Probabilistic Forecasting with Stochastic Decomposition Layers</a></div></td>
 <td>John S. Schreck et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18815">2512.18815</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.08959.html">Machine Learning for Correlations of Electromagnetic Properties in Ab Initio Calculations</a></div></td>
-<td>Marco Knöll et al.</td>
-<td><a href="http://arxiv.org/abs/2501.08959">2501.08959</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.21605.html">GenUQ: Predictive Uncertainty Estimates via Generative Hyper-Networks</a></div><div class="paper-tags"><a href="atmospheric-physics-360d.html">atmospheric-physics</a> · <a href="operator-learning-360d.html">operator-learning</a> · <a href="reduced-order-modeling-360d.html">reduced-order-modeling</a></div></td>
-<td>Tian Yu Yen et al.</td>
-<td><a href="http://arxiv.org/abs/2509.21605">2509.21605</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17696.html">Spatially-informed transformers: Injecting geostatistical covariance biases into self-attention for spatio-temporal forecasting</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a></div></td>
-<td>Yuri Calleo</td>
-<td><a href="http://arxiv.org/abs/2512.17696">2512.17696</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23725.html">RUL-QMoE: Multiple Non-crossing Quantile Mixture-of-Experts for Probabilistic Remaining Useful Life Predictions of Varying Battery Materials</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a></div></td>
-<td>Sel Ly et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23725">2512.23725</a></td>
 </tr>
 </tbody></table>

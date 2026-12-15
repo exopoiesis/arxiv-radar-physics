@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17851.html">A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number</a></div><div class="paper-tags"><a href="les-30d.html">les</a> · <a href="scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
+<td>Bogdan Teaca</td>
+<td><a href="http://arxiv.org/abs/2612.17851">2612.17851</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16121.html">Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective</a></div></td>
 <td>Anran Xu et al.</td>
@@ -86,11 +92,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22951.html">A high-dimensional spatial-physical coupling operator for generalizable super-resolution of three-dimensional turbulent flows</a></div></td>
 <td>Zengyuan Zuo et al.</td>
 <td><a href="http://arxiv.org/abs/2611.22951">2611.22951</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19586.html">SLiDE: Structured Linear Dynamics for Forecasting with Exogenous Inputs</a></div></td>
-<td>Sebastian Pütz et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19586">2611.19586</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>sciml — 90d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><a href="sciml-7d.html">7d</a> <a href="sciml-30d.html">30d</a> <strong>90d</strong> <a href="sciml-360d.html">360d</a> <a href="sciml-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21899.html">Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems</a></div><div class="paper-tags"><a href="condensed-matter-physics-90d.html">condensed-matter-physics</a> · <a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
+<td>Fengjun Zhuo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21899">2612.21899</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37068.html">Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia</a></div><div class="paper-tags"><a href="inverse-problems-90d.html">inverse-problems</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>

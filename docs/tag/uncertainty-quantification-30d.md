@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18115.html">Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-30d.html">hamiltonian-neural-networks</a></div></td>
+<td>Matthis R. Vosberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18115">2612.18115</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-30d.html">data-assimilation</a> · <a href="navier-stokes-equations-30d.html">navier-stokes-equations</a></div></td>
 <td>Andrew Cleary et al.</td>
@@ -182,11 +188,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23467.html">Laplace Bayesian transport maps for generative modeling of non-Gaussian climate fields</a></div></td>
 <td>Jacob A. Johnson et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23467">2611.23467</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19445.html">PopulationBalanceModels.jl: An Extensible Framework for Deploying Population Balance Models</a></div></td>
-<td>Pavan K. Inguva</td>
-<td><a href="http://arxiv.org/abs/2611.19445">2611.19445</a></td>
 </tr>
 </tbody></table>

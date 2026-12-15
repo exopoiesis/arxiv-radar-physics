@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">453 papers</span>
+  <span class="paper-count">451 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2720,17 +2720,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18762.html">Quantum-inspired Bayesian probability algorithm for nuclear mass predictions</a></div><div class="paper-tags"><a href="schr-dinger-equation-360d.html">schr-dinger-equation</a></div></td>
 <td>Kaizhong Tan et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18762">2512.18762</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16674.html">Symbolic Pauli Propagation for Gradient-Enabled Pre-Training of Quantum Circuits</a></div></td>
-<td>Saverio Monaco et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16674">2512.16674</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17800.html">Domain-Aware Quantum Circuit for QML</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a></div></td>
-<td>Gurinder Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17800">2512.17800</a></td>
 </tr>
 </tbody></table>

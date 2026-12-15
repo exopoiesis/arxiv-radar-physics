@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ai4science — 360d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="ai4science-7d.html">7d</a> <a href="ai4science-30d.html">30d</a> <a href="ai4science-90d.html">90d</a> <strong>360d</strong> <a href="ai4science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -194,11 +194,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22334.html">SciEvalKit: An Open-source Evaluation Toolkit for Scientific General Intelligence</a></div></td>
 <td>Yiheng Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22334">2512.22334</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.17720.html">PEAR: Equal Area Weather Forecasting on the Sphere</a></div><div class="paper-tags"><a href="weather-forecasting-360d.html">weather-forecasting</a></div></td>
-<td>Hampus Linander et al.</td>
-<td><a href="http://arxiv.org/abs/2505.17720">2505.17720</a></td>
 </tr>
 </tbody></table>

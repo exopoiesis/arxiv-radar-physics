@@ -22,6 +22,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17511.html">A physics-informed neural network solver for isentropic Navier-Stokes flows</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
+<td>Tomás Gandara et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17511">2612.17511</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04720.html">Formalizing Leray-Hopf Nonuniqueness for the Unforced Navier-Stokes Equations</a></div></td>
 <td>Robert Joseph George et al.</td>
@@ -446,11 +452,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.01629.html">Lipschitz-Guided Design of Interpolation Schedules in Generative Models</a></div></td>
 <td>Yifan Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2509.01629">2509.01629</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17969.html">Convolutional-neural-operator-based transfer learning for solving PDEs</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
-<td>Peng Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17969">2512.17969</a></td>
 </tr>
 </tbody></table>

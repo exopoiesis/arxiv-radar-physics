@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electronic-structure — 360d</h1>
-  <span class="paper-count">121 papers</span>
+  <span class="paper-count">120 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <strong>360d</strong> <a href="electronic-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -734,11 +734,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.09846.html">Deep-learning atomistic semi-empirical pseudopotential model for nanomaterials</a></div></td>
 <td>Kailai Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2505.09846">2505.09846</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.18030.html">Unified Architecture for Quantum Lookup Tables</a></div></td>
-<td>Shuchen Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2406.18030">2406.18030</a></td>
 </tr>
 </tbody></table>

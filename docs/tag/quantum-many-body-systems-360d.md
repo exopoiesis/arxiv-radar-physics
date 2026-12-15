@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-many-body-systems — 360d</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">38 papers</span>
   <nav class="window-nav"><a href="quantum-many-body-systems-7d.html">7d</a> <a href="quantum-many-body-systems-30d.html">30d</a> <a href="quantum-many-body-systems-90d.html">90d</a> <strong>360d</strong> <a href="quantum-many-body-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -242,11 +242,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19420.html">Generative Krylov Subspace Representations for Scalable Quantum Eigensolvers</a></div></td>
 <td>Changwon Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19420">2512.19420</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17893.html">Exploring the Effect of Basis Rotation on NQS Performance</a></div></td>
-<td>Sven Benjamin Kožić et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17893">2512.17893</a></td>
 </tr>
 </tbody></table>

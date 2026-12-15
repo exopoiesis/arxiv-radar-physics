@@ -5,9 +5,9 @@ title: "Physics arxiv-radar"
 
 # Physics arxiv-radar
 
-_Updated 2026-12-14._
+_Updated 2026-12-15._
 
-**21703** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**21737** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -15,183 +15,183 @@ _Updated 2026-12-14._
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16002.html">Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</a></div><div class="paper-tags"><a href="tag/quantum-machine-learning-30d.html">quantum-machine-learning</a></div></td>
-<td>Deepak Bolleddu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16002">2612.16002</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21304.html">Learning Local Solution Maps for Nonlinear Finite Element Static Condensation</a></div></td>
+<td>Junhao Huang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21304">2612.21304</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16017.html">Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem</a></div></td>
-<td>Tariq Mahmooda et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16017">2612.16017</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21404.html">Constraint-Guided Training Control: Hierarchical Constraints and Feedback Cooling for Stabilizing Multi-Objective Co-Learning</a></div></td>
+<td>Yao Zeng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21404">2612.21404</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16118.html">Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
-<td>Zhongxiang Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16118">2612.16118</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21452.html">Learning probability flows from physics for density estimation and generative sampling</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Shuqi Cui et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21452">2612.21452</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16121.html">Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective</a></div><div class="paper-tags"><a href="tag/inductive-bias-30d.html">inductive-bias</a></div></td>
-<td>Anran Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16121">2612.16121</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21632.html">A Reduced-Order Lagrangian Neural Operator with Physics-Attention for Learning Geometric PDE-Driven Surface Evolution</a></div></td>
+<td>Shengjun Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21632">2612.21632</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16325.html">Fleeting Coherence in Chaotic Dynamics</a></div><div class="paper-tags"><a href="tag/dynamical-systems-30d.html">dynamical-systems</a></div></td>
-<td>Igor Mezic</td>
-<td><a href="http://arxiv.org/abs/2612.16325">2612.16325</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21635.html">The A4-Park Neural Operator with Geometry as an Input</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a> · <a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Wenpu Du et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21635">2612.21635</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16346.html">DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning</a></div><div class="paper-tags"><a href="tag/inductive-bias-30d.html">inductive-bias</a></div></td>
-<td>Xiaoning Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16346">2612.16346</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21686.html">Pencil-DEQ: Learning Equilibrium Equations for Neural Operators</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Yongseok Kwon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21686">2612.21686</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16617.html">Improving physics-informed reconstruction of unsteady flows with time-varying normalization</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
-<td>Shengbo Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16617">2612.16617</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21899.html">Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems</a></div><div class="paper-tags"><a href="tag/condensed-matter-physics-30d.html">condensed-matter-physics</a> · <a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a> · <a href="tag/scientific-machine-learning-30d.html">scientific-machine-learning</a> · <a href="tag/sciml-30d.html">sciml</a></div></td>
+<td>Fengjun Zhuo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21899">2612.21899</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16685.html">Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</a></div></td>
-<td>Mohammad Abdul Baseer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16685">2612.16685</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21904.html">Global Topology Optimization of a Bayer Color Sorter Using Deep Learning Surrogates</a></div></td>
+<td>Evgeniy Levdik et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21904">2612.21904</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16758.html">Observation-driven joint forecasts of urban weather and air pollution across China</a></div></td>
-<td>Zhou Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16758">2612.16758</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.22003.html">A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws</a></div><div class="paper-tags"><a href="tag/magnetohydrodynamics-30d.html">magnetohydrodynamics</a> · <a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Jorge F. Urbán et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22003">2612.22003</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16833.html">Distributed learning-based contraction observer for interconnected autonomous nonlinear systems</a></div><div class="paper-tags"><a href="tag/chaotic-systems-30d.html">chaotic-systems</a></div></td>
-<td>Yasmine Marani et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16833">2612.16833</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.22098.html">Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations</a></div></td>
+<td>Huy Hoang Le et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22098">2612.22098</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16952.html">HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting</a></div><div class="paper-tags"><a href="tag/weather-forecasting-30d.html">weather-forecasting</a></div></td>
-<td>Wuyang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16952">2612.16952</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.22526.html">A Shooting-Type Physics-Informed Neural Network for Quasinormal Modes of Massive Scalar Fields in Schwarzschild Spacetime</a></div></td>
+<td>M. B. Cruz</td>
+<td><a href="http://arxiv.org/abs/2612.22526">2612.22526</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17043.html">Energy-Guided Functional Flow Matching for Soliton Generation</a></div></td>
-<td>Alfredo Padilla-Loyola et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17043">2612.17043</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.22759.html">Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a> · <a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Nicholas Daultry Ball et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22759">2612.22759</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17053.html">Reduced order modeling of parameterized problems with discontinuities via spline-based learning</a></div><div class="paper-tags"><a href="tag/rom-30d.html">rom</a></div></td>
-<td>Viral Paresh Chheda et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17053">2612.17053</a></td>
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20405.html">Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars</a></div></td>
+<td>Minjong Cheon</td>
+<td><a href="http://arxiv.org/abs/2612.20405">2612.20405</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="tag/data-assimilation-30d.html">data-assimilation</a> · <a href="tag/navier-stokes-equations-30d.html">navier-stokes-equations</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
-<td>Andrew Cleary et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20825.html">Neural Inverse Design of Acoustic Reliefs</a></div></td>
+<td>Rafael Bischof et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20825">2612.20825</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14123.html">Physics-based Analytical+Neural Model of Current-based CiM Arrays for Rapid DNN Accuracy Evaluation and Design Space Exploration</a></div></td>
-<td>Saptashwa Bhattacharjee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14123">2612.14123</a></td>
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21223.html">VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems</a></div><div class="paper-tags"><a href="tag/inverse-problems-30d.html">inverse-problems</a> · <a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Jaeseung Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21223">2612.21223</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14302.html">Adaptive Bayesian Learning of Linear Operators</a></div><div class="paper-tags"><a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
-<td>Jiaheng Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14302">2612.14302</a></td>
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19569.html">Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Shuo Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19569">2612.19569</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14347.html">Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a></div></td>
-<td>Zongqi Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14347">2612.14347</a></td>
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19721.html">Multi-Plane Decomposed Physics-Informed Neural Networks for Flow Reconstruction, Extrapolation, and PDE Solving</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Yuanzhe He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19721">2612.19721</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14356.html">Koopman Flow Maps: Mode Structure for Flow Map Matching</a></div><div class="paper-tags"><a href="tag/dynamical-systems-30d.html">dynamical-systems</a> · <a href="tag/inductive-bias-30d.html">inductive-bias</a></div></td>
-<td>Dhruv Shah et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14356">2612.14356</a></td>
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19933.html">Finding self-consistent solutions by physics-informed neural network</a></div><div class="paper-tags"><a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Takahiro BANDO et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19933">2612.19933</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14368.html">Universal linear scaling of sub-shock formation in a binary mixture of polyatomic gases: A linear extrapolation approach via shock-fitting PINNs</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
-<td>Eisei Mogi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14368">2612.14368</a></td>
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19956.html">Trajectory-Consistent Dropout for Uncertainty Decomposition in Hamiltonian Neural Networks</a></div><div class="paper-tags"><a href="tag/dynamical-systems-30d.html">dynamical-systems</a> · <a href="tag/hamiltonian-neural-networks-30d.html">hamiltonian-neural-networks</a></div></td>
+<td>Yuki Tachibana et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19956">2612.19956</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14419.html">Explicit criteria for non-expressivity in invariant-based polyconvex hyperelasticity</a></div></td>
-<td>Matti Schneider</td>
-<td><a href="http://arxiv.org/abs/2612.14419">2612.14419</a></td>
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20100.html">A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulation Using Chebyshev and B-Spline Bases</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Mohammad E. Heravifard et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20100">2612.20100</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14462.html">Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry</a></div><div class="paper-tags"><a href="tag/inductive-bias-30d.html">inductive-bias</a></div></td>
-<td>Wentao Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14462">2612.14462</a></td>
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20261.html">Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays</a></div><div class="paper-tags"><a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
+<td>Mingchen Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20261">2612.20261</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14471.html">Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions</a></div></td>
-<td>Jianda Du et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14471">2612.14471</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17851.html">A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number</a></div><div class="paper-tags"><a href="tag/inductive-bias-30d.html">inductive-bias</a> · <a href="tag/les-30d.html">les</a> · <a href="tag/scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
+<td>Bogdan Teaca</td>
+<td><a href="http://arxiv.org/abs/2612.17851">2612.17851</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14476.html">Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence</a></div></td>
-<td>Yuhang Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14476">2612.14476</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18045.html">Trajectory-Level Physics-Informed Uncertainty Quantification</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Yu Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18045">2612.18045</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14578.html">Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements</a></div><div class="paper-tags"><a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
-<td>Johan Fredrik Agerup et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14578">2612.14578</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18115.html">Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning</a></div><div class="paper-tags"><a href="tag/hamiltonian-neural-networks-30d.html">hamiltonian-neural-networks</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Matthis R. Vosberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18115">2612.18115</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14689.html">Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling</a></div></td>
-<td>Keunwoo Lim</td>
-<td><a href="http://arxiv.org/abs/2612.14689">2612.14689</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18238.html">Management-Driven AI Agent Teams for Accelerating Computational Engineering Research</a></div></td>
+<td>Zehao Ye et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18238">2612.18238</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14753.html">Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning</a></div><div class="paper-tags"><a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
-<td>Xinyi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14753">2612.14753</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18771.html">Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a> · <a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Huy Hoang Le et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18771">2612.18771</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15103.html">Learning Potential-Only Hamiltonian Neural Networks from Position-Only Data</a></div><div class="paper-tags"><a href="tag/hamiltonian-neural-networks-30d.html">hamiltonian-neural-networks</a></div></td>
-<td>Yiping Cheng</td>
-<td><a href="http://arxiv.org/abs/2612.15103">2612.15103</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18777.html">Physics-Constrained Local Neural Operators with Gradient-Norm Task Balancing for Multi-Field Reconstruction of the Inner Solar Boundary State</a></div><div class="paper-tags"><a href="tag/mhd-30d.html">mhd</a> · <a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Vignesh Kumar Pandian Sathia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18777">2612.18777</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15198.html">Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions</a></div><div class="paper-tags"><a href="tag/astrophysics-30d.html">astrophysics</a></div></td>
-<td>Tian-Yang Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15198">2612.15198</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18853.html">Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding</a></div></td>
+<td>Rodolphe Barlogis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18853">2612.18853</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15344.html">Semigroup-Consistent Neural Operators for Long-Horizon Prediction</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
-<td>Muhammad Waasif Nadeem et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15344">2612.15344</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19029.html">Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Daniel Sanchez et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19029">2612.19029</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15362.html">Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation</a></div><div class="paper-tags"><a href="tag/diffusion-models-30d.html">diffusion-models</a></div></td>
-<td>Giovanni S. Franco et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15362">2612.15362</a></td>
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19408.html">Robust and accurate physics-informed neural networks</a></div><div class="paper-tags"><a href="tag/inverse-problems-30d.html">inverse-problems</a> · <a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Joseph Webb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19408">2612.19408</a></td>
 </tr>
 </tbody></table>

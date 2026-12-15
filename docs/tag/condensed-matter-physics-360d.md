@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21899.html">Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a> · <a href="sciml-360d.html">sciml</a></div></td>
+<td>Fengjun Zhuo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21899">2612.21899</a></td>
+</tr>
+<tr class="paper">
 <td>2026-10-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.10140.html">Progress and Prospect of AI in ARPES Workflow</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
 <td>Sandy Adhitia Ekahana et al.</td>
@@ -134,11 +140,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.00683.html">Testing the spin-bath view of self-attention: A Hamiltonian analysis of GPT-2 Transformer</a></div></td>
 <td>Satadeep Bhattacharjee et al.</td>
 <td><a href="http://arxiv.org/abs/2507.00683">2507.00683</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19753.html">QMBench: A Research Level Benchmark for Quantum Materials Research</a></div></td>
-<td>Yanzhen Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19753">2512.19753</a></td>
 </tr>
 </tbody></table>

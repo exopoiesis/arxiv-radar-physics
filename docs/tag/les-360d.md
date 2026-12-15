@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17851.html">A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
+<td>Bogdan Teaca</td>
+<td><a href="http://arxiv.org/abs/2612.17851">2612.17851</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03210.html">CFD-driven symbolic regression of RANS transition models</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a> · <a href="rans-360d.html">rans</a> · <a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
 <td>Louenas Zemmour et al.</td>
@@ -272,11 +278,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18609.html">Data-driven detached-eddy simulations based on explicit algebraic stress expressions for turbulent flows</a></div><div class="paper-tags"><a href="rans-360d.html">rans</a></div></td>
 <td>Hao-Chen Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18609">2512.18609</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18029.html">Long-range electrostatics for machine learning interatomic potentials is easier than we thought</a></div><div class="paper-tags"><a href="machine-learning-interatomic-potentials-360d.html">machine-learning-interatomic-potentials</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Dongjin Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18029">2512.18029</a></td>
 </tr>
 </tbody></table>

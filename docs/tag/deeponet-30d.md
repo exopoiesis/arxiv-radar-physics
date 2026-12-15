@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>deeponet — 30d</h1>
-  <span class="paper-count">15 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><a href="deeponet-7d.html">7d</a> <strong>30d</strong> <a href="deeponet-90d.html">90d</a> <a href="deeponet-360d.html">360d</a> <a href="deeponet-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21635.html">The A4-Park Neural Operator with Geometry as an Input</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a></div></td>
+<td>Wenpu Du et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21635">2612.21635</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22759.html">Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a></div></td>
+<td>Nicholas Daultry Ball et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22759">2612.22759</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18771.html">Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Huy Hoang Le et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18771">2612.18771</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17513.html">Physics-Based Machine Learning: Lecture Notes</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="pinns-30d.html">pinns</a></div></td>
+<td>Romulo M. Silva et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17513">2612.17513</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14347.html">Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies</a></div></td>
@@ -98,11 +122,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23539.html">Construction of a Deployable Hard-Constrained Turbulence Closure</a></div></td>
 <td>Tamerlan Hajiyev et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23539">2611.23539</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19115.html">Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a> · <a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Pratyush Kumar Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19115">2611.19115</a></td>
 </tr>
 </tbody></table>

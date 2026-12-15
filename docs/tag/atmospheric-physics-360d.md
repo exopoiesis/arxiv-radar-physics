@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>atmospheric-physics — 360d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="atmospheric-physics-7d.html">7d</a> <a href="atmospheric-physics-30d.html">30d</a> <a href="atmospheric-physics-90d.html">90d</a> <strong>360d</strong> <a href="atmospheric-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -50,11 +50,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2604.08772.html">CERBERUS: A Three-Headed Decoder for Vertical Cloud Profiles</a></div></td>
 <td>Emily K. deJong et al.</td>
 <td><a href="http://arxiv.org/abs/2604.08772">2604.08772</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.21605.html">GenUQ: Predictive Uncertainty Estimates via Generative Hyper-Networks</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a> · <a href="reduced-order-modeling-360d.html">reduced-order-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Tian Yu Yen et al.</td>
-<td><a href="http://arxiv.org/abs/2509.21605">2509.21605</a></td>
 </tr>
 </tbody></table>

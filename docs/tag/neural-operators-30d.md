@@ -34,6 +34,12 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.22759">2612.22759</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23320.html">Online Automatic Preconditioning for Physics-Informed Training of Neural Operators</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Chang He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23320">2612.23320</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19569.html">Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?</a></div></td>
 <td>Shuo Zhang et al.</td>
@@ -254,11 +260,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21469.html">Variationally correct physics-informed operator learning for nonlinear partial differential equations</a></div><div class="paper-tags"><a href="operator-learning-30d.html">operator-learning</a></div></td>
 <td>Yuan Qiu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.21469">2611.21469</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19753.html">Learning Autoregressive Neural Operators on Solver-Defined Physical Constraint Manifolds</a></div><div class="paper-tags"><a href="operator-learning-30d.html">operator-learning</a></div></td>
-<td>Nannan Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19753">2611.19753</a></td>
 </tr>
 </tbody></table>

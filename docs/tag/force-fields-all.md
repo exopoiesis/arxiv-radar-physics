@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>force-fields — all</h1>
-  <span class="paper-count">181 papers</span>
+  <span class="paper-count">183 papers</span>
   <nav class="window-nav"><a href="force-fields-7d.html">7d</a> <a href="force-fields-30d.html">30d</a> <a href="force-fields-90d.html">90d</a> <a href="force-fields-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16752.html">Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials</a></div></td>
+<td>Long Nguyen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16752">2612.16752</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15193.html">Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a></div></td>
+<td>Aditya Karande et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15193">2612.15193</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32851.html">Path-probability gradients for optimizing force fields against dynamical observables</a></div></td>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>surrogate-modeling — all</h1>
-  <span class="paper-count">254 papers</span>
+  <span class="paper-count">256 papers</span>
   <nav class="window-nav"><a href="surrogate-modeling-7d.html">7d</a> <a href="surrogate-modeling-30d.html">30d</a> <a href="surrogate-modeling-90d.html">90d</a> <a href="surrogate-modeling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18088.html">Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries</a></div><div class="paper-tags"><a href="ligo-all.html">ligo</a></div></td>
+<td>Adhrit Ravichandran et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18088">2612.18088</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16168.html">Surrogate Modeling of Stochastic Simulators: A Review of Methods and Applications</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
+<td>Jize Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16168">2612.16168</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36941.html">A time-segmented non-intrusive reduced-order modeling for fluid-structure interactions using greedy algorithms</a></div><div class="paper-tags"><a href="rom-all.html">rom</a></div></td>

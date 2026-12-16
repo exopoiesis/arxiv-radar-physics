@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">449 papers</span>
+  <span class="paper-count">450 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24630.html">Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization</a></div></td>
+<td>Evania Cheng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24630">2612.24630</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20684.html">TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation</a></div></td>
+<td>Yingyan Hou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20684">2612.20684</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20919.html">The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding</a></div></td>
+<td>Yongjie Zheng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20919">2612.20919</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20098.html">RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation</a></div></td>
+<td>Yingyan Hou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20098">2612.20098</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16118.html">Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</a></div></td>
@@ -2690,23 +2714,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19540.html">Active Convolved Illumination with Deep Transfer Learning for Complex Beam Transmission through Atmospheric Turbulence</a></div></td>
 <td>Adrian A. Moazzam et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19540">2512.19540</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00375.html">Implementation of neural network operators with applications to remote sensing data</a></div></td>
-<td>Danilo Costarelli et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00375">2412.00375</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18344.html">MCVI-SANet: A lightweight semi-supervised model for LAI and SPAD estimation of winter wheat under vegetation index saturation</a></div></td>
-<td>Zhiheng Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18344">2512.18344</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18466.html">Self-organizing maps for water quality assessment in reservoirs and lakes: A systematic literature review</a></div></td>
-<td>Oraib Almegdadi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18466">2512.18466</a></td>
 </tr>
 </tbody></table>

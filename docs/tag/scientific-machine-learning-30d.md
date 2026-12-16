@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25079.html">Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design</a></div></td>
+<td>Yuxuan Bao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25079">2612.25079</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21899.html">Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems</a></div><div class="paper-tags"><a href="condensed-matter-physics-30d.html">condensed-matter-physics</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="pinns-30d.html">pinns</a> · <a href="sciml-30d.html">sciml</a></div></td>
 <td>Fengjun Zhuo et al.</td>
@@ -74,11 +80,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20609.html">Newton-PINet: A fast physics-informed neural network with Newton linearization for meta-learning nonlinear PDEs</a></div><div class="paper-tags"><a href="operator-learning-30d.html">operator-learning</a> · <a href="partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="pinns-30d.html">pinns</a></div></td>
 <td>Yuchen Fan et al.</td>
 <td><a href="http://arxiv.org/abs/2611.20609">2611.20609</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23321.html">Error Analysis of Deep Learning</a></div></td>
-<td>Yuling Jiao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23321">2611.23321</a></td>
 </tr>
 </tbody></table>

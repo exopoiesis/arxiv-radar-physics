@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>normalizing-flows — 90d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">13 papers</span>
   <nav class="window-nav"><a href="normalizing-flows-7d.html">7d</a> <a href="normalizing-flows-30d.html">30d</a> <strong>90d</strong> <a href="normalizing-flows-360d.html">360d</a> <a href="normalizing-flows-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="diffusion-models-90d.html">diffusion-models</a></div></td>
+<td>Jia-Nan Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16201">2612.16201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16334.html">STARFlow Policy: Learning Robot Actions with Normalizing Flows</a></div></td>
+<td>Ruichen Deng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16334">2612.16334</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17304.html">Data-driven Ionization-only Background Modeling and Mitigation in XENONnT</a></div><div class="paper-tags"><a href="dark-matter-90d.html">dark-matter</a></div></td>
+<td>E. Aprile et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17304">2612.17304</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05888.html">Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="machine-learning-interatomic-potentials-90d.html">machine-learning-interatomic-potentials</a></div></td>

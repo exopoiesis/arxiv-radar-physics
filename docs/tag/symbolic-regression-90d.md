@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>symbolic-regression — 90d</h1>
-  <span class="paper-count">38 papers</span>
+  <span class="paper-count">41 papers</span>
   <nav class="window-nav"><a href="symbolic-regression-7d.html">7d</a> <a href="symbolic-regression-30d.html">30d</a> <strong>90d</strong> <a href="symbolic-regression-360d.html">360d</a> <a href="symbolic-regression-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20407.html">Gas concentration reduces scatter in Sunyaev-Zel&#x27;dovich and gas-mass proxies for galaxy cluster masses in MillenniumTNG</a></div><div class="paper-tags"><a href="cosmology-90d.html">cosmology</a></div></td>
+<td>Chase Enlowsmith et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20407">2612.20407</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20575.html">Distilling Electrochemical Battery Aging into Interpretable SOH Equation for Degradation-Aware Energy Management</a></div></td>
+<td>Dafang Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20575">2612.20575</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20764.html">Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery</a></div></td>
+<td>Shaswat Pathak et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20764">2612.20764</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12021.html">Interpretable AI for Physics-Constrained Reduced Density Matrix Functional Discovery</a></div></td>
@@ -236,11 +260,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.20997.html">MOSAIC-SR: Transformer-Guided Symbolic Regression for Scientific Equation Recovery</a></div><div class="paper-tags"><a href="scientific-discovery-90d.html">scientific-discovery</a></div></td>
 <td>Peiyi Zheng et al.</td>
 <td><a href="http://arxiv.org/abs/2609.20997">2609.20997</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18531.html">How Much Hyperspectral Information Does Chlorophyll Retrieval Really Need?</a></div><div class="paper-tags"><a href="remote-sensing-90d.html">remote-sensing</a></div></td>
-<td>Abed Hammoud et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18531">2609.18531</a></td>
 </tr>
 </tbody></table>

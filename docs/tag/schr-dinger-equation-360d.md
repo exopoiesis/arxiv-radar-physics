@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17698.html">Charmonium spectroscopy and decay observables from a physics-informed quantum neural network</a></div></td>
+<td>Tariq Mahmood et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17698">2612.17698</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-05</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08503.html">Finite-time blow-up of radial negative-energy solutions for the mass-critical biharmonic nonlinear Schrödinger equation</a></div></td>
 <td>Leonard Dinh</td>
@@ -356,11 +362,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18762.html">Quantum-inspired Bayesian probability algorithm for nuclear mass predictions</a></div><div class="paper-tags"><a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
 <td>Kaizhong Tan et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18762">2512.18762</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21349.html">Physics-Informed Neural Solvers for Periodic Quantum Eigenproblems</a></div></td>
-<td>Haaris Mian</td>
-<td><a href="http://arxiv.org/abs/2512.21349">2512.21349</a></td>
 </tr>
 </tbody></table>

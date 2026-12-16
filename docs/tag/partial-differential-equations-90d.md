@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 90d</h1>
-  <span class="paper-count">128 papers</span>
+  <span class="paper-count">132 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <strong>90d</strong> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,52 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22806.html">Operator Language Model: a world model of PDEs with the precision of numerical solvers</a></div></td>
+<td>Juan Diego Toscano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22806">2612.22806</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23320.html">Online Automatic Preconditioning for Physics-Informed Training of Neural Operators</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a></div></td>
+<td>Chang He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23320">2612.23320</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19870.html">Distributional Sobolev Training for Singular Fields</a></div></td>
+<td>Chen Zeng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19870">2612.19870</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17808.html">Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces</a></div></td>
+<td>Benjamin A. Jasperson et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17808">2612.17808</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18287.html">Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations</a></div></td>
+<td>Xianjin Yang</td>
+<td><a href="http://arxiv.org/abs/2612.18287">2612.18287</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18771.html">Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift</a></div><div class="paper-tags"><a href="deeponet-90d.html">deeponet</a></div></td>
 <td>Huy Hoang Le et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18771">2612.18771</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18800.html">Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss</a></div><div class="paper-tags"><a href="inverse-problems-90d.html">inverse-problems</a></div></td>
+<td>Margarita Chasapi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18800">2612.18800</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19216.html">EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving</a></div></td>
+<td>E. Simon Njitchoua et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19216">2612.19216</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-11</td>
@@ -764,23 +806,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.20641.html">Beyond PINNs: A Unified Gauss--Newton and Petrov--Galerkin Framework for Neural and Hybrid PDE Solvers</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
 <td>Nilo Schwencke et al.</td>
 <td><a href="http://arxiv.org/abs/2609.20641">2609.20641</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18419.html">HiLNO: A Hierarchical Latent Neural Operator with Multi-Scale Supervision for PDEs on General Geometries</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a> · <a href="operator-learning-90d.html">operator-learning</a></div></td>
-<td>Zhicheng Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18419">2609.18419</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18894.html">Learning Lyapunov Operators for Nonlinear Systems</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a> · <a href="neural-operators-90d.html">neural-operators</a></div></td>
-<td>Amartya Mukherjee et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18894">2609.18894</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19239.html">Lazy training of quantum physics informed neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
-<td>Anderson Melchor Hernandez et al.</td>
-<td><a href="http://arxiv.org/abs/2609.19239">2609.19239</a></td>
 </tr>
 </tbody></table>

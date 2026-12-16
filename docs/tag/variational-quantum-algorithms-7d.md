@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13489.html">Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-7d.html">computational-fluid-dynamics</a> · <a href="operator-learning-7d.html">operator-learning</a></div></td>
-<td>Sergio Bengoechea et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13489">2612.13489</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22530.html">ArcQML: A Rust-native Quantum Machine Learning Framework</a></div><div class="paper-tags"><a href="quantum-machine-learning-7d.html">quantum-machine-learning</a> · <a href="vqe-7d.html">vqe</a></div></td>
+<td>Songtao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22530">2612.22530</a></td>
 </tr>
 </tbody></table>

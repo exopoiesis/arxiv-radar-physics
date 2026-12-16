@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>crystal-structure-prediction — 360d</h1>
-  <span class="paper-count">48 papers</span>
+  <span class="paper-count">47 papers</span>
   <nav class="window-nav"><a href="crystal-structure-prediction-7d.html">7d</a> <a href="crystal-structure-prediction-30d.html">30d</a> <a href="crystal-structure-prediction-90d.html">90d</a> <strong>360d</strong> <a href="crystal-structure-prediction-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -296,11 +296,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20424.html">Iterative learning scheme for crystal structure prediction with anharmonic lattice dynamics</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a></div></td>
 <td>Hao Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20424">2512.20424</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18251.html">CrystalFormer-CSP: Thinking Fast and Slow for Crystal Structure Prediction</a></div></td>
-<td>Zhendong Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18251">2512.18251</a></td>
 </tr>
 </tbody></table>

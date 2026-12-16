@@ -34,6 +34,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.22759">2612.22759</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23320.html">Online Automatic Preconditioning for Physics-Informed Training of Neural Operators</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
+<td>Chang He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23320">2612.23320</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19569.html">Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?</a></div></td>
 <td>Shuo Zhang et al.</td>
@@ -2714,11 +2720,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19643.html">The Best of Both Worlds: Hybridizing Neural Operators and Solvers for Stable Long-Horizon Inference</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Rajyasri Roy et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19643">2512.19643</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06486.html">Continuum Attention for Neural Operators</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Edoardo Calvello et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06486">2406.06486</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13825.html">Jet Charge Classifiers</a></div></td>
+<td>Katherine Fraser et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13825">2612.13825</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01431.html">Measurements of the $A_{FB}$ and $\sin^2θ_W^{\mathrm{eff}}$ at Future Circular Electron Positron Colliders with Deep Learning</a></div></td>
 <td>Libo Liao et al.</td>
@@ -50,11 +56,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.30775.html">Parnassus for the CLD Detector: A Generative Machine-Learning Surrogate for Detector Simulation and Reconstruction at the FCC-ee</a></div></td>
 <td>Umar Sohail Qureshi et al.</td>
 <td><a href="http://arxiv.org/abs/2609.30775">2609.30775</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18534.html">Search for Visible Dark Photon Decays at the Future SHINE Facility with the DarkSHINE Experiment</a></div></td>
-<td>Zejia Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18534">2609.18534</a></td>
 </tr>
 </tbody></table>

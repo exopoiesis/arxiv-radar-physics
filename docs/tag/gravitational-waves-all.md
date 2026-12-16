@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>gravitational-waves — all</h1>
-  <span class="paper-count">137 papers</span>
+  <span class="paper-count">139 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <a href="gravitational-waves-90d.html">90d</a> <a href="gravitational-waves-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23430.html">Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
+<td>Aya Ghaleb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23430">2612.23430</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15656.html">New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a> · <a href="ligo-all.html">ligo</a> · <a href="particle-physics-all.html">particle-physics</a></div></td>
+<td>Diego Blas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15656">2612.15656</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-05</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08722.html">Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves</a></div></td>

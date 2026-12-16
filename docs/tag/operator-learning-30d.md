@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23744.html">Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models</a></div><div class="paper-tags"><a href="deeponet-30d.html">deeponet</a></div></td>
+<td>Alok Kumar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23744">2612.23744</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20261.html">Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays</a></div></td>
 <td>Mingchen Wang et al.</td>
@@ -116,11 +122,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21469.html">Variationally correct physics-informed operator learning for nonlinear partial differential equations</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a></div></td>
 <td>Yuan Qiu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.21469">2611.21469</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19753.html">Learning Autoregressive Neural Operators on Solver-Defined Physical Constraint Manifolds</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a></div></td>
-<td>Nannan Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19753">2611.19753</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dynamical-systems — 90d</h1>
-  <span class="paper-count">108 papers</span>
+  <span class="paper-count">110 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <strong>90d</strong> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,16 +16,46 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24083.html">Koopman Estimation of Liang-Kleeman Information Flow for Nonlinear Stochastic Systems</a></div><div class="paper-tags"><a href="koopman-operator-90d.html">koopman-operator</a></div></td>
+<td>Kewei Huang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24083">2612.24083</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21096.html">Neural Certificate Distillation</a></div></td>
+<td>William Bailkoski et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21096">2612.21096</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19956.html">Trajectory-Consistent Dropout for Uncertainty Decomposition in Hamiltonian Neural Networks</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-90d.html">hamiltonian-neural-networks</a></div></td>
 <td>Yuki Tachibana et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19956">2612.19956</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18719.html">Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior</a></div></td>
+<td>Daniel Waxman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18719">2612.18719</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16325.html">Fleeting Coherence in Chaotic Dynamics</a></div></td>
 <td>Igor Mezic</td>
 <td><a href="http://arxiv.org/abs/2612.16325">2612.16325</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17788.html">Recovering Variable-Level Sensitivities in Controlled Koopman Models</a></div></td>
+<td>Amirhossein Ravari et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17788">2612.17788</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22495.html">Can dynamical systems be uniquely identified from time-series data? A study of identifiability and uncertainty quantification in data-driven dynamical system identification</a></div><div class="paper-tags"><a href="equation-discovery-90d.html">equation-discovery</a></div></td>
+<td>Leila Mirsaleh Kohan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22495">2612.22495</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -644,23 +674,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.20399.html">SIPHy: Sparse identification of port-Hamiltonian systems from noisy data</a></div><div class="paper-tags"><a href="symbolic-regression-90d.html">symbolic-regression</a></div></td>
 <td>Håkon Noren Myhr et al.</td>
 <td><a href="http://arxiv.org/abs/2609.20399">2609.20399</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.17997.html">The Attention Within: Consensus Dynamics in Selective State Space Models</a></div></td>
-<td>João Pedro Silvestre et al.</td>
-<td><a href="http://arxiv.org/abs/2609.17997">2609.17997</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18631.html">Automatic denoising and differentiation based on Savitzky-Golay filtering and Homogeneous Differentiators for attractor reconstruction via differential embedding</a></div></td>
-<td>Uros Sutulovic et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18631">2609.18631</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18894.html">Learning Lyapunov Operators for Nonlinear Systems</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a> · <a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
-<td>Amartya Mukherjee et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18894">2609.18894</a></td>
 </tr>
 </tbody></table>

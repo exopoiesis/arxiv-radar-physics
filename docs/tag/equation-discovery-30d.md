@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22495.html">Can dynamical systems be uniquely identified from time-series data? A study of identifiability and uncertainty quantification in data-driven dynamical system identification</a></div><div class="paper-tags"><a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
+<td>Leila Mirsaleh Kohan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22495">2612.22495</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07341.html">Exploring AI Methods from Equation Discovery for Characterizing Drop Friction</a></div></td>
 <td>Jannis Brugger et al.</td>
@@ -38,11 +44,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36301.html">Modeling the CMB Optical Depth from Reionization Physics: A Symbolic Regression Approach</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
 <td>Marek Detière-Venkatesh et al.</td>
 <td><a href="http://arxiv.org/abs/2611.36301">2611.36301</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19779.html">Read Before You Fit: Text-Derived Constraints for Discovering Differential Equations from Noisy Biological Data</a></div></td>
-<td>Pronoma Banerjee et al.</td>
-<td><a href="http://arxiv.org/abs/2611.19779">2611.19779</a></td>
 </tr>
 </tbody></table>

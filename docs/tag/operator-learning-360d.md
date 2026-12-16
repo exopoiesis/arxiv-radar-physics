@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23744.html">Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
+<td>Alok Kumar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23744">2612.23744</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20261.html">Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays</a></div></td>
 <td>Mingchen Wang et al.</td>
@@ -1670,11 +1676,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20268.html">DeepONet-accelerated Bayesian inversion for moving boundary problems</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="inverse-problems-360d.html">inverse-problems</a></div></td>
 <td>Marco A. Iglesias et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20268">2512.20268</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06486.html">Continuum Attention for Neural Operators</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
-<td>Edoardo Calvello et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06486">2406.06486</a></td>
 </tr>
 </tbody></table>

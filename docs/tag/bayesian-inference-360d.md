@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">387 papers</span>
+  <span class="paper-count">391 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22365.html">Sensitivity of neutron-star bulk properties and the dense matter in their cores to the N$^3$LO coefficient $c_0$ of the cold quark-matter pressure</a></div></td>
+<td>Shao-Peng Tang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22365">2612.22365</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23430.html">Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
+<td>Aya Ghaleb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23430">2612.23430</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19835.html">A JWST-updated strong-lensing model of MACS J1206.2-0847: extended surface-brightness constraints from the Snake arc</a></div></td>
+<td>L. Bazzanini et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19835">2612.19835</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16359.html">Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach</a></div><div class="paper-tags"><a href="mhd-360d.html">mhd</a></div></td>
+<td>Sihui Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16359">2612.16359</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17622.html">Bayesian evidence and constraints on fermionic dark matter in ultramassive faint blue white dwarfs</a></div><div class="paper-tags"><a href="dark-matter-360d.html">dark-matter</a></div></td>
+<td>E. H. Rodrigues et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17622">2612.17622</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13556.html">Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System</a></div></td>
@@ -2330,11 +2360,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.00179.html">Eccentricity signatures in LIGO-Virgo-KAGRA&#x27;s BNS and NSBH binaries</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a> · <a href="ligo-360d.html">ligo</a></div></td>
 <td>Keisi Kacanja et al.</td>
 <td><a href="http://arxiv.org/abs/2508.00179">2508.00179</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.06330.html">Conceptual design of Thomson scattering system with high wavelength resolution in magnetically confined plasmas for electron phase-space measurements</a></div></td>
-<td>Kentaro Sakai et al.</td>
-<td><a href="http://arxiv.org/abs/2511.06330">2511.06330</a></td>
 </tr>
 </tbody></table>

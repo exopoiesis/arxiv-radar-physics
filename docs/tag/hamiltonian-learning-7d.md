@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13846.html">Quantum Nature Import</a></div></td>
-<td>Shunji Matsuura et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13846">2612.13846</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22786.html">The computational cost of learning quantum processes</a></div></td>
+<td>Zi-Shen Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22786">2612.22786</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>neural-operators — all</h1>
-  <span class="paper-count">714 papers</span>
+  <span class="paper-count">715 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,6 +32,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22759.html">Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a></div></td>
 <td>Nicholas Daultry Ball et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22759">2612.22759</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23320.html">Online Automatic Preconditioning for Physics-Informed Training of Neural Operators</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
+<td>Chang He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23320">2612.23320</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-12</td>

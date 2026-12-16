@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gravitational-waves — 360d</h1>
-  <span class="paper-count">61 papers</span>
+  <span class="paper-count">62 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <a href="gravitational-waves-90d.html">90d</a> <strong>360d</strong> <a href="gravitational-waves-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23430.html">Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
+<td>Aya Ghaleb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23430">2612.23430</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15656.html">New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors</a></div><div class="paper-tags"><a href="black-holes-360d.html">black-holes</a> · <a href="ligo-360d.html">ligo</a> · <a href="particle-physics-360d.html">particle-physics</a></div></td>
+<td>Diego Blas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15656">2612.15656</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-05</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08722.html">Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves</a></div></td>
@@ -374,11 +386,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19577.html">Deep Learning for Primordial $B$-mode Extraction</a></div></td>
 <td>Eric Guzman et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19577">2512.19577</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18484.html">Inflationary models with a quadratic relationship between the parameters of cosmological perturbations</a></div></td>
-<td>Igor V. Fomin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18484">2512.18484</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 90d</h1>
-  <span class="paper-count">90 papers</span>
+  <span class="paper-count">89 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <strong>90d</strong> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22530.html">ArcQML: A Rust-native Quantum Machine Learning Framework</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-90d.html">variational-quantum-algorithms</a> · <a href="vqe-90d.html">vqe</a></div></td>
+<td>Songtao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22530">2612.22530</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23385.html">An autoformalization of Haar measure tools in quantum information using Lean</a></div></td>
+<td>Melody Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23385">2612.23385</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16002.html">Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</a></div></td>
@@ -536,23 +548,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.25082.html">Federating Quantum and Classical Computing: A Privacy-Preserving Hybrid Approach</a></div><div class="paper-tags"><a href="qml-90d.html">qml</a></div></td>
 <td>Carlos Cano et al.</td>
 <td><a href="http://arxiv.org/abs/2609.25082">2609.25082</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.17991.html">Fourier Analysis of Parametrized Interactive Quantum Classifiers</a></div></td>
-<td>Fábio Novaes et al.</td>
-<td><a href="http://arxiv.org/abs/2609.17991">2609.17991</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18347.html">Optical Quantum Computing</a></div></td>
-<td>Hamza Hasnaoui et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18347">2609.18347</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19308.html">Temporal information processing on a 4,500-qubit quantum annealer</a></div></td>
-<td>Antonio Sannia et al.</td>
-<td><a href="http://arxiv.org/abs/2609.19308">2609.19308</a></td>
 </tr>
 </tbody></table>

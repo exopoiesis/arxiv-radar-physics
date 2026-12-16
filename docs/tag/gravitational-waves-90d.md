@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>gravitational-waves — 90d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <strong>90d</strong> <a href="gravitational-waves-360d.html">360d</a> <a href="gravitational-waves-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23430.html">Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a></div></td>
+<td>Aya Ghaleb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23430">2612.23430</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15656.html">New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors</a></div><div class="paper-tags"><a href="black-holes-90d.html">black-holes</a> · <a href="ligo-90d.html">ligo</a> · <a href="particle-physics-90d.html">particle-physics</a></div></td>
+<td>Diego Blas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15656">2612.15656</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-05</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08722.html">Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves</a></div></td>
@@ -74,11 +86,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28031.html">Neural Network Guided Parameter Space Constraints for Gravitational Wave Searches from Binary Black Holes</a></div><div class="paper-tags"><a href="ligo-90d.html">ligo</a></div></td>
 <td>Chetan Verma et al.</td>
 <td><a href="http://arxiv.org/abs/2609.28031">2609.28031</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18233.html">Toward Autonomous Radio Follow-up of Multi-messenger Transients with RADAR: From Alert Parsing to Inference and Observation Scheduling</a></div><div class="paper-tags"><a href="astrophysics-90d.html">astrophysics</a></div></td>
-<td>Mihael Hategan-Marandiuc et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18233">2609.18233</a></td>
 </tr>
 </tbody></table>

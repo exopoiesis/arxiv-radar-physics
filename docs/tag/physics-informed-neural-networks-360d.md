@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24382.html">Complex Bloch-sphere encoding enables accurate hybrid quantum-classical reconstruction of laminar, separated, and turbulent flows from sparse measurements</a></div></td>
+<td>Biswanath Barman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24382">2612.24382</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21452.html">Learning probability flows from physics for density estimation and generative sampling</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
 <td>Shuqi Cui et al.</td>
@@ -3626,11 +3632,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.15852.html">Boundary-Informed Method of Lines for Physics Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
 <td>Maximilian Cederholm et al.</td>
 <td><a href="http://arxiv.org/abs/2510.15852">2510.15852</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22189.html">Physics-Informed Machine Learning for Transformer Condition Monitoring -- Part II: Physics-Informed Neural Networks and Uncertainty Quantification</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
-<td>Jose I. Aizpurua</td>
-<td><a href="http://arxiv.org/abs/2512.22189">2512.22189</a></td>
 </tr>
 </tbody></table>

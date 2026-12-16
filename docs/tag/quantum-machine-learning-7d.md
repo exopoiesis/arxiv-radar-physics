@@ -16,21 +16,21 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22530.html">ArcQML: A Rust-native Quantum Machine Learning Framework</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-7d.html">variational-quantum-algorithms</a> · <a href="vqe-7d.html">vqe</a></div></td>
+<td>Songtao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22530">2612.22530</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23385.html">An autoformalization of Haar measure tools in quantum information using Lean</a></div></td>
+<td>Melody Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23385">2612.23385</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16002.html">Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</a></div></td>
 <td>Deepak Bolleddu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16002">2612.16002</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10469.html">Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning</a></div><div class="paper-tags"><a href="qml-7d.html">qml</a></div></td>
-<td>Arturo Loaiza-Bonilla et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10469">2612.10469</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13887.html">Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing</a></div></td>
-<td>Alessandro Romancino</td>
-<td><a href="http://arxiv.org/abs/2612.13887">2612.13887</a></td>
 </tr>
 </tbody></table>

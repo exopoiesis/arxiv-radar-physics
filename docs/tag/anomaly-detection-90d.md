@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19716.html">FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts</a></div></td>
+<td>Xiaohao Peng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19716">2612.19716</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14756.html">Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction</a></div></td>
+<td>Lukas Moddemann et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14756">2612.14756</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11664.html">PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection</a></div></td>
 <td>Jayanth Shreekumar et al.</td>
@@ -308,17 +320,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.21110.html">SensorWF: A FAIR Generalizable Workflow Framework for Scientific Time-Series Analysis</a></div></td>
 <td>Logan Luna et al.</td>
 <td><a href="http://arxiv.org/abs/2609.21110">2609.21110</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18107.html">FoundAna: A GNN-assisted Foundation Model for Graph Anomaly Detection</a></div></td>
-<td>Suprim Nakarmi et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18107">2609.18107</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18228.html">Anomaly Detection in General Ledger Data: Results from a Hybrid Approach</a></div></td>
-<td>Jan Gronewald et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18228">2609.18228</a></td>
 </tr>
 </tbody></table>

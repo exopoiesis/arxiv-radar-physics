@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>scientific-discovery — 90d</h1>
-  <span class="paper-count">103 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <strong>90d</strong> <a href="scientific-discovery-360d.html">360d</a> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24319.html">From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models</a></div></td>
+<td>Kexuan Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24319">2612.24319</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19752.html">ChemVerse: Benchmarking Scientific Discovery within Random Worlds</a></div></td>
+<td>Zhiyuan Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19752">2612.19752</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18769.html">RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</a></div></td>
+<td>Lucian Gu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18769">2612.18769</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17246.html">Understanding and Harnessing Latent Knowledge in Large Foundation Models</a></div></td>
+<td>Fei Shen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17246">2612.17246</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14331.html">Towards Autonomous Scientific Intelligence</a></div></td>
+<td>Siqi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14331">2612.14331</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15328.html">AI as an epistemic enhancer and its role in scientific understanding</a></div></td>
+<td>Iulia Georgescu</td>
+<td><a href="http://arxiv.org/abs/2612.15328">2612.15328</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11203.html">A Task-Level Analysis of Terminal-Bench-Science</a></div></td>
@@ -626,11 +662,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.20997.html">MOSAIC-SR: Transformer-Guided Symbolic Regression for Scientific Equation Recovery</a></div><div class="paper-tags"><a href="symbolic-regression-90d.html">symbolic-regression</a></div></td>
 <td>Peiyi Zheng et al.</td>
 <td><a href="http://arxiv.org/abs/2609.20997">2609.20997</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19491.html">Efficiently Linking Unstructured Data for Multi-step Reasoning</a></div></td>
-<td>Jiaming Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.19491">2609.19491</a></td>
 </tr>
 </tbody></table>

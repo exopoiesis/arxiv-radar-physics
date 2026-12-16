@@ -22,9 +22,9 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.18777">2612.18777</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13527.html">Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission</a></div></td>
-<td>Andrew J. Winter et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13527">2612.13527</a></td>
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16359.html">Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach</a></div><div class="paper-tags"><a href="bayesian-inference-7d.html">bayesian-inference</a></div></td>
+<td>Sihui Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16359">2612.16359</a></td>
 </tr>
 </tbody></table>

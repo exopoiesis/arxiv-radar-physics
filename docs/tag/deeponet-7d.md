@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>deeponet — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="deeponet-30d.html">30d</a> <a href="deeponet-90d.html">90d</a> <a href="deeponet-360d.html">360d</a> <a href="deeponet-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17513.html">Physics-Based Machine Learning: Lecture Notes</a></div><div class="paper-tags"><a href="neural-operators-7d.html">neural-operators</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
 <td>Romulo M. Silva et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17513">2612.17513</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14347.html">Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies</a></div></td>
-<td>Zongqi Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14347">2612.14347</a></td>
 </tr>
 </tbody></table>

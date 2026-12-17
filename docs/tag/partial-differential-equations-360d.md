@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">737 papers</span>
+  <span class="paper-count">736 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4430,11 +4430,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19804.html">Reduced Order Modeling for Tsunami Forecasting with Bayesian Hierarchical Pooling</a></div><div class="paper-tags"><a href="rom-360d.html">rom</a></div></td>
 <td>Shane X. Coffing et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19804">2512.19804</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18548.html">An adaptive adjoint-oriented neural network for solving parametric optimal control problems with singularities</a></div><div class="paper-tags"><a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
-<td>Zikang Yuan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18548">2512.18548</a></td>
 </tr>
 </tbody></table>

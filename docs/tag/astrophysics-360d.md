@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>astrophysics — 360d</h1>
-  <span class="paper-count">111 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="astrophysics-7d.html">7d</a> <a href="astrophysics-30d.html">30d</a> <a href="astrophysics-90d.html">90d</a> <strong>360d</strong> <a href="astrophysics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -662,23 +662,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19799.html">PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research</a></div></td>
 <td>Tingjia Miao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19799">2512.19799</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16515.html">The Universe Learning Itself: On the Evolution of Dynamics from the Big Bang to Machine Intelligence</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a> · <a href="dynamical-systems-360d.html">dynamical-systems</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Pradeep Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16515">2512.16515</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18650.html">Neural Network Construction of the Equation of State from Relativistic ab initio Calculations</a></div></td>
-<td>Kangmin Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18650">2512.18650</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18883.html">EuroHPC SPACE CoE: Redesigning Scalable Parallel Astrophysical Codes for Exascale</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a></div></td>
-<td>Nitin Shukla et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18883">2512.18883</a></td>
 </tr>
 </tbody></table>

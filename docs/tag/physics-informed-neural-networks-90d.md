@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25983.html">Learning the Quintessence Scalar Field Dynamics with Physics-Informed Neural Networks</a></div></td>
+<td>Andronikos Paliathanasis</td>
+<td><a href="http://arxiv.org/abs/2612.25983">2612.25983</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26094.html">$h$-Adaptive Robust Variational Physics Informed Neural Networks</a></div></td>
+<td>Maciej Paszyński et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26094">2612.26094</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24382.html">Complex Bloch-sphere encoding enables accurate hybrid quantum-classical reconstruction of laminar, separated, and turbulent flows from sparse measurements</a></div></td>
 <td>Biswanath Barman et al.</td>
@@ -758,17 +770,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.21798.html">An improved periodic activation for PINNs reconstructing convective flows</a></div></td>
 <td>Michael Mommert et al.</td>
 <td><a href="http://arxiv.org/abs/2609.21798">2609.21798</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19915.html">Amortizing Physics-Informed Neural Solvers via Graph Hypernetworks</a></div><div class="paper-tags"><a href="pinns-90d.html">pinns</a></div></td>
-<td>Cheng Jing et al.</td>
-<td><a href="http://arxiv.org/abs/2609.19915">2609.19915</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.20641.html">Beyond PINNs: A Unified Gauss--Newton and Petrov--Galerkin Framework for Neural and Hybrid PDE Solvers</a></div><div class="paper-tags"><a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
-<td>Nilo Schwencke et al.</td>
-<td><a href="http://arxiv.org/abs/2609.20641">2609.20641</a></td>
 </tr>
 </tbody></table>

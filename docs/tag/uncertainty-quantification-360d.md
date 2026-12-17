@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25808.html">Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators</a></div></td>
+<td>Mouad Bakhkhakh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25808">2612.25808</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23475.html">No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps</a></div></td>
 <td>Petra Kuhnert et al.</td>
@@ -3074,11 +3080,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20056.html">Towards Generative Location Awareness for Disaster Response: A Probabilistic Cross-view Geolocalization Approach</a></div></td>
 <td>Hao Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20056">2512.20056</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18815.html">Controllable Probabilistic Forecasting with Stochastic Decomposition Layers</a></div></td>
-<td>John S. Schreck et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18815">2512.18815</a></td>
 </tr>
 </tbody></table>

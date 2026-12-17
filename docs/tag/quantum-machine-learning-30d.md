@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 30d</h1>
-  <span class="paper-count">27 papers</span>
+  <span class="paper-count">26 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <strong>30d</strong> <a href="quantum-machine-learning-90d.html">90d</a> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25597.html">Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings</a></div></td>
+<td>Sebastian Egginger et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25597">2612.25597</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22530.html">ArcQML: A Rust-native Quantum Machine Learning Framework</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-30d.html">variational-quantum-algorithms</a> · <a href="vqe-30d.html">vqe</a></div></td>
@@ -164,17 +170,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22389.html">Nonlinear function regression using quantum ensemble learning</a></div></td>
 <td>Yueen Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.22389">2611.22389</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21552.html">Benchmarking memory and nonlinear processing capacity of quantum recurrent neural networks for time series prediction</a></div></td>
-<td>José Daniel Viqueira et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21552">2611.21552</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21748.html">Restoring quantum neural network trainability through reusable calibration</a></div></td>
-<td>Ruizhe Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21748">2611.21748</a></td>
 </tr>
 </tbody></table>

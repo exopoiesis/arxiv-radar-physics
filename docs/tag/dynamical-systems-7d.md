@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26031.html">Raster or Random? Let the Data Decide</a></div><div class="paper-tags"><a href="diffusion-models-7d.html">diffusion-models</a></div></td>
+<td>Lianghe Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26031">2612.26031</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24083.html">Koopman Estimation of Liang-Kleeman Information Flow for Nonlinear Stochastic Systems</a></div><div class="paper-tags"><a href="koopman-operator-7d.html">koopman-operator</a></div></td>
 <td>Kewei Huang et al.</td>
@@ -56,11 +62,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22495.html">Can dynamical systems be uniquely identified from time-series data? A study of identifiability and uncertainty quantification in data-driven dynamical system identification</a></div><div class="paper-tags"><a href="equation-discovery-7d.html">equation-discovery</a></div></td>
 <td>Leila Mirsaleh Kohan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22495">2612.22495</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14356.html">Koopman Flow Maps: Mode Structure for Flow Map Matching</a></div><div class="paper-tags"><a href="inductive-bias-7d.html">inductive-bias</a></div></td>
-<td>Dhruv Shah et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14356">2612.14356</a></td>
 </tr>
 </tbody></table>

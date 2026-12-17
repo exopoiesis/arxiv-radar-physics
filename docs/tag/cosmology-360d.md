@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>cosmology — 360d</h1>
-  <span class="paper-count">179 papers</span>
+  <span class="paper-count">177 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <a href="cosmology-30d.html">30d</a> <a href="cosmology-90d.html">90d</a> <strong>360d</strong> <a href="cosmology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1076,17 +1076,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00495.html">Late-Time Resolution of the Hubble Tension in CPL Cosmology with Massive Neutrinos via Bayesian Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="dark-energy-360d.html">dark-energy</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
 <td>Muhammad Yarahmadi et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00495">2601.00495</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16515.html">The Universe Learning Itself: On the Evolution of Dynamics from the Big Bang to Machine Intelligence</a></div><div class="paper-tags"><a href="astrophysics-360d.html">astrophysics</a> · <a href="dynamical-systems-360d.html">dynamical-systems</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Pradeep Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16515">2512.16515</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18883.html">EuroHPC SPACE CoE: Redesigning Scalable Parallel Astrophysical Codes for Exascale</a></div><div class="paper-tags"><a href="astrophysics-360d.html">astrophysics</a></div></td>
-<td>Nitin Shukla et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18883">2512.18883</a></td>
 </tr>
 </tbody></table>

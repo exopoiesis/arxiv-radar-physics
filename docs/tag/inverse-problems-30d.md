@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>inverse-problems — 30d</h1>
-  <span class="paper-count">21 papers</span>
+  <span class="paper-count">19 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <strong>30d</strong> <a href="inverse-problems-90d.html">90d</a> <a href="inverse-problems-360d.html">360d</a> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -128,17 +128,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22099.html">Differentiable High-Order Mesh $r$-Adaptivity</a></div></td>
 <td>Ketan Mittal et al.</td>
 <td><a href="http://arxiv.org/abs/2611.22099">2611.22099</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20666.html">Conditional Diffusion Models for Amortized Bayesian System Identification</a></div><div class="paper-tags"><a href="diffusion-models-30d.html">diffusion-models</a></div></td>
-<td>Mike Hänseroth et al.</td>
-<td><a href="http://arxiv.org/abs/2611.20666">2611.20666</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21903.html">quantEM: Quantitative Electron Microscopy Analysis from Differentiable Physics to Neural Priors</a></div></td>
-<td>Colin Ophus et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21903">2611.21903</a></td>
 </tr>
 </tbody></table>

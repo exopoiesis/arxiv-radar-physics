@@ -5,15 +5,45 @@ title: "Physics arxiv-radar"
 
 # Physics arxiv-radar
 
-_Updated 2026-12-16._
+_Updated 2026-12-17._
 
-**21925** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**21932** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25808.html">Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators</a></div><div class="paper-tags"><a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Mouad Bakhkhakh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25808">2612.25808</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25983.html">Learning the Quintessence Scalar Field Dynamics with Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
+<td>Andronikos Paliathanasis</td>
+<td><a href="http://arxiv.org/abs/2612.25983">2612.25983</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26031.html">Raster or Random? Let the Data Decide</a></div><div class="paper-tags"><a href="tag/diffusion-models-30d.html">diffusion-models</a> · <a href="tag/dynamical-systems-30d.html">dynamical-systems</a></div></td>
+<td>Lianghe Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26031">2612.26031</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26094.html">$h$-Adaptive Robust Variational Physics Informed Neural Networks</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
+<td>Maciej Paszyński et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26094">2612.26094</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26149.html">Which Fields Need a Solve? Auditing Confidence Scores for Neural Operators</a></div></td>
+<td>Cheng Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26149">2612.26149</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.23475.html">No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps</a></div><div class="paper-tags"><a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
@@ -163,35 +193,5 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24694.html">Machine-learning inference of high-order moiré modulations in van der Waals heterostructures</a></div></td>
 <td>Liwei Jing et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24694">2612.24694</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24810.html">NUTMEG: A Neural Neutrino Event Generator with Uncertainty Quantification and Theory Constraints</a></div></td>
-<td>Pablo Barham Alzás</td>
-<td><a href="http://arxiv.org/abs/2612.24810">2612.24810</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24882.html">XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps</a></div></td>
-<td>Alexander Laroche et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24882">2612.24882</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24924.html">Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems</a></div><div class="paper-tags"><a href="tag/cfd-30d.html">cfd</a> · <a href="tag/computational-fluid-dynamics-30d.html">computational-fluid-dynamics</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
-<td>Zikang Yao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24924">2612.24924</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25031.html">Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution</a></div></td>
-<td>Anne Dattilo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25031">2612.25031</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25079.html">Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design</a></div><div class="paper-tags"><a href="tag/scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
-<td>Yuxuan Bao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25079">2612.25079</a></td>
 </tr>
 </tbody></table>

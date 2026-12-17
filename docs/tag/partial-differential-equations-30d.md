@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 30d</h1>
-  <span class="paper-count">51 papers</span>
+  <span class="paper-count">43 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <strong>30d</strong> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -272,53 +272,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22979.html">Residual-Driven Basis and Data Selection for Polynomial Approximation of High-Dimensional Hamilton-Jacobi-Bellman Equations</a></div></td>
 <td>Yuyang Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.22979">2611.22979</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20563.html">Structure-Preserving Neural Time-Stepping for Gradient-Flow PDEs via Onsager&#x27;s Variational Principle</a></div></td>
-<td>Zhonghua Qiao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.20563">2611.20563</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20609.html">Newton-PINet: A fast physics-informed neural network with Newton linearization for meta-learning nonlinear PDEs</a></div><div class="paper-tags"><a href="operator-learning-30d.html">operator-learning</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="pinns-30d.html">pinns</a> · <a href="scientific-machine-learning-30d.html">scientific-machine-learning</a></div></td>
-<td>Yuchen Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.20609">2611.20609</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20678.html">UNIDE: Cross-PDE Learning for Noise-Robust Discovery of Governing Equations</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
-<td>Xiaoyu Xie</td>
-<td><a href="http://arxiv.org/abs/2611.20678">2611.20678</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20883.html">Quantitative approximation for Fourier neural operators in controlled ordinary differential equations</a></div><div class="paper-tags"><a href="neural-operators-30d.html">neural-operators</a></div></td>
-<td>Dean Zenner et al.</td>
-<td><a href="http://arxiv.org/abs/2611.20883">2611.20883</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20951.html">A Convergence Analysis of the Random Feature Method for Linear PDEs</a></div></td>
-<td>Jingrun Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.20951">2611.20951</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21566.html">Second scaling regime in high-dimensional function approximation and curse of dimensionality</a></div></td>
-<td>Shukai Du et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21566">2611.21566</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21933.html">Physics-informed neural networks for spacecraft trajectory optimization with exact boundary conditions</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
-<td>Samuel Schönherr et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21933">2611.21933</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21964.html">Solver to System: LLM Reasoning Across Representations and Execution in Scientific Simulation</a></div></td>
-<td>Eliza Berman et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21964">2611.21964</a></td>
 </tr>
 </tbody></table>

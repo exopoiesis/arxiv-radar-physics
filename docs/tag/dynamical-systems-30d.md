@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dynamical-systems — 30d</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <strong>30d</strong> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26031.html">Raster or Random? Let the Data Decide</a></div><div class="paper-tags"><a href="diffusion-models-30d.html">diffusion-models</a></div></td>
+<td>Lianghe Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26031">2612.26031</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24083.html">Koopman Estimation of Liang-Kleeman Information Flow for Nonlinear Stochastic Systems</a></div><div class="paper-tags"><a href="koopman-operator-30d.html">koopman-operator</a></div></td>
@@ -188,23 +194,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23526.html">Linking Dynamical Time Scales and Experimental Design to Parameter Identifiability from Time-Series Observations</a></div></td>
 <td>Sara Shamekh et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23526">2611.23526</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21030.html">Learning Morse Lyapunov functions through invertible neural networks</a></div></td>
-<td>Wouter Jongeneel</td>
-<td><a href="http://arxiv.org/abs/2611.21030">2611.21030</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21599.html">Hyperlyve: Parallelized Enumeration and Exact Lyapunov Stability Certification for Deep ReLU Networks</a></div></td>
-<td>Brian Yarbrough et al.</td>
-<td><a href="http://arxiv.org/abs/2611.21599">2611.21599</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21983.html">Large Language Models as Nonlinear Dynamical Systems: The Three Clocks of Depth, Training, and Generation</a></div></td>
-<td>Maor Farid</td>
-<td><a href="http://arxiv.org/abs/2611.21983">2611.21983</a></td>
 </tr>
 </tbody></table>

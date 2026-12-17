@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">453 papers</span>
+  <span class="paper-count">451 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25597.html">Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings</a></div></td>
+<td>Sebastian Egginger et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25597">2612.25597</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22530.html">ArcQML: A Rust-native Quantum Machine Learning Framework</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-360d.html">variational-quantum-algorithms</a> · <a href="vqe-360d.html">vqe</a></div></td>
@@ -2714,23 +2720,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18995.html">DeepQuantum: A PyTorch-based Software Platform for Quantum Machine Learning and Photonic Quantum Computing</a></div><div class="paper-tags"><a href="variational-quantum-algorithms-360d.html">variational-quantum-algorithms</a></div></td>
 <td>Jun-Jie He et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18995">2512.18995</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.14001.html">Qutrits for physics at the LHC</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a> · <a href="particle-physics-360d.html">particle-physics</a></div></td>
-<td>Miranda Carou Laiño et al.</td>
-<td><a href="http://arxiv.org/abs/2510.14001">2510.14001</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18642.html">A Hidden Quantum Markov model framework for Entanglement and Topological Order in the AKLT Chain</a></div></td>
-<td>Abdessatar Souissi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18642">2512.18642</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18762.html">Quantum-inspired Bayesian probability algorithm for nuclear mass predictions</a></div><div class="paper-tags"><a href="schr-dinger-equation-360d.html">schr-dinger-equation</a></div></td>
-<td>Kaizhong Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18762">2512.18762</a></td>
 </tr>
 </tbody></table>

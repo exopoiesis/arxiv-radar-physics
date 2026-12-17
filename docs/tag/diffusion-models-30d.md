@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26031.html">Raster or Random? Let the Data Decide</a></div><div class="paper-tags"><a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
+<td>Lianghe Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26031">2612.26031</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20579.html">Phenotype-structured travelling waves in non-local PDE models of cell dispersal</a></div></td>
 <td>Sara Bernardi et al.</td>
@@ -212,11 +218,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23226.html">FastFrames: Video Generation at Interactive Latency</a></div></td>
 <td>Gene Chou et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23226">2611.23226</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.20666.html">Conditional Diffusion Models for Amortized Bayesian System Identification</a></div><div class="paper-tags"><a href="inverse-problems-30d.html">inverse-problems</a></div></td>
-<td>Mike Hänseroth et al.</td>
-<td><a href="http://arxiv.org/abs/2611.20666">2611.20666</a></td>
 </tr>
 </tbody></table>

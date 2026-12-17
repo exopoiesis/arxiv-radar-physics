@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>anomaly-detection — 360d</h1>
-  <span class="paper-count">265 papers</span>
+  <span class="paper-count">264 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <strong>360d</strong> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1598,11 +1598,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.03145.html">Search for anomalous quartic gauge couplings in the process $μ^+μ^-\to \barννγγ$ with a nested local outlier factor</a></div></td>
 <td>Ke-Xin Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2504.03145">2504.03145</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.14001.html">Qutrits for physics at the LHC</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a> · <a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
-<td>Miranda Carou Laiño et al.</td>
-<td><a href="http://arxiv.org/abs/2510.14001">2510.14001</a></td>
 </tr>
 </tbody></table>

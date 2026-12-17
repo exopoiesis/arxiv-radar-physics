@@ -15739,5 +15739,180 @@
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-15"
+ },
+ "2612.25545": {
+  "abstract": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. If a dataset is a library, its cases are the books and their points the words. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. A fitted scaling law extrapolates to four times the data, but not to twice the steps or to new points in its range. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.",
+  "authors": [
+   "Peter D. Sharpe",
+   "Sanjay Choudhry"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "33 pages, 16 figures, 16 tables",
+  "first_author": "Peter D. Sharpe",
+  "pdf_url": "http://arxiv.org/pdf/2612.25545",
+  "primary_category": "cs.LG",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25597": {
+  "abstract": "Instantaneous Quantum Polynomial (IQP) circuits are a prominent family of quantum circuits which are conjectured to be hard to simulate classically. As such, they form essential building blocks in the quest for quantum advantage. In quantum machine learning, IQP embeddings are widely used to encode classical data into $n$-qubit circuits and quantum states. In this work, we exploit the specific product form present in parametrized IQP embeddings, which makes them more structured than general IQP circuits. For quantum kernel methods based on these embeddings, we derive a provably efficient classical simulation protocol via Fourier-based Linear Combination of Unitaries. We subsequently use importance sampling to further improve resource requirements and complement these theoretical results with empirical evaluations of IQP kernel functions for up to 300 qubits. While our findings do put into question the widespread use of structured IQP embeddings (in their current form) in quantum machine learning, they do not threaten the classical hardness of general IQP circuits.",
+  "authors": [
+   "Sebastian Egginger",
+   "Alexander Mandl",
+   "Richard Kueng",
+   "Johannes Kofler"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Sebastian Egginger",
+  "pdf_url": "http://arxiv.org/pdf/2612.25597",
+  "primary_category": "quant-ph",
+  "published": "2026-12-15",
+  "tags": [
+   "quantum-machine-learning"
+  ],
+  "title": "Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings",
+  "topics": [
+   "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25808": {
+  "abstract": "Accurate prediction of earthquake ground motion in complex geology is required for the seismic safety assessment of nuclear facilities. Three-dimensional physics-based simulations provide high-fidelity outputs, but their cost limits the ensembles needed for uncertainty quantification. This work uses a multiple-input Fourier neural operator as a surrogate for three-component free-surface velocity at the Kashiwazaki-Kariwa Nuclear Power Plant, Japan. The operator is pretrained on a database of horizontally layered media and fine-tuned on a database of 1000 spectral-element simulations of the folded geology of the site, in which the geological model, layer velocities, interface shape, and source parameters vary. On the held-out test set, fine-tuning on 800 simulations raises the phase goodness-of-fit score from good to excellent, from 6.24 to 8.93 out of 10, and the envelope score from 6.19 to 7.68. Training the same network from scratch on these 800 simulations remains below these scores. Chained fine-tuning reduces the number of new folded simulations. Its first stage uses 800 simulations of one reference geology that have already been generated, and about 100 new simulations of the full folded database then reach the envelope level obtained by direct fine-tuning with 800 simulations. The two protocols meet once that folded set is large. Within the band resolved by the mesh, the surrogate supplies ensembles for site-response studies at a small fraction of the simulation cost.",
+  "authors": [
+   "Mouad Bakhkhakh",
+   "Filippo Gatti",
+   "Michail Korres",
+   "Vinicius Alves Fernandes",
+   "Irmela Zentner",
+   "Fernando Lopez-Caballero",
+   "Didier Clouteau"
+  ],
+  "categories": [
+   "physics.geo-ph"
+  ],
+  "comment": null,
+  "first_author": "Mouad Bakhkhakh",
+  "pdf_url": "http://arxiv.org/pdf/2612.25808",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-16",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.25983": {
+  "abstract": "We reconstruct the dynamics of the quintessence scalar field from late-time cosmological data using Physics-Informed Neural Networks. We extend the Cosmo-PINN framework so that the trained solution is consistent with the cosmological field equations for the quintessence scalar field. Working in the dimensionless Hubble-normalized variables, we reconstruct the Hubble function, $H\\left( z\\right) $, the scalar field parameters $Ω_{φ}\\left( z\\right) $,~$Θ\\left( z\\right) $ and $λ\\left( z\\right) =-\\left( \\ln V\\right) _{,φ}$, together with the function $S\\left( λ\\right) =λ^{2}\\left( Γ\\left( λ\\right) -1\\right) $ \\ in which $Γ\\left( λ\\right) =\\frac{V_{,φφ}V}{\\left( V_{,φ}\\right) ^{2}}$, which determines the cosmological dynamics. We train the network for different combinations of the dataset. In order to determine the posterior space for the free parameters we employ the Hamiltonian Monte Carlo approach with the NUTS sampler. We find that the posterior median of the $S\\left( λ\\right) $ can be approximated as a linear function. From the latter we are able to reconstruct the closed-form expressions for the scalar field potential $V\\left( φ\\right) =V_{0}\\exp \\left( S_{1}e^{-α_{0}φ}+\\frac{ β_{0}}{α_{0}}φ\\right) $ and $V\\left( φ\\right) =V_{0}\\exp \\left( \\frac{β_{0}}{2}φ^{2}+S_{1}φ\\right) $. Finally, we find that the reconstructed trajectory for $λ\\left( z\\right) $ is consistent with $λ\\left( z\\right) =0$, within the $68\\%$ credible interval. Hence the quintessence scalar field model and the $Λ$CDM are statistically indistinguishable.",
+  "authors": [
+   "Andronikos Paliathanasis"
+  ],
+  "categories": [
+   "gr-qc"
+  ],
+  "comment": "14 pages, 6 figures, to appear in EPJP",
+  "first_author": "Andronikos Paliathanasis",
+  "pdf_url": "http://arxiv.org/pdf/2612.25983",
+  "primary_category": "gr-qc",
+  "published": "2026-12-16",
+  "tags": [
+   "physics-informed-neural-networks"
+  ],
+  "title": "Learning the Quintessence Scalar Field Dynamics with Physics-Informed Neural Networks",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26031": {
+  "abstract": "The choice between autoregressive (AR) and masked diffusion models is one of the most consequential design decisions in generative modeling, and at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order. Yet this choice is still made by convention and trial and error, because what determines the best order remains unclear. In this work, we show that the answer lies in the dependency structure of the data. We introduce a unified framework that makes order the only variable: a shared causal-attention architecture takes the token order as an explicit input, holds everything else fixed, and decouples the training order from the inference order. This enables a controlled comparison that most prior work, which varies the attention pattern, training objective, and decoding schedule simultaneously, does not make. We complement real data with linear dynamical systems (LDS) and their shuffled counterparts, controlled proxies whose dependencies are aligned or misaligned with the token order. Across modalities, the AR order wins on language and ordinary LDS, whereas random order wins on images and shuffled LDS: the best order is the one matched to the dependency structure of the data. Decoupling training from inference further reveals two distinct mechanisms: during training, order diversity acts as data augmentation on image-like data but not on language; during inference, scattered orders prevent the accumulation of distribution shift along the generation trajectory. An information-theoretic analysis on LDS explains how the augmentation benefit depends on the dependency structure. Together, these results explain why AR models dominate language while diffusion-style models excel on images, and they turn the choice of generation order from an empirical heuristic into a principled design decision for new modalities.",
+  "authors": [
+   "Lianghe Shi",
+   "GuangChen Li",
+   "Huijie Zhang",
+   "Yixuan Jia",
+   "Qing Qu"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Lianghe Shi",
+  "pdf_url": "http://arxiv.org/pdf/2612.26031",
+  "primary_category": "cs.LG",
+  "published": "2026-12-16",
+  "tags": [
+   "diffusion-models",
+   "dynamical-systems"
+  ],
+  "title": "Raster or Random? Let the Data Decide",
+  "topics": [
+   "Dynamical Systems & PDE Learning"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26094": {
+  "abstract": "Bubnov-Galerkin formulations employ mesh-based discretizations of the trial and test spaces. The quality of the solution can be improved by using the adaptive algorithm that enhances both the trial and test spaces. The Petrov-Galerkin method, on the contrary, uses different trial and test spaces, and the quality of the solution for the fixed trial space can be improved by using an adaptive algorithm on the test space. The Variational Physics-Informed Neural Networks (VPINNs) replace the trial vector space with a neural network, a manifold that approximates the quality of the solution. The Robust VPINN (RVPINN) method relates the true error of the neural network solution to the test norm of the Riesz representative of the residual. In this paper, we show that by fixing the trial space (as in the Petrov-Galerkin method) and representing it as the neural network manifold (rather than the trial vector space), we can improve the quality of the solution by running the adaptive algorithm on the test space. We employ the $h$ adaptive finite element method to perform $h$ refinements on the computational mesh used to compute the Riesz representative of the residual (a computational problem that is always symmetric and positive-definite). We test our methodology on the L-shape domain model problem and on the non-linear Allen-Cahn problem.",
+  "authors": [
+   "Maciej Paszyński",
+   "Olha Titova",
+   "Marcin Łoś"
+  ],
+  "categories": [
+   "math.NA",
+   "cs.NE"
+  ],
+  "comment": "Variational Physics Informed Neural Networks; Robust loss; Riesz representative of the residua; h-Adaptive Finite element method; L-shape domain; Allen-Cahn problem",
+  "first_author": "Maciej Paszyński",
+  "pdf_url": "http://arxiv.org/pdf/2612.26094",
+  "primary_category": "math.NA",
+  "published": "2026-12-16",
+  "tags": [
+   "physics-informed-neural-networks"
+  ],
+  "title": "$h$-Adaptive Robust Variational Physics Informed Neural Networks",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26149": {
+  "abstract": "Which neural operator predictions should a solver check? We compare verification policies on fixed predictions. We select two policies for similar pressure risk and different discharge errors. On 20,000 new Darcy fields they exchange 45.6% of their solver slots and leave mean discharge errors of 2.62% and 2.77%. At a 20% quota, equation defects recover the most field error on average in all four tasks, yet lead on only one of four physical observables. On 64^3 phase fields, propagating a dense covariance through free energy raises the share of free-energy loss recovered from 13.17% to 25.55% at the same 100 checks. Partial solves introduce a second reversal. In a dielectric scattering replay at a mean cost of 2 ms per arrival, residual screening recovers 1.37% of field loss, below random selection at 4.32%. A policy trained to predict recoverable error reaches 9.36%. We provide case-level scores and replay code to evaluate these choices at fixed quotas, mean costs and deadlines.",
+  "authors": [
+   "Cheng Chen",
+   "Yi Xu",
+   "Wenzhuo Lei",
+   "Mufan Cao",
+   "Weidong Wu",
+   "Zhiyuan Cao"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "33 pages, 13 figures. Includes supplementary material",
+  "first_author": "Cheng Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.26149",
+  "primary_category": "cs.LG",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "Which Fields Need a Solve? Auditing Confidence Scores for Neural Operators",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-16"
  }
 }

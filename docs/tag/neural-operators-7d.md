@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -80,11 +80,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17617.html">Neural Networks for the Representation of Physical Systems: What Do They Learn?</a></div></td>
 <td>P. A. Schirmer</td>
 <td><a href="http://arxiv.org/abs/2612.17617">2612.17617</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15344.html">Semigroup-Consistent Neural Operators for Long-Horizon Prediction</a></div></td>
-<td>Muhammad Waasif Nadeem et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15344">2612.15344</a></td>
 </tr>
 </tbody></table>

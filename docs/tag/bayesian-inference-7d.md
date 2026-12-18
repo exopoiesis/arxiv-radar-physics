@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>bayesian-inference — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,17 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19835.html">A JWST-updated strong-lensing model of MACS J1206.2-0847: extended surface-brightness constraints from the Snake arc</a></div></td>
 <td>L. Bazzanini et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19835">2612.19835</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16359.html">Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach</a></div><div class="paper-tags"><a href="mhd-7d.html">mhd</a></div></td>
-<td>Sihui Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16359">2612.16359</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17622.html">Bayesian evidence and constraints on fermionic dark matter in ultramassive faint blue white dwarfs</a></div><div class="paper-tags"><a href="dark-matter-7d.html">dark-matter</a></div></td>
-<td>E. H. Rodrigues et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17622">2612.17622</a></td>
 </tr>
 </tbody></table>

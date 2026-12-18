@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>neural-operators — 30d</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <strong>30d</strong> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -224,29 +224,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24827.html">Synthesizing hyperspectral Data using generative Models to train spectral Unmixing Methods for low-cost Crop Residue Cover Mapping</a></div></td>
 <td>Ege Artan et al.</td>
 <td><a href="http://arxiv.org/abs/2611.24827">2611.24827</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22782.html">PANO: Parallel Latent Space Neural Operator for Solving PDEs</a></div></td>
-<td>Zijiang Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22782">2611.22782</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23135.html">OpenPINN/PINO: An Extensible Open-Source Framework for Agent-Assisted Physics-Informed Neural Networks and Neural Operators</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
-<td>Xi Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23135">2611.23135</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23440.html">Conformally Calibrated Adaptive Computation in Neural Operators</a></div></td>
-<td>Abdul Qadir Ibrahim et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23440">2611.23440</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23561.html">Machine-learned acceleration of earthquake sequence simulations</a></div></td>
-<td>Reo Yanagi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23561">2611.23561</a></td>
 </tr>
 </tbody></table>

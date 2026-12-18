@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>pinns — 30d</h1>
-  <span class="paper-count">42 papers</span>
+  <span class="paper-count">41 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <strong>30d</strong> <a href="pinns-90d.html">90d</a> <a href="pinns-360d.html">360d</a> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -260,11 +260,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24355.html">Stable admissible neural classes and convergent physics-informed neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
 <td>Leevan Ling et al.</td>
 <td><a href="http://arxiv.org/abs/2611.24355">2611.24355</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22066.html">Finite volume neural networks for singularly perturbed boundary value problems</a></div><div class="paper-tags"><a href="pde-learning-30d.html">pde-learning</a></div></td>
-<td>Gung-Min Gie et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22066">2611.22066</a></td>
 </tr>
 </tbody></table>

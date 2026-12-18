@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">526 papers</span>
+  <span class="paper-count">524 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3158,17 +3158,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20724.html">SA-DiffuSeq: Addressing Computational and Scalability Challenges in Long-Document Generation with Sparse Attention</a></div></td>
 <td>Alexandros Christoforos et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20724">2512.20724</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.20431.html">BRIC: Bridging Kinematic Plans and Physical Control at Test Time</a></div></td>
-<td>Dohun Lim et al.</td>
-<td><a href="http://arxiv.org/abs/2511.20431">2511.20431</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19877.html">Spectral Diffusion for Sampling on ${\rm SU}(N)$</a></div></td>
-<td>Gurtej Kanwar et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19877">2512.19877</a></td>
 </tr>
 </tbody></table>

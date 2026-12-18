@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>strong-lensing — 360d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="strong-lensing-7d.html">7d</a> <a href="strong-lensing-30d.html">30d</a> <a href="strong-lensing-90d.html">90d</a> <strong>360d</strong> <a href="strong-lensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -86,11 +86,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.07964.html">Gravitational lensing rarely produces high-mass outliers to the compact binary population</a></div></td>
 <td>Amanda M. Farah et al.</td>
 <td><a href="http://arxiv.org/abs/2507.07964">2507.07964</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19118.html">GW231123: A Case for Binary Microlensing in a Strong Lensing Field</a></div></td>
-<td>Xikai Shan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19118">2512.19118</a></td>
 </tr>
 </tbody></table>

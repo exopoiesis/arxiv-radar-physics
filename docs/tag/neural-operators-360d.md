@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>neural-operators — 360d</h1>
-  <span class="paper-count">451 papers</span>
+  <span class="paper-count">449 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <strong>360d</strong> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2708,17 +2708,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21319.html">Variationally correct operator learning: Reduced basis neural operator with a posteriori error estimation</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a></div></td>
 <td>Yuan Qiu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21319">2512.21319</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19291.html">Stability Analysis of a B-Spline Deep Neural Operator for Nonlinear Systems</a></div><div class="paper-tags"><a href="koopman-operator-360d.html">koopman-operator</a></div></td>
-<td>Raffaele Romagnoli et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19291">2512.19291</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19643.html">The Best of Both Worlds: Hybridizing Neural Operators and Solvers for Stable Long-Horizon Inference</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Rajyasri Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19643">2512.19643</a></td>
 </tr>
 </tbody></table>

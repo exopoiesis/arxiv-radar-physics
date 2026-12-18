@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 7d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,17 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18115.html">Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-7d.html">hamiltonian-neural-networks</a></div></td>
 <td>Matthis R. Vosberg et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18115">2612.18115</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16168.html">Surrogate Modeling of Stochastic Simulators: A Review of Methods and Applications</a></div><div class="paper-tags"><a href="surrogate-modeling-7d.html">surrogate-modeling</a></div></td>
-<td>Jize Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16168">2612.16168</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17101.html">Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</a></div><div class="paper-tags"><a href="data-assimilation-7d.html">data-assimilation</a> · <a href="navier-stokes-equations-7d.html">navier-stokes-equations</a></div></td>
-<td>Andrew Cleary et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17101">2612.17101</a></td>
 </tr>
 </tbody></table>

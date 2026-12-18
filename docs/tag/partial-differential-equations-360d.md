@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">736 papers</span>
+  <span class="paper-count">730 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4394,41 +4394,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20566.html">Random Gradient-Free Optimization in Infinite Dimensional Spaces</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
 <td>Caio Lins Peixoto et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20566">2512.20566</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13277.html">Functional normalizing flow for statistical inverse problems of partial differential equations</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Yang Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13277">2411.13277</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.09738.html">Fast and Simple Multiclass Data Segmentation: An Eigendecomposition and Projection-Free Approach</a></div></td>
-<td>Chiara Faccio et al.</td>
-<td><a href="http://arxiv.org/abs/2508.09738">2508.09738</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16214.html">PDE-Agent: A toolchain-augmented multi-agent framework for PDE solving</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
-<td>Jianming Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16214">2512.16214</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19439.html">An Inverse Scattering Inspired Fourier Neural Operator for Time-Dependent PDE Learning</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Rixin Yu</td>
-<td><a href="http://arxiv.org/abs/2512.19439">2512.19439</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19643.html">The Best of Both Worlds: Hybridizing Neural Operators and Solvers for Stable Long-Horizon Inference</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
-<td>Rajyasri Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19643">2512.19643</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19804.html">Reduced Order Modeling for Tsunami Forecasting with Bayesian Hierarchical Pooling</a></div><div class="paper-tags"><a href="rom-360d.html">rom</a></div></td>
-<td>Shane X. Coffing et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19804">2512.19804</a></td>
 </tr>
 </tbody></table>

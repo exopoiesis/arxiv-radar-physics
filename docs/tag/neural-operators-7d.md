@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,17 +68,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19029.html">Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs</a></div></td>
 <td>Daniel Sanchez et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19029">2612.19029</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17513.html">Physics-Based Machine Learning: Lecture Notes</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Romulo M. Silva et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17513">2612.17513</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17617.html">Neural Networks for the Representation of Physical Systems: What Do They Learn?</a></div></td>
-<td>P. A. Schirmer</td>
-<td><a href="http://arxiv.org/abs/2612.17617">2612.17617</a></td>
 </tr>
 </tbody></table>

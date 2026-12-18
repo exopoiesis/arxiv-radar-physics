@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>deeponet — 30d</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="deeponet-7d.html">7d</a> <strong>30d</strong> <a href="deeponet-90d.html">90d</a> <a href="deeponet-360d.html">360d</a> <a href="deeponet-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,17 +116,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25130.html">Temporal Extrapolation of Elastic Seismic Wave Propagation in Layered Media Using Neural Operators</a></div></td>
 <td>Dibyajyoti Nayak et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25130">2611.25130</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22236.html">Spatially local mini-batching for implicit neural representations</a></div></td>
-<td>Minseok Choi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22236">2611.22236</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23539.html">Construction of a Deployable Hard-Constrained Turbulence Closure</a></div></td>
-<td>Tamerlan Hajiyev et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23539">2611.23539</a></td>
 </tr>
 </tbody></table>

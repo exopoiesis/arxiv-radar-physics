@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gravitational-waves — 360d</h1>
-  <span class="paper-count">62 papers</span>
+  <span class="paper-count">60 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <a href="gravitational-waves-90d.html">90d</a> <strong>360d</strong> <a href="gravitational-waves-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -374,17 +374,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01376.html">Classifying Core-Collapse Supernova Gravitational Waves using Supervised Contrastive Learning</a></div><div class="paper-tags"><a href="ligo-360d.html">ligo</a></div></td>
 <td>Ao-Bo Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01376">2601.01376</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.00179.html">Eccentricity signatures in LIGO-Virgo-KAGRA&#x27;s BNS and NSBH binaries</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a> · <a href="ligo-360d.html">ligo</a></div></td>
-<td>Keisi Kacanja et al.</td>
-<td><a href="http://arxiv.org/abs/2508.00179">2508.00179</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19577.html">Deep Learning for Primordial $B$-mode Extraction</a></div></td>
-<td>Eric Guzman et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19577">2512.19577</a></td>
 </tr>
 </tbody></table>

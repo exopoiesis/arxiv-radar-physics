@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">634 papers</span>
+  <span class="paper-count">631 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3800,23 +3800,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21113.html">A Mechanistic Analysis of Transformers for Dynamical Systems</a></div></td>
 <td>Gregory Duthé et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21113">2512.21113</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.18330.html">Neural Controller for Incremental Stability of Unknown Continuous-time Systems</a></div></td>
-<td>Ahan Basu et al.</td>
-<td><a href="http://arxiv.org/abs/2504.18330">2504.18330</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.14559.html">Strong Lyapunov functions for rough systems</a></div></td>
-<td>Luu Hoang Duc et al.</td>
-<td><a href="http://arxiv.org/abs/2508.14559">2508.14559</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19439.html">An Inverse Scattering Inspired Fourier Neural Operator for Time-Dependent PDE Learning</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Rixin Yu</td>
-<td><a href="http://arxiv.org/abs/2512.19439">2512.19439</a></td>
 </tr>
 </tbody></table>

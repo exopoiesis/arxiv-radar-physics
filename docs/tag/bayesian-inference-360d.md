@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">391 papers</span>
+  <span class="paper-count">390 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2354,11 +2354,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20579.html">Spin-induced quadrupole moment based test for eccentric binaries</a></div></td>
 <td>N. V. Krishnendu</td>
 <td><a href="http://arxiv.org/abs/2512.20579">2512.20579</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.00179.html">Eccentricity signatures in LIGO-Virgo-KAGRA&#x27;s BNS and NSBH binaries</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a> · <a href="ligo-360d.html">ligo</a></div></td>
-<td>Keisi Kacanja et al.</td>
-<td><a href="http://arxiv.org/abs/2508.00179">2508.00179</a></td>
 </tr>
 </tbody></table>

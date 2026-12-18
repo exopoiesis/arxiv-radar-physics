@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">511 papers</span>
+  <span class="paper-count">509 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3068,17 +3068,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.11560.html">DeepEvidence: Empowering Biomedical Discovery with Deep Knowledge Graph Research</a></div></td>
 <td>Zifeng Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.11560">2601.11560</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.23004.html">Bridging the Gap Between Scientific Laws Derived by AI Systems and Canonical Knowledge via Abductive Inference with AI-Noether</a></div><div class="paper-tags"><a href="symbolic-regression-360d.html">symbolic-regression</a></div></td>
-<td>Karan Srivastava et al.</td>
-<td><a href="http://arxiv.org/abs/2509.23004">2509.23004</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19458.html">An Agentic Framework for Autonomous Materials Computation</a></div></td>
-<td>Zeyu Xia et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19458">2512.19458</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">511 papers</span>
+  <span class="paper-count">509 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3068,17 +3068,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.04898.html">Uncertainty quantification and stability of neural operators for prediction of three-dimensional turbulence</a></div><div class="paper-tags"><a href="les-360d.html">les</a> · <a href="neural-operators-360d.html">neural-operators</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a> · <a href="sciml-360d.html">sciml</a> · <a href="turbulence-modeling-360d.html">turbulence-modeling</a></div></td>
 <td>Xintong Zou et al.</td>
 <td><a href="http://arxiv.org/abs/2506.04898">2506.04898</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.03691.html">Noise-robust multi-fidelity surrogate modelling for parametric partial differential equations</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Benjamin M. Kent et al.</td>
-<td><a href="http://arxiv.org/abs/2507.03691">2507.03691</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20056.html">Towards Generative Location Awareness for Disaster Response: A Probabilistic Cross-view Geolocalization Approach</a></div></td>
-<td>Hao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20056">2512.20056</a></td>
 </tr>
 </tbody></table>

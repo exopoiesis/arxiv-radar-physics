@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 7d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,41 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19870.html">Distributional Sobolev Training for Singular Fields</a></div></td>
 <td>Chen Zeng et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19870">2612.19870</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17808.html">Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces</a></div></td>
-<td>Benjamin A. Jasperson et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17808">2612.17808</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18287.html">Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations</a></div></td>
-<td>Xianjin Yang</td>
-<td><a href="http://arxiv.org/abs/2612.18287">2612.18287</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18771.html">Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a></div></td>
-<td>Huy Hoang Le et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18771">2612.18771</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18800.html">Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss</a></div><div class="paper-tags"><a href="inverse-problems-7d.html">inverse-problems</a></div></td>
-<td>Margarita Chasapi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18800">2612.18800</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19216.html">EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving</a></div></td>
-<td>E. Simon Njitchoua et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19216">2612.19216</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19408.html">Robust and accurate physics-informed neural networks</a></div><div class="paper-tags"><a href="inverse-problems-7d.html">inverse-problems</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Joseph Webb et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19408">2612.19408</a></td>
 </tr>
 </tbody></table>

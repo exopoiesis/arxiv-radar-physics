@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18088.html">Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries</a></div><div class="paper-tags"><a href="surrogate-modeling-7d.html">surrogate-modeling</a></div></td>
-<td>Adhrit Ravichandran et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18088">2612.18088</a></td>
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27401.html">Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks</a></div></td>
+<td>Dripta Bhattacharjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27401">2612.27401</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>rans — 30d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="rans-7d.html">7d</a> <strong>30d</strong> <a href="rans-90d.html">90d</a> <a href="rans-360d.html">360d</a> <a href="rans-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28769.html">A Data-Driven 3D Geometry Definition for Centrifugal Compressors Applicable Across a Broad Mean-Line Design Space</a></div><div class="paper-tags"><a href="cfd-30d.html">cfd</a></div></td>
+<td>Issam Soukhmane et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28769">2612.28769</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27604.html">Nonlinear structure tensor closure modeling for RANS in rapidly distorted turbulence</a></div><div class="paper-tags"><a href="cfd-30d.html">cfd</a></div></td>
+<td>Sahil Kommalapati et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27604">2612.27604</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22701.html">Digital Twin for 5G AI-RAN: Sim-to-Real Gap Measurement and Optimization</a></div></td>
@@ -62,11 +74,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25619.html">Cyber-Physical RSI for AI-RAN: A Case Study</a></div></td>
 <td>Binghan Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25619">2611.25619</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17108.html">LazyWeights: Decode-on-Demand Edge LLMs</a></div></td>
-<td>Arnab Sanyal et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17108">2611.17108</a></td>
 </tr>
 </tbody></table>

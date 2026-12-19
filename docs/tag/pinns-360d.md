@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">575 papers</span>
+  <span class="paper-count">570 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3434,35 +3434,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23117.html">Seeing Structural Failure Before it Happens: An Image-Based Physics-Informed Neural Network (PINN) for Spaghetti Bridge Load Prediction</a></div></td>
 <td>Omer Jauhar Khan et al.</td>
 <td><a href="http://arxiv.org/abs/2510.23117">2510.23117</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.16172.html">Physics-Informed Inference Time Scaling for Solving High-Dimensional PDE via Defect Correction</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Zexi Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2504.16172">2504.16172</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.01122.html">Fine-tuning physics-informed neural networks for cavity flows using coordinate transformation</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Ryuta Takao et al.</td>
-<td><a href="http://arxiv.org/abs/2508.01122">2508.01122</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.15852.html">Boundary-Informed Method of Lines for Physics Informed Neural Networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Maximilian Cederholm et al.</td>
-<td><a href="http://arxiv.org/abs/2510.15852">2510.15852</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20030.html">Stress analysis of dilute particle suspensions in non-Newtonian fluids with efficient evaluation in the weakly non-Newtonian limit</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Arjun Sharma et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20030">2512.20030</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20566.html">Random Gradient-Free Optimization in Infinite Dimensional Spaces</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Caio Lins Peixoto et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20566">2512.20566</a></td>
 </tr>
 </tbody></table>

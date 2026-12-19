@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-transitions — 360d</h1>
-  <span class="paper-count">131 papers</span>
+  <span class="paper-count">129 papers</span>
   <nav class="window-nav"><a href="phase-transitions-7d.html">7d</a> <a href="phase-transitions-30d.html">30d</a> <a href="phase-transitions-90d.html">90d</a> <strong>360d</strong> <a href="phase-transitions-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -788,17 +788,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22093.html">A Minimal Network of Brain Dynamics: Hierarchy of Approximations to Quasi-critical Neural Network Dynamics</a></div></td>
 <td>Jeremy B. Goetz et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22093">2512.22093</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20424.html">Iterative learning scheme for crystal structure prediction with anharmonic lattice dynamics</a></div><div class="paper-tags"><a href="crystal-structure-prediction-360d.html">crystal-structure-prediction</a></div></td>
-<td>Hao Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20424">2512.20424</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20453.html">Effect of discreteness on domain wall stability in a plate coupled to a foundation of bistable elements</a></div></td>
-<td>Dengge Jin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20453">2512.20453</a></td>
 </tr>
 </tbody></table>

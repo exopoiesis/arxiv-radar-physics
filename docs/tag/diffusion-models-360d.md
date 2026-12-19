@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">524 papers</span>
+  <span class="paper-count">521 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3140,23 +3140,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21144.html">Encrypted Traffic Detection in Resource Constrained IoT Networks: A Diffusion Model and LLM Integrated Framework</a></div></td>
 <td>Hongjuan Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21144">2512.21144</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.04375.html">Self-Guided Diffusion Model for Accelerating Computational Fluid Dynamics</a></div></td>
-<td>Ruoyan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2504.04375">2504.04375</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20448.html">Enriching Earth Observation labeled data with Quantum Conditioned Diffusion Models</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="quantum-machine-learning-360d.html">quantum-machine-learning</a> · <a href="remote-sensing-360d.html">remote-sensing</a></div></td>
-<td>Francesco Mauro et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20448">2512.20448</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20724.html">SA-DiffuSeq: Addressing Computational and Scalability Challenges in Long-Document Generation with Sparse Attention</a></div></td>
-<td>Alexandros Christoforos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20724">2512.20724</a></td>
 </tr>
 </tbody></table>

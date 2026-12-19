@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27401.html">Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks</a></div></td>
+<td>Dripta Bhattacharjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27401">2612.27401</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18088.html">Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries</a></div><div class="paper-tags"><a href="surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
 <td>Adhrit Ravichandran et al.</td>
@@ -32,11 +38,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04193.html">Gravitational-wave reconstruction of quark-matter equation of state</a></div><div class="paper-tags"><a href="symbolic-regression-30d.html">symbolic-regression</a></div></td>
 <td>Anirudh S. Nemmani et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04193">2612.04193</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24485.html">Neural-Network Identification of LIGO Noise Transients Using Binary Auxiliary-Channel Activity</a></div></td>
-<td>D. Chintala et al.</td>
-<td><a href="http://arxiv.org/abs/2611.24485">2611.24485</a></td>
 </tr>
 </tbody></table>

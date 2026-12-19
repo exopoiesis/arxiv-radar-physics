@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>particle-physics — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="particle-physics-30d.html">30d</a> <a href="particle-physics-90d.html">90d</a> <a href="particle-physics-360d.html">360d</a> <a href="particle-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21524.html">A Comparative Study of Machine-Learning Models for the Proton Structure Function $F_2(x, Q^2)$ Using BCDMS Data</a></div></td>
 <td>Elham Astaraki et al.</td>
 <td><a href="http://arxiv.org/abs/2612.21524">2612.21524</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19233.html">Agentic AI for Automated Foundation Model Analysis in HEP</a></div><div class="paper-tags"><a href="physics-beyond-the-standard-model-7d.html">physics-beyond-the-standard-model</a></div></td>
-<td>Owen Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19233">2612.19233</a></td>
 </tr>
 </tbody></table>

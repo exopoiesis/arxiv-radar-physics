@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>hep — 30d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><a href="hep-7d.html">7d</a> <strong>30d</strong> <a href="hep-90d.html">90d</a> <a href="hep-360d.html">360d</a> <a href="hep-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14090.html">Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation</a></div><div class="paper-tags"><a href="high-energy-physics-30d.html">high-energy-physics</a></div></td>
 <td>Claire Antel et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14090">2612.14090</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25080.html">EuclidFM: Foundation Model for Compact Photometric Survey Representation</a></div></td>
-<td>Reyhaneh Vojoudi Salmani et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25080">2611.25080</a></td>
 </tr>
 </tbody></table>

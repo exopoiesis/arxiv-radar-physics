@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">390 papers</span>
+  <span class="paper-count">391 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26755.html">LISA time-frequency response for extreme-mass ratio inspirals</a></div><div class="paper-tags"><a href="black-holes-360d.html">black-holes</a></div></td>
+<td>Saptarshi Ghosh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26755">2612.26755</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25642.html">Significance of periodicity in AGN light curves with the Karhunen-Loeve Expansion</a></div></td>
+<td>Alberto Diaz Hernandez et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25642">2612.25642</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22365.html">Sensitivity of neutron-star bulk properties and the dense matter in their cores to the N$^3$LO coefficient $c_0$ of the cold quark-matter pressure</a></div></td>
@@ -2348,11 +2360,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20919.html">AI-Accelerated Qubit Readout at the Single-Photon Level for Scalable Atomic Quantum Processors</a></div></td>
 <td>Yaoting Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20919">2512.20919</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20579.html">Spin-induced quadrupole moment based test for eccentric binaries</a></div></td>
-<td>N. V. Krishnendu</td>
-<td><a href="http://arxiv.org/abs/2512.20579">2512.20579</a></td>
 </tr>
 </tbody></table>

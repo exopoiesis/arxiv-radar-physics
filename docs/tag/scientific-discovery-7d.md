@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27063.html">Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory</a></div></td>
+<td>Jiajie Mei</td>
+<td><a href="http://arxiv.org/abs/2612.27063">2612.27063</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24319.html">From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models</a></div></td>
 <td>Kexuan Zhang et al.</td>
@@ -26,11 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19752.html">ChemVerse: Benchmarking Scientific Discovery within Random Worlds</a></div></td>
 <td>Zhiyuan Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19752">2612.19752</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18769.html">RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</a></div></td>
-<td>Lucian Gu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18769">2612.18769</a></td>
 </tr>
 </tbody></table>

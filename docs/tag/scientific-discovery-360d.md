@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27063.html">Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory</a></div></td>
+<td>Jiajie Mei</td>
+<td><a href="http://arxiv.org/abs/2612.27063">2612.27063</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24319.html">From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models</a></div></td>
 <td>Kexuan Zhang et al.</td>
@@ -3062,11 +3068,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22396.html">HalluMat: Detecting Hallucinations in LLM-Generated Materials Science Content Through Multi-Stage Verification</a></div></td>
 <td>Bhanu Prakash Vangala et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22396">2512.22396</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.11560.html">DeepEvidence: Empowering Biomedical Discovery with Deep Knowledge Graph Research</a></div></td>
-<td>Zifeng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.11560">2601.11560</a></td>
 </tr>
 </tbody></table>

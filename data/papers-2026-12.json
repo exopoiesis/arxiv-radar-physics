@@ -15740,6 +15740,34 @@
   ],
   "updated": "2026-12-15"
  },
+ "2612.25370": {
+  "abstract": "Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth. A model of their outputs must capture their shared behavior and quantify the uncertainty arising from their differences. We jointly discover compact analytic equations and identify which coefficients must vary across simulators. We use an LLM agent to propose and refine equations that satisfy physical constraints and depend only on observable inputs. We fit each equation with a hierarchical empirical Bayesian model that separates shared from simulator-dependent coefficients, and rank the equations by held-out predictive evidence, which penalizes unnecessary coefficient variation. We demonstrate this approach on the baryonic effects on the cosmological matter power spectrum, where uncertain subgrid prescriptions produce substantial disagreement between hydrodynamical simulations. Across four CAMELS simulation suites, we find equations that depend on the physically motivated halo baryon deficit and require two simulator-dependent coefficients. On held-out simulation suites, fitting the two simulator-dependent coefficients under the learned prior reduces the loss sevenfold, outperforming black-box ML models such as random forests that lack an analogous adaptation mechanism. The top equation outranks symbolic regression outputs in held-out evidence, and a toy halo model reproduces each of its terms within the LSST Y10 error in at least $94\\%$ of held-out boxes. The discovered equations and their coefficient prior provide an interpretable way to marginalize over uncertain subgrid physics in simulation-based inference.",
+  "authors": [
+   "Chinmay Ambasht",
+   "Digvijay Wadekar",
+   "Shivam Pandey"
+  ],
+  "categories": [
+   "astro-ph.IM",
+   "astro-ph.CO",
+   "astro-ph.GA",
+   "astro-ph.SR",
+   "cs.AI"
+  ],
+  "comment": "13 pages + 10 pages of appendix, 10 figures. Accepted to the Machine Learning and the Physical Sciences Workshop (ML4PS) 2026. Comments welcome. Reproduction code: https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+  "first_author": "Chinmay Ambasht",
+  "pdf_url": "http://arxiv.org/pdf/2612.25370",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-15",
+  "tags": [
+   "symbolic-regression"
+  ],
+  "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-15"
+ },
  "2612.25545": {
   "abstract": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. If a dataset is a library, its cases are the books and their points the words. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. A fitted scaling law extrapolates to four times the data, but not to twice the steps or to new points in its range. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.",
   "authors": [
@@ -15784,6 +15812,31 @@
   "title": "Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings",
   "topics": [
    "Quantum Physics & Information"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25642": {
+  "abstract": "Electromagnetic observations of active galactic nuclei (AGN) universally exhibit significant variability in their luminosity over time. This behavior is stochastic and believed to originate from dynamics within the accretion disk of the supermassive black hole (SMBH) at the heart of these galaxies. It is expected that within this population of AGN are supermassive black hole binaries (SMBHBs) which are predicted to drive a variety of periodic changes in luminosity. However, solitary AGN light curves are notorious for mimicking periodic behavior through intrinsic variability alone and are of serious concern to searches for SMBHBs. Gaussian process models used to characterize the intrinsic variability of AGN share this property. In this paper we present methods for analyzing time series realizations of a generic Gaussian process entirely in the frequency domain. We simulated realistic light curves of AGN with damped random walk (DRW) noise and used Bayesian inference to accurately recover DRW parameters. We highlight how the Karhunen-Loeve expansion can be used for a continuous autoregressive moving average (CARMA) model. Through this representation of the stochastic process we are able to calculate per-frequency false alarm probabilities for the presence of periodicity. The resulting Fourier coefficients and their covariance form a compact spectral data product for each AGN that can be reused to test any stationary noise model without returning to the light curve, and the false alarm probabilities are obtained in seconds rather than the minutes to hours required to simulate large ensembles of light curves.",
+  "authors": [
+   "Alberto Diaz Hernandez",
+   "Jeffrey S. Hazboun",
+   "David Wright",
+   "Greta V. Varga"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "24 pages, 13 figures",
+  "first_author": "Alberto Diaz Hernandez",
+  "pdf_url": "http://arxiv.org/pdf/2612.25642",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-15",
+  "tags": [
+   "bayesian-inference"
+  ],
+  "title": "Significance of periodicity in AGN light curves with the Karhunen-Loeve Expansion",
+  "topics": [
+   "Astrophysics & Cosmology"
   ],
   "updated": "2026-12-15"
  },
@@ -15833,6 +15886,7 @@
   ],
   "title": "Learning the Quintessence Scalar Field Dynamics with Physics-Informed Neural Networks",
   "topics": [
+   "Astrophysics & Cosmology",
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-16"
@@ -15914,5 +15968,786 @@
    "Scientific Machine Learning & PINNs"
   ],
   "updated": "2026-12-16"
+ },
+ "2612.26388": {
+  "abstract": "Optimal control problems are expensive because every optimization step requires a forward and an adjoint solve. A neural operator, trained once and then frozen, can replace the differential equation, with gradients obtained by backpropagation through it. Since the operator is approximate, the resulting control need not be optimal for the true problem, and the surrogate cost does not reveal this. Existing error bounds use the operator's state and derivative errors, which require the true solution operator and cannot be evaluated during optimization. We show that for physics-informed neural operators, the physics residual, computable at any control, bounds the state and cost error, and the gradient error up to one sensitivity term that physics-informed training does not directly penalize. We therefore propose an adjoint-corrected gradient, in which one linear adjoint solve at the predicted state replaces backpropagation and no nonlinear forward solve is needed. It applies after training to any operator, without retraining or derivative data, and leaves a gradient error bounded by the residual alone. This yields residual-based bounds on the stationarity defect and conditions under which limits of surrogate iterates are stationary points of the true problem. We illustrate the bounds for Deep Operator Networks and Fourier Neural Operators on eight control problems constrained by the Duffing oscillator, the Allen-Cahn equation, a 2-D semilinear elliptic equation and the 2-D stationary Navier-Stokes equations. At the best residual penalty of each method, the adjoint-corrected gradient reduces the control error by a factor of 4.6 to 35 relative to backpropagation in the five problems where the adjoint does not vanish. Against a classical adjoint method with the same optimizer, it reaches the same accuracy up to 2.5 times faster on the two 2-D problems, but not in every setting.",
+  "authors": [
+   "Oliver Lundqvist",
+   "Nuutti Hyvönen",
+   "Fabricio Oliveira"
+  ],
+  "categories": [
+   "math.OC",
+   "cs.LG"
+  ],
+  "comment": "32 pages, 17 figures, 5 tables",
+  "first_author": "Oliver Lundqvist",
+  "pdf_url": "http://arxiv.org/pdf/2612.26388",
+  "primary_category": "math.OC",
+  "published": "2026-12-16",
+  "tags": [
+   "navier-stokes-equations",
+   "neural-operators"
+  ],
+  "title": "Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26627": {
+  "abstract": "Feedback-driven bubbles produced by stellar winds and supernovae are ubiquitous in galaxies and constitute a key channel for energy transfer from stars to the ISM; in clustered environments, their interactions produce superbubbles. However, systematic identification and characterisation of these structures in both simulations and observations remain limited. We present froth, a deep-learning-based framework for identifying feedback-driven bubbles using physics-informed definitions of bubble interiors and shells. We train the model on high-resolution Arepo Galaxy simulations and apply the framework to both simulated data and JWST/MIRI F770W images. We demonstrate that froth is sensitive to structures across a wide range of physical scales, identifies bubble interiors and shells at the gas-cell or pixel level in diverse ISM environments, recovers an injected cavity of known extent, can be applied across simulation resolutions with minimal parameter adjustment, and extracts rich structures from observational images, all without retraining. Our framework enables automated identification across domains and is computationally efficient for large-scale applications, opening the way for systematic studies of feedback-driven bubbles. We make froth available as an open-source Python library with trained models and an easy-to-use API.",
+  "authors": [
+   "Shuyu Tan",
+   "Ralf S. Klessen",
+   "Simon C. O. Glover",
+   "Philipp Girichidis",
+   "Noé Brucy"
+  ],
+  "categories": [
+   "astro-ph.GA",
+   "astro-ph.IM"
+  ],
+  "comment": "Submitted to A&A; 23 pages, 20 figures",
+  "first_author": "Shuyu Tan",
+  "pdf_url": "http://arxiv.org/pdf/2612.26627",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "froth: Superbubble identification with graph neural networks",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26645": {
+  "abstract": "Next-generation surveys like the Vera C. Rubin Observatory (LSST) will generate petabytes of data over the next decade, producing tens of terabytes each night, yet self-supervised learning often demands prohibitive compute. We introduce READit, an attention-based foundation model optimized via student-teacher self-distillation for asynchronous, multi-band light curves. Pre-trained on $\\sim 2.1$ million Zwicky Transient Facility (ZTF) light curves, READit converges in 11 epochs ($\\approx 15$ GPU-hours), while controlled ablations confirm a $19.9\\times$ wall-clock speedup (95.0% compute reduction) over contrastive objectives. This design pairs Temporal Anchoring and hybrid multi-crop views with physics-informed augmentations, utilizing linear memory scaling to elevate representation quality. READit outperforms astronomical foundation models, general time-series architectures, and classical baselines on 12-class classification, while maintaining strong zero-leakage performance on the human-vetted StarEmbed catalog. Moreover, READit exhibits high low-data label efficiency, clusters unseen classes, and surpasses prior multi-band baselines in zero-shot and few-shot transfer to simulated LSST data (PLAsTiCC). Consequently, READit establishes a sustainable, \"Green AI\" foundation model for survey-scale time-domain discovery.",
+  "authors": [
+   "Torsha Majumder"
+  ],
+  "categories": [
+   "astro-ph.IM"
+  ],
+  "comment": "23 pages, 16 figures, 9 tables",
+  "first_author": "Torsha Majumder",
+  "pdf_url": "http://arxiv.org/pdf/2612.26645",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "READit: Rapid and Efficient Attention-based Distillation for Irregularly Sampled Light Curves",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26755": {
+  "abstract": "Extreme-mass-ratio inspirals (EMRIs), the capture orbits of stellar-mass compact objects by massive black holes in galactic nuclei, are some of the most intriguing sources for space-based gravitational-wave detectors like LISA. Their astrophysical characteristics could be measured with unmatched precision, providing a powerful probe of galactic environments and enabling strong tests of general relativity. However, due to the complexity of the signal and the large parameter space, their detection and characterisation present a major challenge for astrophysicists. In particular, the computational expense of producing realistic EMRI waveforms with multiple harmonic modes is a major roadblock for Bayesian parameter estimation. To accelerate the likelihood by leveraging the sparsity of EMRI signals in the time-frequency plane, we develop a combined time-frequency representation of both the EMRI waveform and the LISA time-delay interferometry (TDI) response, and implement it in the open-source Python package \\texttt{tfwaves}. It approximates the fiducial short-time Fourier transform (STFT) of a time-domain model by using only the amplitude and phase trajectories of the waveform, evaluating the STFT of each harmonic analytically, and applying the response only to the time-frequency pixels occupied by the retained harmonics. We apply this formalism to the eight EMRI sources of the Mojito Light simulated dataset, and demonstrate its accuracy by showing that Bayesian inference recovers the intrinsic parameters and sky positions of all eight sources, with the residual model error appearing mainly in the luminosity distance. The overall computational cost of our approximation grows linearly with the number of retained harmonics and analysis windows, plus a small fixed overhead from obtaining the EMRI waveform trajectories. One template typically costs a fraction of a second on a single CPU core.",
+  "authors": [
+   "Saptarshi Ghosh",
+   "Gaël Servignat",
+   "Quentin Baghi",
+   "Alvin J. K. Chua"
+  ],
+  "categories": [
+   "gr-qc",
+   "astro-ph.HE"
+  ],
+  "comment": "24 pages, 12 figures, 4 tables",
+  "first_author": "Saptarshi Ghosh",
+  "pdf_url": "http://arxiv.org/pdf/2612.26755",
+  "primary_category": "gr-qc",
+  "published": "2026-12-16",
+  "tags": [
+   "bayesian-inference",
+   "black-holes"
+  ],
+  "title": "LISA time-frequency response for extreme-mass ratio inspirals",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27063": {
+  "abstract": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research systems can pursue such questions, and how scientific investigations can help develop these systems, using cosmological wavefunctions as a laboratory. In an exploratory investigation of Born-Infeld electrodynamics, we developed the organization of AI research teams through ongoing scientific work. The investigation produced a new all-multiplicity two-minus wavefunction and demonstrated how an AI team could carry a substantial scientific problem to meaningful closure. A subsequent investigation of cosmological BCFW recursion revealed a complementary capability: a Main Agent used scientific understanding developed through sustained dialogue with the researcher to guide subsequent research decisions, revise unsuccessful approaches, and deliver a scientifically meaningful result. Together, these experiences illustrate how scientific understanding can shape the continuing work of AI research systems, while the demands of genuine scientific discovery can guide the development of new research practices.",
+  "authors": [
+   "Jiajie Mei"
+  ],
+  "categories": [
+   "hep-th",
+   "cs.AI"
+  ],
+  "comment": "29 pages",
+  "first_author": "Jiajie Mei",
+  "pdf_url": "http://arxiv.org/pdf/2612.27063",
+  "primary_category": "hep-th",
+  "published": "2026-12-16",
+  "tags": [
+   "scientific-discovery"
+  ],
+  "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27135": {
+  "abstract": "Single-component models of weakly interacting massive particle (WIMP) dark matter (DM) are stringently constrained by direct detection experiments and the observed DM relic density. These constraints can be partly relaxed or completely avoided if the dark sector has a richer structure beyond the single-component DM model. To illustrate this possibility, we introduce two non-minimal models that are renormalizable and gauge invariant, and discuss how they can evade these constraints. We then show that, from the viewpoint of collider phenomenology, these models can be described by minimal Higgs portal models with a smaller set of interactions. Based on this description, we investigate whether the spin of DM can be discriminated at a future muon collider. Such a measurement can provide information about the particle content and interaction structure of the underlying dark sector model. We consider Higgs portal DM pair production in association with two muons through off-shell mediators at a 10 TeV muon collider. The fermionic and vector DM models have different dependences on the invariant mass of the off-shell mediator, leading to different distributions of the recoil mass reconstructed from the muons. We employ a neural network to suppress the Standard Model backgrounds, and perform a statistical analysis based on a binned log-likelihood ratio of the recoil-mass distribution. For a heavy mediator with a mass in the range 3 TeV $\\lesssim m_H \\lesssim$ 10 TeV, a 10 TeV muon collider with an integrated luminosity of 10 ab$^{-1}$ can discriminate between the two models at the $2σ$ level for a portal mixing angle $\\sinα\\gtrsim 0.11$-$0.15$ when the fermion DM portal coupling is $g_ψ=1$, and $\\sinα\\gtrsim 0.05$ when $g_ψ=3$.",
+  "authors": [
+   "Jinheung Kim",
+   "Xu Deng",
+   "Jeong Han Kim",
+   "Pyungwon Ko",
+   "Jinmian Li"
+  ],
+  "categories": [
+   "hep-ph"
+  ],
+  "comment": "31 pages, 7 figures, 2 tables",
+  "first_author": "Jinheung Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.27135",
+  "primary_category": "hep-ph",
+  "published": "2026-12-16",
+  "tags": [
+   "dark-matter"
+  ],
+  "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27198": {
+  "abstract": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such models, existing dynamic methods cannot easily be used, and exactly minimizing the Germano identity error at every timestep would be computationally expensive.   oGL optimizes the model parameters online, taking inexpensive stochastic gradient steps on the instantaneous Germano error as the simulation advances, using only the current resolved velocity field, so that they converge towards a minimizer of the Germano error's time average. The model implicitly averages over its input variables, stabilizing the simulation without \\emph{ad hoc} modifications. In forced homogeneous isotropic turbulence and wall-resolved channel flow, results for local-equilibrium eddy viscosity models are broadly consistent with the dynamic Smagorinsky model, and an anisotropic oGL-trained model outperforms all classical models tested in isotropic turbulence. The new methodology represents a promising direction for both reducing the data-dependency of ML-SGS models and extending the applicability of the dynamic modeling approach.",
+  "authors": [
+   "Tom Hickling",
+   "Justin Sirignano",
+   "Jonathan MacArt"
+  ],
+  "categories": [
+   "physics.flu-dyn",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Tom Hickling",
+  "pdf_url": "http://arxiv.org/pdf/2612.27198",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-16",
+  "tags": [
+   "les"
+  ],
+  "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27397": {
+  "abstract": "Inferring robust, unbiased cosmological constraints from weak-lensing cosmic shear surveys requires accurate shape measurements that depend heavily on modelling the instrument point-spread function (PSF). With broad-band imaging surveys, the PSF's chromaticity makes it necessary to include a dependence of the effective PSF models on galaxies' spectral energy distributions (SEDs). Spatial variations in SEDs across galaxy images, especially for broad-band filters, introduce a further bias known as colour gradient (CG). In this work, we determine the contribution of CG to shape measurements for the first data release of Euclid (DR1). To achieve this, we simulate artificially sheared Euclid-like galaxy images with and without the CG contribution, accounting for the full complexity of the Euclid PSF. We include the CG by sampling from a deep generative model trained on Hubble Space Telescope (HST) multi-band data covering the Euclid $I_{\\mathrm{E}}$ bandpass. We compare galaxy shape measurements in the two sets to infer CG using both methods used for Euclid DR1, LensMC and MetaCalibration. Overall, we find a CG contribution to the multiplicative bias at the level of $Δm\\sim 2\\times 10^{-3}$, which shows a strong correlation with galaxy colour and weakly depends on the tomographic redshift bin, as well as additive bias differences of up to $Δc\\sim 1\\times 10^{-4}$. We also compare our findings to matching simulations with parametric galaxy shapes, finding negligible differences in the CG contribution compared to the more realistic deep learning-generated morphology case. Finally, we check for the impact of the size of the weight function applied in the MetaCalibration shape measurement, finding an increase when reducing this size.",
+  "authors": [
+   " Euclid Collaboration",
+   "B. Csizi",
+   "T. Schrabback",
+   "S. Grandis",
+   "H. Jansen",
+   "N. Martinet",
+   "H. Hoekstra",
+   "L. Linke",
+   "D. Vohland",
+   "J. E. Davies",
+   "P. Hudelot",
+   "E. Jullo",
+   "S. -S. Li",
+   "G. Congedo",
+   "R. Claydon",
+   "G. Mankar",
+   "L. Baumont",
+   "G. Cañas-Herrera",
+   "L. Miller",
+   "A. H. Wright",
+   "C. Bonini",
+   "V. F. Cardone",
+   "M. Tewes",
+   "N. Aghanim",
+   "B. Altieri",
+   "S. Andreon",
+   "C. Baccigalupi",
+   "M. Baldi",
+   "A. Balestra",
+   "S. Bardelli",
+   "P. Battaglia",
+   "A. Biviano",
+   "E. Branchini",
+   "M. Brescia",
+   "S. Camera",
+   "V. Capobianco",
+   "C. Carbone",
+   "M. Castellano",
+   "G. Castignani",
+   "S. Cavuoti",
+   "A. Cimatti",
+   "C. Colodro-Conde",
+   "C. J. Conselice",
+   "L. Conversi",
+   "Y. Copin",
+   "A. Costille",
+   "H. M. Courtois",
+   "M. Cropper",
+   "A. Da Silva",
+   "H. Degaudenzi",
+   "G. De Lucia",
+   "H. Dole",
+   "F. Dubath",
+   "X. Dupac",
+   "S. Dusini",
+   "S. Escoffier",
+   "M. Farina",
+   "S. Farrens",
+   "F. Faustini",
+   "S. Ferriol",
+   "S. Fotopoulou",
+   "M. Frailis",
+   "E. Franceschi",
+   "M. Fumana",
+   "L. Gabarra",
+   "S. Galeotta",
+   "K. George",
+   "W. Gillard",
+   "C. Giocoli",
+   "J. Gracia-Carpio",
+   "A. Grazian",
+   "F. Grupp",
+   "L. Guzzo",
+   "W. G. Hartley",
+   "S. V. H. Haugan",
+   "S. Hemmati",
+   "W. Holmes",
+   "I. M. Hook",
+   "F. Hormuth",
+   "A. Hornstrup",
+   "K. Jahnke",
+   "M. Jhabvala",
+   "B. Joachimi",
+   "S. Kermiche",
+   "A. Kiessling",
+   "M. Kilbinger",
+   "B. Kubik",
+   "K. Kuijken",
+   "M. Kümmel",
+   "M. Kunz",
+   "H. Kurki-Suonio",
+   "A. M. C. Le Brun",
+   "P. Liebing",
+   "S. Ligori",
+   "P. B. Lilje",
+   "V. Lindholm",
+   "I. Lloro",
+   "M. Magliocchetti",
+   "G. Mainetti",
+   "O. Mansutti",
+   "O. Marggraf",
+   "M. Martinelli",
+   "F. Marulli",
+   "R. J. Massey",
+   "N. Mauri",
+   "E. Medinaceli",
+   "S. Mei",
+   "M. Meneghetti",
+   "E. Merlin",
+   "P. Monaco",
+   "A. Mora",
+   "M. Moresco",
+   "C. Moretti",
+   "L. Moscardini",
+   "R. Nakajima",
+   "C. Neissner",
+   "S. -M. Niemi",
+   "C. Padilla",
+   "S. Paltani",
+   "F. Pasian",
+   "W. J. Percival",
+   "V. Pettorino",
+   "A. Pezzotta",
+   "S. Pires",
+   "G. Polenta",
+   "M. Poncet",
+   "L. A. Popa",
+   "F. Raison",
+   "A. Renzi",
+   "J. Rhodes",
+   "G. Riccio",
+   "I. Risso",
+   "F. Rizzo",
+   "E. Romelli",
+   "B. Rusholme",
+   "R. Saglia",
+   "Z. Sakr",
+   "D. Sapone",
+   "B. Sartoris",
+   "M. Schirmer",
+   "P. Schneider",
+   "A. Secroun",
+   "M. Seiffert",
+   "E. Sihvola",
+   "C. Sirignano",
+   "G. Sirri",
+   "J. Skottfelt",
+   "L. Stanco",
+   "P. Tallada-Crespí",
+   "A. N. Taylor",
+   "I. Tereno",
+   "N. Tessore",
+   "S. Toft",
+   "R. Toledo-Moreo",
+   "F. Torradeflot",
+   "I. Tutusaus",
+   "J. Valiviita",
+   "T. Vassallo",
+   "G. Verdoes Kleijn",
+   "Y. Wang",
+   "J. Weller",
+   "A. Zacchei",
+   "G. Zamorani",
+   "F. M. Zerbi",
+   "E. Zucca",
+   "I. T. Andika",
+   "M. Ballardini",
+   "P. Bergamini",
+   "S. Borgani",
+   "E. Bozzo",
+   "C. Burigana",
+   "R. Cabanac",
+   "M. Calabrese",
+   "A. Cappi",
+   "F. Caro",
+   "T. Castro",
+   "D. Di Ferdinando",
+   "J. A. Escartin Vigo",
+   "G. Fabbian",
+   "J. García-Bellido",
+   "T. Gasparetto",
+   "C. M. Gutierrez",
+   "A. Hall",
+   "Y. Kang",
+   "A. Loureiro",
+   "J. Macias-Perez",
+   "R. Maoli",
+   "R. B. Metcalf",
+   "M. Pöntinen",
+   "V. Scottez",
+   "M. Sereno",
+   "K. Tanidis",
+   "M. Tenti",
+   "A. Troja",
+   "M. Tucci",
+   "M. Viel",
+   "M. Wiesmann",
+   " Abdurro'uf",
+   "J. A. Acevedo Barroso",
+   "Y. Akrami",
+   "G. Angora",
+   "S. Anselmi",
+   "M. Archidiacono",
+   "G. Aricò",
+   "F. Atrio-Barandela",
+   "M. Aubert",
+   "E. Aubourg",
+   "M. Baes",
+   "N. Bartolo",
+   "L. Bazzanini",
+   "J. R. Bermejo-Climent",
+   "D. Bertacca",
+   "M. Bethermin",
+   "F. Beutler",
+   "M. Bonici",
+   "F. Bouchè",
+   "M. L. Brown",
+   "S. Bruton",
+   "A. Calabro",
+   "B. Camacho Quevedo",
+   "C. S. Carvalho",
+   "F. Cogato",
+   "T. E. Collett",
+   "A. R. Cooray",
+   "P. Corcho-Caballero",
+   "M. Correnti",
+   "O. Cucciati",
+   "S. Davini",
+   "T. de Boer",
+   "G. Desprez",
+   "A. Díaz-Sánchez",
+   "S. Di Domizio",
+   "J. M. Diego",
+   "V. Duret",
+   "M. Y. Elkhashab",
+   "Y. Fang",
+   "A. Farina",
+   "A. Finoguenov",
+   "A. Franco",
+   "A. Fumagalli",
+   "Y. Fu",
+   "K. Ganga",
+   "R. Gavazzi",
+   "E. Gaztanaga",
+   "Z. Ghaffari",
+   "F. Giacomini",
+   "F. Gianotti",
+   "G. Gozaliasl",
+   "A. Gruppuso",
+   "M. Guidi",
+   "C. Hernández-Monteagudo",
+   "H. Hildebrandt",
+   "J. Hjorth",
+   "M. Jauzac",
+   "S. Joudaki",
+   "J. J. E. Kajava",
+   "J. Kim",
+   "C. C. Kirkpatrick",
+   "A. Kovács",
+   "I. Kova{č}i{ć}",
+   "K. Koyama",
+   "S. Kruk",
+   "M. C. Lam",
+   "M. Lattanzi",
+   "S. Lee",
+   "L. Legrand",
+   "M. D. Lepinzan",
+   "G. Leroy",
+   "G. F. Lesci",
+   "J. Lesgourgues",
+   "T. I. Liaudat",
+   "S. J. Liu",
+   "F. Mannucci",
+   "F. R. Marleau",
+   "C. J. A. P. Martins",
+   "M. Migliaccio",
+   "M. Miluzio",
+   "G. Morgante",
+   "S. Nadathur",
+   "A. Navarro-Alsina",
+   "S. Nesseris",
+   "F. Oppizzi",
+   "F. Pace",
+   "M. J. Page",
+   "D. Paoletti",
+   "F. Passalacqua",
+   "K. Paterson",
+   "C. Pattison",
+   "L. Pizzuti",
+   "D. Potter",
+   "G. W. Pratt",
+   "S. Quai",
+   "M. Radovich",
+   "W. Roster",
+   "S. Sacquegna",
+   "M. Sahlén",
+   "D. B. Sanders",
+   "A. Schneider",
+   "D. Sciotti",
+   "E. Sellentin",
+   "L. C. Smith",
+   "R. E. Smith",
+   "I. Szapudi",
+   "F. Tarsitano",
+   "G. Testera",
+   "R. Teyssier",
+   "S. Tosi",
+   "C. Uhlemann",
+   "C. Valieri",
+   "A. Venhola",
+   "D. Vergani",
+   "S. Vinciguerra",
+   "M. von Wietersheim-Kramsta",
+   "N. A. Walton",
+   "H. W. Yeung"
+  ],
+  "categories": [
+   "astro-ph.CO"
+  ],
+  "comment": "25 pages, 14 figures, 2 tables. Submitted to A&A",
+  "first_author": " Euclid Collaboration",
+  "pdf_url": "http://arxiv.org/pdf/2612.27397",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "Euclid. Calibration of weak lensing shear biases induced by galaxy colour gradients",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27401": {
+  "abstract": "As sensitivities improve and more detectors are added to the global network of gravitational wave observatories, providing well-calibrated gravitational-wave data at a low latency is becoming increasingly important. In this paper, we propose using a neural network regressor to predict the systematic errors in reconstructed strain data from Advanced LIGO detectors. This will pave the way for calibration uncertainty analyses that are more robust to the changes in the interferometer than the current quasi-static method and near real-time correction of measured systematic errors, thus improving calibration accuracy. Since the predictability of the model depends on the training set used, we constructed three different data sets on which to train our model. The regressor model, Calibration Uncertainty Regression Neural Network (CURNN), is able to learn and predict the systematic error curves with a maximum median error of ~ 3 % in magnitude and ~ 3 degrees in phase in the worst case scenario, where the training data set was not truly representative of the curves it was trying to predict. The case where the training set was synthetically constructed from a set of physical measurements, the prediction errors are much smaller. This method can facilitate real-time systematic error correction in the strain reconstruction, enabling calibration with higher accuracy.",
+  "authors": [
+   "Dripta Bhattacharjee",
+   "Madeline Wade",
+   "Leslie Wade"
+  ],
+  "categories": [
+   "gr-qc",
+   "astro-ph.IM"
+  ],
+  "comment": null,
+  "first_author": "Dripta Bhattacharjee",
+  "pdf_url": "http://arxiv.org/pdf/2612.27401",
+  "primary_category": "gr-qc",
+  "published": "2026-12-16",
+  "tags": [
+   "ligo"
+  ],
+  "title": "Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27604": {
+  "abstract": "Reynolds-averaged Navier-Stokes (RANS) models are ubiquitous in CFD simulations, yet their performance in complex turbulent flows remains unreliable. A key bottleneck is the rapid pressure-strain correlation, which is notoriously difficult to model and limits the predictive capability of RANS. This term can be isolated in the rapid distortion theory (RDT) limit, which we exploit to build and assess closures for a RANS solver operating in that limit. As Kassinos and Reynolds noted, models built on the Reynolds stress anisotropy alone do not sufficiently characterize the turbulence and a richer set of one-point structure tensors including Dimensionality and Stropholysis provide a more complete description of the anisotropy. Using these extended set of tensors as state variables, we identify the unclosed terms and demonstrate new methods for building general consistent symmetry and trace preserving nonlinear equivariant closures. The tensor bases for these closures are derived from invariant theoretic representation results, and the coefficients multiplying them are learned from data using neural networks. These coefficients are trained on a wide variety of RDT cases which completes the RANS closure. The resulting RANS solver is tested on various arbitrary and canonical distortions, which demonstrates significant improvements over existing models.",
+  "authors": [
+   "Sahil Kommalapati",
+   "Aaron Miller",
+   "Petros Koumoutsakos",
+   "Robert Moser"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "22 pages, 10 figures, 1 table",
+  "first_author": "Sahil Kommalapati",
+  "pdf_url": "http://arxiv.org/pdf/2612.27604",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-16",
+  "tags": [
+   "cfd",
+   "rans"
+  ],
+  "title": "Nonlinear structure tensor closure modeling for RANS in rapidly distorted turbulence",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27730": {
+  "abstract": "Line intensity mapping (LIM) probes galaxy formation and large-scale structure through the collective, unresolved emission from spectral lines. Non-Gaussian intensity maps contain information beyond that captured by standard summary statistics. In this paper, we introduce LIMference, an end-to-end simulation-based inference pipeline for LIM summary statistics and maps based on neural posterior estimation. In a proof-of-concept application, we consider 8000 two-dimensional [CII] intensity maps at $z\\simeq 3.4$ with Gaussian instrumental noise to jointly infer cosmological parameters $(σ_8,Ω_m)$ and astrophysical parameters $(a_{\\rm off},b_{\\rm off})$, which respectively control the normalization and slope of the star formation rate--line luminosity relation. We compare five analyses across five train/test splits, which are the power spectrum, the pixel-intensity probability distribution function (PDF), their combination, a field-level convolutional network, and a field-level residual network (ResNet). We find that field-level inference using the ResNet lowers the mean absolute error of the posterior means by $36\\%$ relative to the combined summaries and reduces the error on $σ_8$ by a factor of two, while the combined summaries yield slightly lower errors on $Ω_m$. Parameter-wise diagnostics nevertheless reveal persistent posterior miscalibration in $b_{\\rm off}$. Future work will extend this framework to more physically motivated models of galaxy formation to jointly constrain cosmology and the physical processes governing galaxy evolution with LIM observations.",
+  "authors": [
+   "Anirban Roy",
+   "Matthew Ho",
+   "Anthony R. Pullen",
+   "Rachel S. Somerville"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "astro-ph.GA"
+  ],
+  "comment": "19 pages, 7 figures",
+  "first_author": "Anirban Roy",
+  "pdf_url": "http://arxiv.org/pdf/2612.27730",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-17",
+  "tags": [
+   "cosmology",
+   "galaxy-formation"
+  ],
+  "title": "Simulation-Based Inference for Line Intensity Mapping: From Summary Statistics to Field-Level Analysis",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.27752": {
+  "abstract": "We present a transformer-based emulator that maps 3D low-resolution dark matter fields generated via computationally efficient Particle-Mesh simulations to phase-matched high-resolution catalogues of haloes with $M > 5\\times 10^{12}\\,h^{-1}\\,\\mathrm{M}_{\\odot}$, predicting the 3D positions, velocities, masses, and concentrations of individual haloes. The halo power spectrum monopole residuals remain within 5 per cent up to $k = 0.6\\,h\\,\\mathrm{Mpc}^{-1}$ for $Ω_\\mathrm{m}\\gtrsim0.2$ and within 10 per cent across all test cosmologies, and galaxy catalogues built with a halo occupation distribution (HOD) model show comparable agreement across a broad range of cosmological and HOD parameters. Validation against full $N$-body simulations via simulation-based inference using galaxy power spectrum multipoles, bispectrum and wavelet scattering transform suggests that our model yields unbiased cosmological parameter constraints, with training and testing restricted to narrower ranges of $Ω_\\mathrm{m}$ and $σ_8$ when wavelet coefficients are included. The framework supports parallel generation across multiple GPUs and application to larger volumes. Once trained, halo catalogue generation takes 5 min on one GPU for a $(1\\,h^{-1}\\,\\mathrm{Gpc})^3$ volume and scales to $(3\\,h^{-1}\\,\\mathrm{Gpc})^3$ at a cost of 2.5 GPU-hours, compared with 5,000 and 150,000 CPU core-hours for the corresponding $N$-body simulations. Analysis of learned embeddings and attention patterns provides insight into how the model represents halo properties and learns the correlations among them and their dependence on the surrounding matter field.",
+  "authors": [
+   "Yao Zhang",
+   "Shivam Pandey",
+   "Matthew Ho",
+   "Francisco Villaescusa-Navarro",
+   "Benjamin D. Wandelt"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "astro-ph.IM"
+  ],
+  "comment": "15 pages, 16 figures, 1 table. Submitted to MNRAS. Comments are welcome",
+  "first_author": "Yao Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.27752",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-17",
+  "tags": [
+   "dark-matter"
+  ],
+  "title": "A fast and accurate generator of high-resolution halo catalogues across cosmologies",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.27896": {
+  "abstract": "Building a universal physical foundation model across fluid dynamics, solid mechanics, materials science, wave propagation, granular flow, and plasma physics remains difficult: physical inputs span heterogeneous spatial representations, dynamics couple multiscale interactions, and strict accuracy constraints compete with throughput. We present NOMUS-preview, a universal physical computation framework that combines a neural physics core with a multi-path numerical collaboration engine. The neural core has approximately 3B parameters with a hidden dimension of 2,048 across 24 hybrid layers. Six heterogeneous encoders map distinct input modalities into a unified physical latent space while preserving geometry and topology; four parallel branches (multiscale neural operators, spatial attention, selective temporal state space models, and physics coupling) advance the latent dynamics, followed by multiscale decoders, physics consistency modules, and residual and uncertainty heads. A two-stage physics-aware router schedules four computation paths, namely parameterized response reuse, direct neural inference, residual-driven local numerical refinement, and standalone numerical solving, supported by adaptive time integration and a multi-stream mixed-precision GPU runtime for full FP64 host delivery. We evaluate NOMUS-preview on a single consumer GPU across 11 benchmark families and 98 measured operating points. Under tight error control or improved accuracy relative to official baselines, NOMUS-preview achieves multi-fold to order-of-magnitude end-to-end speedups for forward simulation, sub-micrometer error convergence with complete decision agreement in inverse design, and matched DFT accuracy against strict independent references. Same-device measurements and cross-device references are reported under strictly separated protocols.",
+  "authors": [
+   "E. W.",
+   "Yi Tan",
+   "Mingzhi Ye",
+   "Yanhui Chen",
+   "Elsie Dai",
+   "Tongxu Lin",
+   "Shaobin Ling",
+   "Zhaorong Dai",
+   "Weijian Liu",
+   "Langqi Zhao",
+   "Wenyuan Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Technical report. 22 pages, 7 figures. 98 benchmark operating points across 11 physical simulation families",
+  "first_author": "E. W.",
+  "pdf_url": "http://arxiv.org/pdf/2612.27896",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "neural-operators",
+   "plasma-physics"
+  ],
+  "title": "NOMUS-preview, A Neural Operator Model for Universal Simulation",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.27966": {
+  "abstract": "To estimate the black hole (BH) spin and the inclination angle from images, we construct a neural network based on the E(2)-Equivariant Steerable Convolutional Neural Network (CNN) architecture. We generate approximately $10^4$ images using a semi-analytic model, and we train the network. As a result, for the validation data, we successfully developed a neural network capable of recovering the BH spin and the inclination angle. Specifically, the standard deviations of the prediction errors between the true and predicted values are approximately $0.03$ for the dimensionless spin parameter and $1.62^\\circ$ for the inclination angle, respectively. In addition, our analysis of the thin ring-like images suggests that the direct emission from the accretion disk is important to estimate the inclination angle, and the higher-order emission is important for predicting the spin parameter. We further assume the Black Hole Explorer observations and investigate the performance for the blurred images. In this case, it is found that the BH spin and inclination angle of rapidly spinning BHs whose dimensionless spin parameter is greater than $0.5$ can be recovered with particularly high accuracy. The standard deviation of the prediction error between the true and predicted values of the dimensionless spin parameter is approximately $0.03$ for the blurred images. Finally, we also investigate the performance for the images of accretion disks with a finite scale height. We find that the prediction errors between the true and estimated values are $\\lesssim 0.4$ for the dimensionless spin parameter, and $\\lesssim 20^\\circ$ for the inclination angle. Our results demonstrate the feasibility of independently estimating the BH spin and inclination angle from images obtained by high-resolution observations, such as those expected from the Black Hole Explorer.",
+  "authors": [
+   "Mikiya M. Takahashi",
+   "Yuta Asahina",
+   "Ken Ohsuga",
+   "Rohta Takahashi",
+   "Masayuki Umemura",
+   "Takumi Ogawa"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.GA",
+   "astro-ph.IM"
+  ],
+  "comment": "14 pages, 11 figures, submitted to PASP BHEX Focus Issue",
+  "first_author": "Mikiya M. Takahashi",
+  "pdf_url": "http://arxiv.org/pdf/2612.27966",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "E(2)-Equivariant Steerable Convolutional Neural Network for Black Hole Spin and Inclination Angle Prediction",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28291": {
+  "abstract": "Identification of Main Belt asteroid families is challenged by the increasing volume and diversity of available data that traditional clustering algorithms such as the Hierarchical Clustering Method (HCM) are not optimised to exploit. We introduce a set of Multi-Layer Perceptron Artificial Neural networks (ANNs) as alternatives to the HCM in tackling the asteroid classification problem. We compile a unified set of orbital and non-orbital information to train our ANNs. We further introduce measures such as repeated independent network realisations aggregated by plurality voting aimed at promoting algorithmic stability. The trained ANNs are then applied to a set of seven low-albedo asteroid families with semi-major axes $2.1<a<2.5$ au. ANNs trained on orbital data alone fail to recover most or all labelled (i.e. core) family asteroids. When training is augmented by at least one physical/compositional feature set, ANNs recover >85% of core family asteroids for all but one family, underlining the importance of non-orbital data in the asteroid classification problem. ANNs additionally identify numerous \"halo\" candidate asteroids, amounting to 5-50% of family core size. Albedos and taxa of these halo candidates are consistently more similar to those of family core asteroids and differ from those of collocated background asteroids. Using albedo data in ANN training maximises Recall for families with >100 members, while smaller families benefit the most from colour information. Artificial Neural Networks capable of recognising asteroid families can successfully expand the family catalogues obtained by Hierarchical Clustering with candidate members. Future ANN-enabled searches for family halos will benefit from observational surveys that extend our knowledge of asteroid physical features.",
+  "authors": [
+   "Andrew Marshall-Lee",
+   "Alexander Sivitilli",
+   "Apostolos Christou",
+   "Alice Humpage"
+  ],
+  "categories": [
+   "astro-ph.EP",
+   "astro-ph.IM"
+  ],
+  "comment": "23 pages, 13 figures, 8 tables. Submitted to A&A",
+  "first_author": "Andrew Marshall-Lee",
+  "pdf_url": "http://arxiv.org/pdf/2612.28291",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "Building Artificial Neural Networks to determine family membership of dark inner Main Belt families",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28769": {
+  "abstract": "This work investigates the influence of 3D geometry on centrifugal-compressor performance and develops a data-driven 3D geometry definition applicable across a broad mean-line design space. Seven mean-line geometries were selected and, for each, approximately 100 3D geometries were generated by varying the meridional contours, blade-angle distributions, leading-edge position, and compressor axial length. Their performance, in terms of operating mass-flow range and peak total-to-total isentropic efficiency, was evaluated using 3D RANS simulations. The resulting data were used to derive a Data-Driven Mean-Line-Based 3D Geometry Definition (DMB). The DMB definition was first assessed against the training datasets and subsequently validated against the Aungier reference definition on 82 previously unseen mean-line geometries (overall, 11601 CFD simulations were performed throughout the study). The DMB definition generally achieves larger mass-flow ranges and higher peak efficiencies. The increase in mass-flow range is primarily attributed to higher choke mass flows. A loss breakdown analysis provides insight into the improved efficiency, revealing lower aerodynamic losses in both the wall and core regions of the flow domain. The DMB definition favors low-curvature meridional contours and blade-angle distributions predominantly below the corresponding linear distributions. The proposed definition provides a consistent procedure for constructing performant 3D geometries from prescribed mean-line designs and can support the generation of CFD datasets for the development and calibration of centrifugal compressor mean-line models.",
+  "authors": [
+   "Issam Soukhmane",
+   "Jürg Schiffmann"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Issam Soukhmane",
+  "pdf_url": "http://arxiv.org/pdf/2612.28769",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-17",
+  "tags": [
+   "cfd",
+   "rans"
+  ],
+  "title": "A Data-Driven 3D Geometry Definition for Centrifugal Compressors Applicable Across a Broad Mean-Line Design Space",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28780": {
+  "abstract": "Parameter estimation and model comparison underpin many of the results in gravitational wave (GW) astronomy. As sensitivity improves, new detectors promise to come online, and catalogues grow, these techniques are pushed to their limits. Classical stochastic sampling methods remain a standard tool for this task, but are commonly thought of as computationally expensive. On the other hand, amortised simulation-based inference methods have set a definitive benchmark of seconds per event. In this work, we show that combining algorithmic development, hardware optimisation, and an adaptive inference pipeline finally brings full fidelity, flexible GW inference with classical sampling back in line with this machine learning frontier.",
+  "authors": [
+   "James Alvey",
+   "Lawrence Berry",
+   "Chiara Cecchini",
+   "Robin Chan",
+   "Iman Faisal",
+   "Will Handley",
+   "Toby Lovick",
+   "Harsh Narola",
+   "Thomas C. K. Ng",
+   "Mauro Pieroni",
+   "Metha Prathaban",
+   "Nikhil Sarin",
+   "Farah Wallauer",
+   "Isaac C. F. Wong",
+   "Thibeau Wouters",
+   "David Yallup"
+  ],
+  "categories": [
+   "gr-qc",
+   "astro-ph.HE",
+   "astro-ph.IM"
+  ],
+  "comment": "8 pages, 3 figures. Code available at https://github.com/speed-limits/gw-speed-limit. Data available at https://huggingface.co/speed-limits/datasets",
+  "first_author": "James Alvey",
+  "pdf_url": "http://arxiv.org/pdf/2612.28780",
+  "primary_category": "gr-qc",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "What's the speed limit for classical gravitational wave inference?",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.29401": {
+  "abstract": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering. Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required precision and accuracy, but these often render the likelihood intractable. We therefore develop a catalogue-level simulation-based inference framework. We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift, and pass them through the survey mask. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number density, measured exactly as on the catalogue data. We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 < z < 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks. The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite galaxies are hosted, which the angular clustering and number density alone barely constrain. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method. The framework can be applied directly to the deep fields of Euclid and LSST.",
+  "authors": [
+   "Tariq Yasin",
+   "Matt J. Jarvis",
+   "Natalia Stylianou"
+  ],
+  "categories": [
+   "astro-ph.CO",
+   "astro-ph.GA"
+  ],
+  "comment": "18 pages, 11 figures",
+  "first_author": "Tariq Yasin",
+  "pdf_url": "http://arxiv.org/pdf/2612.29401",
+  "primary_category": "astro-ph.CO",
+  "published": "2026-12-17",
+  "tags": [
+   "cosmology"
+  ],
+  "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
+  "topics": [
+   "Astrophysics & Cosmology"
+  ],
+  "updated": "2026-12-17"
  }
 }

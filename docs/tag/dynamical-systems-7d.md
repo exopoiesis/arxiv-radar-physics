@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dynamical-systems — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,11 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19956.html">Trajectory-Consistent Dropout for Uncertainty Decomposition in Hamiltonian Neural Networks</a></div><div class="paper-tags"><a href="hamiltonian-neural-networks-7d.html">hamiltonian-neural-networks</a></div></td>
 <td>Yuki Tachibana et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19956">2612.19956</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18719.html">Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior</a></div></td>
-<td>Daniel Waxman et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18719">2612.18719</a></td>
 </tr>
 </tbody></table>

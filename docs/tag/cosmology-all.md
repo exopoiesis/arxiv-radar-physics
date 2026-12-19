@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>cosmology — all</h1>
-  <span class="paper-count">357 papers</span>
+  <span class="paper-count">359 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <a href="cosmology-30d.html">30d</a> <a href="cosmology-90d.html">90d</a> <a href="cosmology-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27730.html">Simulation-Based Inference for Line Intensity Mapping: From Summary Statistics to Field-Level Analysis</a></div><div class="paper-tags"><a href="galaxy-formation-all.html">galaxy-formation</a></div></td>
+<td>Anirban Roy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27730">2612.27730</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29401.html">Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys</a></div></td>
+<td>Tariq Yasin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29401">2612.29401</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20407.html">Gas concentration reduces scatter in Sunyaev-Zel&#x27;dovich and gas-mass proxies for galaxy cluster masses in MillenniumTNG</a></div><div class="paper-tags"><a href="symbolic-regression-all.html">symbolic-regression</a></div></td>

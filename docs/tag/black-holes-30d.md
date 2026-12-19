@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26755.html">LISA time-frequency response for extreme-mass ratio inspirals</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a></div></td>
+<td>Saptarshi Ghosh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26755">2612.26755</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19004.html">Support for structure near $20\,M_\odot$ and $60\,M_\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses</a></div></td>
 <td>Sofia Alvarez-Lopez et al.</td>
@@ -50,11 +56,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28145.html">Observational Aspects of Black Holes in Square-Root Electrodynamic Backgrounds</a></div></td>
 <td>Maryem Jemri</td>
 <td><a href="http://arxiv.org/abs/2611.28145">2611.28145</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24666.html">Deep learning spacetime from entanglement dynamics</a></div></td>
-<td>Hyun-Sik Jeong et al.</td>
-<td><a href="http://arxiv.org/abs/2611.24666">2611.24666</a></td>
 </tr>
 </tbody></table>

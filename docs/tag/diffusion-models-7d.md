@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>diffusion-models — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,17 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20643.html">TanPPO: 4-Bit Reinforcement Learning for Diffusion Models</a></div></td>
 <td>Darius O. Simon et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20643">2612.20643</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17974.html">A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting</a></div><div class="paper-tags"><a href="weather-forecasting-7d.html">weather-forecasting</a></div></td>
-<td>Jiawei Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17974">2612.17974</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18757.html">A diffusion model based on quantum-channel corruption: Application to oral cancer images</a></div></td>
-<td>Ada Nuévalos-Gadea et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18757">2612.18757</a></td>
 </tr>
 </tbody></table>

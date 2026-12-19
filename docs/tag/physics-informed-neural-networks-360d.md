@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 360d</h1>
-  <span class="paper-count">605 papers</span>
+  <span class="paper-count">603 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <a href="physics-informed-neural-networks-30d.html">30d</a> <a href="physics-informed-neural-networks-90d.html">90d</a> <strong>360d</strong> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3632,17 +3632,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.10884.html">Learning from Imperfect Data: Robust Inference of Dynamic Systems using Simulation-based Generative Model</a></div></td>
 <td>Hyunwoo Cho et al.</td>
 <td><a href="http://arxiv.org/abs/2507.10884">2507.10884</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.01122.html">Fine-tuning physics-informed neural networks for cavity flows using coordinate transformation</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Ryuta Takao et al.</td>
-<td><a href="http://arxiv.org/abs/2508.01122">2508.01122</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.15852.html">Boundary-Informed Method of Lines for Physics Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
-<td>Maximilian Cederholm et al.</td>
-<td><a href="http://arxiv.org/abs/2510.15852">2510.15852</a></td>
 </tr>
 </tbody></table>

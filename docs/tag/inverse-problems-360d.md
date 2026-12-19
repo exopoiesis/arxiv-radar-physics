@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>inverse-problems — 360d</h1>
-  <span class="paper-count">405 papers</span>
+  <span class="paper-count">403 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <strong>360d</strong> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2432,17 +2432,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21259.html">Green&#x27;s Function and Solution Representation for a Boundary Value Problem Involving the Prabhakar Fractional Derivative</a></div></td>
 <td>Erkinjon Karimov et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21259">2512.21259</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.01122.html">Fine-tuning physics-informed neural networks for cavity flows using coordinate transformation</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Ryuta Takao et al.</td>
-<td><a href="http://arxiv.org/abs/2508.01122">2508.01122</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20268.html">DeepONet-accelerated Bayesian inversion for moving boundary problems</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Marco A. Iglesias et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20268">2512.20268</a></td>
 </tr>
 </tbody></table>

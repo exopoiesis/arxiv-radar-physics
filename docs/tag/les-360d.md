@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>les — 360d</h1>
-  <span class="paper-count">44 papers</span>
+  <span class="paper-count">45 papers</span>
   <nav class="window-nav"><a href="les-7d.html">7d</a> <a href="les-30d.html">30d</a> <a href="les-90d.html">90d</a> <strong>360d</strong> <a href="les-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27198.html">Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity</a></div></td>
+<td>Tom Hickling et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27198">2612.27198</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17851.html">A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>

@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27124.html">Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
+<td>Joseph David Quinn-Vitabile et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27124">2612.27124</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a></div></td>
 <td>Jia-Nan Lu et al.</td>
@@ -470,11 +476,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03397.html">PIVONet: A Physically-Informed Variational Neuro ODE Model for Efficient Advection-Diffusion Fluid Simulation</a></div></td>
 <td>Hei Shing Cheung et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03397">2601.03397</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12155.html">AGN X-ray Reflection Spectroscopy with ML MYTORUS:Neural Posterior Estimation with Training on Observation-Driven Parameter Grids</a></div></td>
-<td>Ingrid Vanessa Daza-Perilla et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12155">2512.12155</a></td>
 </tr>
 </tbody></table>

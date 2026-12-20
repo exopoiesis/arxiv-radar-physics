@@ -17,6 +17,12 @@ current_window: 90d
 <tbody>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27738.html">SOLAR: Neural Operator Training with Solver Online Labeling and Replay</a></div></td>
+<td>Átila Ambrósio Luna et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27738">2612.27738</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="plasma-physics-90d.html">plasma-physics</a></div></td>
 <td>E. W. et al.</td>
 <td><a href="http://arxiv.org/abs/2612.27896">2612.27896</a></td>
@@ -752,11 +758,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24947.html">Learning Physics from an Imperfect Ancestor</a></div><div class="paper-tags"><a href="partial-differential-equations-90d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
 <td>S. Mohammad Mousavi et al.</td>
 <td><a href="http://arxiv.org/abs/2609.24947">2609.24947</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23529.html">Predicting Out-of-Distribution Generalization of Neural Operators via Observable Spectral Error Decomposition</a></div><div class="paper-tags"><a href="operator-learning-90d.html">operator-learning</a> · <a href="partial-differential-equations-90d.html">partial-differential-equations</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
-<td>Hang-Cheng Dong et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23529">2609.23529</a></td>
 </tr>
 </tbody></table>

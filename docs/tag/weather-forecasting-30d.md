@@ -16,6 +16,18 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28822.html">ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting</a></div></td>
+<td>Yifei Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28822">2612.28822</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29175.html">Combining vine copulas and machine learning for postprocessing of temperature forecasts</a></div></td>
+<td>Ioannis Konstantinos Seisopoulos et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29175">2612.29175</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17974.html">A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting</a></div><div class="paper-tags"><a href="diffusion-models-30d.html">diffusion-models</a></div></td>
 <td>Jiawei Guo et al.</td>
@@ -50,17 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31564.html">Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments</a></div></td>
 <td>Yiding Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2611.31564">2611.31564</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25570.html">Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens</a></div></td>
-<td>Jinhan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25570">2611.25570</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25848.html">Interpretable Prototype-Conditioned Adaptation for Weather Forecasting</a></div></td>
-<td>Zhixuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25848">2611.25848</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27907.html">Don&#x27;t Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs</a></div></td>
+<td>Dai Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27907">2612.27907</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26512.html">Data-driven approximation of the Koopman superoperator for infinite-dimensional systems</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a> · <a href="koopman-operator-90d.html">koopman-operator</a></div></td>
+<td>Eirini Ioannou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26512">2612.26512</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22806.html">Operator Language Model: a world model of PDEs with the precision of numerical solvers</a></div></td>
 <td>Juan Diego Toscano et al.</td>
@@ -764,17 +776,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.25431.html">Data-Driven Control in Infinite-Dimensional Spaces: Fundamental Lemma and Applications</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a></div></td>
 <td>Daniel López-Montero</td>
 <td><a href="http://arxiv.org/abs/2609.25431">2609.25431</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23299.html">Sparsely connected neural network representation of Lagrange finite element function</a></div></td>
-<td>Jiaxiong Hao et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23299">2609.23299</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23529.html">Predicting Out-of-Distribution Generalization of Neural Operators via Observable Spectral Error Decomposition</a></div><div class="paper-tags"><a href="neural-operators-90d.html">neural-operators</a> · <a href="operator-learning-90d.html">operator-learning</a> · <a href="scientific-machine-learning-90d.html">scientific-machine-learning</a></div></td>
-<td>Hang-Cheng Dong et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23529">2609.23529</a></td>
 </tr>
 </tbody></table>

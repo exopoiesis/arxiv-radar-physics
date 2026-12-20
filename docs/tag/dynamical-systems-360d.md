@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">631 papers</span>
+  <span class="paper-count">633 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,30 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26031.html">Raster or Random? Let the Data Decide</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a></div></td>
 <td>Lianghe Shi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.26031">2612.26031</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26512.html">Data-driven approximation of the Koopman superoperator for infinite-dimensional systems</a></div><div class="paper-tags"><a href="koopman-operator-360d.html">koopman-operator</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
+<td>Eirini Ioannou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26512">2612.26512</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26736.html">Learning to forecast time series independently of the observer</a></div></td>
+<td>Divyansh Gupta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26736">2612.26736</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27407.html">Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems</a></div><div class="paper-tags"><a href="koopman-operator-360d.html">koopman-operator</a></div></td>
+<td>Himanshu Singh</td>
+<td><a href="http://arxiv.org/abs/2612.27407">2612.27407</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27561.html">Forecasting of dynamical systems with random feature maps: on numerical solvers, sampling methods and activation functions</a></div></td>
+<td>Don Cheung et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27561">2612.27561</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-15</td>
@@ -3788,17 +3812,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.16587.html">HopCast: Calibration of Autoregressive Dynamics Models</a></div></td>
 <td>Muhammad Bilal Shahid et al.</td>
 <td><a href="http://arxiv.org/abs/2501.16587">2501.16587</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21081.html">Dyna-Style Reinforcement Learning Modeling and Control of Non-linear Dynamics</a></div></td>
-<td>Karim Abdelsalam et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21081">2512.21081</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21113.html">A Mechanistic Analysis of Transformers for Dynamical Systems</a></div></td>
-<td>Gregory Duthé et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21113">2512.21113</a></td>
 </tr>
 </tbody></table>

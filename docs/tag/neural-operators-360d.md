@@ -17,6 +17,12 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27738.html">SOLAR: Neural Operator Training with Solver Online Labeling and Replay</a></div></td>
+<td>Átila Ambrósio Luna et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27738">2612.27738</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="plasma-physics-360d.html">plasma-physics</a></div></td>
 <td>E. W. et al.</td>
 <td><a href="http://arxiv.org/abs/2612.27896">2612.27896</a></td>
@@ -2714,11 +2720,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.02227.html">PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Xinquan Huang et al.</td>
 <td><a href="http://arxiv.org/abs/2507.02227">2507.02227</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21319.html">Variationally correct operator learning: Reduced basis neural operator with a posteriori error estimation</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Yuan Qiu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21319">2512.21319</a></td>
 </tr>
 </tbody></table>

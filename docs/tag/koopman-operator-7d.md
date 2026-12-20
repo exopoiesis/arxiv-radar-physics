@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>koopman-operator — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="koopman-operator-30d.html">30d</a> <a href="koopman-operator-90d.html">90d</a> <a href="koopman-operator-360d.html">360d</a> <a href="koopman-operator-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26512.html">Data-driven approximation of the Koopman superoperator for infinite-dimensional systems</a></div><div class="paper-tags"><a href="dynamical-systems-7d.html">dynamical-systems</a> · <a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
+<td>Eirini Ioannou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26512">2612.26512</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27407.html">Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems</a></div><div class="paper-tags"><a href="dynamical-systems-7d.html">dynamical-systems</a></div></td>
+<td>Himanshu Singh</td>
+<td><a href="http://arxiv.org/abs/2612.27407">2612.27407</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23590.html">Koopman Operator, Koopman Spectrum, and Their Learning on Reproducing Kernel Banach Spaces</a></div></td>

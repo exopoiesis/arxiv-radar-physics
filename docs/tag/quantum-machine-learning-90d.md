@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 90d</h1>
-  <span class="paper-count">87 papers</span>
+  <span class="paper-count">88 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <strong>90d</strong> <a href="quantum-machine-learning-360d.html">360d</a> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27779.html">Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement</a></div></td>
+<td>Tailong Xiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27779">2612.27779</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29116.html">Photonic cluster states across time and frequency</a></div></td>
+<td>Émilie Gillet et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29116">2612.29116</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25597.html">Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings</a></div></td>
@@ -530,11 +542,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24666.html">Experimental evidence of generalization in quantum machine learning in small-data regime</a></div><div class="paper-tags"><a href="inductive-bias-90d.html">inductive-bias</a></div></td>
 <td>Leena Anthony et al.</td>
 <td><a href="http://arxiv.org/abs/2609.24666">2609.24666</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23476.html">Comparative Study of Quantum and Classical Machine Learning Models in Binary Classification</a></div><div class="paper-tags"><a href="qml-90d.html">qml</a></div></td>
-<td>Anand Kumar Mishra et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23476">2609.23476</a></td>
 </tr>
 </tbody></table>

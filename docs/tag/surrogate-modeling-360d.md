@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28041.html">Don&#x27;t Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
+<td>Yuxin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28041">2612.28041</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18088.html">Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries</a></div><div class="paper-tags"><a href="ligo-360d.html">ligo</a></div></td>
 <td>Adhrit Ravichandran et al.</td>
@@ -956,11 +962,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03283.html">Physics-Based Decline Curve Analysis and Machine Learning for Temperature Forecasting in Enhanced Geothermal Systems: Utah FORGE</a></div></td>
 <td>Mina S. Khalaf</td>
 <td><a href="http://arxiv.org/abs/2601.03283">2601.03283</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20399.html">GeoTransolver: Learning Physics on Irregular Domains Using Multi-scale Geometry Aware Physics Attention Transformer</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a></div></td>
-<td>Corey Adams et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20399">2512.20399</a></td>
 </tr>
 </tbody></table>

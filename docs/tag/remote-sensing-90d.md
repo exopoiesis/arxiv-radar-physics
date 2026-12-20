@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>remote-sensing — 90d</h1>
-  <span class="paper-count">75 papers</span>
+  <span class="paper-count">78 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <strong>90d</strong> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27968.html">Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution</a></div></td>
+<td>Yunan Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27968">2612.27968</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28273.html">IIT Patna at &quot;ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026&quot;</a></div></td>
+<td>Soumyajyoti Mohanta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28273">2612.28273</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28858.html">Towards a Universal Optical Foundation Model for Earth Observation</a></div></td>
+<td>Xuyang Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28858">2612.28858</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26200.html">Level-Aware Consistent Multilevel Map Translation From Satellite Imagery</a></div></td>
+<td>Ying Fu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26200">2612.26200</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24630.html">Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization</a></div></td>
@@ -458,11 +482,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.24394.html">Climate Variability Modulates the Impact of Price Spikes on Food Insecurity</a></div></td>
 <td>Jordi Cerdà-Bautista et al.</td>
 <td><a href="http://arxiv.org/abs/2609.24394">2609.24394</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23805.html">Decision-Centered Evaluation of Machine Learning Poverty Maps Using Mobile Phone and Satellite Data</a></div></td>
-<td>Chanuka Algama et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23805">2609.23805</a></td>
 </tr>
 </tbody></table>

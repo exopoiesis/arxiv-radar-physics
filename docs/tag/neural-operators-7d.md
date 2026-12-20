@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27738.html">SOLAR: Neural Operator Training with Solver Online Labeling and Replay</a></div></td>
+<td>Átila Ambrósio Luna et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27738">2612.27738</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="plasma-physics-7d.html">plasma-physics</a></div></td>
@@ -50,17 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23320.html">Online Automatic Preconditioning for Physics-Informed Training of Neural Operators</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
 <td>Chang He et al.</td>
 <td><a href="http://arxiv.org/abs/2612.23320">2612.23320</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19569.html">Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?</a></div></td>
-<td>Shuo Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19569">2612.19569</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20100.html">A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulation Using Chebyshev and B-Spline Bases</a></div></td>
-<td>Mohammad E. Heravifard et al.</td>
-<td><a href="http://arxiv.org/abs/2612.20100">2612.20100</a></td>
 </tr>
 </tbody></table>

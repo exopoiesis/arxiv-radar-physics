@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28812.html">Discovering internal states for multi-scale constitutive modelling of granular materials</a></div></td>
+<td>Yi Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28812">2612.28812</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25370.html">Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics</a></div></td>
 <td>Chinmay Ambasht et al.</td>
@@ -104,11 +110,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35018.html">Design under Throughput Scale-Up: Equations that Transfer the Pressure-Conversion Front to Untested Flow Rates in a Reactive Tesla-Valve Micromixer</a></div><div class="paper-tags"><a href="cfd-30d.html">cfd</a></div></td>
 <td>Patrick Souza Lima et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35018">2611.35018</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26528.html">Constitutive Kolmogorov-Arnold Networks in Finite Element Model Updating: Closed-Form Hyperelastic Strain Energies from Heterogeneous Experiments</a></div></td>
-<td>Kian P. Abdolazizi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26528">2611.26528</a></td>
 </tr>
 </tbody></table>

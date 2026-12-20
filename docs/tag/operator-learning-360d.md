@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>operator-learning — 360d</h1>
-  <span class="paper-count">274 papers</span>
+  <span class="paper-count">271 papers</span>
   <nav class="window-nav"><a href="operator-learning-7d.html">7d</a> <a href="operator-learning-30d.html">30d</a> <a href="operator-learning-90d.html">90d</a> <strong>360d</strong> <a href="operator-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1640,23 +1640,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23056.html">PI-MFM: Physics-informed multimodal foundation model for solving partial differential equations</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Min Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23056">2512.23056</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20399.html">GeoTransolver: Learning Physics on Irregular Domains Using Multi-scale Geometry Aware Physics Attention Transformer</a></div><div class="paper-tags"><a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
-<td>Corey Adams et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20399">2512.20399</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20956.html">Solving Functional PDEs with Gaussian Processes and Applications to Functional Renormalization Group Equations</a></div></td>
-<td>Xianjin Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20956">2512.20956</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21319.html">Variationally correct operator learning: Reduced basis neural operator with a posteriori error estimation</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a></div></td>
-<td>Yuan Qiu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21319">2512.21319</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>scientific-discovery — 7d</h1>
-  <span class="paper-count">3 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <a href="scientific-discovery-360d.html">360d</a> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28288.html">Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data</a></div></td>
+<td>Hadi Tavassol et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28288">2612.28288</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27063.html">Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory</a></div></td>
@@ -28,9 +34,15 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.24319">2612.24319</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19752.html">ChemVerse: Benchmarking Scientific Discovery within Random Worlds</a></div></td>
-<td>Zhiyuan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19752">2612.19752</a></td>
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25628.html">FEAL: The First Exam for Agentic Laboratories</a></div></td>
+<td>Renxiong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25628">2612.25628</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25641.html">FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory</a></div></td>
+<td>Wissam Kontar</td>
+<td><a href="http://arxiv.org/abs/2612.25641">2612.25641</a></td>
 </tr>
 </tbody></table>

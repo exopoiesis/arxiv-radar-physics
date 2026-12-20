@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">391 papers</span>
+  <span class="paper-count">389 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2348,17 +2348,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22875.html">Hierarchical Test of Lorentz Invariance with Gamma-Ray Burst Spectral-Lag Measurements</a></div></td>
 <td>Shen-Shi Du et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22875">2512.22875</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.03831.html">Optimizing Bayesian model selection for equation of state of cold neutron stars</a></div></td>
-<td>Rahul Kashyap et al.</td>
-<td><a href="http://arxiv.org/abs/2502.03831">2502.03831</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20919.html">AI-Accelerated Qubit Readout at the Single-Photon Level for Scalable Atomic Quantum Processors</a></div></td>
-<td>Yaoting Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20919">2512.20919</a></td>
 </tr>
 </tbody></table>

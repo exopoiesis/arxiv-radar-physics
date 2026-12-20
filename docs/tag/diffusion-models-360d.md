@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">521 papers</span>
+  <span class="paper-count">522 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,28 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28196.html">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a></div></td>
+<td>Haokai Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28196">2612.28196</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26027.html">Phase Transitions Controlled by Data Correlation and Dimensionality in Diffusion Models</a></div></td>
+<td>Mun Dae Kim</td>
+<td><a href="http://arxiv.org/abs/2612.26027">2612.26027</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26031.html">Raster or Random? Let the Data Decide</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
 <td>Lianghe Shi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.26031">2612.26031</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26047.html">Chain-of-World: Video Editing Where the World Follows the Laws of Physics</a></div></td>
+<td>Zikang Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26047">2612.26047</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-13</td>
@@ -3128,17 +3146,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22272.html">Human-Aligned Generative Perception: Bridging Psychophysics and Generative Models</a></div></td>
 <td>Antara Titikhsha et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22272">2512.22272</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.20268.html">Turing instability and 2-D pattern formation in reaction-diffusion systems derived from kinetic theory</a></div></td>
-<td>Stefano Boccelli et al.</td>
-<td><a href="http://arxiv.org/abs/2509.20268">2509.20268</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21144.html">Encrypted Traffic Detection in Resource Constrained IoT Networks: A Diffusion Model and LLM Integrated Framework</a></div></td>
-<td>Hongjuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21144">2512.21144</a></td>
 </tr>
 </tbody></table>

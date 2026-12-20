@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27124.html">Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows</a></div><div class="paper-tags"><a href="gravitational-waves-30d.html">gravitational-waves</a></div></td>
+<td>Joseph David Quinn-Vitabile et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27124">2612.27124</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="diffusion-models-30d.html">diffusion-models</a></div></td>
 <td>Jia-Nan Lu et al.</td>
@@ -50,11 +56,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27362.html">NormFlowSDE: Normalizing Flows for Amortized Bayesian State Estimation</a></div><div class="paper-tags"><a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
 <td>Yi Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.27362">2611.27362</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26187.html">Invertible Transport Between Sample-Only Distributions via Projected Characteristic Functions</a></div></td>
-<td>Juan Gutiérrez et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26187">2611.26187</a></td>
 </tr>
 </tbody></table>

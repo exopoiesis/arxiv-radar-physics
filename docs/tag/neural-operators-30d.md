@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>neural-operators — 30d</h1>
-  <span class="paper-count">35 papers</span>
+  <span class="paper-count">34 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <strong>30d</strong> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -218,11 +218,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28963.html">Learning Land-Surface Hydrology World Model from Satellite Observations</a></div></td>
 <td>Suya Li et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28963">2611.28963</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28267.html">Failure Modes and Data-Efficient Remedies for Transformer-Based Prediction of Viscoplastic Flows</a></div><div class="paper-tags"><a href="surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Maedeh Saberi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28267">2611.28267</a></td>
 </tr>
 </tbody></table>

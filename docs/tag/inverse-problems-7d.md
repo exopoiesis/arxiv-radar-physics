@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>inverse-problems — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <a href="inverse-problems-360d.html">360d</a> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25626.html">Realigning Generative Priors for Mismatched Inverse Problems</a></div></td>
 <td>Timofey Efimov et al.</td>
 <td><a href="http://arxiv.org/abs/2612.25626">2612.25626</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21223.html">VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Jaeseung Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21223">2612.21223</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>schr-dinger-equation — 360d</h1>
-  <span class="paper-count">56 papers</span>
+  <span class="paper-count">55 papers</span>
   <nav class="window-nav"><a href="schr-dinger-equation-7d.html">7d</a> <a href="schr-dinger-equation-30d.html">30d</a> <a href="schr-dinger-equation-90d.html">90d</a> <strong>360d</strong> <a href="schr-dinger-equation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -344,11 +344,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21814.html">Stability for the inverse random potential scattering problem</a></div></td>
 <td>Tianjiao Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21814">2512.21814</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.00459.html">Stochastic Representation of Time-Evolving Neural Network-based Wavefunctions</a></div></td>
-<td>Bizi Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2510.00459">2510.00459</a></td>
 </tr>
 </tbody></table>

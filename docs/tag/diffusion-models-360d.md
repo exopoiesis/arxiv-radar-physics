@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">522 papers</span>
+  <span class="paper-count">520 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3134,17 +3134,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22096.html">Yume-1.5: A Text-Controlled Interactive World Generation Model</a></div></td>
 <td>Xiaofeng Mao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22096">2512.22096</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21475.html">Physics-informed Diffusion Models for Multi-scale Prediction of Reference Signal Received Power in Wireless Networks</a></div></td>
-<td>Xiaoqian Qi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21475">2512.21475</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22272.html">Human-Aligned Generative Perception: Bridging Psychophysics and Generative Models</a></div></td>
-<td>Antara Titikhsha et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22272">2512.22272</a></td>
 </tr>
 </tbody></table>

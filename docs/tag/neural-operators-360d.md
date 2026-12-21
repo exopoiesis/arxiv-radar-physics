@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>neural-operators — 360d</h1>
-  <span class="paper-count">451 papers</span>
+  <span class="paper-count">449 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <strong>360d</strong> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2708,17 +2708,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22483.html">Scalpel-SAM: A Semi-Supervised Paradigm for Adapting SAM to Infrared Small Object Detection</a></div></td>
 <td>Zihan Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22483">2512.22483</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.04898.html">Uncertainty quantification and stability of neural operators for prediction of three-dimensional turbulence</a></div><div class="paper-tags"><a href="les-360d.html">les</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a> · <a href="sciml-360d.html">sciml</a> · <a href="turbulence-modeling-360d.html">turbulence-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Xintong Zou et al.</td>
-<td><a href="http://arxiv.org/abs/2506.04898">2506.04898</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.02227.html">PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Xinquan Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2507.02227">2507.02227</a></td>
 </tr>
 </tbody></table>

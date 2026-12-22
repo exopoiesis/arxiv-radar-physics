@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26690.html">FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference</a></div></td>
 <td>Yuhao Peng</td>
 <td><a href="http://arxiv.org/abs/2612.26690">2612.26690</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21320.html">Quantifying parameter and predictive uncertainty with generalised profiling</a></div></td>
-<td>Matthew J Simpson et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21320">2612.21320</a></td>
 </tr>
 </tbody></table>

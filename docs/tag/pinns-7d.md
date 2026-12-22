@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>pinns — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <a href="pinns-360d.html">360d</a> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,23 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23560.html">Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab</a></div></td>
 <td>Jacob Whitehill et al.</td>
 <td><a href="http://arxiv.org/abs/2612.23560">2612.23560</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21452.html">Learning probability flows from physics for density estimation and generative sampling</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
-<td>Shuqi Cui et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21452">2612.21452</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21899.html">Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems</a></div><div class="paper-tags"><a href="condensed-matter-physics-7d.html">condensed-matter-physics</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="scientific-machine-learning-7d.html">scientific-machine-learning</a> · <a href="sciml-7d.html">sciml</a></div></td>
-<td>Fengjun Zhuo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21899">2612.21899</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22003.html">A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws</a></div><div class="paper-tags"><a href="magnetohydrodynamics-7d.html">magnetohydrodynamics</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
-<td>Jorge F. Urbán et al.</td>
-<td><a href="http://arxiv.org/abs/2612.22003">2612.22003</a></td>
 </tr>
 </tbody></table>

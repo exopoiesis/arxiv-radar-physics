@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 90d</h1>
-  <span class="paper-count">101 papers</span>
+  <span class="paper-count">98 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <strong>90d</strong> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -602,23 +602,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.31384.html">Multivariate conformal uncertainty propagation in multitask atomistic simulation: Successes and pitfalls</a></div></td>
 <td>Katharine Fisher et al.</td>
 <td><a href="http://arxiv.org/abs/2609.31384">2609.31384</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26454.html">Shallow-to-deep velocity model building via diffusion models-Part I: Method and Proof of concept</a></div></td>
-<td>Shijun Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26454">2609.26454</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26459.html">Fast Karhunen-Loève Expansions via FFT-Accelerated Toeplitz Operators</a></div></td>
-<td>Nils Wildt et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26459">2609.26459</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26653.html">Distributed Proximal Stein Variational Gradient Descent Algorithm for Large-scale Bayesian Inference in Traveltime Tomography</a></div><div class="paper-tags"><a href="inverse-problems-90d.html">inverse-problems</a></div></td>
-<td>Akshay Vishwakarma et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26653">2609.26653</a></td>
 </tr>
 </tbody></table>

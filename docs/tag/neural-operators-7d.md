@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,29 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26388.html">Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients</a></div><div class="paper-tags"><a href="navier-stokes-equations-7d.html">navier-stokes-equations</a></div></td>
 <td>Oliver Lundqvist et al.</td>
 <td><a href="http://arxiv.org/abs/2612.26388">2612.26388</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21635.html">The A4-Park Neural Operator with Geometry as an Input</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a></div></td>
-<td>Wenpu Du et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21635">2612.21635</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21686.html">Pencil-DEQ: Learning Equilibrium Equations for Neural Operators</a></div></td>
-<td>Yongseok Kwon et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21686">2612.21686</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22759.html">Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a></div></td>
-<td>Nicholas Daultry Ball et al.</td>
-<td><a href="http://arxiv.org/abs/2612.22759">2612.22759</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23320.html">Online Automatic Preconditioning for Physics-Informed Training of Neural Operators</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
-<td>Chang He et al.</td>
-<td><a href="http://arxiv.org/abs/2612.23320">2612.23320</a></td>
 </tr>
 </tbody></table>

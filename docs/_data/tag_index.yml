@@ -16,23 +16,23 @@
   total: 1038
   group: climate
 - name: neural-operators
-  count: 33
+  count: 32
   total: 718
   group: scientific-machine-learning
-- name: diffusion-models
-  count: 31
-  total: 1039
-  group: generative-models
 - name: dynamical-systems
   count: 30
   total: 1195
   group: dynamical-systems
+- name: diffusion-models
+  count: 29
+  total: 1039
+  group: generative-models
 - name: uncertainty-quantification
   count: 29
   total: 949
   group: generative-models
 - name: scientific-discovery
-  count: 24
+  count: 23
   total: 836
   group: generative-models
 - name: bayesian-inference
@@ -43,38 +43,34 @@
   count: 21
   total: 947
   group: quantum-physics
-- name: cosmology
-  count: 19
-  total: 359
-  group: astrophysics
 - name: inverse-problems
   count: 19
   total: 725
   group: generative-models
-- name: materials-discovery
-  count: 19
-  total: 431
-  group: materials-science
+- name: cosmology
+  count: 18
+  total: 359
+  group: astrophysics
 - name: dark-matter
   count: 18
   total: 388
   group: astrophysics
-- name: mlip
-  count: 16
-  total: 250
+- name: materials-discovery
+  count: 18
+  total: 431
   group: materials-science
 - name: symbolic-regression
   count: 16
   total: 345
   group: generative-models
-- name: deeponet
+- name: mlip
   count: 15
+  total: 250
+  group: materials-science
+- name: deeponet
+  count: 14
   total: 274
   group: scientific-machine-learning
-- name: electronic-structure
-  count: 13
-  total: 222
-  group: materials-science
 - name: operator-learning
   count: 13
   total: 453
@@ -83,6 +79,10 @@
   count: 12
   total: 376
   group: fluid-dynamics
+- name: electronic-structure
+  count: 12
+  total: 222
+  group: materials-science
 - name: inductive-bias
   count: 12
   total: 262
@@ -100,7 +100,7 @@
   total: 282
   group: climate
 - name: machine-learning-interatomic-potentials
-  count: 9
+  count: 8
   total: 258
   group: materials-science
 - name: phase-transitions
@@ -123,18 +123,10 @@
   count: 7
   total: 237
   group: astrophysics
-- name: dark-energy
-  count: 7
-  total: 210
-  group: astrophysics
 - name: koopman-operator
   count: 7
   total: 154
   group: dynamical-systems
-- name: particle-physics
-  count: 7
-  total: 194
-  group: particle
 - name: qml
   count: 7
   total: 344
@@ -155,9 +147,17 @@
   count: 6
   total: 159
   group: generative-models
+- name: particle-physics
+  count: 6
+  total: 194
+  group: particle
 - name: black-holes
   count: 5
   total: 171
+  group: astrophysics
+- name: dark-energy
+  count: 5
+  total: 210
   group: astrophysics
 - name: equation-discovery
   count: 5
@@ -195,10 +195,6 @@
   count: 4
   total: 104
   group: quantum-physics
-- name: detector-simulation
-  count: 3
-  total: 32
-  group: particle
 - name: force-fields
   count: 3
   total: 183
@@ -231,6 +227,10 @@
   count: 2
   total: 51
   group: astrophysics
+- name: detector-simulation
+  count: 2
+  total: 32
+  group: particle
 - name: fast-simulation
   count: 2
   total: 18

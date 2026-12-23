@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,29 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25808.html">Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators</a></div></td>
 <td>Mouad Bakhkhakh et al.</td>
 <td><a href="http://arxiv.org/abs/2612.25808">2612.25808</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23475.html">No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps</a></div></td>
-<td>Petra Kuhnert et al.</td>
-<td><a href="http://arxiv.org/abs/2612.23475">2612.23475</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23817.html">Multiple lattice approximation for elliptic PDEs with periodic random coefficients</a></div></td>
-<td>Mou Cai et al.</td>
-<td><a href="http://arxiv.org/abs/2612.23817">2612.23817</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24924.html">Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems</a></div><div class="paper-tags"><a href="cfd-7d.html">cfd</a> · <a href="computational-fluid-dynamics-7d.html">computational-fluid-dynamics</a></div></td>
-<td>Zikang Yao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.24924">2612.24924</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26690.html">FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference</a></div></td>
-<td>Yuhao Peng</td>
-<td><a href="http://arxiv.org/abs/2612.26690">2612.26690</a></td>
 </tr>
 </tbody></table>

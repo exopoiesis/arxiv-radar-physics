@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>neural-operators — 360d</h1>
-  <span class="paper-count">449 papers</span>
+  <span class="paper-count">448 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <strong>360d</strong> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2702,11 +2702,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23375.html">Diffusion priors enhanced velocity model building from time-lag images using a neural operator</a></div></td>
 <td>Xiao Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23375">2512.23375</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22483.html">Scalpel-SAM: A Semi-Supervised Paradigm for Adapting SAM to Infrared Small Object Detection</a></div></td>
-<td>Zihan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22483">2512.22483</a></td>
 </tr>
 </tbody></table>

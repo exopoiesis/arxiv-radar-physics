@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">446 papers</span>
+  <span class="paper-count">443 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2672,23 +2672,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00857.html">Harvesting AlphaEarth: Benchmarking the Geospatial Foundation Model for Agricultural Downstream Tasks</a></div></td>
 <td>Yuchi Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00857">2601.00857</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.10425.html">It&#x27;s Not the Target, It&#x27;s the Background: Rethinking Infrared Small Target Detection via Deep Patch-Free Low-Rank Representations</a></div></td>
-<td>Guoyi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2506.10425">2506.10425</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22822.html">KANO: Kolmogorov-Arnold Neural Operator for Image Super-Resolution</a></div></td>
-<td>Chenyu Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22822">2512.22822</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22949.html">Learning Where to Focus: Density-Driven Guidance for Detecting Dense Tiny Objects</a></div></td>
-<td>Zhicheng Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22949">2512.22949</a></td>
 </tr>
 </tbody></table>

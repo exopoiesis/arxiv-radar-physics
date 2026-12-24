@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>remote-sensing — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28858.html">Towards a Universal Optical Foundation Model for Earth Observation</a></div></td>
 <td>Xuyang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28858">2612.28858</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26200.html">Level-Aware Consistent Multilevel Map Translation From Satellite Imagery</a></div></td>
-<td>Ying Fu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26200">2612.26200</a></td>
 </tr>
 </tbody></table>

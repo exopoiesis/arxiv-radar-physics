@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>vqe — 360d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="vqe-7d.html">7d</a> <a href="vqe-30d.html">30d</a> <a href="vqe-90d.html">90d</a> <strong>360d</strong> <a href="vqe-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,17 +176,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.22677.html">A Quantum Framework for Protein Binding-Site Structure Prediction on Utility-Level Quantum Processors</a></div></td>
 <td>Yuqi Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2506.22677">2506.22677</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12581.html">Differentiable Energy-Based Regularization in GANs: A Simulator-Based Exploration of VQE-Inspired Auxiliary Losses</a></div></td>
-<td>David Strnadel</td>
-<td><a href="http://arxiv.org/abs/2512.12581">2512.12581</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23009.html">Symmetry-Preserving Variational Quantum Simulation of the Heisenberg Spin Chain on Noisy Quantum Hardware</a></div><div class="paper-tags"><a href="quantum-many-body-systems-360d.html">quantum-many-body-systems</a> · <a href="variational-quantum-algorithms-360d.html">variational-quantum-algorithms</a></div></td>
-<td>Rudraksh Sharma</td>
-<td><a href="http://arxiv.org/abs/2512.23009">2512.23009</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>scientific-discovery — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <a href="scientific-discovery-360d.html">360d</a> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28288.html">Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data</a></div></td>
 <td>Hadi Tavassol et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28288">2612.28288</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27063.html">Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory</a></div></td>
-<td>Jiajie Mei</td>
-<td><a href="http://arxiv.org/abs/2612.27063">2612.27063</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>qml — 30d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><a href="qml-7d.html">7d</a> <strong>30d</strong> <a href="qml-90d.html">90d</a> <a href="qml-360d.html">360d</a> <a href="qml-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,17 +44,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32314.html">Operationalizing Quantum Machine Learning for IoT Network Intrusion Detection</a></div><div class="paper-tags"><a href="quantum-machine-learning-30d.html">quantum-machine-learning</a></div></td>
 <td>Domenico Ciuonzo et al.</td>
 <td><a href="http://arxiv.org/abs/2611.32314">2611.32314</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29983.html">Cqlib: A High-Performance Software Stack for Quantum Computing</a></div><div class="paper-tags"><a href="qaoa-30d.html">qaoa</a> · <a href="quantum-machine-learning-30d.html">quantum-machine-learning</a> · <a href="vqe-30d.html">vqe</a></div></td>
-<td> Tianyan Quantum Group</td>
-<td><a href="http://arxiv.org/abs/2611.29983">2611.29983</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31458.html">A fermionic framework for quantum machine learning benchmarks</a></div><div class="paper-tags"><a href="inductive-bias-30d.html">inductive-bias</a></div></td>
-<td>Jérémie Gince et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31458">2611.31458</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>bayesian-inference — 90d</h1>
-  <span class="paper-count">71 papers</span>
+  <span class="paper-count">68 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <strong>90d</strong> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -422,23 +422,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.31118.html">Architecture Acceleration of Machine Learning Gravitational Waveform Surrogate Models</a></div><div class="paper-tags"><a href="ligo-90d.html">ligo</a> · <a href="surrogate-modeling-90d.html">surrogate-modeling</a></div></td>
 <td>Adriano Frattale Mascioli et al.</td>
 <td><a href="http://arxiv.org/abs/2609.31118">2609.31118</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28953.html">Constraining the Quadratic-mode Amplitude Coupling in GW250114</a></div></td>
-<td>Yuxin Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.28953">2609.28953</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.29336.html">PQLS: A Quasilinear Gyrokinetic Transport Solver with a Bayesian Saturation-Rule Closure</a></div></td>
-<td>F. Wilms et al.</td>
-<td><a href="http://arxiv.org/abs/2609.29336">2609.29336</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.30145.html">CERIDWEN: Fast and Flexible GPU-Accelerated Stellar Population Inference</a></div></td>
-<td>Amanda Stoffers et al.</td>
-<td><a href="http://arxiv.org/abs/2609.30145">2609.30145</a></td>
 </tr>
 </tbody></table>

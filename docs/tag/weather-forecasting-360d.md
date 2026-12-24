@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>weather-forecasting — 360d</h1>
-  <span class="paper-count">165 papers</span>
+  <span class="paper-count">164 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <a href="weather-forecasting-30d.html">30d</a> <a href="weather-forecasting-90d.html">90d</a> <strong>360d</strong> <a href="weather-forecasting-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -998,11 +998,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01501.html">Advanced Global Wildfire Activity Modeling with Hierarchical Graph ODE</a></div></td>
 <td>Fan Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01501">2601.01501</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22814.html">Long-Range Distillation: Distilling 10,000 Years of Simulated Climate into Long Timestep AI Weather Models</a></div></td>
-<td>Scott A. Martin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22814">2512.22814</a></td>
 </tr>
 </tbody></table>

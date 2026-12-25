@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">629 papers</span>
+  <span class="paper-count">627 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3776,17 +3776,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00038.html">Active learning for data-driven reduced models of parametric differential systems with Bayesian operator inference</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="rom-360d.html">rom</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
 <td>Shane A. McQuarrie et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00038">2601.00038</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17203.html">Learning solution operator of dynamical systems with diffusion maps kernel ridge regression</a></div></td>
-<td>Jiwoo Song et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17203">2512.17203</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23767.html">Enabling Physical AI at the Edge: Hardware-Accelerated Recovery of System Dynamics</a></div></td>
-<td>Bin Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23767">2512.23767</a></td>
 </tr>
 </tbody></table>

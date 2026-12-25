@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 360d</h1>
-  <span class="paper-count">602 papers</span>
+  <span class="paper-count">608 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <a href="physics-informed-neural-networks-30d.html">30d</a> <a href="physics-informed-neural-networks-90d.html">90d</a> <strong>360d</strong> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,54 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37292.html">Error analysis of PINNs for HJB equations via forward-backward splitting</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
+<td>Samuele Cipriani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37292">2612.37292</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38473.html">Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks</a></div></td>
+<td>Xin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38473">2612.38473</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a> · <a href="inverse-problems-360d.html">inverse-problems</a> · <a href="operator-learning-360d.html">operator-learning</a></div></td>
+<td>Davide Gallon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33358">2612.33358</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32461.html">Machine learning prospects in black hole X-ray modelling</a></div><div class="paper-tags"><a href="black-holes-360d.html">black-holes</a> · <a href="neural-operators-360d.html">neural-operators</a></div></td>
+<td>Swarnim Shashank et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32461">2612.32461</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30068.html">Bayesian Physics-Informed Neural Networks in Fire Front Prediction</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
+<td>Joel Janek Dabrowski et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30068">2612.30068</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30632.html">Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
+<td>Leonardo Boledi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30632">2612.30632</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30878.html">Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="pinns-360d.html">pinns</a></div></td>
+<td>Victorita Dolean et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30878">2612.30878</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31040.html">Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
+<td>Cuong T. Nguyen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31040">2612.31040</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27867.html">Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
@@ -3614,17 +3662,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00866.html">A-PINN: Auxiliary Physics-informed Neural Networks for Structural Vibration Analysis in Continuous Euler-Bernoulli Beam</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="pinns-360d.html">pinns</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
 <td>Shivani Saini et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00866">2601.00866</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.01687.html">Neural Measures for learning distributions of Random PDEs</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="pinns-360d.html">pinns</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a> · <a href="sciml-360d.html">sciml</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Georgios Arampatzis et al.</td>
-<td><a href="http://arxiv.org/abs/2507.01687">2507.01687</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23295.html">Spectral Analysis of Hard-Constraint PINNs: The Spatial Modulation Mechanism of Boundary Functions</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Yuchen Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23295">2512.23295</a></td>
 </tr>
 </tbody></table>

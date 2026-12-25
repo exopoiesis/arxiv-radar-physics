@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="inverse-problems-30d.html">inverse-problems</a> · <a href="operator-learning-30d.html">operator-learning</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
+<td>Davide Gallon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33358">2612.33358</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28196.html">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a></div></td>
 <td>Haokai Wang et al.</td>
@@ -164,11 +170,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35375.html">VideoCoS: When Do Executable World States Help Video Reasoning and Generation?</a></div></td>
 <td>Shoubin Yu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35375">2611.35375</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28756.html">PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning</a></div></td>
-<td>Wonsik Shin et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28756">2611.28756</a></td>
 </tr>
 </tbody></table>

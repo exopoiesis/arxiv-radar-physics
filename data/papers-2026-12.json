@@ -18587,5 +18587,1455 @@
    "Astrophysics & Cosmology"
   ],
   "updated": "2026-12-17"
+ },
+ "2612.29908": {
+  "abstract": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including digital images and videos. Recently, artificial neural networks (ANNs) have been adopted for pseudo random sequence generation due to their ability to capture nonlinear dynamic. However, in ANNs, the learning process depends only on the data. Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process. This work investigates whether a learned PINN model can capture the chaotic characteristics of the Henon Heiles system to serve as a pseudo-random number generator and its application to multi image cross encryption. In this approach, we employ a PINN whose initial weights and bias are deterministically generated, which provides an additional layer of security to the proposed scheme. It is trained by minimizing the Hamiltonian equations and an energy conservation loss. After training, the learned network's phase space dynamics are numerically integrated using the fourth order Runge Kutta algorithm to generate the required pseudo random numbers for image encryption. The secret initial state and the shuffling parameters of every encryption stage are derived from a quantum key distribution (QKD) master key and a per image nonce using SHAKE256. The generated random sequence is evaluated using NIST, autocorrelation, and 0 1 tests. The encryption performance is evaluated using entropy, histogram, NPCR, UACI, correlation, PSNR and SSIM.",
+  "authors": [
+   "Subhadip Rana",
+   "Arinjay Bhowmick",
+   "Abhipsa Paul",
+   "Mrinal Kanti Mandal"
+  ],
+  "categories": [
+   "cs.CR",
+   "quant-ph"
+  ],
+  "comment": "14 pages,10 figures",
+  "first_author": "Subhadip Rana",
+  "pdf_url": "http://arxiv.org/pdf/2612.29908",
+  "primary_category": "cs.CR",
+  "published": "2026-12-16",
+  "tags": [
+   "pinns"
+  ],
+  "title": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.29914": {
+  "abstract": "We propose NeuroCRISPR, a mathematical framework for weight-space programming that uses the Schur complement to uncover and exploit functional redundancy in pretrained neural networks. Even with full weight access, it remains difficult to determine where new behavior can be written, how weights should be modified, and how existing capabilities can be preserved. Our key insight is that even fully active neurons can be functionally redundant when their contribution can be reconstructed by other neurons. Building on this observation, we develop Generalized Schur-Complement Absorption (G-Schur), which analyzes each neuron's contribution and computes weight updates for remaining neurons to compensate for vacated ones. Vacated neurons can be removed for compression or edited for new behaviors without laborious training. We further introduce conditional activation and cross-layer signal routing to directly program complex context-dependent behaviors. We validate NeuroCRISPR across 21 experiments in 5 domains: (1) Robotics: compressing robot policies while preserving task success, and editing weights to add a backflip to a walking humanoid policy without retraining; (2) Vision: extending a pinhole-camera 3D reconstruction model to real fisheye cameras without calibration while keeping pinhole views intact; (3) Language: injecting a weight-space rule to stop a reasoning LLM from looping through repeated self-checks; (4) Audio: adjusting weights to mute a chosen speaker in a TTS model while leaving other voices unchanged; and (5) Science: compressing fluid-simulation PINNs while predicting pruning error before removing any channel. These results reveal a fundamental connection between compression and programming: the functional redundancy that makes a neural network smaller also provides the capacity to acquire new functions.",
+  "authors": [
+   "Ziyang Huang",
+   "Xuan Yang",
+   "Yubin Guo",
+   "Kaiming Xu",
+   "Jiachen Zeng",
+   "Yifei Tong",
+   "Dinglong Fang",
+   "Wei Yin",
+   "Xun Cao",
+   "Xiao-Xiao Long"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "83 pages. Project page and video demos: https://neurocrispr.github.io/",
+  "first_author": "Ziyang Huang",
+  "pdf_url": "http://arxiv.org/pdf/2612.29914",
+  "primary_category": "cs.AI",
+  "published": "2026-12-18",
+  "tags": [
+   "pinns"
+  ],
+  "title": "NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.30068": {
+  "abstract": "Physics-Informed Neural Networks (PINNs) are powerful black-box models that can be used to learn the dynamics of complex physical processes such as the spread of wildfires. Once these models are trained as Bayesian statistical models, they are useful as fast, approximate surrogate models that provide ensembles of predictions that aid in quantifying predictive uncertainty. Bayesian Physics Informed Neural Networks (B-PINNs) extend the PINN by introducing uncertainty around the neural network parameters and training the model using methods such as Variational Inference (VI). This makes B-PINNs appealing as components of Bayesian hierarchical models (BHMs) for better understanding the dynamics of wildfires, and in real-time data-assimilation pipelines for rapid response planning. In this work, we explore: (i) how a B-PINN can be trained to mimic the behavior of a commonly used physical model for wildfire spread; (ii) some best practice principles that one should adopt when building a B-PINN; and (iii) two useful B-PINN architectures for wildfires.",
+  "authors": [
+   "Joel Janek Dabrowski",
+   "Dan Pagendam"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Book chapter (details to follow)",
+  "first_author": "Joel Janek Dabrowski",
+  "pdf_url": "http://arxiv.org/pdf/2612.30068",
+  "primary_category": "cs.LG",
+  "published": "2026-12-18",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30443": {
+  "abstract": "Multi-modal PDEs induce a mixture-like distribution over solutions, because several isolated solution branches can satisfy the same governing equations under the same physical parameters. Standard physics-informed neural solvers, neural operators, and single-branch variational posteriors often fail in this setting, collapsing to one branch and underestimating uncertainty. We introduce BRAID (Branch-aware Amortized Inducing Diffusion), to our knowledge the first purely physics-informed, data-free variational framework for multi-modal PDEs. BRAID separates discrete branch uncertainty from continuous within-branch uncertainty by coupling a categorical branch posterior with a sparse GP latent over parameter--branch space and a diffusion bridge over whitened inducing variables. A spectral field decoder maps latent samples to continuous PDE solutions, and training uses only a physics Gibbs potential built from residual and boundary energies, with no supervised solution data. Theoretically, under isolated-branch assumptions, we show that the low-temperature physics Gibbs target decomposes into branch-local Laplace components, implying a nonzero reverse-KL gap for single-branch variational families. We further derive the Girsanov path-space KL used for training and an entropy-regularized no-collapse bound. Across five benchmarks from 1D to 3D, a single amortized \\textsc{BRAID} model recovers all target branches in every seed. PINN ensembles, uncertainty-aware PINNs, and a physics-informed neural operator instead converge to a single branch or to the trivial solution, and deflation misses branches even when started from reference fields.",
+  "authors": [
+   "Sawan Kumar",
+   "Souvik Chakraborty"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "comment": "Accepted in AAAI 2027",
+  "first_author": "Sawan Kumar",
+  "pdf_url": "http://arxiv.org/pdf/2612.30443",
+  "primary_category": "stat.ML",
+  "published": "2026-12-18",
+  "tags": [
+   "neural-operators",
+   "pinns"
+  ],
+  "title": "BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30612": {
+  "abstract": "Accurate prediction of chaotic mechanical systems is central to scientific simulation, yet remains difficult because small state errors amplify rapidly, interactions are structured and state-dependent, and generic neural predictors often violate energy consistency. We propose \\emph{Edge-Aware Constrained Graph Hamiltonian Networks (ECGHN)}, a Hamiltonian graph-learning framework that represents physical components as nodes and models pairwise couplings through directed, edge-aware message passing. ECGHN encodes relative displacements for the gravitational three-body problem and angular differences for a real experimental double pendulum, aggregates interactions with sender and receiver incidence matrices, and adds an explicit energy-loss term to regularize the learned dynamics. We evaluate ECGHN on Runge-Kutta (RK4) generated three-body trajectories and real double-pendulum measurements against Hamiltonian Neural Networks (HNN), Hamiltonian Graph Networks (HGN), and HNN-Transformer baselines using different evaluation metrics. The results show that ECGHN improves position prediction and substantially reduces energy error on both chaotic tasks. Ablations further analyze the effect of conservation regularization strength and activation choice. These findings indicate that edge-aware Hamiltonian message passing can improve chaotic dynamics prediction and motivate future work on stronger conservation guarantees and structure-preserving extensions.",
+  "authors": [
+   "Ruibiao Zhu",
+   "Claire Yang",
+   "Sai Ma",
+   "Sichao Li"
+  ],
+  "categories": [
+   "cs.LG",
+   "math-ph"
+  ],
+  "comment": "Accepted in ICPRAM 2027 (the 16th International Conference on Pattern Recognition Applications and Methods)",
+  "first_author": "Ruibiao Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.30612",
+  "primary_category": "cs.LG",
+  "published": "2026-12-18",
+  "tags": [
+   "hamiltonian-neural-networks"
+  ],
+  "title": "Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30632": {
+  "abstract": "Neural networks for chemical equilibrium can accelerate reactive flow simulations, but data-driven (DD) approaches require labelled equilibrium solutions and do not guarantee element balance. We introduce GEM-PINNs, physics-informed neural networks that learn the equilibrium composition as a function of temperature, pressure, and feed by solving the Gibbs energy minimization (GEM) problem directly, without equilibrium data. We examine two ways of enforcing the element balance: an augmented Lagrangian penalty in the loss function, and a null-space parametrization of the reaction extents, which satisfies the balance by construction. Pure phases that may appear or disappear, such as precipitating solids or a separate fluid phase, are treated through the complementarity conditions of the optimality system, since smooth activation functions cannot exactly reproduce them. We test the GEM-PINNs on four chemical systems of increasing complexity, from fixed-feed methane combustion with an ideal gas to the multiphase $\\text{CO}_2$--brine--calcite system with the Pitzer electrolyte model, and compare them with DD networks of the same size. With the null-space parametrization, the GEM-PINNs match or outperform the DD networks in species accuracy and phase identification, satisfy the element balance to machine precision, and show Gibbs energy gaps that are practically zero and never negative, i.e., physically consistent compositions. This comes at the cost of longer training, up to 15 times slower per epoch, but once trained the GEM-PINNs are up to 1,514 times faster than Reaktoro on 48 parallel processes. These results make GEM-PINNs promising surrogates for coupled simulations involving chemical equilibrium.",
+  "authors": [
+   "Leonardo Boledi",
+   "Jenna Poonoosamy"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Leonardo Boledi",
+  "pdf_url": "http://arxiv.org/pdf/2612.30632",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30840": {
+  "abstract": "Existing neural network-based methods for solving partial differential equations often suffer from unsatisfactory accuracy. To enable sustained improvement in accuracy, we propose an operator iteration (OI) method based on neural networks with steepest descent for elliptic problems. We start from the energy functional associated to the elliptic problems and apply the steepest descent method at the continuous operator level. At each iteration, we use a neural network-based method to generate a search direction, and then obtain the step size by minimizing the energy functional along this direction. The direction is constructed by solving an auxiliary elliptic problem, which can avoid the accumulation of high-order spatial derivatives associated with direct residual directions. Some existing methods, such as SNN, DGM, DRM, and PINN, can be used to solve these auxiliary problems. We prove that both the energy functional and the error decrease strictly. We also quantify how the accuracy of solving the auxiliary problem controls the one-step error reduction. We extend the procedure to a class of nonlinear elliptic problems by combining some linearization method. Numerical experiments for several linear and nonlinear examples demonstrate the effectiveness of our method and show that the method can attain errors at the level of machine precision.",
+  "authors": [
+   "Zhaodong Xu",
+   "Bai Long",
+   "Xiaoying Dai",
+   "Zhiqiang Sheng"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Zhaodong Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.30840",
+  "primary_category": "math.NA",
+  "published": "2026-12-18",
+  "tags": [
+   "partial-differential-equations"
+  ],
+  "title": "An operator iteration method based on neural networks for solving elliptic problems to machine precision",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30878": {
+  "abstract": "Physics-Informed Neural Networks (PINNs) offer a mesh-free framework for solving partial differential equations but often face significant training difficulties when applied to high-frequency time-harmonic wave problems such as the Helmholtz equation. Domain-decomposition approaches, including Finite Basis PINNs (FBPINNs) and their multilevel extension (ML-FBPINNs), have recently been proposed to improve scalability by combining local neural approximations across overlapping subdomains. In this work, we introduce a new training strategy for ML-FBPINNs, referred to as RC-FBPINNs, in which the levels of the multilevel architecture are trained sequentially rather than simultaneously. Each level is interpreted as a residual correction that approximates the remaining PDE residual left by the previous levels. This formulation leads to a sequence of better-scaled optimization problems and improves training stability for oscillatory solutions.   The approach is applied to the Helmholtz equation with perfectly matched layers (PMLs) to model wave propagation in unbounded domains. Combined with feature-enriched neural representations and natural gradient optimization, the proposed method enables accurate neural approximations of high-frequency wavefields. Numerical experiments on five Helmholtz test cases, including parametric problems with one and two moving sources and a heterogeneous medium, demonstrate improved convergence and robustness compared with standard ML-FBPINN training. In the parametric cases, the trained network also becomes cheaper than a finite difference solver of matched accuracy after a certain number of parametric simulations.",
+  "authors": [
+   "Victorita Dolean",
+   "Daria Hrebenshchykova",
+   "Stéphane Lanteri",
+   "Victor Michel-Dansac"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Victorita Dolean",
+  "pdf_url": "http://arxiv.org/pdf/2612.30878",
+  "primary_category": "math.NA",
+  "published": "2026-12-18",
+  "tags": [
+   "partial-differential-equations",
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31014": {
+  "abstract": "Hyperuniform materials represent an exotic state of matter that can combine short-range disorder with a hidden long-range order, suppressing density fluctuations as in perfect crystals. While this duality yields exceptional physical properties, it poses a significant challenge for convolutional neural networks (CNNs). This work demonstrates that the reliance of CNNs on local receptive fields creates an inductive bias that renders them ill-equipped to detect global correlations that do not manifest as local structural changes. By tasking a vanilla CNN to distinguish truly- from nearly-hyperuniform particle dispersions, it is shown that accuracy degrades to chance level as local differences vanish. This collapse reveals a critical blind spot of spatial convolution: instead of guessing, the network bases its decisions on features unrelated to hyperuniformity, a form of shortcut learning. To overcome this limitation, a lightweight Fourier-based network is implemented that explicitly captures long-range behavior and consequently maintains near-ceiling accuracy even when structural differences are reduced to single-pixel variations. These findings highlight the necessity of prioritizing spectral representation over model complexity for the reliable classification of materials with hidden global order. They provide a direct link between learned AI weights and physical laws, and they offer a benchmark for explainable AI (XAI) in microstructured materials and beyond.",
+  "authors": [
+   "Patrick Falk",
+   "Christoph Räth",
+   "Markus Lange",
+   "Arne Raulf",
+   "Michael Andreas Klatt"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "27 pages, 8 figures",
+  "first_author": "Patrick Falk",
+  "pdf_url": "http://arxiv.org/pdf/2612.31014",
+  "primary_category": "cs.LG",
+  "published": "2026-12-18",
+  "tags": [
+   "inductive-bias"
+  ],
+  "title": "Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31040": {
+  "abstract": "Machine learning for partial differential equations has largely sought to replace numerical solvers with learned approximations. Physics-informed neural networks require problem-specific optimization; neural operators learn solution maps over problem families but need substantial offline solution data; neither inherits the convergence and error-control properties of classical methods. A complementary strategy keeps the discretization and solver, learning only components that are hard to design or tune. Existing approaches, however, do not consistently train them in the algorithmic context governing their convergence contribution, risking a mismatch between training objective and numerical role. We formulate Convergence-Theory-Aligned Learning (CTAL), where convergence analysis sets both the optimized quantity and the algorithmic context of its evaluation.   We realize CTAL for multigrid, where smoothing and coarse-grid correction are complementary. We train a nonlinear graph neural network smoother inside a full two-grid cycle, not in isolation, by minimizing energy contraction over high-pass-filtered random errors, so coarse-grid correction enters training directly. Training uses one small two-grid problem and no PDE solution data or precomputed smoother targets. Yet it transfers without retraining to multilevel Flexible GMRES preconditioners on problems nearly five orders of magnitude larger, across tested changes in mesh resolution, geometry, boundary conditions, forcing, and hierarchy depth. For 2D and 3D Poisson, Krylov iterations stay essentially mesh independent over tested refinements. Versus the same network trained to imitate classical smoothers, CTAL gives lower empirical contraction and fewer Krylov iterations. For 2D plane-strain elasticity, a separately trained network of identical architecture likewise stays essentially mesh independent up to 2.09 million unknowns.",
+  "authors": [
+   "Cuong T. Nguyen",
+   "Suvranu De"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Cuong T. Nguyen",
+  "pdf_url": "http://arxiv.org/pdf/2612.31040",
+  "primary_category": "cs.LG",
+  "published": "2026-12-18",
+  "tags": [
+   "neural-operators",
+   "partial-differential-equations",
+   "physics-informed-neural-networks"
+  ],
+  "title": "Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31316": {
+  "abstract": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict the probability of first active-fire detection for each pixel and image patch on each forecast day. The daily hazard value combines local ignition risk with contributions from burning neighbors through a wind-oriented kernel that follows a weather forecast of the coming days. On held-out years of the Canadian FireMPC benchmark, our architecture achieves patch-level precision-recall AUCs of 0.659 for different future time steps, which outperform the baseline (0.575). Additionally, we expand the original benchmark dataset with observations from Europe and also show that our model achieves higher accuracy when adding GEFSv12 weather forecast data. FireWatch, as a single model, can provide cumulative fire-risk maps across varying forecast horizons while outperforming all FireMPC metrics. Code and data will be released.",
+  "authors": [
+   "Niklas Christoph Koser",
+   "Patryk Bartkowiak",
+   "Helge Wrede",
+   "Enrico Ronchi",
+   "Wojtek Pałubicki",
+   "S{ö}ren Pirk"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Niklas Christoph Koser",
+  "pdf_url": "http://arxiv.org/pdf/2612.31316",
+  "primary_category": "cs.CV",
+  "published": "2026-12-18",
+  "tags": [],
+  "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31495": {
+  "abstract": "Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints. Physics-constrained generation is particularly valuable when real experimental data can be modelled by governing equations. This work investigates where physics should be placed within a flow-matching generator. Two placements are natural: explicit, a PDE residual on the generated sample; and implicit, physics inside the network's latent space, executed alongside the simulation-free flow-matching loss. The explicit (PINN-style) route requires integrating the full flow-ODE at every training step, incompatible with simulation-free training; the implicit route is adopted. Three implicit designs are proposed. Reparameterisation: a consistency loss on the predicted field, no in-network solver. Simulated latent: a frozen Stability-Aware Frozen-Euler (SAFE) solver runs in the forward pass, advancing a predicted initial condition into a physics-consistent field fused late with the top-decoder feature map. Learned latent: no solver; the network learns the physical field in its latent space. The consistency loss advances a trajectory's own initial condition under SAFE and compares against its later states; no clean-field target is required.   Five physics configurations are trained, crossed with two output parameterisations: 10 models, 20 seeds each. Relative to the velocity baseline, the full-stack model (in-network solver + consistency loss + IC anchor) reduces mean generation-N1 error by 91% with 10.8% higher held-out flow-matching loss and ~9% greater inference time; the loss-only model achieves 85%.",
+  "authors": [
+   "Emil Hovad"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CE"
+  ],
+  "comment": "16 pages, 3 figures, 5 tables",
+  "first_author": "Emil Hovad",
+  "pdf_url": "http://arxiv.org/pdf/2612.31495",
+  "primary_category": "cs.LG",
+  "published": "2026-12-18",
+  "tags": [],
+  "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.32323": {
+  "abstract": "Thermal image super-resolution (TISR) aims to recover spatial details from the inherently low-resolution outputs of thermal cameras. However, achieving high reconstruction quality under limited computational resources remains challenging, particularly for applications requiring efficient inference. To address this challenge, we propose the Global-Local Decoupled Network (GLDNet), a lightweight deep-learning architecture for TISR that explicitly decouples global and local feature modeling and assigns an efficient operator to each. Specifically, each GLD block consists of a Global-Local Modeling (GLM) module and a Multi-Kernel Gated Refinement (MKGR) module. The GLM module decomposes feature maps into low- and high-frequency components using the Discrete Cosine Transform (DCT). We introduce an Adaptive Cosine Neural Operator (ACNO), which adapts the Adaptive Fourier Neural Operator (AFNO) by replacing the Fourier transform with the DCT. ACNO performs spectral-domain global modeling on the low-frequency component, while lightweight depthwise convolution refines local details in the high-frequency component. The MKGR module employs multi-kernel gating to selectively enhance salient thermal features while suppressing less informative responses. By stacking multiple GLD blocks within a residual framework, GLDNet provides an effective and computationally efficient architecture for TISR. Extensive experiments on standard TISR benchmarks demonstrate that GLDNet achieves state-of-the-art reconstruction performance among representative lightweight methods, offering a favorable trade-off between reconstruction accuracy and computational cost. These results highlight its potential as an efficient super-resolution solution for resource-constrained thermal imaging applications. The source code is available at https://github.com/jiangchongcong/GLDNet.",
+  "authors": [
+   "Chongcong Jiang",
+   "Hong Wu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Chongcong Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.32323",
+  "primary_category": "cs.CV",
+  "published": "2026-12-19",
+  "tags": [],
+  "title": "GLDNet: Lightweight Thermal Image Super-Resolution via Efficient Global-Local Decoupled Modeling",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32367": {
+  "abstract": "Inverse acoustic problems are important in aero- and hydro-acoustics, wave propagation, environmental acoustics, and non-intrusive material characterization, where unknown physical parameters must be inferred from limited field observations. In this work, a physics-informed inverse solver is developed to estimate the speed of sound in air from acoustic field data. The formulation is based on the one-dimensional linearized Euler equations, which govern the evolution of small-amplitude pressure and velocity perturbations in a compressible medium. A physics-informed neural network (PINN) is employed to simultaneously reconstruct the acoustic fields and identify the unknown speed of sound by minimizing a composite loss function that combines measurement consistency and governing-equation residuals. The framework uses pressure and velocity information together with boundary and initial constraints to regularize the inverse problem and improve physical consistency. The proposed methodology is assessed over a range of sound-speed cases, with particular attention to low-speed regimes where inverse estimation becomes more challenging due to reduced sensitivity and optimization difficulty. Results show that the approach can recover the unknown acoustic parameter with good accuracy in moderate and high sound-speed cases, while also highlighting the need for tailored initialization or pre-estimation strategies in low-speed regimes. The study demonstrates that physics-informed learning provides a promising route for robust inverse acoustic identification in air without requiring a full conventional numerical inversion pipeline.",
+  "authors": [
+   "Avinash Potluri",
+   "Arturo Rodriguez",
+   "Venkata Sai Subbarao A. Chennapragada",
+   "Tejas B. G"
+  ],
+  "categories": [
+   "cs.SD",
+   "math-ph"
+  ],
+  "comment": "23 pages",
+  "first_author": "Avinash Potluri",
+  "pdf_url": "http://arxiv.org/pdf/2612.32367",
+  "primary_category": "cs.SD",
+  "published": "2026-12-19",
+  "tags": [],
+  "title": "Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32461": {
+  "abstract": "X-ray spectra of accreting black holes carry information on the spacetime, the geometry of the inner accretion flow and the state of the illuminated gas. However, the physical models used for data analyses are becoming expensive. Some, such as radiative-transfer models, are expensive to compute; others are cheaper to compute but are too large to store as tables or too slow to evaluate as often as a statistical fit requires. This chapter reviews how machine learning methods are being implemented to remove these limits. Physics-informed neural networks and neural operators are discussed as a way to accelerate the radiative transfer calculation of the local reflection spectrum, with the governing equations, rather than a library of precomputed solutions, supplying the training signal. Neural network emulators that replace existing models in spectral fitting are then described for relativistic reverberation, for radiative transfer in accretion disc winds, and for relativistic transfer functions. In each case, training set costs more to produce than the network costs to train, and accuracy depends more on what is learned and how it is represented than on the architecture. The chapter closes with practical guidance on building, validating and deploying emulators for X-ray spectral analysis.",
+  "authors": [
+   "Swarnim Shashank",
+   "Temurbek Mirzaev",
+   "Honghui Liu"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.IM",
+   "gr-qc"
+  ],
+  "comment": "32 pages, 7 figures. Invited chapter for the book \"Machine Learning Techniques for Astrophysics and Cosmology\" (Eds. C. Bambi, V. Kashyap, S. Shashank and N. Yoshida, Springer Singapore, expected in 2027)",
+  "first_author": "Swarnim Shashank",
+  "pdf_url": "http://arxiv.org/pdf/2612.32461",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-19",
+  "tags": [
+   "black-holes",
+   "neural-operators",
+   "physics-informed-neural-networks"
+  ],
+  "title": "Machine learning prospects in black hole X-ray modelling",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.33358": {
+  "abstract": "Diffusion models can solve partial differential equation (PDE) problems in which only partial observations are available, but they are typically trained for one fixed equation. We introduce EQUIP, a latent diffusion model which is trained on a whole class of PDEs and receives a symbolic representation of the equation as conditioning input. To the best of our knowledge, EQUIP is the first generative model for PDEs whose conditioning input describes the equation itself, thus bringing the approach of equation-conditioned foundation models from operator learning to diffusion models. EQUIP jointly generates PDE solutions and their input functions (e.g., source terms) and imposes the observations and the PDE at sampling time, so that the same model can be applied to forward and inverse problems without retraining. We test a single EQUIP model on six families of linear and nonlinear stationary PDEs with sparse observations. On the forward and inverse problems for these families EQUIP is more accurate than physics-informed neural networks, the only established method of comparable generality, in 10 of 12 cases and by a clear margin in all inverse problems. In addition, on the Poisson and Helmholtz benchmarks it achieves lower errors in the inverse problem than all existing diffusion models from the literature which are trained specifically for one of these equations.",
+  "authors": [
+   "Davide Gallon",
+   "Philippe von Wurstemberger"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CE",
+   "math.NA"
+  ],
+  "comment": "33 pages, 2 figures",
+  "first_author": "Davide Gallon",
+  "pdf_url": "http://arxiv.org/pdf/2612.33358",
+  "primary_category": "cs.LG",
+  "published": "2026-12-20",
+  "tags": [
+   "diffusion-models",
+   "inverse-problems",
+   "operator-learning",
+   "physics-informed-neural-networks"
+  ],
+  "title": "EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33648": {
+  "abstract": "Accurate state estimation of deformable materials remains challenging due to model uncertainty, contact interactions, and limited observational data. We apply a physics-informed neural network for state estimation in fabric-forming processes. Carbon-fibre fabric is modelled as a mesh of damped springs with frictional contact against a rigid tool over continuous-time. The approach is experimentally validated on a hemispherical tool and a fabric with a 15-by-15 grid of tracked markers by 3D vision. Sparse marker observations are assimilated during training, and performance is evaluated on held-out marker locations. In a ten-fold cross validation, the approach reduces prediction errors at unseen locations by 81.6% compared to the physics baseline. Furthermore, we show how accuracy increases with increasing assimilation data and how severe sparsity is handled. Our results demonstrate that physics-informed learning with data assimilation can reconstruct full-field deformable-system states from limited observations, providing a pathway toward digital twins and decision-making for composite manufacturing processes.",
+  "authors": [
+   "Joel Janek Dabrowski",
+   "Harry Bowman",
+   "Reena Kapoor",
+   "Thevindu Weerasuriya",
+   "Josh Pinskier"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "NeurIPS 2026 Workshop on Physical Understanding for Decision-Making: Bridging Foundation Models and Reliable Agents",
+  "first_author": "Joel Janek Dabrowski",
+  "pdf_url": "http://arxiv.org/pdf/2612.33648",
+  "primary_category": "cs.LG",
+  "published": "2026-12-20",
+  "tags": [
+   "data-assimilation"
+  ],
+  "title": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33735": {
+  "abstract": "Simulations of the hydrodynamic evolution of the quark-gluon plasma (QGP) require solving computationally expensive partial differential equations. A single rapidity-dependent (3+1D) viscous event takes approximately ten CPU core-hours, and global analyses of heavy-ion data require of order $10^4$ events at each of hundreds of points in parameter space. Neural operators can learn such spatiotemporal dynamics, but neural-operator surrogates for the QGP have focused mainly on boost-invariant (2+1D) evolution. We build on TC-QGP, a time-conditioned neural operator that encodes the initial state once, decodes all proper-time frames in a single pass and tracks the moving edge of the fireball with a gated mask, and apply it to the full 3+1D viscous state, including the shear and bulk stresses, with centrality conditioning. Since purely data-driven training does not enforce the conservation laws governing the evolution, we further introduce a physics-informed loss that penalizes the energy-conservation residual in Milne coordinates. In 3D-Glauber+MUSIC simulations of Au+Au collisions at $\\sqrt{s_{NN}} = 200$ GeV, the surrogate predicts a full event in about one second on a single GPU with a relative error of 7.7% in the energy density, about half that of a Fourier neural operator baseline trained on the same data. On centralities held out from training, physics-informed training lowers the mean error in the energy density, temperature, pressure, and flow by 43%. This is a much stronger effect than on centralities seen in training, demonstrating the importance of the physics-informed loss for the generalization of the model. These results establish physics-informed neural operators as a route to replacing the 3+1D hydrodynamic stage in global analyses of heavy-ion data.",
+  "authors": [
+   "Seungjun Lee",
+   "Björn Schenke",
+   "Chun Shen",
+   "Yeonju Go",
+   "Yihui Ren",
+   "Jin Huang",
+   "Maria Chamizo-Llatas"
+  ],
+  "categories": [
+   "nucl-th",
+   "cs.LG",
+   "hep-ph"
+  ],
+  "comment": "12 pages, 4 figures, 3 tables",
+  "first_author": "Seungjun Lee",
+  "pdf_url": "http://arxiv.org/pdf/2612.33735",
+  "primary_category": "nucl-th",
+  "published": "2026-12-20",
+  "tags": [
+   "neural-operators",
+   "partial-differential-equations"
+  ],
+  "title": "Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33829": {
+  "abstract": "Learning solution operators for stochastic partial differential equations (SPDEs) requires capturing the accumulated effects of nonlinear interactions over time. While linear attention enables efficient memory aggregation, instantaneous field associations may fail to capture interactions between consecutive observations. We show that, even under piecewise linear interpolation, such associations overlook a correction term arising from the joint variations of interacting fields. Motivated by this observation, we propose the Physics-guided Segment Memory Operator (PSMO), which constructs memory from temporal segments of physical response fields. PSMO exploits the governing equations to obtain a physics-based approximation and learns the remaining residual through an attention-free memory mechanism. We further establish error bounds, stability estimates, and sufficient conditions for convergence. Across seven SPDEBench configurations, PSMO reduces relative $L^2$ errors by 5.49%--98.80% compared with the strongest available baselines while achieving the shortest training time per epoch on six configurations. These results highlight the importance of explicitly representing evolving physical interactions in stochastic operator learning. More broadly, our work offers a new perspective on memory design for scientific machine learning, suggesting that the physical structure of evolving systems can inform what information should be retained and how it should be represented.",
+  "authors": [
+   "Bingcheng Hu",
+   "Bingqian Jiang",
+   "Zhaoxiang Li"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Bingcheng Hu",
+  "pdf_url": "http://arxiv.org/pdf/2612.33829",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [
+   "operator-learning",
+   "partial-differential-equations",
+   "scientific-machine-learning"
+  ],
+  "title": "Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34393": {
+  "abstract": "Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an equivariant framework that learns the Kohn--Sham potential through atom-centered multipole expansions and charge-conserving long-range electrostatics. We show that this formulation eliminates error amplification due to an ill-conditioned overlap matrix, providing a principled route to spectrally stable electronic structure learning. Trained exclusively on small-cell plane-wave calculations, DeePTB-V transfers across electronic basis sets without retraining, reproduces relativistic topological surface states in $\\mathrm{Bi_2Se_3}$, and resolves sub-meV moiré flat bands in 2,382-atom twisted bilayer $\\mathrm{MoS_2}$. Furthermore, analytic differentiation of the statically learned potential yields accurate electron--phonon couplings and Eliashberg spectra without derivative training labels.",
+  "authors": [
+   "Tao Xia",
+   "Qiangqiang Gu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Tao Xia",
+  "pdf_url": "http://arxiv.org/pdf/2612.34393",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "electronic-structure",
+   "equivariant-neural-networks"
+  ],
+  "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34496": {
+  "abstract": "We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network (GAT), and Physics Informed Neural Network (PINN) principles. This model estimates monthly $NO_2$ concentration for the next one, three, and six month horizons based on twelve month historical observation data from 25 European air quality monitoring stations. Within this framework, the frozen Chronos encoder identifies temporal variations within each station's data, while GAT learns the spatial dependencies among stations with correlated $NO_2$ patterns. A cross attention mechanism integrates these two types of information to derive a learned residual correction for each month. This residual is then added to a physics inspired baseline derived from seasonal patterns and inter station graphs diffusion. We compared this model against eight other models and found that the CGP model achieved the lowest Mean Absolute Error (MAE) across all three forecast horizons, with 1.7406, 1.7540, and 1.9189 $μg/m^3$ respectively. Furthermore, an ablation study on the three month horizon demonstrated that removing the learned residual increased the MAE by 53.3\\% (the most significant impact observed in our ablation study), whereas removing the physics informed loss resulted in a minor 0.5\\% MAE increase. This framework provides a realistic, physics inspired solution for operational air quality forecasting at a continental scale and directly supports traffic management strategies, low emission zone planning, public health alerts and decarbonisation of road transport across Europe. Code and dataset are available here- \\href{https://github.com/Khushwantpil/CHRONOS_GNN_PINNS_BHARATGEN}{link}.",
+  "authors": [
+   "Mahima Kumavat",
+   "Khushwant Pilaniwala",
+   "Aditya Maheshwari"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "20 pages, 7 figures",
+  "first_author": "Mahima Kumavat",
+  "pdf_url": "http://arxiv.org/pdf/2612.34496",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly $NO_2$ across European Monitoring Stations",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.34523": {
+  "abstract": "Neural operators have emerged as an efficient framework for learning solution operators of PDE families. For time-dependent PDEs, existing learning-based solvers typically learn temporal responses from transient trajectories, either by predicting full spatiotemporal solution fields or by learning recursive propagators. For systems governed by known PDEs, however, the temporal evolution is already constrained by the governing equations. We propose the Analytical Neural Operator (ANNO), which learns reusable analytical structures from steady-state problems and reuses them for time evolution within PDE families. ANNO explicitly represents the lifting function, spatial eigenmodes, and modal coefficients, and constrains the learned modes through the corresponding spatial eigenproblem. After steady-state training, the Learnable Mode Network and Learnable Coefficient Network are frozen and reused for time-dependent PDEs in the same family, while the dynamic modal coefficients are advanced solely according to the target PDE dynamics. This requires neither transient training trajectories nor network retraining. Across seven experiments, ANNO accurately recovers steady-state solutions and spatial eigenstructure, and reuses the learned analytical structure for 1D diffusion, 2D wave, and 2D and 3D engineering thermal dynamics under nonzero initial conditions, spatiotemporally varying sources, time-varying boundaries, and varying physical parameters. For 1D diffusion, 2D wave, and 2D and 3D thermal dynamics, ANNO achieves mean relative $L_2$ errors of 0.1910%, 0.3823%, 0.7849%, and 1.2012%, respectively, while substantially outperforming fully supervised transient baselines trained on complete trajectories. Ablation studies validate the proposed analytical structure, while comparisons with classical numerical modal methods highlight ANNO's accuracy advantage.",
+  "authors": [
+   "Zhixuan Wu",
+   " Hongkai",
+   " Zhao",
+   "Haomiao Li",
+   "Xiaoying Zhuang",
+   "Zicheng Liu",
+   "Anhao Zuo",
+   "Liming Chang",
+   "Zhe Li"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Zhixuan Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.34523",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Analytical Neural Operator (ANNO): Learning Reusable Analytical Structures for Time Evolution in PDE Families",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34657": {
+  "abstract": "Scientific machine learning routinely combines foundation models, neural networks, and tabular learners, yet ensembling heterogeneous predictors under structured shift remains poorly understood. Drug-discovery ADMET assays exemplify this regime, with discrete Bemis-Murcko scaffold shifts, incompatible scales, and shifting paradigm dominance. We diagnose why standard heuristics fail here and establish two structural principles governing reliability and complexity. First, we uncover double blindness in ensemble uncertainty: disagreement misses errors when diverse models trained on the same library share a bias (agreement blindness), while post-stacking fold variance loses opposing shifts cancelled in the average (fold-cancellation blindness). Applying the Law of Total Variance to existing K-fold models yields an exact, parameter-free, single-query three-way ANOVA identity separating both effects, plus a Delta-Method aleatoric-epistemic boundary predicting when calibrated entropy governs binary risk versus when fold sensitivity dominates regression. Second, we establish dual parsimony: a provably dimension-free single-parameter local probe shows that dynamic routers fail not merely from high-dimensional overfitting but from scarce local signal, and linear residual fusion with fold sensitivity beats nonlinear learners. Across 22 TDC-ADMET and 45 external MoleculeNet assays, aligned convex stacking plus fold sensitivity (SCADA) ranks first among 13 ensembles, lifts blind-spot AUROC up to 0.799 externally, and cuts conformal Interval Scores by up to 19.5%.",
+  "authors": [
+   "Yanting Li",
+   "Lei Wang",
+   "Wen-Cai Ye",
+   "Enyan Dai",
+   "Li Liu"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-bio.QM"
+  ],
+  "comment": null,
+  "first_author": "Yanting Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.34657",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [
+   "scientific-machine-learning"
+  ],
+  "title": "Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34668": {
+  "abstract": "In this paper, we propose Neural Time-Spectral Compensation (NeuralTSC), a hybrid Schur-residual preconditioner for parallel-in-time integration of dispersive wave equations. As the multiscale parameter $\\varepsilon$ decreases from the relativistic regime ($\\varepsilon\\to1$) to the nonrelativistic limit ($\\varepsilon\\to0$), the carrier frequencies scale as $\\mathcal{O}(\\varepsilon^{-2})$. At a fixed time step, classical integrators can lose accuracy as $\\varepsilon$ decreases, particularly when the step is comparable to the oscillation period. Pure neural operators struggle to resolve rapid carriers and stall at their approximation floor. Exploiting this separation of scales, NeuralTSC delegates the fast carriers and commuting unitary dynamics to numerical propagation, while a neural operator compensates the remaining slowly varying phase and envelope defects in demodulated parameters without modifying the fine discrete equations. Our framework comprises two complementary realizations: Schur-residual correction between successive sweeps, and coarse-propagator compensation, which embeds the learned correction directly into the coarse propagator. We derive the exact singular spectrum of the Schur Jacobian for a causal unitary model and establish sufficient conditions for local contraction of a reduced-inverse preconditioner. Numerical experiments across five wave equations demonstrate robust generalization to out-of-distribution data and varying problem resolutions, and validate substantial reductions in iteration counts and wall-clock time relative to classical splitting methods, sequential uniformly accurate integrators, and classical Parareal in stiff oscillatory regimes, while fourth-order splitting remains competitive for weak oscillations.",
+  "authors": [
+   "Zhangyong Liang",
+   "Huanhuan Gao"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "50 pages",
+  "first_author": "Zhangyong Liang",
+  "pdf_url": "http://arxiv.org/pdf/2612.34668",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35024": {
+  "abstract": "In magnetic-confinement fusion, predicting turbulent, high-dimensional kinetic behavior of plasma is central to both device operation and physics research. Yet, traditional numerical simulation is prohibitively costly here. Neural surrogates could have accelerated these predictions, but that cost leaves them data-starved. Physics-informed neural operators offer a data-free alternative, with the governing equation providing the training signal. However, equation supervision alone does not yield physically consistent input fields, forcing a trade-off between capacity and distribution shift in long-horizon evolution. To make neural operators practical for plasma simulation, we introduce a bootstrap training framework. It combines a flow-based generative model with a self-evolving mechanism to generate training fields, with the equation residual providing supervision. This eliminates the need for costly paired data while still controlling distribution shift by training on diverse, physically consistent fields. Across four plasma-modeling problems spanning different neural architectures, bootstrap training achieves a better trade-off between training cost and prediction error. Notably, it is the first to train a neural surrogate without data for a five-dimensional gyrokinetic simulation, opening new opportunities for fusion-plasma simulation and beyond.",
+  "authors": [
+   "Ruiqi Feng",
+   "Xinan Dai",
+   "Tao Zhang",
+   "Hanxiao Zhang",
+   "Zhengxiong Wang",
+   "Feng Xu",
+   "Tailin Wu"
+  ],
+  "categories": [
+   "physics.plasm-ph"
+  ],
+  "comment": null,
+  "first_author": "Ruiqi Feng",
+  "pdf_url": "http://arxiv.org/pdf/2612.35024",
+  "primary_category": "physics.plasm-ph",
+  "published": "2026-12-21",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35305": {
+  "abstract": "Domain decomposition methods are widely used for the efficient solution of large-scale systems of partial differential equations with additive Schwarz methods being among the established approaches for constructing scalable preconditioners. In this work, neural surrogate models are investigated as replacements for local subdomain solvers in one- and two-level additive Schwarz preconditioners. Instead of explicitly applying the local inverse operators, their action on the local residual is approximated using neural networks. Three architectures are considered: U-Net, Fourier Neural Operator (FNO), and Deep Operator Network (DeepONet). A central focus is placed on the generalization capabilities of locally trained surrogate models. Training is restricted to a single, fixed subdomain size and a limited set of right-hand sides. Generalization is assessed across substantially different settings, including varying subdomain sizes, alternative METIS-based domain decompositions, and different finite element discretizations. The surrogate models are incorporated into flexible Krylov methods to account for the nonlinear and potentially variable nature of the resulting preconditioners. Consequently, the accuracy of the global solution continues to be controlled by the convergence of the outer iterative solver, independently of the local approximation errors. Numerical experiments demonstrate that all three architectures can successfully replace the local solvers, with only moderate increases in iteration counts, particularly for two-level methods. The best overall performance is obtained with U-Net. For all surrogates, an additional Jacobi-based correction is found to improve the approximation quality. Overall, the results demonstrate the potential of locally trained neural surrogates as transferable components of scalable domain decomposition preconditioners.",
+  "authors": [
+   "Yujie Gong",
+   "Axel Klawonn",
+   "Martin Lanser",
+   "Janine Weber-Hamacher"
+  ],
+  "categories": [
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Yujie Gong",
+  "pdf_url": "http://arxiv.org/pdf/2612.35305",
+  "primary_category": "math.NA",
+  "published": "2026-12-21",
+  "tags": [
+   "deeponet",
+   "partial-differential-equations"
+  ],
+  "title": "Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.36365": {
+  "abstract": "Numerical relativity simulations of binary black hole (BBH) mergers require accurate initial data satisfying the Hamiltonian constraint equations. Solving these nonlinear equations with traditional methods becomes very costly when encountering extreme mass ratios. We construct numerical initial data for spinless quasicircular binary black hole systems using a Physics-Informed Proper Orthogonal Decomposition Deep Operator Network (PI-POD-DeepONet) with mass ratio as an input of the network. In the construction process, we apply POD to lower-mass-ratio solutions obtained by traditional methods to extract effective modes as the basis of the neural operator, and then train the network via the equation residual. We find that the neural operator trains on a single GPU within minutes, whereas traditional methods require more than $10$ days for a single extreme-mass-ratio solution. After training, our model accurately predicts solutions for unseen mass ratios in the training range and extrapolates well beyond it, achieving relative $L_2$ errors (L2RE) at the $10^{-4}$ level. In the infinite-mass-ratio limit, our predictions near the secondary black hole agree closely with the asymptotic solution. Our results demonstrate that a small number of basis modes from lower mass ratios, combined with a neural network, can accurately generate solutions at extreme mass ratios, offering a fast and scalable framework for BBH initial-data construction across general binary parameters.",
+  "authors": [
+   "Yu-Chen Zhou",
+   "Hao Ma",
+   "Zhoujian Cao",
+   "Tailin Wu",
+   "Felix M. Heinze"
+  ],
+  "categories": [
+   "gr-qc"
+  ],
+  "comment": "11 pages, 8 figures, 3 tables",
+  "first_author": "Yu-Chen Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2612.36365",
+  "primary_category": "gr-qc",
+  "published": "2026-12-22",
+  "tags": [
+   "deeponet"
+  ],
+  "title": "Numerical Initial Data for all Quasicircular spinless Binary Black Holes with Physics-Informed Proper Orthogonal Decomposition Deep Operator Networks",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36698": {
+  "abstract": "Learning surrogate models for steady-state partial differential equations (PDEs) on large unstructured meshes represents a challenging task because relevant interactions may span the entire domain, while accurate predictions often require additional computation only in localized, task-dependent regions. Dense attention captures long-range dependencies but becomes impractical on large discretizations, whereas sparse and multiscale approaches commonly prescribe where fine-scale processing should occur using geometric or physical priors. To address these limitations, we introduce DRAFT-Solver (Dynamic spaRse Attention via node draFTing), a dual-scale architecture that learns its computational allocation directly from data. DRAFT-Solver combines global information exchange through softly constructed latent tokens with fine-grained self-attention over a learned, fixed-budget subset of nodes. Both token routing and node selection are trained end-to-end without predefined surface regions or manually specified masks. Across benchmarks spanning two- and three-dimensional aerodynamics, semiconductor-device simulation, and biomolecular electrostatics, DRAFT-Solver achieves competitive or improved performance relative to graph-, neural-operator-, and transformer-based baselines.",
+  "authors": [
+   "Francesco Pio Ramunno",
+   "Semin Kwak",
+   "Greta Chiaravalli",
+   "Francesco Di Stefano",
+   "Konstantina Kovani",
+   "Michał Dyrek",
+   "Lorenzo Servadei"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "Accepted at the International Conference on Learning Representations (ICLR) 2027",
+  "first_author": "Francesco Pio Ramunno",
+  "pdf_url": "http://arxiv.org/pdf/2612.36698",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [
+   "partial-differential-equations"
+  ],
+  "title": "DRAFT-Solver: Dynamic spaRse Attention via node draFTing",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36737": {
+  "abstract": "Physics-informed machine learning is a common approach for learning dynamical physical systems from data, since incorporating domain knowledge can constrain the solution space of the model and improve long-horizon accuracy. However, many physics-informed models, including Hamiltonian neural networks, require the full state space of the system to be observed, and can only be applied to systems of the same size as they were trained on. Here, we introduce graph neural Hamiltonian ordinary differential equations (GNHODE), a framework for learning graph-structured Hamiltonian systems where some nodes are never observed. This is done by using a flexible rollout-based training procedure that allows the loss to be evaluated on observed nodes only. The initial state of the hidden nodes is either known or inferred by a separate graph neural network from a short history of the trajectories of the observed nodes. We evaluate the method on nonlinear mass-spring systems in two and three dimensions and on chaotic n-pendulum systems, and compare it with two graph neural ODE baselines without Hamiltonian structure. We show that our GNHODE models can generalize to different geometries, number of nodes and number of hidden variables, and that the Hamiltonian structure improves the long-horizon accuracy of the predictions.",
+  "authors": [
+   "Sunniva Meltzer",
+   "Sølve Eidnes",
+   "Alexander Johannes Stasik"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Sunniva Meltzer",
+  "pdf_url": "http://arxiv.org/pdf/2612.36737",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [
+   "hamiltonian-neural-networks"
+  ],
+  "title": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36802": {
+  "abstract": "Numerical discretization and training-seed noise can reverse an effect's sign, letting an honest scientific agent state a confident falsehood under scalar verification, whereas blocking uncertified point estimates suppresses intervals that already settle downstream decisions. We formalize a three-layer protocol decoupling visible interval construction, three-claim reporting, and task-specific action gates across a neutrino solver (FortEPiaNO) and two PDEBench neural-operator suites (2D Darcy flow and shallow water). On FortEPiaNO, combining a sensitivity envelope with an edit audit cuts 15 MeV sub-floor false claims from 40/72 to 0/72 while suppressing valid 7 MeV answers under bundling (17/24 to 0/24). Separating point disclosure from precision certification on Darcy flow lifts blind-reference-supported estimates to 40/64 per model under marginal (from 0/64) and paired (from 31-32/64) intervals -- supporting 25/85 newly released paired reports (60 unresolved, 0 contradicted) while a deterministic script matches all 40/64 totals at lower seed cost (15.50 vs. 19.50-19.75) -- and task gates expand supported fixed-budget ($n=20$) actions in all eight PDE comparisons with zero added contradictions, even where a contradicted shallow-water point's interval validly rejects equivalence. Across 384 controlled LLM-reader trials, disclosing numeric intervals lifts supported equivalence actions from 0/48 to 24/48 and direction from 2/48 to 17/48 under unchanged sign flags, whereas free-text rationales form an unmonitored side channel recovering 18/19 justified actions alongside 1/19 unauthorized leak.",
+  "authors": [
+   "Hang Diao",
+   "Fan Zhang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "33 pages, 11 figures, 36 tables",
+  "first_author": "Hang Diao",
+  "pdf_url": "http://arxiv.org/pdf/2612.36802",
+  "primary_category": "cs.AI",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36822": {
+  "abstract": "Physics-based 3D simulations of seismic wave propagation provide realistic ground-motion predictions, but their computational cost limits their use when many earthquake scenarios must be explored. To address this, we develop a region-specific surrogate modelling framework based on neural operators to predict three-component displacement wavefields at the ground surface for prescribed 3D geological and topographical configurations, under varying earthquake scenarios of moment magnitude 4.6. The surrogate is based on the Tensorized Fourier Neural Operator (TFNO) and is trained on physics-based simulations that account for the source, path and local site conditions. To train and verify it, we introduce four benchmark datasets of 3D visco-elastic wave propagation, computed with the spectral-element code SPEED up to a maximum frequency of 3 Hz, which represent idealized yet representative domains of increasing geomorphological complexity: a layered medium, an alluvial basin, a mountain ridge, and a combined basin-ridge setting. The surrogate captures the main features of the spatio-temporal evolution of ground motion up to the frequency limit of the model, with mean time-frequency envelope and phase goodness-of-fit scores between about 9.1 and 9.7 (on a 0-10 scale) across all four configurations. Its low-rank tensorized formulation reduces the number of trainable parameters by almost one order of magnitude compared with a standard Fourier neural operator of comparable accuracy. We further show that the surrogate can be trained with as few as 50 simulations per configuration, with goodness-of-fit scores that, although lower, remain within the range classified as excellent (above 8). With computational costs three to four orders of magnitude lower than those of physics-based simulations, the proposed approach is a promising tool for rapid, region-specific ground-motion prediction.",
+  "authors": [
+   "Marco Migliavacca",
+   "Luca Brambilla",
+   "Filippo Gatti",
+   "Andrea Manzoni",
+   "Chiara Smerzini",
+   "Attilio Frangi"
+  ],
+  "categories": [
+   "cs.CE",
+   "physics.geo-ph"
+  ],
+  "comment": null,
+  "first_author": "Marco Migliavacca",
+  "pdf_url": "http://arxiv.org/pdf/2612.36822",
+  "primary_category": "cs.CE",
+  "published": "2026-12-22",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37134": {
+  "abstract": "We present a physics-informed neural network (PINN) for effective object-space confocal microscope point spread function (PSF) modeling from the axisymmetric paraxial Helmholtz equation. The network predicts the complex excitation field envelope without measured PSF supervision, and the confocal PSF is constructed using matched illumination-detection and small pinhole approximations. For measured and simulated data based on fluorescent nanobeads of 23 nm in diameter, the PINN-derived lateral FWHM lies between the Huygens-simulated value and the value of the PSF measured from the microscope. The derived PSF is further evaluated through parameter-dependent resolution trends, synthetic image formation, and Richardson-Lucy deconvolution of experimental confocal images, demonstrating low-cost post-training evaluation and consistent agreement with measured-PSF-based references.",
+  "authors": [
+   "F. Z. Goffi",
+   "M. Soltaninezhad",
+   "E. Corbetta",
+   "F. P. Larios",
+   "P. M. Jordan",
+   "O. Werz",
+   "C. Eggeling",
+   "T. Bocklitz"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": "25 pages, 13 figures, plus 10 pages of supplementary material",
+  "first_author": "F. Z. Goffi",
+  "pdf_url": "http://arxiv.org/pdf/2612.37134",
+  "primary_category": "physics.optics",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "Physics-informed neural modeling of confocal point spread functions for image formation and deconvolution",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37292": {
+  "abstract": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency using universal approximation in weighted Sobolev spaces and derive quantitative rates assuming spectral Barron regularity. Under suitable ellipticity and regularity conditions, we obtain $L^2$-stability estimates bounding the approximation error by the PDE residual, terminal mismatch, and Hamiltonian minimization error. We extend consistency and stability to viscosity solutions via suitable recovery sequences. By analyzing stochastic gradient descent with inexact Hamiltonian minimization, we derive a total error bound accounting for network approximation, optimization, gradient bias, and generalization. Numerical experiments illustrate the accuracy of the method on three stochastic control problems.",
+  "authors": [
+   "Samuele Cipriani",
+   "Philipp Schmocker"
+  ],
+  "categories": [
+   "math.OC",
+   "cs.LG",
+   "math.AP",
+   "math.NA",
+   "stat.ML"
+  ],
+  "comment": "37 pages, 4 figures, 5 tables",
+  "first_author": "Samuele Cipriani",
+  "pdf_url": "http://arxiv.org/pdf/2612.37292",
+  "primary_category": "math.OC",
+  "published": "2026-12-22",
+  "tags": [
+   "physics-informed-neural-networks",
+   "pinns"
+  ],
+  "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37697": {
+  "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+  "authors": [
+   "Xingjian Tian",
+   "Zhehan Tan",
+   "Hongyi Chen",
+   "Guohuan Xie",
+   "Haoqin Zhang",
+   "Xinhao Huang"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "23 pages, 12 figures, 17 tables. Project page: https://mengmaor.github.io/VoxWM/",
+  "first_author": "Xingjian Tian",
+  "pdf_url": "http://arxiv.org/pdf/2612.37697",
+  "primary_category": "cs.CV",
+  "published": "2026-12-22",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "VoxWM: A Self-Evolving Voxel World Model",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.38139": {
+  "abstract": "Stabilizing nonlinear discrete-time systems over their entire domain of stabilization (DOS), or a substantial portion thereof, remains challenging, particularly under input constraints and when formal guarantees are required. In this paper we present a learning and verification framework based on recently developed set-based value functions that characterize the DOS. Their Bellman/Zubov-type difference equations guide the physics-informed training of neural value-function approximations. These approximations are then used to train neural controllers that approximate the corresponding minimizing control policies. To certify safe stabilization, we learn a Lyapunov function for the resulting closed-loop dynamics and apply formal verification tools to establish its validity over a certified region of attraction (ROA) strictly within our chosen state constraints. We demonstrate the framework through four numerical examples, each highlighting a distinct strength or essential aspect of the approach: three two-dimensional systems---the forced Van der Pol oscillator, a path-tracking system, and a sheared oscillator with an analytically characterized DOS---and a three-dimensional torque-rate pendulum. For each example, we certify an ROA for a controller that switches between neural feedback and a local linear-quadratic regulator. To emphasize the extended capacity of our framework, we identify a subset of the verified Van der Pol ROA where every admissible input increases the learned singleton evaluation of the DOS characterization. Code, additional plots, and numerical tests are available on GitHub.",
+  "authors": [
+   "Stryder Hamilton",
+   "Mohamed Serry",
+   "S. Sivaranjani",
+   "Jun Liu"
+  ],
+  "categories": [
+   "math.OC"
+  ],
+  "comment": "To be submitted as an Automatica brief article pending coauthorial review",
+  "first_author": "Stryder Hamilton",
+  "pdf_url": "http://arxiv.org/pdf/2612.38139",
+  "primary_category": "math.OC",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Certified Stabilization of Nonlinear Discrete-Time Systems with Input and State Constraints via Set-Based Value Functions and Physics-Informed Neural Networks",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38170": {
+  "abstract": "Efficient surface current prediction for three?dimensional (3-D) perfect electric conductor (PEC) targets provides a physical basis for rapid electromagnetic scattering analysis in radar applications. Existing prediction methods use joint nonlinear networks to map inputs to surface current density but overlook the conditional complex linearity between incident excitation and surface current implied by the electric field integral equation at fixed geometry and frequency, remaining sensitive to incident-condition coverage in training data. More?over, surface current prediction must account for both nonlocal electromagnetic coupling and local current variations: dense global interactions are costly, whereas local propagation alone cannot capture long-range coupling. To address these issues, we propose a Geometry-Conditioned Complex-Linear Neural Operator (GeoCLNO). First, a geometry-conditioned response operator learning method based on the conditional complex-linear structure of the electric field integral equation is proposed. It separates the generation of geometry- and frequency-dependent response operator parameters from excitation-driven complex-linear propagation, reducing dependence on dense incident-condition sampling during training. Second, a geometry-conditioned complex?linear spatial operator sequentially applies global low-rank propagation and local neighborhood difference-based correction to capture nonlocal electromagnetic coupling and local current variations, respectively, while controlling spatial interaction costs and preserving complex linearity. In few-shot incident-angle experiments with 120 training samples, the proposed method achieves an average relative L2 error of 3.898% for surface current density across two sampling strategies, with an average error reduction of 73.5% relative to Linear Attention Neural Operator (LinearNO).",
+  "authors": [
+   "Ya-Ting Zhou",
+   "Yongsheng Zhou",
+   "Bing Han",
+   "Ming Jin",
+   "Fei Ma",
+   "Fan Zhang"
+  ],
+  "categories": [
+   "cs.CE",
+   "cs.AI"
+  ],
+  "comment": "16 pages, 15 figures",
+  "first_author": "Ya-Ting Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2612.38170",
+  "primary_category": "cs.CE",
+  "published": "2026-12-23",
+  "tags": [
+   "operator-learning"
+  ],
+  "title": "GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38241": {
+  "abstract": "Training neural operators for PDEs over complex geometries requires high-quality simulation datasets that are often designed by careful parameterization of a few specific shapes, yielding geometries that cover a range of physical dynamics close to those of the base shapes. Still, as seemingly small changes in the geometry can induce widely different physical dynamics, neural operators trained with such data generalize poorly to unseen geometric features that may arise in engineering and design optimization. In this work, we propose Active Geometry Synthesis (AGS), a novel geometric active learning method that improves the out-of-distribution (OOD) generalization of neural operators by synthesizing the geometries the operator is most uncertain about. Specifically, AGS equips a few base geometries with low-dimensional free-form deformations, and maximizes the predictive variance of the solution field, obtained by the Laplace approximation, with respect to the deformation control points using gradient ascent. As we demonstrate empirically, the Laplace predictive variance provides a surrogate for the operator errors over unseen shapes. As such, AGS samples diverse new geometries in regions of the geometry manifold where the physical dynamics are most challenging for the operator, expanding the coverage of the training dataset over the geometry manifold, and significantly improving the OOD generalization compared to i.i.d. uniform sampling. Meanwhile, by avoiding the manual collection and augmentation of geometries, AGS does not restrict the neural operator to a predetermined set of shapes.",
+  "authors": [
+   "Nima Hosseini Dashtbayaz",
+   "Olga Trichtchenko",
+   "Boyu Wang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Nima Hosseini Dashtbayaz",
+  "pdf_url": "http://arxiv.org/pdf/2612.38241",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38293": {
+  "abstract": "Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive predictions. Time-integrated neural operators that advance the physical field require network evaluations over the entire grid at each integration stage. We introduce the separable latent evolution DeepONet (SLED), which learns the temporal tangent of a low-dimensional latent state. An encoder maps the initial field to this state, which is advanced using a classical integrator. A DeepONet decoder reconstructs the field from the evolving latent state and a spatial basis evaluated once and reused at all output times. In two and three dimensions, we employ a separate trunk for each spatial coordinate. We compare SLED with a conventional DeepONet on five PDEs ranging from 1D Burgers to 3D heat. Within the training interval, both models yield errors of the same order. At the extrapolation endpoint, SLED reduces the mean relative $L^2$ error by 59.2-95.7% in data-driven training and 61.8-88.5% in physics-informed or hybrid training. On the two one-dimensional problems, SLED is also more accurate in physics-informed and hybrid training, whereas TI-DeepONet attains a lower whole-trajectory error in data-driven training. In physics-informed training, SLED achieves up to a 2.4-fold speedup per training update and reduces peak GPU memory consumption by up to 92.6%. In data-driven training, the computational advantage becomes more pronounced as spatial resolution increases. We extend SLED to 3D phase-field fracture by replacing time with the prescribed displacement. On the training grid, SLED reduces the time per update and peak GPU memory by 53.1% and 98.4%, respectively.",
+  "authors": [
+   "Tej Sai Kakumanu",
+   "Somdatta Goswami"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "27 pages, 16 figures, 13 tables",
+  "first_author": "Tej Sai Kakumanu",
+  "pdf_url": "http://arxiv.org/pdf/2612.38293",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "deeponet",
+   "neural-operators",
+   "partial-differential-equations"
+  ],
+  "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38372": {
+  "abstract": "Reliable geothermal development requires forecasts of heat extraction and pressure buildup under uncertain permeability, but high-fidelity multiphysics simulations make ensemble analysis costly. Here we introduce GeoUNO, a neural operator for joint temperature-pressure forecasting, inference and design under uncertainty. We evaluate GeoUNO on synthetic two-dimensional test scenarios representative of deep geothermal conditions in central New York State. Over the full 10-year trajectory, GeoUNO achieves average RMSEs of 0.336 K for temperature and 0.432 MPa for pressure. Both are the lowest among eight models trained under a common protocol. We then compare monitoring strategies in 24 reservoirs. Combining local permeability measurements with four years of temperature and pressure observations at 17 locations reduces the mean 10-year field RMSE by 97% for pressure and 45% for temperature relative to the geologic prior. Under fixed operating conditions, most of the improvement in pressure forecasts comes within the early stage of monitoring. Temperature forecasts continue to improve with longer records and depend on whether sensors sample the region cooled by injection. In a multiwell array, uncertainty-guided placement yields more accurate forecasts of cooling near the producer than space-filling placement, despite a less accurate permeability map overall.",
+  "authors": [
+   "Yulong Liu",
+   "Jonah Botvinick-Greenhouse",
+   "Yunan Yang",
+   "Chloé Arson"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.app-ph",
+   "physics.geo-ph"
+  ],
+  "comment": "67 pages, 7 figures, 2 tables; includes Supplementary Information (12 figures, 16 tables)",
+  "first_author": "Yulong Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.38372",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Joint neural operator for efficient geothermal forecasting and inference under uncertainty",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.38464": {
+  "abstract": "We introduce a new convolutional backbone for memory-efficient operator learning on structured grids. Each block maintains a fixed hidden width through repeated cycles of standard, depthwise, and pointwise convolutions. A linear pointwise projection at the end of each block reduces its output to a single scalar field for the next block. With blockwise activation recomputation, the proposed backbone uses 96\\% less peak memory than U-Net in the training benchmark on the finest two-dimensional grid tested. On a fixed two-dimensional grid, we show that a single local convolutional block can approximate a sparse layer with finite element connectivity uniformly on compact input sets and that the network satisfies a conditional stability bound. Ablation studies examine the convolution types, block count, hidden width, and number of cycles per block. In two-dimensional Poisson experiments, DeepONet with the proposed branch achieves the lowest relative $H^1$ error with the fewest parameters among the three models tested. As a coefficient predictor in NeuFENet and FE-CON, the backbone attains errors close to the finite element discretization error with substantially fewer parameters than U-Net. For a three-dimensional Poisson problem, the proposed model's error also closely follows the FE discretization error. A single coarse-grid Poisson model provides the initial parameters for deeper fine-grid models across four target problems, including the nonlinear Ginzburg--Landau equation. Parameter transfer reduces the estimated target training time to the baseline loss threshold by 26--70\\% with comparable test errors.",
+  "authors": [
+   "Kyoungjin Jung",
+   "Dongwook Shin"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": "31 pages, 5 figures",
+  "first_author": "Kyoungjin Jung",
+  "pdf_url": "http://arxiv.org/pdf/2612.38464",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [
+   "deeponet",
+   "operator-learning"
+  ],
+  "title": "A Memory-Efficient Convolutional Backbone for Operator Learning on Structured Grids",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.38473": {
+  "abstract": "At finite network size, physics-informed neural networks must represent distinct spatial structures that coexist and evolve. We introduce Cauchy-Adaptive Physics-Informed Neural Networks (CAPINN), which use PDE residuals to jointly select feature families, locations, and scales from a supplied Cauchy, tanh-derived, and Gaussian dictionary. Selected geometry is frozen, coefficients are jointly refitted, and bases are reconstructed across time intervals without interior solution labels. Candidate evaluation is parallelized on GPUs. Experiments span one- and two-dimensional PDEs and structured 5D-100D radial benchmarks. CAPINN reaches relative $L^2$ errors below $10^{-6}$ on Benjamin-Ono and Peregrine rational waves, and 0.023% vector-velocity error on two-dimensional sine-lid cavity flow versus 0.152% for parameter-matched Physics-Informed Gaussians. Controlled ablations distinguish dictionary access from effective construction: removing Cauchy features raises rational-wave errors by over three orders of magnitude, while fixed or random construction from the full dictionary leaves errors of 0.47-1.01 on Benjamin-Ono and wide Peregrine at budgets where residual-guided construction reaches below $10^{-3}$. Smooth heat controls select no Cauchy features, while dominant Cauchy components on rational waves align with analytic pole trajectories withheld from training. Together, these results support compact representations built through joint adaptation of feature family and geometry to spatial structure and temporal evolution.",
+  "authors": [
+   "Xin Li",
+   "Yunyang Li",
+   "Zhihong Jeff Xia"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.NE"
+  ],
+  "comment": null,
+  "first_author": "Xin Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.38473",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [
+   "physics-informed-neural-networks"
+  ],
+  "title": "Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.38551": {
+  "abstract": "Power system transients vary with renewable output and combinations of contingencies and network topologies. Neural predictors often encode nonlinear device dynamics and scenario-specific electrical coupling jointly, limiting generalization. For cross-scenario prediction from limited data, we propose a hierarchical neural structured differential equation (HNSDE) network based on node-network coupling. Physical-state neural nodes learn nonlinear device responses to electrical excitation across scenarios. An analytical electrical fusion operator senses nodal port characteristics and determines cross-node information propagation from each scenario's power balance. Residual-propagation learning complements multiscenario trajectory supervision to limit long-term accumulation of one-step errors. With fixed neural parameters, HNSDE accurately predicts trajectories for unseen nine-bus topologies and large shifts in generation and load on the Guangdong grid. For these unseen generation and load patterns, the normalized root-mean-square error in electromechanical states is 0.216%. When all methods use the same small training set per system, HNSDE's relative rotor-angle root-mean-square errors in unseen scenarios are 0.524 mrad (nine-bus system) and 0.394 mrad (Guangdong grid). Across both systems, relative reductions average approximately 94% versus the graphical deep operator network (G-DeepONet) and 98% versus the graph neural network coupled with a Fourier neural operator (GNN-FNO). HNSDE screens 1,710 Guangdong contingencies without false alarms or missed detections. Batch prediction of 1,024 trajectories on an A800 yields an approximately 4,759-fold speedup over sequential time-domain simulation.",
+  "authors": [
+   "Weicheng Liu",
+   "Di Liu",
+   "Zhanhe Li",
+   "Mengkai Hu",
+   "Chao Lu"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": "12 pages, 7 figures",
+  "first_author": "Weicheng Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.38551",
+  "primary_category": "eess.SY",
+  "published": "2026-12-23",
+  "tags": [
+   "deeponet"
+  ],
+  "title": "Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38722": {
+  "abstract": "Neural operators are transforming scientific computing, promising to compress hours of numerical simulation into milliseconds of inference across fluid dynamics, climate science, and biomedicine. Yet this promise quietly assumes something real instruments rarely deliver: clean, perfectly measured data. Sensor faults, motion artifacts, and environmental interference corrupt real measurements with heavy-tailed, spatially or temporally correlated noise. Here we show that robustness does not have to come at a higher computational or pre-processing cost. By training an operator to match the distribution of a batch of predictions to the distribution of their noisy targets, rather than forcing each individual prediction to fit its own possibly corrupted label, we obtain neural operators that are robust to realistic noise by design, without a separate denoising stage, an architectural change, or access to clean reference data. A first-order perturbation theory explains why: each distributional metric propagates noise through its own influence operator, so which one is most robust depends on the data geometry of each problem. Tested across three domains as different as turbulent fluid flow fields, cardiovascular hemodynamic signals, and electrical grid time series, the proposed approach turns brittle surrogate models into stable ones, cutting test error by up to 30\\% under heavy-tailed noise while remaining broadly competitive with standard training on clean data. As neural operators move from benchmarks into real instruments and clinics, this offers a simple, architecture-agnostic approach for making them trustworthy.",
+  "authors": [
+   "Ramzi Dakhmouche",
+   "Lydia Aslanidou",
+   "Ivan Lunati",
+   "Hossein Gorji"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Ramzi Dakhmouche",
+  "pdf_url": "http://arxiv.org/pdf/2612.38722",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "Robust Operator Learning under Realistic Noise",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38756": {
+  "abstract": "Reconstruction of electric fields plays an important role in the analysis, diagnosis, and monitoring of electromagnetic systems and especially in the characterization of their electromagnetic compatibility. Recovering the full field only from sparse measurements is challenging due to the limited sensor information and the complex spatial-temporal dynamics of physical fields. Recently, neural operator based models have been successfully applied in reconstruction problems of physical fields. However, existing methods usually rely on a fixed sensor layout and may lead to large errors on unseen sensor layouts, while retraining for each new sensor layout is computationally expensive and often impractical. Recent studies have explored neural operators for varying sensor configurations, but training them using sparse measurements data from only a limited number of sensor layouts remains challenging due to the lack of information to achieve generalization to unseen layouts. To this end, we propose a sensor-layout variable physics-informed neural operator (SVPINO), which can handle sparse measurements from varying sensor layouts. The proposed SVPINO, primarily formulated for electric field reconstruction, encodes the measurements and corresponding spatial-temporal coordinates into latent representations, which are then fused by a permutation-invariant attention based aggregation mechanism. To achieve training with sparse measurements from a single sensor layout, we propose a physics-consistent data augmentation process that generates pseudo-measurements. When the pseudo-measurements are taken as the input of the SVPINO, the model is constrained to satisfy the measurements and underlying physics by minimizing physics-consistent data augmentation loss functions. The effectiveness of SVPINO is demonstrated in various numerical cases the results.",
+  "authors": [
+   "Shiyuan Piao",
+   "Sebastian Mauricio Salas Laurens",
+   "Amritam Das",
+   "Roland Tóth"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Shiyuan Piao",
+  "pdf_url": "http://arxiv.org/pdf/2612.38756",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "neural-operators"
+  ],
+  "title": "SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38786": {
+  "abstract": "Heavy-tailed disturbances and sparse synchrophasor measurements complicate dynamic state estimation and short-horizon stability assessment. This paper proposes a structure-preserving probabilistic graph neural operator that reconstructs unmetered generator trajectories and quantifies stability-boundary crossing risk without hidden-state training labels. Parameterizing trajectories in reduced center-of-inertia coordinates enforces discrete kinematic consistency and yields a tractable trajectory density. A two-scale characteristic cross-ratio regularizes jump-index inference under Gaussian noise, while algebraic recalibration accommodates dispatch mismatch. Directional energy probes guide a bounded-weight importance sampler with a cross-fitted control variate whose nominal expectation admits exact evaluation in linear time. Cross-grid experiments show transferable reconstruction, although predictive coverage remains sensitive to network mismatch and finite-window jump-index recovery remains limited. Directional sampling improves crossing-probability estimation under matched computational budgets and improves first-passage-time estimation at matched rollout counts. Propagating posterior uncertainty substantially alters crossing estimates even when reconstructed and oracle states yield similar conditional risks, and state-space coverage calibration does not establish downstream risk calibration. Independent dynamic simulations reveal that the discrimination and operational lead time of contingency screening depend on the operating regime.",
+  "authors": [
+   "Huy Hoang Le",
+   "Guang Lin",
+   "Kim-Anh Nguyen"
+  ],
+  "categories": [
+   "cs.LG",
+   "eess.SY"
+  ],
+  "comment": "10 pages, 9 figures, 6 tables, 42 references. Code: https://github.com/HuyHoangLe0201/Levy-PIGNO",
+  "first_author": "Huy Hoang Le",
+  "pdf_url": "http://arxiv.org/pdf/2612.38786",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38825": {
+  "abstract": "Neural operators learn the solution operators of partial differential equations (PDEs) from data. Adding layers could reduce underfitting but could also lead to overfitting. Prior work reduces overfitting by sharing weights across layers. However, a PDE is defined by differential operators, which depend on the direction in which the solution varies around each point. Shared layers do not preserve this direction. We prove that the angular error of this direction is positively correlated with the test error under certain conditions, which motivates us to investigate whether restoring this direction reduces the test error. We introduce Chain of Neural Operators (CONO), a plug-in method that lets shared layers use their intermediate predictions to restore this direction more accurately. CONO applies the same layers of a neural operator for several passes. After each pass, a convolutional checker captures the direction of the intermediate prediction, and a feedback map converts its output into updates to the inputs of the next pass. We evaluate CONO by plugging it into four neural operators on six PDEs, which cover steady-state solutions, solutions at a final time and autoregressive rollouts. CONO both improves the direction of their predictions and lowers their test error in 16 of 20 valid comparisons, and it lowers the test error by 10.0--94.0\\% in 18 of them. An operator with CONO also achieves the lowest error on all of these PDEs. When we vary the checker, we observe a positive correlation between the angular error of this direction and the test error, in agreement with our theoretical analysis. CONO is also robust across neural operators of different depths. Each operator with CONO achieves these results with 25--71\\% of its original parameters.",
+  "authors": [
+   "Maosen Tang",
+   "Ning Wang",
+   "Zhengxin Zhang",
+   "Yifu Wang",
+   "Claire Cardie",
+   "Sainyam Galhotra",
+   "Alex Townsend"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Maosen Tang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38825",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "neural-operators",
+   "partial-differential-equations"
+  ],
+  "title": "CONO: Chain of Neural Operators",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38890": {
+  "abstract": "Accurate mean-field predictions can conceal severe uncertainty quantification errors, while learning operators for Itô stochastic partial differential equations under temporally white, spatially projected multiplicative noise faces costly trajectory ensembles and non-differentiable paths. We develop a physics-informed Wiener chaos operator method that learns deterministic Galerkin propagators from modal residuals without simulated trajectory supervision. Noise-amplitude preconditioning, exact lifting of band-limited initial states, sparse Wick-Hermite contractions, and separable differentiation enable direct Parseval evaluation of means, variances, and covariances. At fixed stochastic resolution, we establish small-noise-uniform relative variance stability against the closed Galerkin system under explicit boundedness and non-degeneracy assumptions, and derive reference-free modal and variance bounds for closed Burgers systems via flux symmetry and cubic cancellation. Experiments on linear advection-diffusion, convective Burgers, and cubic Allen-Cahn benchmarks show markedly higher relative variance error for Burgers than Allen-Cahn across paired unseen initial conditions against matched classical Wiener chaos references. Modal decompositions trace this gap to amplitude damping near compressive fronts, and an empirical scaling relation combining viscosity with cumulative deterministic compression predicts log-relative variance error on held-out profiles without refitting. Calibrated ensemble screening isolates reliable Burgers predictions before classical fallback, while cross-hardware benchmarks delineate break-even regimes.",
+  "authors": [
+   "Huy Hoang Le",
+   "Kim-Anh Nguyen",
+   "Guang Lin"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": "57 pages, 18 figures, 40 tables. Code available at https://github.com/HuyHoangLe0201/PI-WCE-DeepONet",
+  "first_author": "Huy Hoang Le",
+  "pdf_url": "http://arxiv.org/pdf/2612.38890",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "partial-differential-equations",
+   "uncertainty-quantification"
+  ],
+  "title": "Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39238": {
+  "abstract": "Large fluctuations in renewable generation broaden the operating range of power systems, making it difficult to model nonlinear device responses and their changing electrical interactions across operating conditions. This paper proposes a hierarchical neural structured differential equation (HNSDE) framework for coordinated dynamic modeling across operating conditions. Neural functions describe state evolution and port power along physical pathways within each device. Coupling these functions through differentiable network power balance recasts joint calibration of the device models as learning a neural differential equation for the closed-loop system. Multistage local-global learning uses implicit electrical sensitivities to jointly calibrate a common set of neural device models against local records and grid trajectories across operating conditions. On a nine-bus prototype and a Guangdong grid model, mean normalized root-mean-square errors for electromechanical states are 0.917% and 1.968%, respectively. Port power root-mean-square errors are 83.6% and 89.2% lower than those of multi-event physics-based identification. On the Guangdong grid, HNSDE remains accurate under large shifts in generation and load, even when corridor power flow reverses. The resulting neural device models reproduce excitation limiting and match detailed physical models in independent closed-loop fault simulations of a synchronous generator and a converter.",
+  "authors": [
+   "Weicheng Liu",
+   "Mengkai Hu",
+   "Di Liu",
+   "Zhanhe Li",
+   "Chao Lu"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": "10 pages, 8 figures",
+  "first_author": "Weicheng Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.39238",
+  "primary_category": "eess.SY",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Coordinated Cross-Condition Dynamic Modeling of Power Systems via Hierarchical Neural Structured Differential Equations",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39322": {
+  "abstract": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-token variant of PITT on inviscid Burgers and variable-coefficient linear advection, testing whether it performs characteristic backtracking, that is, attending upstream along the characteristic line. On multi-jump Burgers, blocking attention to the characteristic key set raises the $L_1$ error $57$--$263\\times$ more than blocking a mass-matched control, and the attended offset correlates with the backtracking displacement (Spearman $ρ=+0.608\\pm0.091$ over three seeds). Tracking is however bounded: on single Riemann problems it is partial, with causal dependence but contracted offset magnitude. On single Riemann problems we rule out a diagnostic artifact, but the residual contraction remains unattributed. On variable-coefficient advection it is strong at large gaps but reverses sign at short gaps; under the pre-registered criterion the overall verdict is negative. Moreover, attention does not reduce error relative to a parameter-matched convolution: the learned model nearly matches the convolution control in $L_1$ on Burgers. The contribution is given as a causal, scenario- and gap-bounded account of characteristic-line backtracking rather than an accuracy gain.",
+  "authors": [
+   "Shuyang Xiang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Shuyang Xiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.39322",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39386": {
+  "abstract": "We present PARA, a simple and yet effective unified framework for advancing multi-resolution states of hyperbolic PDEs. By representing the spatial solution as a tree of independent local patches at varying resolutions (TreeGrid), PARA shifts structural complexity out of the neural network. The future state of each patch is predicted concurrently using a lightweight network from its localized neighborhood (stencil). Restricting the network to the stencil of a patch gives it an inductive bias towards locality while errors fall and flatten once the stencil captures the physical domain of dependence, in contrast to whole-frame models which capture the entire domain yet yield higher errors. Crucially, we introduce scale normalization, which uses the scaling symmetry of the Euler equations to make the solver scale-equivariant by construction, so a single network learns the solution map in dimensionless units. By expanding the TreeGrid into a hierarchy of dense grids, one per resolution level (MultiGrid), PARA cuts every patch with its halo into a stencil of one shape, so all levels advance in a single batched tensor operation. On the $γ= 1.4$ subset of the Well's challenging compressible Euler benchmark, our symmetry-driven, patch-based approach achieves exceptional accuracy and generalization across spatial resolutions, outperforming whole-frame single-resolution SOTA neural solvers in one-step accuracy and in autoregressive rollouts under identical capacity restrictions. Without retraining, PARA also generalizes to an unseen flow, the Kelvin-Helmholtz instability.",
+  "authors": [
+   "Christopher Sven Olsson",
+   "Chi-Keung Tang"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA",
+   "physics.flu-dyn"
+  ],
+  "comment": "Accepted at ICLR 2027",
+  "first_author": "Christopher Sven Olsson",
+  "pdf_url": "http://arxiv.org/pdf/2612.39386",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "inductive-bias"
+  ],
+  "title": "PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39725": {
+  "abstract": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate this principle through axisymmetry, a common physical structure in which system responses are organized around a distinguished axis. Starting from an axisymmetric Green's function, we derive its corresponding operator solution, which admits a structured spectral convolution characterized by a preferred axis and Legendre polynomials while retaining grid-invariance. This leads to the proposed Axisymmetry-informed Neural Operator (AsiNO). Across spherical physical dynamics, geophysical prediction and cortical modeling, AsiNO achieves superior operator learning, cross-scale generalization and spherical modeling with substantially improved parameter efficiency. These results demonstrate that physical response structure, beyond group symmetry, provides an effective principle for constructing neural operators on the sphere. The code is publicly available at: https://github.com/haot2025/AsiNO.",
+  "authors": [
+   "Hao Tang",
+   "Jianwei Chen",
+   "Jiongyu Zhu",
+   "Hao Chen",
+   "Chao Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "ICLR 2027 (International Conference on Learning Representations)",
+  "first_author": "Hao Tang",
+  "pdf_url": "http://arxiv.org/pdf/2612.39725",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "neural-operators",
+   "operator-learning"
+  ],
+  "title": "Axisymmetry-informed Neural Operators",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39727": {
+  "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
+  "authors": [
+   "Maxwell Bolt",
+   "Maurice Reimer",
+   "Ilias Bilionis"
+  ],
+  "categories": [
+   "cs.CE",
+   "cs.LG"
+  ],
+  "comment": "33 pages, 16 figures, 8 tables",
+  "first_author": "Maxwell Bolt",
+  "pdf_url": "http://arxiv.org/pdf/2612.39727",
+  "primary_category": "cs.CE",
+  "published": "2026-12-23",
+  "tags": [
+   "scientific-machine-learning",
+   "surrogate-modeling",
+   "uncertainty-quantification"
+  ],
+  "title": "A harness for evaluating coding agents that build surrogate models",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39812": {
+  "abstract": "Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution as a spherical operator learning problem, rather than conventional FOD regression. Based on this, we propose Neural Fiber Operator (NFO), a novel antipodal-symmetry-based neural operator, which efficiently learns the solution operator from FOD while preserving the antipodal symmetry of FOD. To exploit NFO, we design NFONet, a patch-based neural operator model for whole-brain or partial-brain FOD modeling. Extensive experiments are conducted on three complementary diffusion MRI datasets covering in-domain reconstruction, zero-shot generalization to independent cohorts and acquisition protocols, and ex-vivo biological validation. NFO consistently achieves state-of-the-art performance and {a favorable accuracy-efficiency trade-off}. More importantly, NFO demonstrates robust generalization across progressively increasing distribution shifts, suggesting that the learned operator captures intrinsic properties of FOD angular super resolution. These results establish NFO as a principled framework for dMRI reconstruction and FOD modeling, and suggest that learning physically consistent solution operators provides a natural formulation for brain structure. The code is publicly available at: https://github.com/haot2025/NFO.",
+  "authors": [
+   "Hao Tang",
+   "Haochang Zhu",
+   "Jianwei Chen",
+   "Chao Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "ICLR 2027 (International Conference on Learning Representations)",
+  "first_author": "Hao Tang",
+  "pdf_url": "http://arxiv.org/pdf/2612.39812",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "operator-learning"
+  ],
+  "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39875": {
+  "abstract": "The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of each block nevertheless dominate the model size, because they grow with the cube of the number of Fourier modes and the square of the channel width. We propose two models that compress the operator of each block with a quantized tensor-train (QTT) decomposition: STFNO-QTT, which applies the QTT to the spectral weights, and ST-NO-QTT, which replaces the Fourier-space operator by a real-space kernel represented as a QTT. We compare them with STFNO-TT, which applies the tensor-train (TT) decomposition used in existing tensorized FNOs to the spectral weights of each STFNO block. For one-step prediction on a 3D NIMROD simulation, averaged over several random seeds and train/test splits, STFNO-TT is the most accurate model: its test error is 35% lower than that of the best uncompressed STFNO with 41x fewer parameters. STFNO-QTT and ST-NO-QTT are up to 85 and about 400 times smaller than the uncompressed STFNO, respectively, and remain more accurate than the trivial forecast of unchanged fields, at the cost of a lower accuracy than STFNO-TT and a higher sensitivity to the random seed.",
+  "authors": [
+   "Kevin Acosta",
+   "Yingheng Tang",
+   "Zhe Bai",
+   "Yang Liu"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Kevin Acosta",
+  "pdf_url": "http://arxiv.org/pdf/2612.39875",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "magnetohydrodynamics",
+   "partial-differential-equations"
+  ],
+  "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.40511": {
+  "abstract": "A central challenge in sparse-view computed tomography (CT) reconstruction is combining learned artifact reduction with the geometric adaptability of analytic filtered backprojection across diverse angular sampling rates, detector arrays, fields of view, and image matrix sizes. Existing dual-domain networks and neural operators typically collapse multichannel sinogram representations into a single-channel sinogram prior to a fixed analytic backprojection step, creating an information bottleneck between the projection and image domains. We propose NeuRadon, a three-stage neural operator for two-dimensional parallel-beam CT that extends operator learning directly to the backprojection step. Conditioned on a shared continuous representation of the scanning geometry, the projection-domain operator integrates adaptive ramp filtering, Fourier spectral mixing along the detector array, and local angular integration weighted by periodic quadrature to produce both filtered projections and multichannel sinogram features. At the core of NeuRadon, a geometry-conditioned backprojection operator combines analytic scalar backprojection with continuous multichannel feature aggregation over a local physical detector window. The image-domain operator then fuses the initial backprojected image, the backprojected feature maps, and a pixelwise angular coverage map via global spectral mixing and physically scaled spatial finite differences to estimate a residual refinement. Jointly trained with a single set of weights on LDCT, LoDoPaB-CT, and Mayo, NeuRadon consistently outperforms filtered backprojection and the Computed Tomography Neural Operator across all training geometries and generalizes directly to the unseen DeepLesion scanning geometry without fine-tuning, raising PSNR from 38.82 to 44.05 dB and reducing RMSE from 35.96 to 19.49 HU.",
+  "authors": [
+   "Hao Wang",
+   "Song Hou",
+   "Zhaoying Bian",
+   "Jianhua Ma",
+   "Dong Zeng"
+  ],
+  "categories": [
+   "eess.IV",
+   "physics.med-ph"
+  ],
+  "comment": "14 pages, 3 figures, 2 tables",
+  "first_author": "Hao Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.40511",
+  "primary_category": "eess.IV",
+  "published": "2026-12-24",
+  "tags": [
+   "neural-operators",
+   "operator-learning"
+  ],
+  "title": "NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.40622": {
+  "abstract": "Neural operators provide efficient surrogates for physical simulation by learning mappings from problem specifications to solution fields. However, effectively incorporating geometric information into these models often relies on specialized architectural mechanisms, tightly coupling geometry handling with the underlying operator design. In this work, we explore a different perspective: geometry can guide operator learning independently of the operator architecture. We introduce GEometry-aware Alignment of Representations (GEAR), a lightweight regularization framework that treats geometry as a relational training prior. Rather than matching representations to predefined geometric embeddings, GEAR aligns their local relations with those defined by geometry, enabling lightweight geometric guidance directly during training. To balance geometric guidance with the physical prediction objective, GEAR suppresses alignment updates that conflict with the physical prediction objective, allowing geometric structure to guide learning without over-constraining task-specific features. This decouples geometry-aware learning from architectural design and enables the same training strategy to be applied across neural operator backbones. Experiments across multiple operator architectures and simulation datasets involving varying geometries demonstrate consistent improvements in predictive performance.",
+  "authors": [
+   "Weihan Zhang",
+   "Peijia Lin",
+   "Xuan Zhao",
+   "Yuqi Chen",
+   "Jun Tao"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted at ICLR 2027",
+  "first_author": "Weihan Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.40622",
+  "primary_category": "cs.LG",
+  "published": "2026-12-24",
+  "tags": [
+   "neural-operators",
+   "operator-learning"
+  ],
+  "title": "Geometry Conditioning in Neural Operators through Representation Alignment",
+  "topics": [
+   "Scientific Machine Learning & PINNs"
+  ],
+  "updated": "2026-12-24"
  }
 }

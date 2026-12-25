@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28196.html">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a></div></td>
-<td>Haokai Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28196">2612.28196</a></td>
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="inverse-problems-7d.html">inverse-problems</a> · <a href="operator-learning-7d.html">operator-learning</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
+<td>Davide Gallon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33358">2612.33358</a></td>
 </tr>
 </tbody></table>

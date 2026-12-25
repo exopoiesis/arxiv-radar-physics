@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">518 papers</span>
+  <span class="paper-count">516 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="operator-learning-360d.html">operator-learning</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
+<td>Davide Gallon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33358">2612.33358</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28196.html">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a></div></td>
@@ -3104,23 +3110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00504.html">MotionPhysics: Learnable Motion Distillation for Text-Guided Simulation</a></div></td>
 <td>Miaowei Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00504">2601.00504</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23705.html">Diffusion Knows Transparency: Repurposing Video Diffusion for Transparent Object Depth and Normal Estimation</a></div></td>
-<td>Shaocong Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23705">2512.23705</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00029.html">From Clay to Code: Typological and Material Reasoning in AI Interpretations of Iranian Pigeon Towers</a></div></td>
-<td>Abolhassan Pishahang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00029">2601.00029</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.06071.html">Port--Hamiltonian Diffusion Models: A Control-Theoretic Perspective on Generative Modeling</a></div></td>
-<td>Majid Darehmiraki</td>
-<td><a href="http://arxiv.org/abs/2601.06071">2601.06071</a></td>
 </tr>
 </tbody></table>

@@ -5,9 +5,9 @@ title: "Physics arxiv-radar"
 
 # Physics arxiv-radar
 
-_Updated 2026-12-24._
+_Updated 2026-12-25._
 
-**22017** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**22073** physics-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -15,183 +15,183 @@ _Updated 2026-12-24._
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27697.html">Secant-Guided Counterfactual Evolution of Dynamical Systems via Physics-Informed Inverse Learning</a></div></td>
-<td>Jianxin Xie</td>
-<td><a href="http://arxiv.org/abs/2612.27697">2612.27697</a></td>
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38372.html">Joint neural operator for efficient geothermal forecasting and inference under uncertainty</a></div></td>
+<td>Yulong Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38372">2612.38372</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27730.html">Simulation-Based Inference for Line Intensity Mapping: From Summary Statistics to Field-Level Analysis</a></div><div class="paper-tags"><a href="tag/cosmology-30d.html">cosmology</a> · <a href="tag/galaxy-formation-30d.html">galaxy-formation</a></div></td>
-<td>Anirban Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27730">2612.27730</a></td>
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40511.html">NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a> · <a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
+<td>Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40511">2612.40511</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27738.html">SOLAR: Neural Operator Training with Solver Online Labeling and Replay</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
-<td>Átila Ambrósio Luna et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27738">2612.27738</a></td>
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40622.html">Geometry Conditioning in Neural Operators through Representation Alignment</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a> · <a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
+<td>Weihan Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40622">2612.40622</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27752.html">A fast and accurate generator of high-resolution halo catalogues across cosmologies</a></div><div class="paper-tags"><a href="tag/dark-matter-30d.html">dark-matter</a></div></td>
-<td>Yao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27752">2612.27752</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38139.html">Certified Stabilization of Nonlinear Discrete-Time Systems with Input and State Constraints via Set-Based Value Functions and Physics-Informed Neural Networks</a></div></td>
+<td>Stryder Hamilton et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38139">2612.38139</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27779.html">Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement</a></div><div class="paper-tags"><a href="tag/quantum-machine-learning-30d.html">quantum-machine-learning</a></div></td>
-<td>Tailong Xiao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27779">2612.27779</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38170.html">GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets</a></div><div class="paper-tags"><a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
+<td>Ya-Ting Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38170">2612.38170</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27867.html">Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
-<td>Ben Duffus et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27867">2612.27867</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38241.html">Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Nima Hosseini Dashtbayaz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38241">2612.38241</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27891.html">Learning symbolic Koopman representations to discover governing equations from sparse observations</a></div></td>
-<td>Zhexuan Zeng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27891">2612.27891</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38293.html">Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a> · <a href="tag/neural-operators-30d.html">neural-operators</a> · <a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Tej Sai Kakumanu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38293">2612.38293</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a> · <a href="tag/plasma-physics-30d.html">plasma-physics</a></div></td>
-<td>E. W. et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27896">2612.27896</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38551.html">Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a></div></td>
+<td>Weicheng Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38551">2612.38551</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27907.html">Don&#x27;t Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs</a></div><div class="paper-tags"><a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Dai Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27907">2612.27907</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38722.html">Robust Operator Learning under Realistic Noise</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Ramzi Dakhmouche et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38722">2612.38722</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27911.html">Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery</a></div></td>
-<td>Ludi Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27911">2612.27911</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38756.html">SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Shiyuan Piao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38756">2612.38756</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27931.html">Toward the thermodynamic limit with twist-conditioned neural network backflow</a></div><div class="paper-tags"><a href="tag/quantum-many-body-systems-30d.html">quantum-many-body-systems</a></div></td>
-<td>Kieran Loehr et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27931">2612.27931</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38786.html">Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances</a></div></td>
+<td>Huy Hoang Le et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38786">2612.38786</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27946.html">Estimation of the Stress Concentration Factor and Stress Gradient around Weld Beads Using Machine Learning</a></div></td>
-<td>Mao Yokoyama et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27946">2612.27946</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38825.html">CONO: Chain of Neural Operators</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a> · <a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Maosen Tang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38825">2612.38825</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27966.html">E(2)-Equivariant Steerable Convolutional Neural Network for Black Hole Spin and Inclination Angle Prediction</a></div></td>
-<td>Mikiya M. Takahashi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27966">2612.27966</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38890.html">Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity</a></div><div class="paper-tags"><a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Huy Hoang Le et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38890">2612.38890</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27968.html">Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
-<td>Yunan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27968">2612.27968</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39238.html">Coordinated Cross-Condition Dynamic Modeling of Power Systems via Hierarchical Neural Structured Differential Equations</a></div></td>
+<td>Weicheng Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39238">2612.39238</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28041.html">Don&#x27;t Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Yuxin Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28041">2612.28041</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39322.html">What Attention Attends to in Hyperbolic PDE Operator Learning with PITT</a></div></td>
+<td>Shuyang Xiang</td>
+<td><a href="http://arxiv.org/abs/2612.39322">2612.39322</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28139.html">Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a></div></td>
-<td>Liexin Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28139">2612.28139</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39386.html">PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver</a></div><div class="paper-tags"><a href="tag/inductive-bias-30d.html">inductive-bias</a></div></td>
+<td>Christopher Sven Olsson et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39386">2612.39386</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28196.html">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a></div><div class="paper-tags"><a href="tag/diffusion-models-30d.html">diffusion-models</a></div></td>
-<td>Haokai Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28196">2612.28196</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39725.html">Axisymmetry-informed Neural Operators</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a> · <a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
+<td>Hao Tang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39725">2612.39725</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28262.html">Benchmarking design-of-experiments guidance in physics-grounded engineering simulations</a></div></td>
-<td>Binglin Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28262">2612.28262</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39727.html">A harness for evaluating coding agents that build surrogate models</a></div><div class="paper-tags"><a href="tag/scientific-machine-learning-30d.html">scientific-machine-learning</a> · <a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Maxwell Bolt et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39727">2612.39727</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28273.html">IIT Patna at &quot;ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026&quot;</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
-<td>Soumyajyoti Mohanta et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28273">2612.28273</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39812.html">Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions</a></div><div class="paper-tags"><a href="tag/operator-learning-30d.html">operator-learning</a></div></td>
+<td>Hao Tang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39812">2612.39812</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28288.html">Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data</a></div><div class="paper-tags"><a href="tag/scientific-discovery-30d.html">scientific-discovery</a></div></td>
-<td>Hadi Tavassol et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28288">2612.28288</a></td>
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39875.html">Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation</a></div><div class="paper-tags"><a href="tag/magnetohydrodynamics-30d.html">magnetohydrodynamics</a> · <a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Kevin Acosta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39875">2612.39875</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28291.html">Building Artificial Neural Networks to determine family membership of dark inner Main Belt families</a></div></td>
-<td>Andrew Marshall-Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28291">2612.28291</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29914.html">NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption</a></div><div class="paper-tags"><a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Ziyang Huang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29914">2612.29914</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28295.html">A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model</a></div><div class="paper-tags"><a href="tag/dark-matter-30d.html">dark-matter</a></div></td>
-<td>Rameswar Sahu</td>
-<td><a href="http://arxiv.org/abs/2612.28295">2612.28295</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34496.html">CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly $NO_2$ across European Monitoring Stations</a></div></td>
+<td>Mahima Kumavat et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34496">2612.34496</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28541.html">An Observation-Constrained Flow-Matching Solver for 3D Seismic Data Reconstruction</a></div></td>
-<td>Xinyang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28541">2612.28541</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36365.html">Numerical Initial Data for all Quasicircular spinless Binary Black Holes with Physics-Informed Proper Orthogonal Decomposition Deep Operator Networks</a></div><div class="paper-tags"><a href="tag/deeponet-30d.html">deeponet</a></div></td>
+<td>Yu-Chen Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36365">2612.36365</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28549.html">Minimizing the sampling budget for cavity-assisted nondestructive atom-number readout using Bayesian inference and unsupervised clustering</a></div></td>
-<td>Xiao-Xiao Song et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28549">2612.28549</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36698.html">DRAFT-Solver: Dynamic spaRse Attention via node draFTing</a></div><div class="paper-tags"><a href="tag/partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Francesco Pio Ramunno et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36698">2612.36698</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28638.html">Improved resilience estimates show diverging trends in tropical forest properties</a></div></td>
-<td>Hoong Chen Teo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28638">2612.28638</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36737.html">Learning Hamiltonian dynamics on graphs with unobserved nodes</a></div><div class="paper-tags"><a href="tag/hamiltonian-neural-networks-30d.html">hamiltonian-neural-networks</a></div></td>
+<td>Sunniva Meltzer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36737">2612.36737</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28769.html">A Data-Driven 3D Geometry Definition for Centrifugal Compressors Applicable Across a Broad Mean-Line Design Space</a></div><div class="paper-tags"><a href="tag/cfd-30d.html">cfd</a> · <a href="tag/rans-30d.html">rans</a></div></td>
-<td>Issam Soukhmane et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28769">2612.28769</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36802.html">Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates</a></div></td>
+<td>Hang Diao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36802">2612.36802</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28780.html">What&#x27;s the speed limit for classical gravitational wave inference?</a></div></td>
-<td>James Alvey et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28780">2612.28780</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36822.html">Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Marco Migliavacca et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36822">2612.36822</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28812.html">Discovering internal states for multi-scale constitutive modelling of granular materials</a></div><div class="paper-tags"><a href="tag/symbolic-regression-30d.html">symbolic-regression</a></div></td>
-<td>Yi Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28812">2612.28812</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37134.html">Physics-informed neural modeling of confocal point spread functions for image formation and deconvolution</a></div></td>
+<td>F. Z. Goffi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37134">2612.37134</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28822.html">ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting</a></div><div class="paper-tags"><a href="tag/weather-forecasting-30d.html">weather-forecasting</a></div></td>
-<td>Yifei Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28822">2612.28822</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37292.html">Error analysis of PINNs for HJB equations via forward-backward splitting</a></div><div class="paper-tags"><a href="tag/physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a> · <a href="tag/pinns-30d.html">pinns</a></div></td>
+<td>Samuele Cipriani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37292">2612.37292</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28858.html">Towards a Universal Optical Foundation Model for Earth Observation</a></div><div class="paper-tags"><a href="tag/remote-sensing-30d.html">remote-sensing</a></div></td>
-<td>Xuyang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28858">2612.28858</a></td>
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37697.html">VoxWM: A Self-Evolving Voxel World Model</a></div><div class="paper-tags"><a href="tag/neural-operators-30d.html">neural-operators</a></div></td>
+<td>Xingjian Tian et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37697">2612.37697</a></td>
 </tr>
 </tbody></table>

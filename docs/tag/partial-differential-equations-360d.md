@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">734 papers</span>
+  <span class="paper-count">735 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41339.html">A stabilized empirical interpolation method</a></div></td>
+<td>Yuwen Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41339">2612.41339</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38293.html">Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="neural-operators-360d.html">neural-operators</a></div></td>
@@ -41,6 +47,12 @@ current_window: 360d
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36491.html">A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs</a></div></td>
+<td>Tong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36491">2612.36491</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36698.html">DRAFT-Solver: Dynamic spaRse Attention via node draFTing</a></div></td>
 <td>Francesco Pio Ramunno et al.</td>
 <td><a href="http://arxiv.org/abs/2612.36698">2612.36698</a></td>
@@ -56,6 +68,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35305.html">Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a></div></td>
 <td>Yujie Gong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35305">2612.35305</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37399.html">PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
+<td>Keonvin Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37399">2612.37399</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-20</td>
@@ -4406,17 +4424,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.07579.html">Homogenization with Guaranteed Bounds via Primal-Dual Physically Informed Neural Networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
 <td>Liya Gaynutdinova et al.</td>
 <td><a href="http://arxiv.org/abs/2509.07579">2509.07579</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.01442.html">Deep Learning Accelerated Algebraic Multigrid Methods for Polytopal Discretizations of Second-Order Differential Problems</a></div></td>
-<td>Paola F. Antonietti et al.</td>
-<td><a href="http://arxiv.org/abs/2510.01442">2510.01442</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00038.html">Active learning for data-driven reduced models of parametric differential systems with Bayesian operator inference</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a> · <a href="rom-360d.html">rom</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Shane A. McQuarrie et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00038">2601.00038</a></td>
 </tr>
 </tbody></table>

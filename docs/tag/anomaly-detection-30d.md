@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>anomaly-detection — 30d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <strong>30d</strong> <a href="anomaly-detection-90d.html">90d</a> <a href="anomaly-detection-360d.html">360d</a> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40285.html">Physics-informed Anomaly Detection for Unmanned Aerial Vehicles</a></div></td>
+<td>Yifan Guo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40285">2612.40285</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40552.html">Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy</a></div></td>
+<td>Yogesh Wadadekar</td>
+<td><a href="http://arxiv.org/abs/2612.40552">2612.40552</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27840.html">Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models</a></div></td>
+<td>Jinghong Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27840">2612.27840</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25968.html">LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection</a></div></td>
+<td>Myeongchun Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25968">2612.25968</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19716.html">FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts</a></div></td>

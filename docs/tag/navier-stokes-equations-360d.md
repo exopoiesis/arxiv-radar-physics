@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>navier-stokes-equations — 360d</h1>
-  <span class="paper-count">74 papers</span>
+  <span class="paper-count">73 papers</span>
   <nav class="window-nav"><a href="navier-stokes-equations-7d.html">7d</a> <a href="navier-stokes-equations-30d.html">30d</a> <a href="navier-stokes-equations-90d.html">90d</a> <strong>360d</strong> <a href="navier-stokes-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -452,11 +452,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04400.html">JAX-Shock: A Differentiable, GPU-Accelerated, Shock-Capturing Neural Solver for Compressible Flow Simulation</a></div></td>
 <td>Bo Zhang</td>
 <td><a href="http://arxiv.org/abs/2601.04400">2601.04400</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.01629.html">Lipschitz-Guided Design of Interpolation Schedules in Generative Models</a></div></td>
-<td>Yifan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2509.01629">2509.01629</a></td>
 </tr>
 </tbody></table>

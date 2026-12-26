@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">509 papers</span>
+  <span class="paper-count">507 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3056,17 +3056,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.25056.html">Sequential Bayesian parameter-state estimation in dynamical systems with noisy and incomplete observations via a variational framework</a></div></td>
 <td>Liliang Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.25056">2512.25056</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24205.html">Micro-Macro Tensor Neural Surrogates for Uncertainty Quantification in Collisional Plasma</a></div></td>
-<td>Wei Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24205">2512.24205</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24446.html">Generative forecasting with joint probability models</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Patrick Wyrod et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24446">2512.24446</a></td>
 </tr>
 </tbody></table>

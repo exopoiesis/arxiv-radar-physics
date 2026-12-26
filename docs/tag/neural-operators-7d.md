@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -104,17 +104,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32461.html">Machine learning prospects in black hole X-ray modelling</a></div><div class="paper-tags"><a href="black-holes-7d.html">black-holes</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
 <td>Swarnim Shashank et al.</td>
 <td><a href="http://arxiv.org/abs/2612.32461">2612.32461</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30443.html">BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs</a></div><div class="paper-tags"><a href="pinns-7d.html">pinns</a></div></td>
-<td>Sawan Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30443">2612.30443</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31040.html">Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
-<td>Cuong T. Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.31040">2612.31040</a></td>
 </tr>
 </tbody></table>

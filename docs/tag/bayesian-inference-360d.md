@@ -46,6 +46,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.19835">2612.19835</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40816.html">Estimator-Aware Residual Transport Couplings for Multilevel MCMC</a></div></td>
+<td>Juan P. Madrigal-Cianci</td>
+<td><a href="http://arxiv.org/abs/2612.40816">2612.40816</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16359.html">Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach</a></div><div class="paper-tags"><a href="mhd-360d.html">mhd</a></div></td>
 <td>Sihui Zhong et al.</td>
@@ -2330,11 +2336,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01491.html">A statistical framework for quantitative spectroscopy of luminous blue stars</a></div></td>
 <td>Miguel A. Urbaneja</td>
 <td><a href="http://arxiv.org/abs/2601.01491">2601.01491</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23965.html">Multimodal sampling via Schrödinger-Föllmer samplers with temperatures</a></div></td>
-<td>Xiaojie Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23965">2512.23965</a></td>
 </tr>
 </tbody></table>

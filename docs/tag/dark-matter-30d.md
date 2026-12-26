@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dark-matter — 30d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">20 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <strong>30d</strong> <a href="dark-matter-90d.html">90d</a> <a href="dark-matter-360d.html">360d</a> <a href="dark-matter-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37467.html">Fast Machine Learning for Science: A Community Vision</a></div><div class="paper-tags"><a href="fusion-energy-30d.html">fusion-energy</a> · <a href="particle-physics-30d.html">particle-physics</a></div></td>
+<td>Javier Duarte et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37467">2612.37467</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31523.html">HEPmate: your AI companion for high energy physics</a></div></td>
+<td>Avelino Vicente</td>
+<td><a href="http://arxiv.org/abs/2612.31523">2612.31523</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27752.html">A fast and accurate generator of high-resolution halo catalogues across cosmologies</a></div></td>
@@ -26,6 +38,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28295.html">A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model</a></div></td>
 <td>Rameswar Sahu</td>
 <td><a href="http://arxiv.org/abs/2612.28295">2612.28295</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25924.html">Probing dark matter using gravitational-wave strong lensing: Characterisation of systematic errors</a></div><div class="paper-tags"><a href="event-classification-30d.html">event-classification</a></div></td>
+<td>Souvik Jana et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25924">2612.25924</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>
@@ -116,11 +134,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36689.html">hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$α$ Forest Cosmology</a></div><div class="paper-tags"><a href="cosmology-30d.html">cosmology</a></div></td>
 <td>Ming-Feng Ho et al.</td>
 <td><a href="http://arxiv.org/abs/2611.36689">2611.36689</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33660.html">Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia Data Release 3 and deep learning</a></div><div class="paper-tags"><a href="cosmological-simulations-30d.html">cosmological-simulations</a></div></td>
-<td>Yigon Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33660">2611.33660</a></td>
 </tr>
 </tbody></table>

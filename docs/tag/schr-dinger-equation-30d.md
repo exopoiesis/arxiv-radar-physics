@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36854.html">Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters</a></div></td>
+<td>M. D. Towler</td>
+<td><a href="http://arxiv.org/abs/2612.36854">2612.36854</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17698.html">Charmonium spectroscopy and decay observables from a physics-informed quantum neural network</a></div></td>
 <td>Tariq Mahmood et al.</td>
@@ -32,11 +38,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35812.html">Speed-driven plasticity tunes chaotic fluctuations: dynamical mean-field theory and generalized Schrödinger equation</a></div></td>
 <td>Xinrui Wen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35812">2611.35812</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34189.html">Simultaneous Inversion of Drift and Potential in the Fractional Magnetic Schrödinger Equation</a></div><div class="paper-tags"><a href="surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Yun-Long Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34189">2611.34189</a></td>
 </tr>
 </tbody></table>

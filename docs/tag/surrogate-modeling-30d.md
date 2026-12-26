@@ -22,6 +22,12 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.39727">2612.39727</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34490.html">Data-Driven Adaptive Multi-Fidelity Free Energy Modeling for Polymeric Phase Diagram Prediction</a></div></td>
+<td>Chang Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34490">2612.34490</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28041.html">Don&#x27;t Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a></div></td>
 <td>Yuxin Li et al.</td>
@@ -44,11 +50,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36941.html">A time-segmented non-intrusive reduced-order modeling for fluid-structure interactions using greedy algorithms</a></div><div class="paper-tags"><a href="rom-30d.html">rom</a></div></td>
 <td>Qijia Zhai et al.</td>
 <td><a href="http://arxiv.org/abs/2611.36941">2611.36941</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34189.html">Simultaneous Inversion of Drift and Potential in the Fractional Magnetic Schrödinger Equation</a></div><div class="paper-tags"><a href="schr-dinger-equation-30d.html">schr-dinger-equation</a></div></td>
-<td>Yun-Long Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34189">2611.34189</a></td>
 </tr>
 </tbody></table>

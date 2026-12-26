@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41307.html">Fisher-Informed Neural Operators for PDE-Constrained Inversion</a></div></td>
+<td>Jeongjin Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41307">2612.41307</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33764.html">Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a></div></td>
+<td>Seungjun Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33764">2612.33764</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a> · <a href="operator-learning-360d.html">operator-learning</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
 <td>Davide Gallon et al.</td>
@@ -2420,17 +2432,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00107.html">Affine Invariant Langevin Dynamics for rare-event sampling</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
 <td>Deepyaman Chakraborty et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00107">2601.00107</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24365.html">Deep Learning in Geotechnical Engineering: A Critical Assessment of PINNs and Operator Learning</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Krishna Kumar</td>
-<td><a href="http://arxiv.org/abs/2512.24365">2512.24365</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00866.html">A-PINN: Auxiliary Physics-informed Neural Networks for Structural Vibration Analysis in Continuous Euler-Bernoulli Beam</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="pinns-360d.html">pinns</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Shivani Saini et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00866">2601.00866</a></td>
 </tr>
 </tbody></table>

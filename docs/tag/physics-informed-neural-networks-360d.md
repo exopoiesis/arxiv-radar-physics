@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>physics-informed-neural-networks — 360d</h1>
-  <span class="paper-count">608 papers</span>
+  <span class="paper-count">605 papers</span>
   <nav class="window-nav"><a href="physics-informed-neural-networks-7d.html">7d</a> <a href="physics-informed-neural-networks-30d.html">30d</a> <a href="physics-informed-neural-networks-90d.html">90d</a> <strong>360d</strong> <a href="physics-informed-neural-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3644,23 +3644,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24634.html">Soliton profiles: Classical Numerical Schemes vs. Neural Network - Based Solvers</a></div><div class="paper-tags"><a href="pinns-360d.html">pinns</a></div></td>
 <td>Chandler Haight et al.</td>
 <td><a href="http://arxiv.org/abs/2512.24634">2512.24634</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.08947.html">Generalising Traffic Forecasting to Regions without Traffic Observations</a></div></td>
-<td>Xinyu Su et al.</td>
-<td><a href="http://arxiv.org/abs/2508.08947">2508.08947</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24365.html">Deep Learning in Geotechnical Engineering: A Critical Assessment of PINNs and Operator Learning</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="inverse-problems-360d.html">inverse-problems</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Krishna Kumar</td>
-<td><a href="http://arxiv.org/abs/2512.24365">2512.24365</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00866.html">A-PINN: Auxiliary Physics-informed Neural Networks for Structural Vibration Analysis in Continuous Euler-Bernoulli Beam</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="pinns-360d.html">pinns</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Shivani Saini et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00866">2601.00866</a></td>
 </tr>
 </tbody></table>

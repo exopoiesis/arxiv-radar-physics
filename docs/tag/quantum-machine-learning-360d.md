@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">447 papers</span>
+  <span class="paper-count">450 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38735.html">Deploying Tensor Network classifiers on IBM quantum computers</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="tensor-networks-360d.html">tensor-networks</a></div></td>
+<td>Maximilian R. Scharf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38735">2612.38735</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39224.html">Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a></div></td>
+<td>Farida Farsian et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39224">2612.39224</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34688.html">Quantum Machine-Learning Heads on DeepVariant Representations: Accuracy, Attribution and the Path to Quantum Hardware</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a></div></td>
+<td>Javier Lazaro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34688">2612.34688</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32658.html">A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="remote-sensing-360d.html">remote-sensing</a></div></td>
+<td>Md Aminur Hossain et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32658">2612.32658</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27779.html">Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement</a></div></td>
@@ -26,6 +50,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29116.html">Photonic cluster states across time and frequency</a></div></td>
 <td>Émilie Gillet et al.</td>
 <td><a href="http://arxiv.org/abs/2612.29116">2612.29116</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29617.html">Jet tagging with a single qubit</a></div><div class="paper-tags"><a href="jet-tagging-360d.html">jet-tagging</a></div></td>
+<td>Yvonne Peters et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29617">2612.29617</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-15</td>
@@ -2684,17 +2714,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24687.html">Quantum Visual Word Sense Disambiguation: Unraveling Ambiguities Through Quantum Inference Model</a></div></td>
 <td>Wenbo Qiao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.24687">2512.24687</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24019.html">One-Shot Structured Pruning of Quantum Neural Networks via $q$-Group Engineering and Quantum Geometric Metrics</a></div></td>
-<td>Haijian Shao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24019">2512.24019</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00873.html">Quantum Machine Learning Approaches for Coordinated Stealth Attack Detection in Distributed Generation Systems</a></div></td>
-<td>Osasumwen Cedric Ogiesoba-Eguakun et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00873">2601.00873</a></td>
 </tr>
 </tbody></table>

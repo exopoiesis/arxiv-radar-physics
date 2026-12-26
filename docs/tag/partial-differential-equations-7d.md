@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41339.html">A stabilized empirical interpolation method</a></div></td>
+<td>Yuwen Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41339">2612.41339</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38293.html">Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a> · <a href="neural-operators-7d.html">neural-operators</a></div></td>
 <td>Tej Sai Kakumanu et al.</td>
@@ -41,6 +47,12 @@ current_window: 7d
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36491.html">A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs</a></div></td>
+<td>Tong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36491">2612.36491</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36698.html">DRAFT-Solver: Dynamic spaRse Attention via node draFTing</a></div></td>
 <td>Francesco Pio Ramunno et al.</td>
 <td><a href="http://arxiv.org/abs/2612.36698">2612.36698</a></td>
@@ -58,27 +70,15 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.35305">2612.35305</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37399.html">PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting</a></div><div class="paper-tags"><a href="dynamical-systems-7d.html">dynamical-systems</a></div></td>
+<td>Keonvin Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37399">2612.37399</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33735.html">Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma</a></div><div class="paper-tags"><a href="neural-operators-7d.html">neural-operators</a></div></td>
 <td>Seungjun Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2612.33735">2612.33735</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30840.html">An operator iteration method based on neural networks for solving elliptic problems to machine precision</a></div></td>
-<td>Zhaodong Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30840">2612.30840</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30878.html">Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a> · <a href="pinns-7d.html">pinns</a></div></td>
-<td>Victorita Dolean et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30878">2612.30878</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31040.html">Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data</a></div><div class="paper-tags"><a href="neural-operators-7d.html">neural-operators</a> · <a href="physics-informed-neural-networks-7d.html">physics-informed-neural-networks</a></div></td>
-<td>Cuong T. Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.31040">2612.31040</a></td>
 </tr>
 </tbody></table>

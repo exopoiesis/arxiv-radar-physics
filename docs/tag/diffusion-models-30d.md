@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>diffusion-models — 30d</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <strong>30d</strong> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37501.html">Sequential Data Assimilation using Rolling Diffusion Models with Editable History</a></div><div class="paper-tags"><a href="data-assimilation-30d.html">data-assimilation</a> · <a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
+<td>Weibin Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37501">2612.37501</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="inverse-problems-30d.html">inverse-problems</a> · <a href="operator-learning-30d.html">operator-learning</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
 <td>Davide Gallon et al.</td>
 <td><a href="http://arxiv.org/abs/2612.33358">2612.33358</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30031.html">ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models</a></div></td>
+<td>Somayajulu L. N. Dhulipala et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30031">2612.30031</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>black-holes — 360d</h1>
-  <span class="paper-count">90 papers</span>
+  <span class="paper-count">89 papers</span>
   <nav class="window-nav"><a href="black-holes-7d.html">7d</a> <a href="black-holes-30d.html">30d</a> <a href="black-holes-90d.html">90d</a> <strong>360d</strong> <a href="black-holes-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -548,11 +548,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.22543.html">Simulation-based population inference of LISA&#x27;s Galactic binaries: Bypassing the global fit</a></div></td>
 <td>Rahul Srinivasan et al.</td>
 <td><a href="http://arxiv.org/abs/2506.22543">2506.22543</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24433.html">A Convolutional Neural Network for the Recovery of Transfer Functions From Velocity-Resolved Reverberation Mapping Data</a></div></td>
-<td>Kirk Long et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24433">2512.24433</a></td>
 </tr>
 </tbody></table>

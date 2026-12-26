@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>high-energy-physics — 360d</h1>
-  <span class="paper-count">30 papers</span>
+  <span class="paper-count">29 papers</span>
   <nav class="window-nav"><a href="high-energy-physics-7d.html">7d</a> <a href="high-energy-physics-30d.html">30d</a> <a href="high-energy-physics-90d.html">90d</a> <strong>360d</strong> <a href="high-energy-physics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -188,11 +188,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.16217.html">Improving statistical precision in Monte Carlo samples with negative weights via reweighting and uncertainty quantification</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Christopher Palmer et al.</td>
 <td><a href="http://arxiv.org/abs/2510.16217">2510.16217</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24254.html">GPT-like transformer model for silicon tracking detector simulation</a></div><div class="paper-tags"><a href="fast-simulation-360d.html">fast-simulation</a></div></td>
-<td>Tadej Novak et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24254">2512.24254</a></td>
 </tr>
 </tbody></table>

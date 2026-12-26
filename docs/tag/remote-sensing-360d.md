@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">443 papers</span>
+  <span class="paper-count">440 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32658.html">A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
+<td>Md Aminur Hossain et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32658">2612.32658</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27968.html">Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution</a></div></td>
@@ -2648,29 +2654,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00900.html">Noise-Aware and Dynamically Adaptive Federated Defense Framework for SAR Image Target Recognition</a></div></td>
 <td>Yuchao Hou et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00900">2601.00900</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.18737.html">Photon Absorption Remote Sensing Virtual Histopathology: A Preliminary Exploration of Diagnostic Equivalence to Gold-Standard H&amp;E Staining in Skin Cancer Excisional Biopsies</a></div></td>
-<td>Benjamin R. Ecclestone et al.</td>
-<td><a href="http://arxiv.org/abs/2504.18737">2504.18737</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24074.html">Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images</a></div></td>
-<td>Jingzhou Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24074">2512.24074</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24172.html">Deep Global Clustering for Hyperspectral Image Segmentation: Concepts, Applications, and Open Challenges</a></div></td>
-<td>Yu-Tang Chang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24172">2512.24172</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00857.html">Harvesting AlphaEarth: Benchmarking the Geospatial Foundation Model for Agricultural Downstream Tasks</a></div></td>
-<td>Yuchi Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00857">2601.00857</a></td>
 </tr>
 </tbody></table>

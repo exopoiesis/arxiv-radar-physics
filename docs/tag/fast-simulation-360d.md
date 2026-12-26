@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>fast-simulation — 360d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="fast-simulation-7d.html">7d</a> <a href="fast-simulation-30d.html">30d</a> <a href="fast-simulation-90d.html">90d</a> <strong>360d</strong> <a href="fast-simulation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -86,11 +86,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.05069.html">Towards replacing detector simulation with heterogeneous GNNs in flavour physics analyses</a></div><div class="paper-tags"><a href="particle-physics-360d.html">particle-physics</a></div></td>
 <td>Guillermo Hijano et al.</td>
 <td><a href="http://arxiv.org/abs/2507.05069">2507.05069</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24254.html">GPT-like transformer model for silicon tracking detector simulation</a></div><div class="paper-tags"><a href="high-energy-physics-360d.html">high-energy-physics</a></div></td>
-<td>Tadej Novak et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24254">2512.24254</a></td>
 </tr>
 </tbody></table>

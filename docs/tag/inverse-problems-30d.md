@@ -16,6 +16,18 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41307.html">Fisher-Informed Neural Operators for PDE-Constrained Inversion</a></div></td>
+<td>Jeongjin Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41307">2612.41307</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33764.html">Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems</a></div><div class="paper-tags"><a href="data-assimilation-30d.html">data-assimilation</a></div></td>
+<td>Seungjun Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33764">2612.33764</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="diffusion-models-30d.html">diffusion-models</a> · <a href="operator-learning-30d.html">operator-learning</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
 <td>Davide Gallon et al.</td>
@@ -122,17 +134,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36528.html">Identification of Spatially Varying Thermal Dissipation in Heterogeneous Media Using Integral Transforms and Nonlinear Least Squares</a></div></td>
 <td>André J. P. de Oliveira et al.</td>
 <td><a href="http://arxiv.org/abs/2611.36528">2611.36528</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33688.html">Two 3-Dimensional Coefficient Inverse Problems for Wave-like Equations With a Single Location of the Point Source</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
-<td>Michael V. Klibanov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33688">2611.33688</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33904.html">Estimating subcritical multiplication from stochastic neutron noise: a branching Brownian motion model for leakage counts</a></div></td>
-<td>Antoine Bessemoulin et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33904">2611.33904</a></td>
 </tr>
 </tbody></table>

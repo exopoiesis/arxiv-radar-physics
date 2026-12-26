@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>schr-dinger-equation — 90d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">13 papers</span>
   <nav class="window-nav"><a href="schr-dinger-equation-7d.html">7d</a> <a href="schr-dinger-equation-30d.html">30d</a> <strong>90d</strong> <a href="schr-dinger-equation-360d.html">360d</a> <a href="schr-dinger-equation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36854.html">Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters</a></div></td>
+<td>M. D. Towler</td>
+<td><a href="http://arxiv.org/abs/2612.36854">2612.36854</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17698.html">Charmonium spectroscopy and decay observables from a physics-informed quantum neural network</a></div></td>

@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32658.html">A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows</a></div><div class="paper-tags"><a href="qml-30d.html">qml</a> · <a href="quantum-machine-learning-30d.html">quantum-machine-learning</a></div></td>
+<td>Md Aminur Hossain et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32658">2612.32658</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27968.html">Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution</a></div></td>
 <td>Yunan Liu et al.</td>
@@ -188,11 +194,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36614.html">LunarGloc: Direct Lunar Global Localization with Renderer in the Loop</a></div></td>
 <td>Chee-Kheng Chng et al.</td>
 <td><a href="http://arxiv.org/abs/2611.36614">2611.36614</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34899.html">Enhancing Maritime Domain Awareness using Latent Space Representations</a></div></td>
-<td>Rikard Vinge et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34899">2611.34899</a></td>
 </tr>
 </tbody></table>

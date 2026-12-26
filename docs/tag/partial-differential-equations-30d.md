@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 30d</h1>
-  <span class="paper-count">47 papers</span>
+  <span class="paper-count">46 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <strong>30d</strong> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41339.html">A stabilized empirical interpolation method</a></div></td>
+<td>Yuwen Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41339">2612.41339</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38293.html">Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids</a></div><div class="paper-tags"><a href="deeponet-30d.html">deeponet</a> · <a href="neural-operators-30d.html">neural-operators</a></div></td>
@@ -41,6 +47,12 @@ current_window: 30d
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36491.html">A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs</a></div></td>
+<td>Tong Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36491">2612.36491</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36698.html">DRAFT-Solver: Dynamic spaRse Attention via node draFTing</a></div></td>
 <td>Francesco Pio Ramunno et al.</td>
 <td><a href="http://arxiv.org/abs/2612.36698">2612.36698</a></td>
@@ -56,6 +68,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35305.html">Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence</a></div><div class="paper-tags"><a href="deeponet-30d.html">deeponet</a></div></td>
 <td>Yujie Gong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35305">2612.35305</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37399.html">PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting</a></div><div class="paper-tags"><a href="dynamical-systems-30d.html">dynamical-systems</a></div></td>
+<td>Keonvin Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37399">2612.37399</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-20</td>
@@ -272,29 +290,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35607.html">Don&#x27;t Handcraft, Learn: Generalizable Monitor Functions for Adaptive Mesh Movement via Variational Information Bottleneck</a></div></td>
 <td>Zhixiang Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.35607">2611.35607</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33688.html">Two 3-Dimensional Coefficient Inverse Problems for Wave-like Equations With a Single Location of the Point Source</a></div><div class="paper-tags"><a href="inverse-problems-30d.html">inverse-problems</a></div></td>
-<td>Michael V. Klibanov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33688">2611.33688</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34085.html">Exact Integration of ReLU-type Neural Networks for Solving PDEs</a></div><div class="paper-tags"><a href="pinns-30d.html">pinns</a></div></td>
-<td>Shima Baharlouei et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34085">2611.34085</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34314.html">Variational Principles and Machine Learning: a Numerical Analysis and PDE perspective</a></div></td>
-<td>Charalambos G. Makridakis</td>
-<td><a href="http://arxiv.org/abs/2611.34314">2611.34314</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34452.html">Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
-<td>Konstantin Riedl et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34452">2611.34452</a></td>
 </tr>
 </tbody></table>

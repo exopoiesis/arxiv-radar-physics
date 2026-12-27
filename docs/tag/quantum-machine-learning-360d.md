@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">450 papers</span>
+  <span class="paper-count">448 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2702,17 +2702,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00722.html">Qubits and Vacuum Amplitudes</a></div></td>
 <td>Germán Rodrigo</td>
 <td><a href="http://arxiv.org/abs/2601.00722">2601.00722</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.13388.html">A mathematical model for a universal digital quantum computer with an application to the Grover-Rudolph algorithm</a></div></td>
-<td>Antonio Falcó et al.</td>
-<td><a href="http://arxiv.org/abs/2503.13388">2503.13388</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24687.html">Quantum Visual Word Sense Disambiguation: Unraveling Ambiguities Through Quantum Inference Model</a></div></td>
-<td>Wenbo Qiao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24687">2512.24687</a></td>
 </tr>
 </tbody></table>

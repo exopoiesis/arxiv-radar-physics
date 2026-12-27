@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">631 papers</span>
+  <span class="paper-count">630 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3794,11 +3794,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00178.html">Controlling synchronization dynamics via physics-informed neural networks</a></div></td>
 <td>Kaiming Luo</td>
 <td><a href="http://arxiv.org/abs/2601.00178">2601.00178</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00107.html">Affine Invariant Langevin Dynamics for rare-event sampling</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Deepyaman Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00107">2601.00107</a></td>
 </tr>
 </tbody></table>

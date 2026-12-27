@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>force-fields — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="force-fields-30d.html">30d</a> <a href="force-fields-90d.html">90d</a> <a href="force-fields-360d.html">360d</a> <a href="force-fields-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34669.html">PathRefiner: One-Step Reaction Path Refinement Driven by Physical Drift Fields</a></div></td>
 <td>Shunbo Hu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.34669">2612.34669</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32585.html">Foundation force fields as thermodynamic potentials</a></div></td>
-<td>Samuel Sahel-Schackis et al.</td>
-<td><a href="http://arxiv.org/abs/2612.32585">2612.32585</a></td>
 </tr>
 </tbody></table>

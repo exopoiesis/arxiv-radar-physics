@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">630 papers</span>
+  <span class="paper-count">628 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3782,17 +3782,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01632.html">Learning Stiff Dynamical Operators: Scaling, Fast-Slow Excitation, and Eigen-Consistent Neural Models</a></div><div class="paper-tags"><a href="operator-learning-360d.html">operator-learning</a></div></td>
 <td>Mauro Valorani</td>
 <td><a href="http://arxiv.org/abs/2601.01632">2601.01632</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00172.html">Sequential Reservoir Computing for Efficient High-Dimensional Spatiotemporal Forecasting</a></div><div class="paper-tags"><a href="chaotic-systems-360d.html">chaotic-systems</a></div></td>
-<td>Ata Akbari Asanjan et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00172">2601.00172</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00178.html">Controlling synchronization dynamics via physics-informed neural networks</a></div></td>
-<td>Kaiming Luo</td>
-<td><a href="http://arxiv.org/abs/2601.00178">2601.00178</a></td>
 </tr>
 </tbody></table>

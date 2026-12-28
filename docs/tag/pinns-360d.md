@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">570 papers</span>
+  <span class="paper-count">566 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3410,29 +3410,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00779.html">Error bounds for Physics Informed Neural Networks in Generalized KdV Equations placed on unbounded domains</a></div></td>
 <td>Ricardo Freire et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00779">2601.00779</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.06572.html">Evolutionary Optimization of Physics-Informed Neural Networks: Evo-PINN Frontiers and Opportunities</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a> · <a href="scientific-machine-learning-360d.html">scientific-machine-learning</a></div></td>
-<td>Jian Cheng Wong et al.</td>
-<td><a href="http://arxiv.org/abs/2501.06572">2501.06572</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.07579.html">Homogenization with Guaranteed Bounds via Primal-Dual Physically Informed Neural Networks</a></div><div class="paper-tags"><a href="partial-differential-equations-360d.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Liya Gaynutdinova et al.</td>
-<td><a href="http://arxiv.org/abs/2509.07579">2509.07579</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00342.html">Solving nonlinear subsonic compressible flow in infinite domain via multi-stage neural networks</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Xuehui Qian et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00342">2601.00342</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00495.html">Late-Time Resolution of the Hubble Tension in CPL Cosmology with Massive Neutrinos via Bayesian Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="cosmology-360d.html">cosmology</a> · <a href="dark-energy-360d.html">dark-energy</a> · <a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Muhammad Yarahmadi et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00495">2601.00495</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>equation-discovery — 360d</h1>
-  <span class="paper-count">50 papers</span>
+  <span class="paper-count">49 papers</span>
   <nav class="window-nav"><a href="equation-discovery-7d.html">7d</a> <a href="equation-discovery-30d.html">30d</a> <a href="equation-discovery-90d.html">90d</a> <strong>360d</strong> <a href="equation-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -308,11 +308,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.20072.html">Sparse Equation Matching: A Derivative-Free Learning for General-Order Dynamical Systems</a></div><div class="paper-tags"><a href="climate-modeling-360d.html">climate-modeling</a> · <a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
 <td>Jiaqiang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2507.20072">2507.20072</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.20365.html">An Analytical and AI-discovered Stable, Accurate, and Generalizable Subgrid-scale Closure for Geophysical Turbulence</a></div><div class="paper-tags"><a href="les-360d.html">les</a></div></td>
-<td>Karan Jakhar et al.</td>
-<td><a href="http://arxiv.org/abs/2509.20365">2509.20365</a></td>
 </tr>
 </tbody></table>

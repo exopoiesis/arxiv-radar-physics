@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">518 papers</span>
+  <span class="paper-count">516 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3110,17 +3110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02594.html">Annealed Langevin Posterior Sampling (ALPS): A Rapid Algorithm for Image Restoration with Multiscale Energy Models</a></div><div class="paper-tags"><a href="inverse-problems-360d.html">inverse-problems</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Jyothi Rikhab Chand et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02594">2601.02594</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24260.html">Physically-Grounded Manifold Projection Model for Generalizable Metal Artifact Reduction in Dental CBCT</a></div></td>
-<td>Zhi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24260">2512.24260</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00504.html">MotionPhysics: Learnable Motion Distillation for Text-Guided Simulation</a></div></td>
-<td>Miaowei Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00504">2601.00504</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42099.html">Quantum Machine Learning: Promise, Reality, and Roadmap</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a></div></td>
+<td>Mostafizur Rahaman Laskar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42099">2612.42099</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38735.html">Deploying Tensor Network classifiers on IBM quantum computers</a></div><div class="paper-tags"><a href="qml-360d.html">qml</a> · <a href="tensor-networks-360d.html">tensor-networks</a></div></td>
 <td>Maximilian R. Scharf et al.</td>
@@ -2696,11 +2702,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02509.html">hdlib 2.0: Extending Machine Learning Capabilities of Vector-Symbolic Architectures</a></div></td>
 <td>Fabio Cumbo et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02509">2601.02509</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00722.html">Qubits and Vacuum Amplitudes</a></div></td>
-<td>Germán Rodrigo</td>
-<td><a href="http://arxiv.org/abs/2601.00722">2601.00722</a></td>
 </tr>
 </tbody></table>

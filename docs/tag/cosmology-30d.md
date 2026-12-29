@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>cosmology — 30d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <strong>30d</strong> <a href="cosmology-90d.html">90d</a> <a href="cosmology-360d.html">360d</a> <a href="cosmology-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,9 +17,27 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36655.html">MadEvolve: LLM-Optimized BAO Reconstruction and Cosmological Constraints from DESI DR1</a></div><div class="paper-tags"><a href="dark-energy-30d.html">dark-energy</a></div></td>
+<td>Shihui Zang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36655">2612.36655</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38051.html">Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics</a></div></td>
 <td>Andrius Tamošiūnas</td>
 <td><a href="http://arxiv.org/abs/2612.38051">2612.38051</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35283.html">xAct_bench: Testing AI for theoretical cosmology and gravitational wave physics</a></div></td>
+<td>Johannes Noller et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35283">2612.35283</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30936.html">Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data</a></div><div class="paper-tags"><a href="dark-matter-30d.html">dark-matter</a></div></td>
+<td>Oleg Savchenko et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30936">2612.30936</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>

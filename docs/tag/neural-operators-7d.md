@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42829.html">Fine-Grained Generalization Bounds for Deep Convolutional Neural Operators</a></div></td>
+<td>Guanhang Lei et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42829">2612.42829</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42063.html">From 1D to 4D: A Unified Sequence Prediction Framework with the KUN-v2 Architecture</a></div></td>
+<td>Jiang You et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42063">2612.42063</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40511.html">NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a></div></td>
@@ -74,23 +86,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37697.html">VoxWM: A Self-Evolving Voxel World Model</a></div></td>
 <td>Xingjian Tian et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37697">2612.37697</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34523.html">Analytical Neural Operator (ANNO): Learning Reusable Analytical Structures for Time Evolution in PDE Families</a></div></td>
-<td>Zhixuan Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34523">2612.34523</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34668.html">Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes</a></div></td>
-<td>Zhangyong Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34668">2612.34668</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35024.html">Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas</a></div></td>
-<td>Ruiqi Feng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35024">2612.35024</a></td>
 </tr>
 </tbody></table>

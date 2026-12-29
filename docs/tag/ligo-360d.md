@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ligo — 360d</h1>
-  <span class="paper-count">67 papers</span>
+  <span class="paper-count">69 papers</span>
   <nav class="window-nav"><a href="ligo-7d.html">7d</a> <a href="ligo-30d.html">30d</a> <a href="ligo-90d.html">90d</a> <strong>360d</strong> <a href="ligo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39814.html">Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
+<td>Julius Gassert et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39814">2612.39814</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40862.html">MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
+<td>G. M. R. Barbosa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40862">2612.40862</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36234.html">Measuring dense nuclear matter parameters with supernova gravitational waves</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
+<td>Y. S. Abylkairov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36234">2612.36234</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27401.html">Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks</a></div></td>
@@ -410,11 +428,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01376.html">Classifying Core-Collapse Supernova Gravitational Waves using Supervised Contrastive Learning</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
 <td>Ao-Bo Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01376">2601.01376</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00985.html">Real-Time Multi-Mode Post-Merger Gravitational Wave Detection using Convolutional Neural Networks: Methodology Development for Third-Generation Detectors</a></div></td>
-<td>Roo Weerasinghe</td>
-<td><a href="http://arxiv.org/abs/2601.00985">2601.00985</a></td>
 </tr>
 </tbody></table>

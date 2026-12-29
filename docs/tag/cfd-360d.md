@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>cfd — 360d</h1>
-  <span class="paper-count">209 papers</span>
+  <span class="paper-count">208 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <a href="cfd-30d.html">30d</a> <a href="cfd-90d.html">90d</a> <strong>360d</strong> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1262,11 +1262,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01357.html">Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-360d.html">computational-fluid-dynamics</a></div></td>
 <td>Ke Xiao et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01357">2601.01357</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.00880.html">Deep Learning for Energy Market Contracts: Dynkin Game with Doubly RBSDEs</a></div></td>
-<td>Nacira Agram et al.</td>
-<td><a href="http://arxiv.org/abs/2503.00880">2503.00880</a></td>
 </tr>
 </tbody></table>

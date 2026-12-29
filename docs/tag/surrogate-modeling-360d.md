@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>surrogate-modeling — 360d</h1>
-  <span class="paper-count">160 papers</span>
+  <span class="paper-count">158 papers</span>
   <nav class="window-nav"><a href="surrogate-modeling-7d.html">7d</a> <a href="surrogate-modeling-30d.html">30d</a> <a href="surrogate-modeling-90d.html">90d</a> <strong>360d</strong> <a href="surrogate-modeling-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -962,17 +962,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02942.html">What Is the Minimum Number of Parameters Required to Represent Solutions of the Grad-Shafranov Equation?</a></div></td>
 <td>Huasheng Xie et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02942">2601.02942</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00615.html">Integrating Multi-Armed Bandit, Active Learning, and Distributed Computing for Scalable Optimization</a></div></td>
-<td>Foo Hui-Mean et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00615">2601.00615</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03283.html">Physics-Based Decline Curve Analysis and Machine Learning for Temperature Forecasting in Enhanced Geothermal Systems: Utah FORGE</a></div></td>
-<td>Mina S. Khalaf</td>
-<td><a href="http://arxiv.org/abs/2601.03283">2601.03283</a></td>
 </tr>
 </tbody></table>

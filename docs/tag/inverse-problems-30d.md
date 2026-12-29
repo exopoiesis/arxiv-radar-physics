@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>inverse-problems — 30d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">24 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <strong>30d</strong> <a href="inverse-problems-90d.html">90d</a> <a href="inverse-problems-360d.html">360d</a> <a href="inverse-problems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,40 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42746.html">On adaptive posterior contraction rates in Bayesian nonlinear statistical inverse problems</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a> · <a href="schr-dinger-equation-30d.html">schr-dinger-equation</a></div></td>
+<td>Matteo Giordano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42746">2612.42746</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41718.html">Recovering Evolution Equations from a Single Finite-Time Passive Boundary Observation</a></div></td>
+<td>Lu Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41718">2612.41718</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40791.html">A fully autonomous ellipsometry AI scientist capable of scientific decision-making</a></div></td>
+<td>Ren Iwayama et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40791">2612.40791</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41076.html">invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations</a></div></td>
+<td>Durdimurod Durdiev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41076">2612.41076</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41307.html">Fisher-Informed Neural Operators for PDE-Constrained Inversion</a></div></td>
 <td>Jeongjin Park et al.</td>
 <td><a href="http://arxiv.org/abs/2612.41307">2612.41307</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38063.html">Optimal experimental design of a sensor path through a graph</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
+<td>Marco Mangano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38063">2612.38063</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-21</td>
@@ -28,10 +58,22 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.33764">2612.33764</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34925.html">BV spaces with boundary-degenerate anisotropic Finsler weights</a></div></td>
+<td>Ole Løseth Elvetun</td>
+<td><a href="http://arxiv.org/abs/2612.34925">2612.34925</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33358.html">EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations</a></div><div class="paper-tags"><a href="diffusion-models-30d.html">diffusion-models</a> · <a href="operator-learning-30d.html">operator-learning</a> · <a href="physics-informed-neural-networks-30d.html">physics-informed-neural-networks</a></div></td>
 <td>Davide Gallon et al.</td>
 <td><a href="http://arxiv.org/abs/2612.33358">2612.33358</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29840.html">Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction</a></div></td>
+<td>Yibo Lyu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29840">2612.29840</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>

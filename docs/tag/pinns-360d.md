@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">566 papers</span>
+  <span class="paper-count">567 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42713.html">Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
+<td>Jiro Takada et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42713">2612.42713</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43218.html">Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
+<td>Georgios Karydianakis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43218">2612.43218</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29914.html">NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption</a></div></td>
@@ -3404,11 +3416,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01262.html">From Fermat&#x27;s Principle to Physics-Informed Neural Networks: A Unified Computational Approach to Variational Physics</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
 <td>Aman Razdan et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01262">2601.01262</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00779.html">Error bounds for Physics Informed Neural Networks in Generalized KdV Equations placed on unbounded domains</a></div></td>
-<td>Ricardo Freire et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00779">2601.00779</a></td>
 </tr>
 </tbody></table>

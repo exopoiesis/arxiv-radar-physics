@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">516 papers</span>
+  <span class="paper-count">526 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,52 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43498.html">Learning to sample: generative models for complex statistical physics systems</a></div></td>
+<td>Luca Maria Del Bono</td>
+<td><a href="http://arxiv.org/abs/2612.43498">2612.43498</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42095.html">Validation of MRI-Free Diffusion Priors for Low-Count Brain PET Image Reconstruction</a></div></td>
+<td>Jeremiah Fadugba et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42095">2612.42095</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41084.html">World2Code: Rethinking the Role of Video Diffusion in Code World Models</a></div></td>
+<td>Xuechen Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41084">2612.41084</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38532.html">PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation</a></div></td>
+<td>Tianyi Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38532">2612.38532</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39738.html">Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models</a></div></td>
+<td>Kai Feng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39738">2612.39738</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37501.html">Sequential Data Assimilation using Rolling Diffusion Models with Editable History</a></div><div class="paper-tags"><a href="data-assimilation-360d.html">data-assimilation</a> · <a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
 <td>Weibin Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37501">2612.37501</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34189.html">Motion Planning Before Pixel Synthesis in Image-to-Video Generation</a></div></td>
+<td>Qingran Cai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34189">2612.34189</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32987.html">Structure-aware Compression Diffusion Models</a></div></td>
+<td>Bohui An et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32987">2612.32987</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-20</td>
@@ -34,10 +76,28 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.30031">2612.30031</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30415.html">From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets</a></div></td>
+<td>Mehdi Noor et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30415">2612.30415</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31579.html">NeuRender: Photorealistic Generative Rendering from Engine Signals</a></div></td>
+<td>Mahesh Reddy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31579">2612.31579</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28196.html">Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting</a></div></td>
 <td>Haokai Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28196">2612.28196</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29660.html">Uncertainty-Aware Sequential Monte Carlo for Hard-Constrained Diffusion</a></div></td>
+<td>Joel Keller et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29660">2612.29660</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>

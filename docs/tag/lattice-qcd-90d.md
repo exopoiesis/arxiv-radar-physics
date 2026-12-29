@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>lattice-qcd — 90d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><a href="lattice-qcd-7d.html">7d</a> <a href="lattice-qcd-30d.html">30d</a> <strong>90d</strong> <a href="lattice-qcd-360d.html">360d</a> <a href="lattice-qcd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32610.html">Direct and indirect inverse-Laplace strategies for spectral reconstruction</a></div></td>
+<td>Marco Aliberti et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32610">2612.32610</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26462.html">Inverse Problem Approach for Parton Distribution Functions from Lattice Mellin Moments</a></div></td>

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 90d</h1>
-  <span class="paper-count">99 papers</span>
+  <span class="paper-count">102 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <strong>90d</strong> <a href="uncertainty-quantification-360d.html">360d</a> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43000.html">Geometry-Informed Digital Twins for Reliable Wireless Environment Statistics</a></div></td>
+<td>Robin J. Williams et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43000">2612.43000</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38890.html">Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity</a></div><div class="paper-tags"><a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
@@ -26,6 +32,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39727.html">A harness for evaluating coding agents that build surrogate models</a></div><div class="paper-tags"><a href="scientific-machine-learning-90d.html">scientific-machine-learning</a> · <a href="surrogate-modeling-90d.html">surrogate-modeling</a></div></td>
 <td>Maxwell Bolt et al.</td>
 <td><a href="http://arxiv.org/abs/2612.39727">2612.39727</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36419.html">High-Order Perturbation and Inference for Low-Rank Models: A Unified and Deterministic Framework</a></div></td>
+<td>Ziliang Samuel Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36419">2612.36419</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>
@@ -62,6 +74,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21320.html">Quantifying parameter and predictive uncertainty with generalised profiling</a></div></td>
 <td>Matthew J Simpson et al.</td>
 <td><a href="http://arxiv.org/abs/2612.21320">2612.21320</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37073.html">A Divergence-Based Gaussian Process Framework For Emission Quantification And Uncertainty Estimation From Synthetic Satellite Observations</a></div></td>
+<td>Anssi Koskinen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37073">2612.37073</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-13</td>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 7d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <a href="partial-differential-equations-360d.html">360d</a> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,23 +68,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39875.html">Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation</a></div><div class="paper-tags"><a href="magnetohydrodynamics-7d.html">magnetohydrodynamics</a></div></td>
 <td>Kevin Acosta et al.</td>
 <td><a href="http://arxiv.org/abs/2612.39875">2612.39875</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36491.html">A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs</a></div></td>
-<td>Tong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36491">2612.36491</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36698.html">DRAFT-Solver: Dynamic spaRse Attention via node draFTing</a></div></td>
-<td>Francesco Pio Ramunno et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36698">2612.36698</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38063.html">Optimal experimental design of a sensor path through a graph</a></div><div class="paper-tags"><a href="inverse-problems-7d.html">inverse-problems</a></div></td>
-<td>Marco Mangano et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38063">2612.38063</a></td>
 </tr>
 </tbody></table>

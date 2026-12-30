@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">12 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,17 +74,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39725.html">Axisymmetry-informed Neural Operators</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a></div></td>
 <td>Hao Tang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.39725">2612.39725</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36822.html">Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator</a></div></td>
-<td>Marco Migliavacca et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36822">2612.36822</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37697.html">VoxWM: A Self-Evolving Voxel World Model</a></div></td>
-<td>Xingjian Tian et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37697">2612.37697</a></td>
 </tr>
 </tbody></table>

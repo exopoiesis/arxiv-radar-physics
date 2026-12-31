@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45873.html">Gaussian process surrogates with predictive uncertainty for MHD flows in liquid metal fusion blankets: assessment in rectangular ducts with expansion</a></div><div class="paper-tags"><a href="mhd-90d.html">mhd</a></div></td>
+<td>Hoang Tran et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45873">2612.45873</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39727.html">A harness for evaluating coding agents that build surrogate models</a></div><div class="paper-tags"><a href="scientific-machine-learning-90d.html">scientific-machine-learning</a> · <a href="uncertainty-quantification-90d.html">uncertainty-quantification</a></div></td>
 <td>Maxwell Bolt et al.</td>
@@ -152,11 +158,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.08475.html">Learning PDE solution operators with variable initial conditions via Latent Dynamics Networks</a></div><div class="paper-tags"><a href="partial-differential-equations-90d.html">partial-differential-equations</a></div></td>
 <td>Stefano Maria Pizzamiglio et al.</td>
 <td><a href="http://arxiv.org/abs/2610.08475">2610.08475</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02452.html">Reinforcement Learning Techniques for the Optimization of Target Polarization in Nuclear Physics Scattering Experiments</a></div></td>
-<td>Armen Kasparian et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02452">2610.02452</a></td>
 </tr>
 </tbody></table>

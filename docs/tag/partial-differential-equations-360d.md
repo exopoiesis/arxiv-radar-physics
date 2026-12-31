@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45564.html">A two-level graph-kernel Fourier neural operator for multiscale operator learning</a></div><div class="paper-tags"><a href="navier-stokes-equations-360d.html">navier-stokes-equations</a></div></td>
+<td>Yeyu Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45564">2612.45564</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43235.html">Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
 <td>Zhangyong Liang et al.</td>
@@ -4442,11 +4448,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02492.html">Variational (Energy-Based) Spectral Learning: A Machine Learning Framework for Solving Partial Differential Equations</a></div></td>
 <td>M. M. Hammad</td>
 <td><a href="http://arxiv.org/abs/2601.02492">2601.02492</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01466.html">Physics-informed neural network surrogate modeling of single particle model for lithium-ion batteries</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="pinns-360d.html">pinns</a></div></td>
-<td>Yi Zhuang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01466">2601.01466</a></td>
 </tr>
 </tbody></table>

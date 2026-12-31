@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>lattice-qcd — 90d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="lattice-qcd-7d.html">7d</a> <a href="lattice-qcd-30d.html">30d</a> <strong>90d</strong> <a href="lattice-qcd-360d.html">360d</a> <a href="lattice-qcd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.20945.html">Bounds on hadronic contributions to the anomalous magnetic moment of the $τ$ lepton from QCD Sum Rules</a></div></td>
 <td>Siyuan Li et al.</td>
 <td><a href="http://arxiv.org/abs/2610.20945">2610.20945</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01104.html">Systematic Bayesian investigation of the (2+1)-flavor QCD phase transition in a holographic model</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="phase-transitions-90d.html">phase-transitions</a></div></td>
-<td>Liqiang Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01104">2610.01104</a></td>
 </tr>
 </tbody></table>

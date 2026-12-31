@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>weather-forecasting — 360d</h1>
-  <span class="paper-count">168 papers</span>
+  <span class="paper-count">166 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <a href="weather-forecasting-30d.html">30d</a> <a href="weather-forecasting-90d.html">90d</a> <strong>360d</strong> <a href="weather-forecasting-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1010,17 +1010,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.09881.html">Uncertainty Quantification of Surrogate Models using Conformal Prediction</a></div><div class="paper-tags"><a href="magnetohydrodynamics-360d.html">magnetohydrodynamics</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Vignesh Gopakumar et al.</td>
 <td><a href="http://arxiv.org/abs/2408.09881">2408.09881</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01363.html">A unified multimodal understanding and generation model for cross-disciplinary scientific research</a></div><div class="paper-tags"><a href="scientific-discovery-360d.html">scientific-discovery</a></div></td>
-<td>Xiaomeng Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01363">2601.01363</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01501.html">Advanced Global Wildfire Activity Modeling with Hierarchical Graph ODE</a></div></td>
-<td>Fan Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01501">2601.01501</a></td>
 </tr>
 </tbody></table>

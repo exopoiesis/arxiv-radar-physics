@@ -22,6 +22,12 @@ current_window: 90d
 <td><a href="http://arxiv.org/abs/2612.43379">2612.43379</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43635.html">Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery</a></div></td>
+<td>Shuichiro Ozawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43635">2612.43635</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40707.html">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></div></td>
 <td>Yixuan Tang et al.</td>
@@ -662,11 +668,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.04133.html">Auditing Pairwise Equivalence Judgments: Self-Critique Effects and Diversity Measurement in Multi-Agent Hypothesis Generation</a></div></td>
 <td>Ji Young Byun et al.</td>
 <td><a href="http://arxiv.org/abs/2610.04133">2610.04133</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02417.html">The AI Theorist reveals excitonic structure in $α$-RuCl$_3$</a></div><div class="paper-tags"><a href="electronic-structure-90d.html">electronic-structure</a></div></td>
-<td>Hongjian Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02417">2610.02417</a></td>
 </tr>
 </tbody></table>

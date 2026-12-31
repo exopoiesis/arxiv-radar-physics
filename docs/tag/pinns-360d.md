@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>pinns — 360d</h1>
-  <span class="paper-count">566 papers</span>
+  <span class="paper-count">563 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <strong>360d</strong> <a href="pinns-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3392,23 +3392,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02706.html">Scaling Laws of Machine Learning for Optimal Power Flow</a></div></td>
 <td>Xinyi Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02706">2601.02706</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.06355.html">PIKAN: Physics-Inspired Kolmogorov-Arnold Networks for Explainable UAV Channel Modelling</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Kürşat Tekbıyık et al.</td>
-<td><a href="http://arxiv.org/abs/2510.06355">2510.06355</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01462.html">Convergence Analysis of PINNs for Fractional Diffusion Equations in Bounded Domains</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-360d.html">physics-informed-neural-networks</a></div></td>
-<td>Elie Abdo et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01462">2601.01462</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01466.html">Physics-informed neural network surrogate modeling of single particle model for lithium-ion batteries</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Yi Zhuang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01466">2601.01466</a></td>
 </tr>
 </tbody></table>

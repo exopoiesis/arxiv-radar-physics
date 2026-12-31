@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45481.html">Parsimonious Bounded-Spectrum Diffusion for Graph Generation</a></div></td>
+<td>Guoqing Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45481">2612.45481</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45656.html">Statistical Mechanics of Guided Reasoning</a></div><div class="paper-tags"><a href="phase-transitions-7d.html">phase-transitions</a></div></td>
+<td>Cheng Shi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45656">2612.45656</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43498.html">Learning to sample: generative models for complex statistical physics systems</a></div></td>
 <td>Luca Maria Del Bono</td>
@@ -32,17 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41084.html">World2Code: Rethinking the Role of Video Diffusion in Code World Models</a></div></td>
 <td>Xuechen Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.41084">2612.41084</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38532.html">PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation</a></div></td>
-<td>Tianyi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38532">2612.38532</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39738.html">Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models</a></div></td>
-<td>Kai Feng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39738">2612.39738</a></td>
 </tr>
 </tbody></table>

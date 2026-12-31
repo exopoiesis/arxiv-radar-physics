@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>weather-forecasting — 90d</h1>
-  <span class="paper-count">42 papers</span>
+  <span class="paper-count">40 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <a href="weather-forecasting-30d.html">30d</a> <strong>90d</strong> <a href="weather-forecasting-360d.html">360d</a> <a href="weather-forecasting-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -254,17 +254,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03313.html">SDECast: Probabilistic Weather Forecasting in Continuous Time with Neural SDEs</a></div></td>
 <td>Maria Marchenko et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03313">2610.03313</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02511.html">Post-Training Quantization of Autoregressive Weather Models</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a> · <a href="dynamical-systems-90d.html">dynamical-systems</a></div></td>
-<td>Ananyo Bhattacharya et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02511">2610.02511</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.10560.html">Strategic Governance of AI Models in Earth Science</a></div></td>
-<td>Makoto Kelp et al.</td>
-<td><a href="http://arxiv.org/abs/2610.10560">2610.10560</a></td>
 </tr>
 </tbody></table>

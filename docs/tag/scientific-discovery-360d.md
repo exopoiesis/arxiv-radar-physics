@@ -22,6 +22,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.43379">2612.43379</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43635.html">Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery</a></div></td>
+<td>Shuichiro Ozawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43635">2612.43635</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40707.html">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></div></td>
 <td>Yixuan Tang et al.</td>
@@ -3086,11 +3092,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03325.html">On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
 <td>Carles Balsells-Rodas et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03325">2601.03325</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01363.html">A unified multimodal understanding and generation model for cross-disciplinary scientific research</a></div><div class="paper-tags"><a href="weather-forecasting-360d.html">weather-forecasting</a></div></td>
-<td>Xiaomeng Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01363">2601.01363</a></td>
 </tr>
 </tbody></table>

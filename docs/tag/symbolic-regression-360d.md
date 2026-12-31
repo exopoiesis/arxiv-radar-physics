@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>symbolic-regression — 360d</h1>
-  <span class="paper-count">203 papers</span>
+  <span class="paper-count">201 papers</span>
   <nav class="window-nav"><a href="symbolic-regression-7d.html">7d</a> <a href="symbolic-regression-30d.html">30d</a> <a href="symbolic-regression-90d.html">90d</a> <strong>360d</strong> <a href="symbolic-regression-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1220,17 +1220,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05203.html">Symbolically regressing dark matter halo profiles using weak lensing</a></div><div class="paper-tags"><a href="cosmological-simulations-360d.html">cosmological-simulations</a> · <a href="dark-matter-360d.html">dark-matter</a></div></td>
 <td>Alicia Martín et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05203">2601.05203</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01326.html">Predicting Coherent B2 Stability in Ru-Containing Refractory Alloys Through Thermodynamic Elastic Design Maps</a></div></td>
-<td>Avik Mahata</td>
-<td><a href="http://arxiv.org/abs/2601.01326">2601.01326</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01495.html">Discovering the Gell-Mann-Okubo Formula with Kolmogorov-Arnold Networks</a></div></td>
-<td>Jian-Yao He et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01495">2601.01495</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>neural-operators — 7d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <a href="neural-operators-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,41 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40622.html">Geometry Conditioning in Neural Operators through Representation Alignment</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a></div></td>
 <td>Weihan Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.40622">2612.40622</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38241.html">Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis</a></div></td>
-<td>Nima Hosseini Dashtbayaz et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38241">2612.38241</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38293.html">Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids</a></div><div class="paper-tags"><a href="deeponet-7d.html">deeponet</a> · <a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
-<td>Tej Sai Kakumanu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38293">2612.38293</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38722.html">Robust Operator Learning under Realistic Noise</a></div></td>
-<td>Ramzi Dakhmouche et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38722">2612.38722</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38756.html">SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction</a></div></td>
-<td>Shiyuan Piao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38756">2612.38756</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38825.html">CONO: Chain of Neural Operators</a></div><div class="paper-tags"><a href="partial-differential-equations-7d.html">partial-differential-equations</a></div></td>
-<td>Maosen Tang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38825">2612.38825</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39725.html">Axisymmetry-informed Neural Operators</a></div><div class="paper-tags"><a href="operator-learning-7d.html">operator-learning</a></div></td>
-<td>Hao Tang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39725">2612.39725</a></td>
 </tr>
 </tbody></table>

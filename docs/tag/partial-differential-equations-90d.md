@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45564.html">A two-level graph-kernel Fourier neural operator for multiscale operator learning</a></div><div class="paper-tags"><a href="navier-stokes-equations-90d.html">navier-stokes-equations</a></div></td>
+<td>Yeyu Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45564">2612.45564</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43235.html">Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a></div></td>
 <td>Zhangyong Liang et al.</td>
@@ -830,11 +836,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03378.html">Operator-informed initialization for Fourier features physics-informed neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-90d.html">physics-informed-neural-networks</a> · <a href="pinns-90d.html">pinns</a></div></td>
 <td>Juan Molina et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03378">2610.03378</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01824.html">QPI-DeepONet-MAC: A Scalable and Stable Hybrid Classical-Quantum Architecture for Physics-Informed Deep Operator Networks</a></div><div class="paper-tags"><a href="deeponet-90d.html">deeponet</a> · <a href="operator-learning-90d.html">operator-learning</a></div></td>
-<td>Said Lantigua et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01824">2610.01824</a></td>
 </tr>
 </tbody></table>

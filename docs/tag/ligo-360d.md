@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ligo — 360d</h1>
-  <span class="paper-count">69 papers</span>
+  <span class="paper-count">68 papers</span>
   <nav class="window-nav"><a href="ligo-7d.html">7d</a> <a href="ligo-30d.html">30d</a> <a href="ligo-90d.html">90d</a> <strong>360d</strong> <a href="ligo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -422,11 +422,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03436.html">MARVEL: A Multi Agent-based Research Validator and Enabler using Large Language Models</a></div></td>
 <td>Nikhil Mukund et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03436">2601.03436</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01376.html">Classifying Core-Collapse Supernova Gravitational Waves using Supervised Contrastive Learning</a></div><div class="paper-tags"><a href="gravitational-waves-360d.html">gravitational-waves</a></div></td>
-<td>Ao-Bo Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01376">2601.01376</a></td>
 </tr>
 </tbody></table>

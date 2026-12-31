@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>anomaly-detection — 360d</h1>
-  <span class="paper-count">266 papers</span>
+  <span class="paper-count">264 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <strong>360d</strong> <a href="anomaly-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1598,17 +1598,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02324.html">Hunting for &quot;Oddballs&quot; with Machine Learning: Detecting Anomalous Exoplanets Using a Deep-Learned Low-Dimensional Representation of Transit Spectra with Autoencoders</a></div></td>
 <td>Alexander Roman et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02324">2601.02324</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.24614.html">Semi-supervised and unsupervised learning for health indicator extraction from guided waves in aerospace composite structures</a></div></td>
-<td>James Josep Perry et al.</td>
-<td><a href="http://arxiv.org/abs/2510.24614">2510.24614</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01321.html">Digital Twin AI: Opportunities and Challenges from Large Language Models to World Models</a></div></td>
-<td>Rong Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01321">2601.01321</a></td>
 </tr>
 </tbody></table>

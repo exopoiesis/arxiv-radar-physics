@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38088.html">Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials</a></div></td>
-<td>Kareem Abdelmaqsoud et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38088">2612.38088</a></td>
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46233.html">EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations</a></div></td>
+<td>Minwoo Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46233">2612.46233</a></td>
 </tr>
 </tbody></table>

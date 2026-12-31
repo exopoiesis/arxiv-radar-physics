@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44685.html">ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation</a></div></td>
+<td>Jiarun Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44685">2612.44685</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42133.html">FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers</a></div></td>
 <td>Canhui Li et al.</td>
@@ -98,11 +104,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.04510.html">ManifoldCache: Training-Free Diffusion Acceleration via Constraint Manifold Caching</a></div><div class="paper-tags"><a href="diffusion-models-90d.html">diffusion-models</a></div></td>
 <td>Prashant Pandey et al.</td>
 <td><a href="http://arxiv.org/abs/2610.04510">2610.04510</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01315.html">EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations</a></div></td>
-<td>Qiuliang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01315">2610.01315</a></td>
 </tr>
 </tbody></table>

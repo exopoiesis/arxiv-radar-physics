@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dynamical-systems — 90d</h1>
-  <span class="paper-count">109 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <strong>90d</strong> <a href="dynamical-systems-360d.html">360d</a> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -662,11 +662,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03314.html">DAWIS: Data Assimilation with Windowed Inverse Sampling via Multitask Interpolants</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a></div></td>
 <td>Erik Wikingsson et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03314">2610.03314</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02511.html">Post-Training Quantization of Autoregressive Weather Models</a></div><div class="paper-tags"><a href="data-assimilation-90d.html">data-assimilation</a> · <a href="weather-forecasting-90d.html">weather-forecasting</a></div></td>
-<td>Ananyo Bhattacharya et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02511">2610.02511</a></td>
 </tr>
 </tbody></table>

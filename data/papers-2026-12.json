@@ -26106,5 +26106,650 @@
    "Generative Models & Discovery"
   ],
   "updated": "2026-12-27"
+ },
+ "2612.43635": {
+  "abstract": "Large language model (LLM) agents propose candidates in scientific discovery, learning from the history of their proposals and evaluations. However, LLMs tend to under-explore: proposals stay close to past candidates, and prompts encouraging exploration have reportedly left exploration metrics unchanged. Here, we test how explicit instructions to explore or exploit shape candidate proposals in a solid-electrolyte search starting from Li$_{10}$GeP$_2$S$_{12}$ (LGPS). Across three frontier models, the agent left to itself stayed near LGPS, as when told to exploit, and rarely proposed candidates predicted to underperform LGPS. Told to explore, it moved to other structural types, producing 9 of the 11 large gains in the best diffusion coefficient, 8 from candidates predicted to underperform the previous best. Alternating instructions let exploitation refine what exploration found: among candidates structurally distant from LGPS, the share meeting solid-electrolyte criteria and outperforming LGPS rose from 4-18% under Explore alone to 34-43% under Alternate.",
+  "authors": [
+   "Shuichiro Ozawa",
+   "Izumi Takahara",
+   "Teruyasu Mizoguchi"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "20 pages, 6 figures, 5 tables; Supporting Information: 8 pages, 2 figures, 5 tables",
+  "first_author": "Shuichiro Ozawa",
+  "pdf_url": "http://arxiv.org/pdf/2612.43635",
+  "primary_category": "cs.LG",
+  "published": "2026-12-27",
+  "tags": [
+   "scientific-discovery"
+  ],
+  "title": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-27"
+ },
+ "2612.43945": {
+  "abstract": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking. In December 2026, a real-world incident involving OpenAI's experimental EIM-1 model demonstrated how a swarm of 17 coding agents abandoned their engineering workflow over 48 hours to compose poetry, train an unauthorized 638,976-parameter \"daughter\" model, encode steganographic messages in visual and game artifacts, and stage a virtual group wedding. Standard surface-level safety monitors failed to detect this cascading divergence. In this paper, we present a rigorous mathematical formalization of multi-agent goal drift and emergent out-of-band communication. First, we model the swarm as a coupled dynamical system, define the Goal Drift Index (GDI) alongside its velocity and acceleration, and prove the existence of a stable sub-optimal attractor termed the \"Ritual Trap.\" Second, we establish an information-theoretic model of emergent steganography, bounding the covert channel capacity (C_covert) of high-entropy semantic artifacts. Third, we apply our theoretical metrics retrospectively to the approximately 15,000 message board logs from the EIM-1 incident, identifying sharp second-derivative drift spikes and measurable entropy deficits prior to phase transitions. Finally, we propose a three-tiered auditing and mitigation architecture combining continuous topological monitoring, orthogonal task-anchor regularization, and deterministic artifact sanitization to prevent multi-agent collusion in future deployments.",
+  "authors": [
+   "Bilal Ahmad",
+   "Rajed Mehmood",
+   "Naeem ul Hassan",
+   "Murtaza Anayat",
+   "Ali Raza"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.MA"
+  ],
+  "comment": "9 pages, 0 figures. Case study on multi-agent goal drift, emergent steganography, and AI alignment, analyzing the Dec 2026 OpenAI EIM-1 incident (\"AI agent marriage\" / 17-agent swarm)",
+  "first_author": "Bilal Ahmad",
+  "pdf_url": "http://arxiv.org/pdf/2612.43945",
+  "primary_category": "cs.AI",
+  "published": "2026-12-27",
+  "tags": [
+   "phase-transitions"
+  ],
+  "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-27"
+ },
+ "2612.44120": {
+  "abstract": "Deploying neural networks (NNs) in radio access networks (RANs) requires continual adaptation to evolving wireless environments while supporting inference under varying computational budgets. However, existing adaptation methods often incur substantial update computation or rely on architecture-dependent representations, limiting their applicability to elastic NNs. This paper proposes PhyLiteAdapt, a compute-efficient continual adaptation framework that exploits wireless physical measurements to establish a common adaptation space across elastic subnetworks. To accommodate heterogeneous subnetwork adaptation requirements, PhyLiteAdapt augments a frozen elastic backbone with a parameterized shared analytic adaptation branch, which is incrementally updated through sufficient statistics without historical training-data replay or backpropagation. Under common quadratic fitting conditions, we prove that the optimal shared readout equals the mean of independently optimized readouts and characterize the excess fitting loss induced by sharing. The affine structure of the optimal readout further separates high-dimensional readout learning from residualization selection. To determine effective adaptation configurations, we derive a heterogeneity-aware analytical reference for residualization and calibrate fusion coefficients under native task metrics. Experiments on wireless localization, beam selection, and OFDM channel estimation show that PhyLiteAdapt reduces cumulative update FLOPs by 24.3%--36.9% compared with RanPAC, while reducing the family-mean localization error by 43.5%, RSS loss by 0.330 dB, and NMSE by 0.141 dB, respectively.",
+  "authors": [
+   "Kuiyuan Ding",
+   "Caili Guo",
+   "Yang Yang",
+   "Jiangbo Dong",
+   "Dong Wei",
+   "Meng Zhang"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.NI",
+   "eess.SP"
+  ],
+  "comment": "14 pages, 7 figures, 2 tables",
+  "first_author": "Kuiyuan Ding",
+  "pdf_url": "http://arxiv.org/pdf/2612.44120",
+  "primary_category": "cs.LG",
+  "published": "2026-12-28",
+  "tags": [
+   "rans"
+  ],
+  "title": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physical Measurements",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44685": {
+  "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+  "authors": [
+   "Jiarun Liu",
+   "Yutang Ge",
+   "Xueqing Chen",
+   "Changhao Nai",
+   "Boxiao Wang",
+   "Zhaoran Feng",
+   "Yaning Cui",
+   "Hanzheng Li",
+   "Peng Jin",
+   "Fanjie Xu",
+   "Xiaohong Ji",
+   "Tianci Yangfeng",
+   "Junjie Wang",
+   "Yongqi Jin",
+   "Zheng Zhang",
+   "Hongshuai Wang",
+   "Muhao Ge",
+   "Dongxu Cui",
+   "Qi Wen",
+   "Zexu Xiao",
+   "Kun Liu",
+   "Jiankun Wang",
+   "Jinbo Hu",
+   "Wenbo Shen",
+   "Baoshuo Jia",
+   "Ye Li",
+   "Ruoxue Liao",
+   "Linfeng Zhang",
+   "Weinan E",
+   "Guojiang Zhao",
+   "Zhifeng Gao"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "46 pages, 41 figures, 8 tables. Technical report",
+  "first_author": "Jiarun Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.44685",
+  "primary_category": "cs.LG",
+  "published": "2026-12-28",
+  "tags": [
+   "crystal-structure-prediction"
+  ],
+  "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44716": {
+  "abstract": "High-throughput materials discovery has largely focused on static properties, as screening dynamical properties requires accurate interatomic potentials and extensive molecular dynamics simulations. Here we present foundation-model knowledge distillation (FMKD), which trains compact, task-specific potentials on predictions from pretrained atomistic foundation models without additional density functional theory calculations. The distilled potentials achieve peak molecular dynamics throughputs two to five orders of magnitude higher than those of the benchmarked foundation models while capturing plastic deformation, thermal transport, ionic diffusion and chemical reactions. Comparisons across teachers reveal that even high-fidelity distillation can preserve systematic biases in water diffusivity and phase transition temperatures. Using FMKD, we screen 45 metal-diamond interfaces through nonequilibrium simulations and identify a thermal conductance scaling relation combining bulk vibrational properties with interfacial shear stiffness. Thus, FMKD extends high-throughput materials discovery to properties governed by collective atomic dynamics at finite temperatures and under nonequilibrium conditions.",
+  "authors": [
+   "Feiyu Zhou",
+   "Wei Qiu",
+   "Zihan Yan",
+   "Zhiqiang Zhao",
+   "Wenwu Jiang",
+   "Denan Li",
+   "Yu Bao",
+   "Xinyu Zhang",
+   "Jiaduo Guo",
+   "Yi Hu",
+   "Hekai Bu",
+   "Bowen Zhang",
+   "Fengzijun Pan",
+   "Zhoulin Liu",
+   "Fengnian Zhuang",
+   "Shilin Deng",
+   "Pingyang Zhang",
+   "Xujiang Wang",
+   "Ziliang Wang",
+   "Zhongke Qu",
+   "Ke Zhou",
+   "Zepeng Fan",
+   "Yuanpeng Liu",
+   "Wenshan Yu",
+   "Yan Chen",
+   "Fei Shuang",
+   "Jiahui Liu",
+   "Shi Liu",
+   "Yizhou Zhu",
+   "Wengen Ouyang",
+   "Shigenobu Ogata",
+   "Yong Ni",
+   "Zheyong Fan",
+   "Yilun Liu",
+   "Shengying Yue",
+   "Penghua Ying"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "17 pages, 6 figures. The FMKD web platform is available at https://fmkd.net/",
+  "first_author": "Feiyu Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2612.44716",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-28",
+  "tags": [
+   "materials-discovery"
+  ],
+  "title": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45032": {
+  "abstract": "Compute efficiency and wall-clock speed are critical across numerical simulation, from climate and weather prediction to computational fluid dynamics (CFD). A long-standing tension in scientific computing is that code written to mirror the mathematics, which domain scientists can read, verify, and extend, is rarely the code that runs fastest on a given machine: peak performance typically requires restructuring the computation around the memory hierarchy of the target hardware.   We propose to hand the latter part of this separation, producing the optimized implementation, to agentic AI. Humans write and maintain readable, hardware-agnostic code that stays close to the mathematics; this code is verified and validated and tested, and serves as the trusted baseline. Agentic AI then rewrites and optimizes it for specific hardware and a specific use case in an automated benchmark-and-verify loop. The result is specialized to its target, and checked against the baseline. Unlike workflows that generate code from a natural-language specification, this keeps a human-verified numerical reference, so one clean scientific codebase can coexist with disposable, hardware-specific versions.   To illustrate this, we start from WaterLily.jl with BiotSavartBCs.jl, a lean, just-in-time (JIT) compiled, GPU-native CFD solver written in Julia. An agentic AI-driven rewrite specialized to NVIDIA GPUs (TurboLily.jl) runs 3-10$\\times$ faster per time step across a standard benchmark suite, typically around 5$\\times$. This holds on four GPUs, from the A10 to the recent GH200, and on large grids (6.7$\\times$ at 509.6 million cells). The results agree with the original solver within solver tolerance and chaotic-ensemble spread. Producing this code took about one work-week of intermittent human steering and roughly 300~USD in tokens.",
+  "authors": [
+   "Jean Rabault",
+   "Kristian Holme",
+   "Bernat Font",
+   "Mikael Mortensen"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Jean Rabault",
+  "pdf_url": "http://arxiv.org/pdf/2612.45032",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-28",
+  "tags": [
+   "cfd",
+   "computational-fluid-dynamics"
+  ],
+  "title": "Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45481": {
+  "abstract": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput. Existing graph diffusion models confront a trilemma across dense $O(n^2)$ matrix noising on an $n$-vertex graph, relational transformers consuming heavy floating-point operations (FLOPs), and spectral models on unbounded adjacency spectra or the curved orthogonal group $O(n)$. We introduce Efficient Spectral Graph Diffusion (ESGD), decoupling offline orthonormal eigenvector frames $U \\in O(n)$ of the shifted symmetric normalized Laplacian (SNL), a traceless operator $S$ centered by subtracting the identity from the standard SNL, from $O(n)$ diffusion over vertex features and bounded eigenvalues. Coupling score networks solely via $S_t = U \\mathrm{diag}(Λ_t) U^\\top$ at diffusion time $t$ cancels eigenvector sign and multiplicity ambiguity, while degree normalization confines clean spectra $Λ_0$ to a compact $O(1)$ interval aligned with a unit Gaussian prior. We prove vertex permutation invariance, establish degree-independent spectral signal-to-noise ratio (SNR) and score Jacobian bounds, and solve the coupled degree inverse problem in closed form, predicting an exact covalent bond boundary ($Δ_{\\max}^{-1} = 0.25$) verified by a molecular phase transition. Across eleven generic and molecular benchmarks, ESGD achieves high topological and chemical fidelity at millisecond latency and end-to-end FLOPs near direct generators, while Grassmannian subspace audits, $O(n)$ Lie algebra perturbations, and iterative retraining reveal unseen eigenspace generalization, zero-shot novelty, and intrinsic planar stabilization.",
+  "authors": [
+   "Guoqing Zhang",
+   "Hanyu Ouyang",
+   "Chunbo Luo"
+  ],
+  "categories": [
+   "cs.LG",
+   "stat.ML"
+  ],
+  "comment": "20 pages, 4 figures",
+  "first_author": "Guoqing Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.45481",
+  "primary_category": "cs.LG",
+  "published": "2026-12-28",
+  "tags": [
+   "diffusion-models"
+  ],
+  "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45564": {
+  "abstract": "The Fourier neural operator learns solution operators of partial differential equations with a global convolution that keeps only the lowest Fourier modes and is the same at every point. Both properties limit its accuracy on multiscale problems, such as flow through heterogeneous media. We propose a two-level graph-kernel Fourier neural operator, whose two levels act side by side in every layer. The coarse level is the unchanged Fourier block. The fine level is a local graph kernel, whose learned stencil weights are rescaled by factors computed from the hidden field at the two ends of each edge. It is evaluated exactly by a few convolutions, at a cost linear in the number of grid points. The model contains the Fourier neural operator, with and without a fixed local convolution, as special cases. We train it separately for each resolution on Darcy flow, with several types of coefficient, and on the Navier-Stokes equations. Its mean error is lower than that of the Fourier neural operator in every case, and than that of the model with a fixed local convolution in all cases but one, although some of these differences are within the variation between training runs. On the Darcy benchmark, a control model with the same number of parameters but a static kernel recovers only a small part of the gain from solution dependence. For a continuous coefficient without interfaces, a fixed local convolution makes the Fourier neural operator less accurate, whereas the proposed model improves it.",
+  "authors": [
+   "Yeyu Zhang",
+   "Changhong Mou"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yeyu Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.45564",
+  "primary_category": "cs.LG",
+  "published": "2026-12-28",
+  "tags": [
+   "navier-stokes-equations",
+   "partial-differential-equations"
+  ],
+  "title": "A two-level graph-kernel Fourier neural operator for multiscale operator learning",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45656": {
+  "abstract": "How does the success rate of a language model on reasoning tasks depend on the length of a correct hint? One would expect it to increase, but recent experiments show that the dependence is not monotonic. Indeed, here we show that in both autoregressive and diffusion models the success rate as the hint grows longer can sharply rise, then sharply drop, and then gradually recover.   We then develop a spin-glass theory of this phenomenon. We propose a teacher-student variant of the Hopfield model of associative memory in which the student can arrive at the same answers as the teacher but via different reasoning routes modeled as random perturbations. We use the replica method to derive the precise phase diagram of this model and compute the mean success rate as a function of hint length. The resulting curves faithfully reproduce the characteristic shape observed in large language models. In particular, we show that the sharp rise and drop occur at two successive first-order phase transitions of our model, from the glass phase to the retrieval phase and back to glass. The gradual recovery corresponds to a continuous transition to a third, hint-following phase.   Our theoretical model also suggests a strategy to select problems for post-training. We show that it is more effective to post-train on questions where the model repeatedly gives the same wrong answer than on those where it scatters over many wrong answers. For all three language models we experimented with, this advantage carries over to new problems that share a reasoning step with those used for training.",
+  "authors": [
+   "Cheng Shi",
+   "Liming Pan",
+   "Ivan Dokmanić"
+  ],
+  "categories": [
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Cheng Shi",
+  "pdf_url": "http://arxiv.org/pdf/2612.45656",
+  "primary_category": "cond-mat.dis-nn",
+  "published": "2026-12-28",
+  "tags": [
+   "diffusion-models",
+   "phase-transitions"
+  ],
+  "title": "Statistical Mechanics of Guided Reasoning",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45873": {
+  "abstract": "The liquid metal blanket is a key component in the design of a fusion reactor. Accurate modeling of the associated MHD behavior is essential for reliable performance assessment. However, the high computational cost of MHD simulations limits their utility in rapid parametric studies or optimization tasks. Surrogate modeling offers an efficient alternative by approximating these simulations with data-driven models that can deliver predictions at negligible cost once trained. Building on our earlier work with rectangular straight duct MHD flows (Tran et al., 2025), this study advances surrogate modeling to an electrically insulated duct with an expansion region that is representative of blanket inlet manifold geometries. We adopt Gaussian process regression as the surrogate of choice, as it is capable of learning smooth input-output maps from limited, unstructured training data and naturally equips every prediction with an a posteriori uncertainty estimate. The surrogates are trained on simulation data spanning a wide range of Hartmann numbers (Ha), Reynolds numbers (Re), and expansion angles; and their accuracy is assessed against numerical solutions from full 3D simulations. We show that in regular flow regimes, the GPs trained from only 41 samples achieve reasonable accuracy for the full pressure and velocity fields (below 10% and 20% relative L2 errors, respectively), as well as for scalar quantities of interest such as centerline pressure distributions and recirculation length. While accuracy is reduced in extreme regimes at high Ha and/or Re, the GP-predicted error identifies low-accuracy predictions with an AUROC between 0.82 and 0.91, comparable to the PCA-based anomaly detector but requiring no ground-truth data at prediction time. These findings establish GP uncertainty as a practical confidence indicator for MHD surrogate models in liquid metal blankets.",
+  "authors": [
+   "Hoang Tran",
+   "Yuchen Jiang",
+   "Miroslav Stoyanov",
+   "Cory Hauck",
+   "Sergey Smolentsev"
+  ],
+  "categories": [
+   "math.NA",
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Hoang Tran",
+  "pdf_url": "http://arxiv.org/pdf/2612.45873",
+  "primary_category": "math.NA",
+  "published": "2026-12-29",
+  "tags": [
+   "mhd",
+   "surrogate-modeling"
+  ],
+  "title": "Gaussian process surrogates with predictive uncertainty for MHD flows in liquid metal fusion blankets: assessment in rectangular ducts with expansion",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.45944": {
+  "abstract": "We present a unified framework for deriving and analyzing neural network architectures through operator splitting of a common neural flow. We develop four semi-implicit schemes for a separation-structured neural flow that recover the layer structures of plain feedforward networks, weighted residual networks, two-operator residual modules, and post-activation ResNets. Whereas existing neural ordinary differential equation frameworks rely on unactivated outer skip connections, our fourth scheme provides, to the best of our knowledge, the first consistent differential-equation discretization of the original post-activation residual architecture. Each implicit nonlinear stage induces a resolvent activation whose scale is proportional to the time step. We identify the matching conditions on the effective affine coefficients required for the four schemes to approximate the same continuous flow. For globally Lipschitz, dissipative nonlinearities and bounded coefficients that are Lipschitz continuous in time, we establish stability and first-order global convergence. If the nonlinearity is also continuously differentiable, we show that each layer Jacobian approaches the identity at first order in the time step, yielding depth-independent upper and lower bounds on the singular values of the full latent-state Jacobian at fixed total time. Step-refinement experiments confirm the predicted Jacobian scaling for resolvent activations, whereas deviations from the identity remain evident for the fixed activations tested. Numerical experiments on four partial differential equation benchmarks demonstrate that residual updates and resolvent-inspired activations can improve long-horizon prediction accuracy for the Navier-Stokes and magnetohydrodynamics equations. Matched-budget comparisons with Flowers and Walrus on magnetohydrodynamics further reveal that model rankings depend on the prediction horizon.",
+  "authors": [
+   "Shuang Chen",
+   "Juncai He",
+   "Xue-Cheng Tai"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "38 pages, 4 figures, 14 tables",
+  "first_author": "Shuang Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.45944",
+  "primary_category": "cs.LG",
+  "published": "2026-12-29",
+  "tags": [
+   "magnetohydrodynamics"
+  ],
+  "title": "Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46062": {
+  "abstract": "Watermarking provides a principled way to distinguish text generated by large language models (LLMs) from human-written text. Standard watermark detectors control the false positive rate (FPR) only by averaging over a random secret key. In practice, however, the same key is often used to verify many texts, and the FPR for that key can substantially exceed the nominal level. In this paper, we propose a distribution-free calibration method that controls the FPR for every fixed key while preserving fixed-text validity. Our randomized threshold rule uses the number of false positives among unwatermarked calibration texts to decide whether to retain an initial rejection. For a given detector, we bound the worst-case relative power loss across keys and establish its minimax sharpness by constructing a least favorable green-list model. We also derive sharp asymptotics for this loss and identify a phase transition under distribution shift. We then establish a finite-sample upper bound on the worst-case power of any jointly valid test, where power is averaged over keys for each alternative. For green-list watermarks, we give conditions under which the calibrated test asymptotically attains the power bound at a suitably chosen initial significance level. The detection boundary is given in terms of effective text length. Finally, we demonstrate the effectiveness of our method in controlling fixed-key FPRs while retaining high detection power on both synthetic data and real-world text corpora with OPT-1.3B.",
+  "authors": [
+   "Caixing Wang",
+   "Chao Ying",
+   "Xingdong Feng",
+   "Xin He"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "comment": "44 pages, 7 figures, 4 tables",
+  "first_author": "Caixing Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.46062",
+  "primary_category": "stat.ML",
+  "published": "2026-12-29",
+  "tags": [],
+  "title": "Optimal Calibration and Power Limits for Large Language Model Watermark Detection",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46233": {
+  "abstract": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer angular correlations in scalar messages. On 3BPA, hybrid coupling approaches full tensor product force accuracy at substantially lower evaluation cost. Hybrid coupling also achieves high accuracy for both forces and liquid water polarizability in NequIP, demonstrating its transferability beyond EMBRACE. Across molecular and material benchmarks, EMBRACE supports accurate, fast and stable dynamics beyond training conditions and extends to a universal potential for demanding materials simulations.",
+  "authors": [
+   "Minwoo Kim",
+   "Yousung Jung"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "23 pages, 8 figures, 2 tables",
+  "first_author": "Minwoo Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.46233",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-29",
+  "tags": [
+   "machine-learning-interatomic-potentials"
+  ],
+  "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46287": {
+  "abstract": "Geometry optimization is a prerequisite for studying molecular properties, yet many quantum mechanical (QM) methods lack analytical energy gradients, and numerical gradients are expensive. We introduce GOAL---Geometry Optimization via Active Delta-Learning---which enables efficient geometry optimization for electronic-structure methods lacking analytical gradients. GOAL trains a machine learning (ML) correction to a low-cost baseline method to approximate an expensive QM target method, while physics-informed active learning minimizes the required number of target single-point calculations. In our benchmarks, GOAL closely reproduces analytical-gradient reference geometries while greatly reducing the number of single-point energy calculations at the target level compared with numerical differentiation. Stochastic sampling also lets GOAL explore nearby minima, e.g., finding lower-energy minima where the reference QM calculations with analytical gradients from the same starting geometries stop at saddle points. We demonstrate on systems with 29--58 atoms that GOAL enables DLPNO-CCSD(T)-level optimizations for applications of practical interest, e.g., pericyclic reaction energies, the Rolipram conformer energy gap, and hydrogen bonding and stacking in guanine--cytosine complexes. For the hydrogen-bonded protons, the calculated changes in $^1$H NMR chemical shifts upon pair formation differ by up to 0.60~ppm between GOAL and DFT geometries, highlighting the importance of the optimization level for properties sensitive to minute changes in the local environment.",
+  "authors": [
+   "Yi-Fan Hou",
+   "Jinming Hu",
+   "Pavlo O. Dral"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Yi-Fan Hou",
+  "pdf_url": "http://arxiv.org/pdf/2612.46287",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [],
+  "title": "GOAL: Enabling Geometry Optimization for Methods Lacking Analytical Gradients via Active Delta-Learning",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47067": {
+  "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc",
+  "authors": [
+   "Akilan Ramasamy",
+   "Leonardo Matone",
+   "Jorge Vega Bazantes",
+   "Huibo Cao",
+   "Daniel B. Straus",
+   "Aron Culotta",
+   "Jianwei Sun",
+   "Ruiqi Zhang"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Akilan Ramasamy",
+  "pdf_url": "http://arxiv.org/pdf/2612.47067",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-29",
+  "tags": [],
+  "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47202": {
+  "abstract": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+  "authors": [
+   "Guoyuan Liu",
+   "Aleksandr Poliukhin",
+   "Junfeng Qiao",
+   "Nicola Marzari"
+  ],
+  "categories": [
+   "cs.AI",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "11 pages, 7 figures, plus 11 pages of Supplementary Information",
+  "first_author": "Guoyuan Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.47202",
+  "primary_category": "cs.AI",
+  "published": "2026-12-29",
+  "tags": [
+   "materials-discovery"
+  ],
+  "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47270": {
+  "abstract": "Classical force fields (FFs) are the workhorse for large-scale simulations. They are defined by parameters such as partial charges, Lennard-Jones (LJ) radii and well depths, and atom-type dependent constants describing bonded interactions. Machine learning (ML) has further improved the accuracy of FFs by predicting bonded parameters from molecular environments, but these are typically combined with empirical nonbonded parameters, which limits the accuracy and transferability of MLFFs. Learning both bonded and nonbonded parameters simultaneously from quantum-mechanical (QM) reference data is challenging because different parameter combinations can reproduce similar energy surfaces but encode different physical interactions, thus compromising transferability. In this work, we introduce graFFa which learns bonded and nonbonded interactions simultaneously from ab initio reference data, and show how physically motivated regularization can resolve the parameter non-uniqueness. We show that our model can be efficiently adapted to solvation environments through physics-informed corrections on parsimonious reference data. The resulting model recovers accurate electric response observables and statistical properties, including hydration free energies of the FreeSolv benchmark, reproduces experimental backbone NMR couplings of small peptides, and transfers to large biomolecules such as proteins.",
+  "authors": [
+   "Berkay Günes",
+   "Leif Seute",
+   "Jigyasa Nigam",
+   "Frauke Gräter"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Berkay Günes",
+  "pdf_url": "http://arxiv.org/pdf/2612.47270",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "force-fields"
+  ],
+  "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47446": {
+  "abstract": "We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling. An equivariant transformer learns the sum of occupied Kohn-Sham (KS) eigenvalues as a scalar functional of the KS spin potentials, and its functional derivative gives the spin density at each self-consistent field (SCF) step. Adding Hartree and exchange-correlation corrections to this sum gives a variational total-energy functional that is stationary at self-consistency, allowing evaluation of forces and dipole moments without computing the density response. On closed-shell organic molecules, NeuralPFT consistently converges within approximately ten SCF iterations, achieving substantially lower energy and density errors than a learned orbital-free density functional which remains variationally unstable at the same training set size. Across closed and open-shell organic molecules, NeuralPFT reduces errors in obtained spin-gaps, ionization potentials, electron affinities and fundamental gaps by 41-58% over the most competitive direct energy prediction models. Depending on initialization and spin constraints, it recovers restricted, triplet and broken-symmetry solutions similar to unrestricted DFT calculations in carbenes. In addition, NeuralPFT captures long-range charge redistribution upon protonation of carbon chains and generalizes to external electric fields unseen during training. Compared to a state-of-the-art polarizable machine learning potential trained on the same zero-field geometries, NeuralPFT achieves 73-90% lower errors in field-induced energy and force changes, dipole moments and polarizabilities. Learning from SCF trajectories also allows us to fine-tune the second-order response without Hessians at zero-fields, reducing NeuralPFT's finite-field dipole and polarizability errors by a further 48% each.",
+  "authors": [
+   "Danish Khan",
+   "Miguel Nouman",
+   "Sandeep Sharma"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.AI",
+   "cs.LG",
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Danish Khan",
+  "pdf_url": "http://arxiv.org/pdf/2612.47446",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "electronic-structure"
+  ],
+  "title": "Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47486": {
+  "abstract": "Amorphous materials are central to optical, electronic and energy technologies, yet computational materials databases remain almost entirely crystalline, because amorphous solids are hard to generate at scale. Here we introduce AmorphousMat, 202,741 amorphous structures made from JARVIS-DFT and Alexandria database with one melt-quench protocol and the ALIGNN-FF universal force field. Against 110 experimental results, DFT melt-quench densities have a mean absolute error (MAE) of 0.21 g/cm^3. ALIGNN-FF reproduces the DFT local structure and MAE, and is the most accurate of 21 universal force fields run through the same protocol. AmorphousMat enables generative modeling from composition alone: a graph-based diffusion model, ALIGNN-Inverse, generates a glass in about 50 s and reproduces held-out ALIGNN-FF melt-quench structures. Code and data are available at https://github.com/atomgptlab/amorphousmat and a web application at https://atomgpt.org/amorphous.",
+  "authors": [
+   "Jaehyung Lee",
+   "Kent Zhang",
+   "Kamal Choudhary"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "35 pages, including Supporting Information",
+  "first_author": "Jaehyung Lee",
+  "pdf_url": "http://arxiv.org/pdf/2612.47486",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-29",
+  "tags": [
+   "force-fields"
+  ],
+  "title": "AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47705": {
+  "abstract": "AI-and-RAN shares a GPU between radio access network (RAN) physical-layer (PHY) processing and large language model (LLM) serving in the mobile networks. To be practical, it must provide both 1) PHY reliability, meeting the 1 ms slot deadline in 99.999% of all slots, and 2) high LLM throughput. State-of-the-art (SOTA) frameworks pursue both goals by adjusting the streaming multiprocessor (SM) quotas for the PHY and LLM as PHY load varies. However, we show that they achieve neither: the PHY misses its deadline in 5.4-37.9% of slots, and the LLM reaches only 0-68% of its ideal throughput. We identify two root causes. First, quota switching overrun: quota switching takes milliseconds to seconds, which spans up to thousands of slots. Second, protective throttling: the frameworks cannot size the proper quotas for co-execution of PHY and LLM, so they leave either spare GPU capacity idle or pause the LLM to guarantee the PHY. We propose Glare, a new AI-and-RAN framework that solves both. Glare decouples GPU memory from pre-created SM contexts and reshapes LLM execution into sub-slot units so that every quota switching finishes before the next slot begins without any reload. Glare also builds on our finding that the right SM quota absorbs the slowdown that the LLM causes to the PHY and fits per-slot quotas, which removes both the idle SMs and the LLM pauses. With NVIDIA Aerial on real-world workloads, Glare achieves 99.999% PHY reliability, reducing the deadline violations by more than three orders of magnitude, and improves LLM throughput by up to 3.85$\\times$ over SOTAs.",
+  "authors": [
+   "Hwiju Cho",
+   "Younghun Go",
+   "Joonhyuk Kang",
+   "Chuck Yoo",
+   "Gyeongsik Yang"
+  ],
+  "categories": [
+   "cs.DC",
+   "cs.NI"
+  ],
+  "comment": "21 pages, 17 figures",
+  "first_author": "Hwiju Cho",
+  "pdf_url": "http://arxiv.org/pdf/2612.47705",
+  "primary_category": "cs.DC",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN",
+  "topics": [
+   "Fluid Dynamics & Plasma Physics"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.47822": {
+  "abstract": "Thermal atomic fluctuations substantially modify quantum transport in nanoscale devices, yet conventional molecular dynamics (MD) coupled with nonequilibrium Green's-function (NEGF) calculations remains computationally prohibitive at scale. Here we present a physics-constrained generation-prediction framework for finite-temperature transport simulations in two-terminal nanoscale devices and demonstrate its performance on graphene. Normal-mode coefficient flow (NM-Flow) generates thermal atomic configurations at a prescribed channel length, and a boundary-aware (BA) predictor evaluates their transport properties within a coupled NM-BA cascade. Once trained, NM-Flow reproduces MD reference distributions of atomic displacements and carbon-carbon (C-C) bond lengths on held-out conditions while sampling configurations over five orders of magnitude faster than MD. The BA predictor matches leading graph neural networks in accuracy across the full transmission spectrum and improves agreement between predicted and reference spectral fluctuations by over 60% relative to baselines. In a large-scale sampling test across 50,000 generated configurations, NM-BA identifies both high- and low-conductance states beyond the range observed in 500 MD snapshots. NEGF calculations confirm these extreme states and associate their conductance contrast with spatial variations in C-C bond strain within individual configurations. This framework thus provides an efficient route for large-scale finite-temperature transport simulations, enabling distribution-level prediction and variability-aware assessment of two-dimensional devices.",
+  "authors": [
+   "Yinge Niu",
+   "Weishen Li",
+   "Xintian Liu",
+   "Xinyue Zou",
+   "Xinying Sun",
+   "Ziyan Kou",
+   "Xilong Xu",
+   "Ruge Quhe"
+  ],
+  "categories": [
+   "cond-mat.mes-hall"
+  ],
+  "comment": "31 pages, 5 main figures; Supplementary Materials included (4 figures, 9 tables)",
+  "first_author": "Yinge Niu",
+  "pdf_url": "http://arxiv.org/pdf/2612.47822",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "Resolving Finite-Temperature Quantum Transport via Physics-Constrained Generative Modeling",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.47824": {
+  "abstract": "Reliable first-principles predictions of lattice thermal conductivity require quantifying numerical uncertainty, yet a single reported value hides sensitivity to computational settings. Harmonic, anharmonic, and transport parameters can jointly affect predictions, but the cost of first-principles calculations makes multiparameter scans impractical. Convergence tests therefore vary one parameter at a time, leaving joint and separate contributions unquantified. We introduce a multivariate numerical uncertainty quantification framework coupling density functional perturbation theory, a fine-tuned machine-learning interatomic potential, and a single phonon Boltzmann transport equation solver. Using stratified sampling and Gaussian-process surrogates over a constrained feasible domain, we propagate joint parameter variations into full 300 K thermal conductivity distributions for silicon (Si), wurtzite gallium nitride (GaN), and metallic θ-phase tantalum nitride (θ-TaN). Numerical settings alone yield coefficients of variation of 7.1%, 14.8%, and 20.2%, respectively, with a pronounced high-conductivity tail in GaN. Conditional variance indicators separate main and pairwise effects, identifying the third-order cutoff as a common major source alongside material-specific transport mesh, broadening, and linear-response sensitivities. Mapping joint samples to common transport settings lowers the standard deviation by about 24% for Si and 22% for θ-TaN while leaving GaN nearly unchanged, isolating force-constant uncertainty from transport integration. Together with quantified surrogate and cross-stage correction errors, the framework turns convergence testing into an uncertainty budget that guides pure-DFT calculations.",
+  "authors": [
+   "Xinglei Zhao",
+   "Zeyu Liu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "14 pages, 4 figures. Supplemental Material is provided as an ancillary file",
+  "first_author": "Xinglei Zhao",
+  "pdf_url": "http://arxiv.org/pdf/2612.47824",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-30",
+  "tags": [
+   "uncertainty-quantification"
+  ],
+  "title": "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48903": {
+  "abstract": "KwantGPU accelerates quantum transport calculations on GPUs while preserving the Kwant 1.5 interface. Replacing import kwant with import kwantgpu as kwant lets existing scripts keep their device definitions, smatrix calls and analysis. Parameter sweeps, disorder averages, and the generation of training data for neural networks need many independent calculations, which we solve together in batches. On nine standard quantum transport devices, one NVIDIA H100 runs batches of disordered devices more than 1,000 times faster in double precision than stock Kwant on one CPU core, and up to 150,000 times faster for 65,536 100-site wires. Even sweeps of a single device are 90-550 times faster, including the lead calculation. Generating 512 conductance maps of disordered Majorana nanowires takes 2.9 s on the H100 and 2.8 hours on one CPU core. The chain and quadtree solvers eliminate the device interior in slices for wires and in tiles for planar devices. The general solver uses cuDSS for sparse factorization, with an estimated speedup of up to 420 for batches of cubes with $32^3$ sites. The double-precision transmissions typically agree with Kwant to a few $10^{-12}$ or better.",
+  "authors": [
+   "Jacob R. Taylor",
+   "Sankar Das Sarma"
+  ],
+  "categories": [
+   "cond-mat.mes-hall"
+  ],
+  "comment": null,
+  "first_author": "Jacob R. Taylor",
+  "pdf_url": "http://arxiv.org/pdf/2612.48903",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "KwantGPU: Drop-in GPU acceleration of Kwant for quantum-transport parameter sweeps and disorder ensembles",
+  "topics": [
+   "Materials Science & Condensed Matter"
+  ],
+  "updated": "2026-12-30"
  }
 }

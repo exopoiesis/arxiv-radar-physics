@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>materials-discovery — 90d</h1>
-  <span class="paper-count">62 papers</span>
+  <span class="paper-count">63 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <a href="materials-discovery-30d.html">30d</a> <strong>90d</strong> <a href="materials-discovery-360d.html">360d</a> <a href="materials-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47202.html">Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations</a></div></td>
+<td>Guoyuan Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47202">2612.47202</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44716.html">Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces</a></div></td>
+<td>Feiyu Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44716">2612.44716</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33361.html">Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery</a></div><div class="paper-tags"><a href="crystal-structure-prediction-90d.html">crystal-structure-prediction</a></div></td>
@@ -380,11 +392,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.04134.html">Agentic Resource Allocation for Batch Multi-Objective Bayesian Optimization in Autonomous Materials Discovery</a></div></td>
 <td>Robert Robinson et al.</td>
 <td><a href="http://arxiv.org/abs/2610.04134">2610.04134</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02599.html">TasteBench: Multimodal Benchmark for Sensory Prediction, from Molecules to Sustainable Foods</a></div></td>
-<td>Anna T. Thomas et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02599">2610.02599</a></td>
 </tr>
 </tbody></table>

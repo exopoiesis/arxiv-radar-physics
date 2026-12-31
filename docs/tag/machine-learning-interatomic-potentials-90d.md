@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46233.html">EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations</a></div></td>
+<td>Minwoo Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46233">2612.46233</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38088.html">Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials</a></div></td>
 <td>Kareem Abdelmaqsoud et al.</td>
@@ -146,11 +152,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.12151.html">Specialized machine learning force fields for materials dynamics</a></div><div class="paper-tags"><a href="dynamical-systems-90d.html">dynamical-systems</a> · <a href="force-fields-90d.html">force-fields</a> · <a href="mlip-90d.html">mlip</a></div></td>
 <td>Yue Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2610.12151">2610.12151</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02013.html">BranchIP: Learning Adaptive Equivariant Computation for Interatomic Potentials</a></div></td>
-<td>Laura Zichi et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02013">2610.02013</a></td>
 </tr>
 </tbody></table>

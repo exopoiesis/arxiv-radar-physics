@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>bayesian-inference — 360d</h1>
-  <span class="paper-count">394 papers</span>
+  <span class="paper-count">393 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <strong>360d</strong> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2372,11 +2372,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02575.html">Receiver Functions in the San Fernando Valley, California: Graph-Regularized Bayesian Approach for Gravity-Informed Mapping</a></div></td>
 <td>Valeria Villa et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02575">2601.02575</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01491.html">A statistical framework for quantitative spectroscopy of luminous blue stars</a></div></td>
-<td>Miguel A. Urbaneja</td>
-<td><a href="http://arxiv.org/abs/2601.01491">2601.01491</a></td>
 </tr>
 </tbody></table>

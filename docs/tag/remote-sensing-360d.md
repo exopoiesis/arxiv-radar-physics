@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>remote-sensing — 360d</h1>
-  <span class="paper-count">443 papers</span>
+  <span class="paper-count">440 papers</span>
   <nav class="window-nav"><a href="remote-sensing-7d.html">7d</a> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <strong>360d</strong> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2654,23 +2654,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02757.html">LLM Agent Framework for Intelligent Change Analysis in Urban Environment using Remote Sensing Imagery</a></div></td>
 <td>Zixuan Xiao et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02757">2601.02757</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.09408.html">Kriging prior Regression: A Case for Kriging-Based Spatial Features with TabPFN in Soil Mapping</a></div></td>
-<td>Jonas Schmidinger et al.</td>
-<td><a href="http://arxiv.org/abs/2509.09408">2509.09408</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23239.html">RS-Prune: Training-Free Data Pruning at High Ratios for Efficient Remote Sensing Diffusion Foundation Models</a></div></td>
-<td>Fan Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23239">2512.23239</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01891.html">Agentic AI in Remote Sensing: Foundations, Taxonomy, and Emerging Systems</a></div></td>
-<td>Niloufar Alipour Talemi et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01891">2601.01891</a></td>
 </tr>
 </tbody></table>

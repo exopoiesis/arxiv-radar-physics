@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>jet-tagging — 360d</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">25 papers</span>
   <nav class="window-nav"><a href="jet-tagging-7d.html">7d</a> <a href="jet-tagging-30d.html">30d</a> <a href="jet-tagging-90d.html">90d</a> <strong>360d</strong> <a href="jet-tagging-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -164,11 +164,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.17026.html">Charm associated production of the pseudoscalar Higgs boson $h&#x27;&#x27;$ in the MCPM&#x27; at the LHC</a></div></td>
 <td>Rafał Maciuła et al.</td>
 <td><a href="http://arxiv.org/abs/2511.17026">2511.17026</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.15151.html">Enhancing di-jet resonance searches via a final-state radiation jet tagging algorithm</a></div></td>
-<td>Bingxuan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2510.15151">2510.15151</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">448 papers</span>
+  <span class="paper-count">444 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2678,29 +2678,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03235.html">Shallow-circuit Supervised Learning on a Quantum Processor</a></div></td>
 <td>Luca Candelori et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03235">2601.03235</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.15991.html">Quantum Enhanced Anomaly Detection for ADS-B Data using Hybrid Deep Learning</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a> · <a href="qml-360d.html">qml</a></div></td>
-<td>Rani Naaman et al.</td>
-<td><a href="http://arxiv.org/abs/2509.15991">2509.15991</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01777.html">A Survey on Applications of Quantum Computing for Unit Commitment</a></div></td>
-<td>Milad Hasanzadeh et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01777">2601.01777</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02432.html">Quantifying Quanvolutional Neural Networks Robustness for Speech in Healthcare Applications</a></div></td>
-<td>Ha Tran et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02432">2601.02432</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02509.html">hdlib 2.0: Extending Machine Learning Capabilities of Vector-Symbolic Architectures</a></div></td>
-<td>Fabio Cumbo et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02509">2601.02509</a></td>
 </tr>
 </tbody></table>

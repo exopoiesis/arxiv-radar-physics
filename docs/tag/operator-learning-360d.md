@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>operator-learning — 360d</h1>
-  <span class="paper-count">275 papers</span>
+  <span class="paper-count">273 papers</span>
   <nav class="window-nav"><a href="operator-learning-7d.html">7d</a> <a href="operator-learning-30d.html">30d</a> <a href="operator-learning-90d.html">90d</a> <strong>360d</strong> <a href="operator-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1652,17 +1652,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03668.html">Discontinuous Galerkin finite element operator network for solving non-smooth PDEs</a></div><div class="paper-tags"><a href="deeponet-360d.html">deeponet</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
 <td>Kapil Chawla et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03668">2601.03668</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.05510.html">Causal Multi-fidelity Surrogate Forward and Inverse Models for ICF Implosions</a></div><div class="paper-tags"><a href="inductive-bias-360d.html">inductive-bias</a> · <a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Tyler E. Maltba et al.</td>
-<td><a href="http://arxiv.org/abs/2509.05510">2509.05510</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.22368.html">Distributed Koopman Operator Learning for Perception and Safe Navigation</a></div><div class="paper-tags"><a href="koopman-operator-360d.html">koopman-operator</a></div></td>
-<td>Ali Azarbahram et al.</td>
-<td><a href="http://arxiv.org/abs/2511.22368">2511.22368</a></td>
 </tr>
 </tbody></table>

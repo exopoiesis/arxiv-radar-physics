@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>qml — 360d</h1>
-  <span class="paper-count">154 papers</span>
+  <span class="paper-count">153 papers</span>
   <nav class="window-nav"><a href="qml-7d.html">7d</a> <a href="qml-30d.html">30d</a> <a href="qml-90d.html">90d</a> <strong>360d</strong> <a href="qml-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -932,11 +932,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03802.html">Quantum vs. Classical Machine Learning: A Benchmark Study for Financial Prediction</a></div></td>
 <td>Rehan Ahmad et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03802">2601.03802</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.15991.html">Quantum Enhanced Anomaly Detection for ADS-B Data using Hybrid Deep Learning</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a> · <a href="quantum-machine-learning-360d.html">quantum-machine-learning</a></div></td>
-<td>Rani Naaman et al.</td>
-<td><a href="http://arxiv.org/abs/2509.15991">2509.15991</a></td>
 </tr>
 </tbody></table>

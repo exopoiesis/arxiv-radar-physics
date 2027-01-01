@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>computational-fluid-dynamics — 360d</h1>
-  <span class="paper-count">167 papers</span>
+  <span class="paper-count">166 papers</span>
   <nav class="window-nav"><a href="computational-fluid-dynamics-7d.html">7d</a> <a href="computational-fluid-dynamics-30d.html">30d</a> <a href="computational-fluid-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="computational-fluid-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1010,11 +1010,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.06561.html">Unsteady flow predictions around an obstacle using Geometry-Parameterized Dual-Encoder Physics-Informed Neural Network</a></div></td>
 <td>Zekun Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.06561">2601.06561</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02112.html">Car Drag Coefficient Prediction from 3D Point Clouds Using a Slice-Based Surrogate Model</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a></div></td>
-<td>Utkarsh Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02112">2601.02112</a></td>
 </tr>
 </tbody></table>

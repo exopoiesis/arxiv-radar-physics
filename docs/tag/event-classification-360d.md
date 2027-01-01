@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>event-classification — 360d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="event-classification-7d.html">7d</a> <a href="event-classification-30d.html">30d</a> <a href="event-classification-90d.html">90d</a> <strong>360d</strong> <a href="event-classification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.09095.html">Heavy Neutrinos across the Electroweak-to-Multi-TeV Frontier via Novel ML-Enhanced Probes</a></div></td>
 <td>Yin-Fa Shen et al.</td>
 <td><a href="http://arxiv.org/abs/2601.09095">2601.09095</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.22535.html">Simultaneous probe of the charm and bottom quark Yukawa couplings using $\mathrm{t\bar{t}}$H events</a></div></td>
-<td>CMS Collaboration</td>
-<td><a href="http://arxiv.org/abs/2509.22535">2509.22535</a></td>
 </tr>
 </tbody></table>

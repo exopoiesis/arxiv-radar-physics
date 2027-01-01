@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>diffusion-models — 30d</h1>
-  <span class="paper-count">38 papers</span>
+  <span class="paper-count">34 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <strong>30d</strong> <a href="diffusion-models-90d.html">90d</a> <a href="diffusion-models-360d.html">360d</a> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -218,29 +218,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04622.html">Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations</a></div><div class="paper-tags"><a href="partial-differential-equations-30d.html">partial-differential-equations</a></div></td>
 <td>Bongseok Kim et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04622">2612.04622</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01749.html">A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power</a></div></td>
-<td>Krzysztof Siwek</td>
-<td><a href="http://arxiv.org/abs/2612.01749">2612.01749</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01950.html">Physics informed Noise Priors for Conditional Generation of Turbulent Flow Fields</a></div></td>
-<td>Yixuan Tong et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01950">2612.01950</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02062.html">Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models</a></div><div class="paper-tags"><a href="phase-transitions-30d.html">phase-transitions</a></div></td>
-<td>McKinley K. Paul</td>
-<td><a href="http://arxiv.org/abs/2612.02062">2612.02062</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div></td>
-<td>Tai Dang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11813">2612.11813</a></td>
 </tr>
 </tbody></table>

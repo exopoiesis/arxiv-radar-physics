@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>uncertainty-quantification — 360d</h1>
-  <span class="paper-count">508 papers</span>
+  <span class="paper-count">504 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <strong>360d</strong> <a href="uncertainty-quantification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3038,29 +3038,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03367.html">Physics-Informed Gaussian Process Regression for the Constitutive Modeling of Concrete: A Data-Driven Improvement to Phenomenological Models</a></div></td>
 <td>Chenyang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03367">2601.03367</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.09881.html">Uncertainty Quantification of Surrogate Models using Conformal Prediction</a></div><div class="paper-tags"><a href="magnetohydrodynamics-360d.html">magnetohydrodynamics</a> · <a href="weather-forecasting-360d.html">weather-forecasting</a></div></td>
-<td>Vignesh Gopakumar et al.</td>
-<td><a href="http://arxiv.org/abs/2408.09881">2408.09881</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01795.html">Information Flow in geophysical systems</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Peter Jan van Leeuwen</td>
-<td><a href="http://arxiv.org/abs/2601.01795">2601.01795</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01813.html">Spatio-temporal modeling and forecasting with Fourier neural operators</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a> · <a href="partial-differential-equations-360d.html">partial-differential-equations</a></div></td>
-<td>Pratik Nag et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01813">2601.01813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02594.html">Annealed Langevin Posterior Sampling (ALPS): A Rapid Algorithm for Image Restoration with Multiscale Energy Models</a></div><div class="paper-tags"><a href="diffusion-models-360d.html">diffusion-models</a> · <a href="inverse-problems-360d.html">inverse-problems</a></div></td>
-<td>Jyothi Rikhab Chand et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02594">2601.02594</a></td>
 </tr>
 </tbody></table>

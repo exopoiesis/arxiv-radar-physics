@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>partial-differential-equations — 360d</h1>
-  <span class="paper-count">739 papers</span>
+  <span class="paper-count">737 papers</span>
   <nav class="window-nav"><a href="partial-differential-equations-7d.html">7d</a> <a href="partial-differential-equations-30d.html">30d</a> <a href="partial-differential-equations-90d.html">90d</a> <strong>360d</strong> <a href="partial-differential-equations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4436,17 +4436,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.15787.html">Missing Physics Discovery through Fully Differentiable Finite Element-Based Machine Learning</a></div></td>
 <td>Ado Farsi et al.</td>
 <td><a href="http://arxiv.org/abs/2507.15787">2507.15787</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01813.html">Spatio-temporal modeling and forecasting with Fourier neural operators</a></div><div class="paper-tags"><a href="neural-operators-360d.html">neural-operators</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Pratik Nag et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01813">2601.01813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02492.html">Variational (Energy-Based) Spectral Learning: A Machine Learning Framework for Solving Partial Differential Equations</a></div></td>
-<td>M. M. Hammad</td>
-<td><a href="http://arxiv.org/abs/2601.02492">2601.02492</a></td>
 </tr>
 </tbody></table>

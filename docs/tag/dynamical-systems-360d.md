@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dynamical-systems — 360d</h1>
-  <span class="paper-count">627 papers</span>
+  <span class="paper-count">622 papers</span>
   <nav class="window-nav"><a href="dynamical-systems-7d.html">7d</a> <a href="dynamical-systems-30d.html">30d</a> <a href="dynamical-systems-90d.html">90d</a> <strong>360d</strong> <a href="dynamical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3746,35 +3746,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03325.html">On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies</a></div><div class="paper-tags"><a href="scientific-discovery-360d.html">scientific-discovery</a></div></td>
 <td>Carles Balsells-Rodas et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03325">2601.03325</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.23139.html">Robust Control Design and Analysis Based on Lifting Linearization of Nonlinear Systems Under Uncertain Initial Conditions</a></div></td>
-<td>Sourav Sinha et al.</td>
-<td><a href="http://arxiv.org/abs/2507.23139">2507.23139</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.20684.html">Energy-efficient recurrence quantification analysis</a></div></td>
-<td>Norbert Marwan</td>
-<td><a href="http://arxiv.org/abs/2511.20684">2511.20684</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03851.html">Comparison of neural network training strategies for the simulation of dynamical systems</a></div></td>
-<td>Paul Strasser et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03851">2512.03851</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01795.html">Information Flow in geophysical systems</a></div><div class="paper-tags"><a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Peter Jan van Leeuwen</td>
-<td><a href="http://arxiv.org/abs/2601.01795">2601.01795</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02433.html">Physical Transformer</a></div></td>
-<td>Tao Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02433">2601.02433</a></td>
 </tr>
 </tbody></table>

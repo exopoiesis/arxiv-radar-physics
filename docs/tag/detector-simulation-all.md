@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>detector-simulation — all</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="detector-simulation-7d.html">7d</a> <a href="detector-simulation-30d.html">30d</a> <a href="detector-simulation-90d.html">90d</a> <a href="detector-simulation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -200,11 +200,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.07589.html">Machine Learning Based Top Quark and W Jet Tagging to Hadronic Four-Top Final States Induced by SM as well as BSM Processes</a></div><div class="paper-tags"><a href="hep-all.html">hep</a></div></td>
 <td>Jiří Kvita et al.</td>
 <td><a href="http://arxiv.org/abs/2501.07589">2501.07589</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00838.html">Calibrating Bayesian Generative Machine Learning for Bayesiamplification</a></div><div class="paper-tags"><a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Sebastian Bieringer et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00838">2408.00838</a></td>
 </tr>
 </tbody></table>

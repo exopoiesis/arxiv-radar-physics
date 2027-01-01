@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>cosmology — all</h1>
-  <span class="paper-count">363 papers</span>
+  <span class="paper-count">355 papers</span>
   <nav class="window-nav"><a href="cosmology-7d.html">7d</a> <a href="cosmology-30d.html">30d</a> <a href="cosmology-90d.html">90d</a> <a href="cosmology-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2144,53 +2144,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00431.html">Multi-Agent System for Cosmological Parameter Analysis</a></div></td>
 <td>Andrew Laverick et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00431">2412.00431</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14392.html">Convolutional Vision Transformer for Cosmology Parameter Inference</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a></div></td>
-<td>Yash Gondhalekar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14392">2411.14392</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15140.html">Emulating Recombination with Neural Networks using Universal Differential Equations</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a></div></td>
-<td>Ben Pennell et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15140">2411.15140</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18464.html">A comparison of Bayesian sampling algorithms for high-dimensional particle physics and cosmology applications</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a> · <a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Joshua Albert et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18464">2409.18464</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14747.html">Bayesian &quot;Deep&quot; Process Convolutions: An Application in Cosmology</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Kelly R. Moran et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14747">2411.14747</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14942.html">Comparative Study of Neural Network Methods for Solving Topological Solitons</a></div><div class="paper-tags"><a href="particle-physics-all.html">particle-physics</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Koji Hashimoto et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14942">2411.14942</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.12789.html">Extracting overlapping gravitational-wave signals of galactic compact binaries: a mini review</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a></div></td>
-<td>Rui Niu et al.</td>
-<td><a href="http://arxiv.org/abs/2406.12789">2406.12789</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12207.html">CMBAnalysis: A Modern Framework for High-Precision Cosmic Microwave Background Analysis</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Srikrishna S Kashyap</td>
-<td><a href="http://arxiv.org/abs/2411.12207">2411.12207</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01233.html">A perceptron based ILC method to obtain accurate CMB B-mode angular power spectrum</a></div></td>
-<td>Sarvesh Kumar Yadav</td>
-<td><a href="http://arxiv.org/abs/2411.01233">2411.01233</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>black-holes — all</h1>
-  <span class="paper-count">172 papers</span>
+  <span class="paper-count">168 papers</span>
   <nav class="window-nav"><a href="black-holes-7d.html">7d</a> <a href="black-holes-30d.html">30d</a> <a href="black-holes-90d.html">90d</a> <a href="black-holes-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1022,29 +1022,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05276.html">Flexible mapping of ringdown amplitudes for nonprecessing binary black holes</a></div><div class="paper-tags"><a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
 <td>Costantino Pacilio et al.</td>
 <td><a href="http://arxiv.org/abs/2408.05276">2408.05276</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14893.html">Rapid eccentric spin-aligned binary black hole waveform generation based on deep learning</a></div><div class="paper-tags"><a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
-<td>Ruijun Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14893">2411.14893</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.02785.html">Event-horizon-scale Imaging of M87* under Different Assumptions via Deep Generative Image Priors</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Berthy T. Feng et al.</td>
-<td><a href="http://arxiv.org/abs/2406.02785">2406.02785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.02715.html">Gravitational-Wave Data Analysis with High-Precision Numerical Relativity Simulations of Boson Star mergers</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="ligo-all.html">ligo</a></div></td>
-<td>Tamara Evstafyeva et al.</td>
-<td><a href="http://arxiv.org/abs/2406.02715">2406.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06390.html">Reconstructing the Genealogy of LIGO-Virgo Black Holes</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="ligo-all.html">ligo</a></div></td>
-<td>Parthapratim Mahapatra et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06390">2406.06390</a></td>
 </tr>
 </tbody></table>

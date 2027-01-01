@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>ligo — all</h1>
-  <span class="paper-count">151 papers</span>
+  <span class="paper-count">145 papers</span>
   <nav class="window-nav"><a href="ligo-7d.html">7d</a> <a href="ligo-30d.html">30d</a> <a href="ligo-90d.html">90d</a> <a href="ligo-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -884,41 +884,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.09832.html">Multivariate Time Series Clustering for Environmental State Characterization of Ground-Based Gravitational-Wave Detectors</a></div></td>
 <td>Rutuja Gurav et al.</td>
 <td><a href="http://arxiv.org/abs/2412.09832">2412.09832</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16104.html">You only thermoelastically deform once: Point Absorber Detection in LIGO Test Masses with YOLO</a></div></td>
-<td>Simon R. Goode et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16104">2411.16104</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.19033.html">Rates and beaming angles of GRBs associated with compact binary coalescences</a></div></td>
-<td>Shasvath J. Kapadia et al.</td>
-<td><a href="http://arxiv.org/abs/2407.19033">2407.19033</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08440.html">Bayesian evaluation of hadron-quark phase transition models through neutron star observables in light of nuclear and astrophysics data</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Debanjan Guha Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08440">2411.08440</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.02715.html">Gravitational-Wave Data Analysis with High-Precision Numerical Relativity Simulations of Boson Star mergers</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="black-holes-all.html">black-holes</a></div></td>
-<td>Tamara Evstafyeva et al.</td>
-<td><a href="http://arxiv.org/abs/2406.02715">2406.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06390.html">Reconstructing the Genealogy of LIGO-Virgo Black Holes</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="black-holes-all.html">black-holes</a></div></td>
-<td>Parthapratim Mahapatra et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06390">2406.06390</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.16414.html">Enhancing search pipelines for short gravitational wave transients with Gaussian mixture modelling</a></div></td>
-<td>Leigh Smith et al.</td>
-<td><a href="http://arxiv.org/abs/2407.16414">2407.16414</a></td>
 </tr>
 </tbody></table>

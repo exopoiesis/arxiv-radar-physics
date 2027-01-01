@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>anomaly-detection — all</h1>
-  <span class="paper-count">553 papers</span>
+  <span class="paper-count">541 papers</span>
   <nav class="window-nav"><a href="anomaly-detection-7d.html">7d</a> <a href="anomaly-detection-30d.html">30d</a> <a href="anomaly-detection-90d.html">90d</a> <a href="anomaly-detection-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3260,77 +3260,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.08349.html">Model-Free Unsupervised Anomaly Detection Framework in Multivariate Time-Series of Industrial Dynamical Systems</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
 <td>Mazen Alamir et al.</td>
 <td><a href="http://arxiv.org/abs/2405.08349">2405.08349</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19506.html">Real-time Anomaly Detection at the L1 Trigger of CMS Experiment</a></div></td>
-<td>Abhijith Gandrakota</td>
-<td><a href="http://arxiv.org/abs/2411.19506">2411.19506</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04188.html">Astronomaly Protege: Discovery Through Human-Machine Collaboration</a></div></td>
-<td>Michelle Lochner et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04188">2411.04188</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14729.html">A Lightweight Edge-CNN-Transformer Model for Detecting Coordinated Cyber and Digital Twin Attacks in Cooperative Smart Farming</a></div></td>
-<td>Lopamudra Praharaj et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14729">2411.14729</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06406.html">Locally Adaptive One-Class Classifier Fusion with Dynamic $\ell$p-Norm Constraints for Robust Anomaly Detection</a></div></td>
-<td>Sepehr Nourmohammadi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06406">2411.06406</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.14622.html">LatentQGAN: A Hybrid QGAN with Classical Convolutional Autoencoder</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Alexis Vieloszynski et al.</td>
-<td><a href="http://arxiv.org/abs/2409.14622">2409.14622</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09927.html">Quantum similarity learning for anomaly detection</a></div><div class="paper-tags"><a href="physics-beyond-the-standard-model-all.html">physics-beyond-the-standard-model</a></div></td>
-<td>A. Hammad et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09927">2411.09927</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09844.html">Deep Autoencoders for Unsupervised Anomaly Detection in Wildfire Prediction</a></div></td>
-<td>İrem Üstek et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09844">2411.09844</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07753.html">Spatially Regularized Graph Attention Autoencoder Framework for Detecting Rainfall Extremes</a></div></td>
-<td>Mihir Agarwal et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07753">2411.07753</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08164.html">EAPCR: A Universal Feature Extractor for Scientific Data without Explicit Feature Relation Patterns</a></div></td>
-<td>Zhuohang Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08164">2411.08164</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05596.html">Machine learning-driven Anomaly Detection and Forecasting for Euclid Space Telescope Operations</a></div></td>
-<td>Pablo Gómez et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05596">2411.05596</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04554.html">Peri-midFormer: Periodic Pyramid Transformer for Time Series Analysis</a></div><div class="paper-tags"><a href="weather-forecasting-all.html">weather-forecasting</a></div></td>
-<td>Qiang Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04554">2411.04554</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01040.html">Identify Backdoored Model in Federated Learning via Individual Unlearning</a></div></td>
-<td>Jiahao Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01040">2411.01040</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>qaoa — all</h1>
-  <span class="paper-count">60 papers</span>
+  <span class="paper-count">59 papers</span>
   <nav class="window-nav"><a href="qaoa-7d.html">7d</a> <a href="qaoa-30d.html">30d</a> <a href="qaoa-90d.html">90d</a> <a href="qaoa-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -368,11 +368,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.12242.html">Conditional Diffusion-based Parameter Generation for Quantum Approximate Optimization Algorithm</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
 <td>Fanxu Meng et al.</td>
 <td><a href="http://arxiv.org/abs/2407.12242">2407.12242</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00286.html">Optimizing Quantum Embedding using Genetic Algorithm for QML Applications</a></div><div class="paper-tags"><a href="qml-all.html">qml</a> · <a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Koustubh Phalak et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00286">2412.00286</a></td>
 </tr>
 </tbody></table>

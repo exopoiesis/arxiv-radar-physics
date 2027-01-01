@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>neural-operators — all</h1>
-  <span class="paper-count">737 papers</span>
+  <span class="paper-count">722 papers</span>
   <nav class="window-nav"><a href="neural-operators-7d.html">7d</a> <a href="neural-operators-30d.html">30d</a> <a href="neural-operators-90d.html">90d</a> <a href="neural-operators-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4346,95 +4346,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03393.html">Can neural operators always be continuously discretized?</a></div></td>
 <td>Takashi Furuya et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03393">2412.03393</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18014.html">Diffeomorphic Latent Neural Operators for Data-Efficient Learning of Solutions to Partial Differential Equations</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Zan Ahmad et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18014">2411.18014</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20100.html">Latent Neural Operator Pretraining for Solving Time-Dependent PDEs</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a></div></td>
-<td>Tian Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20100">2410.20100</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00063.html">Automatic discovery of optimal meta-solvers via multi-objective optimization</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a></div></td>
-<td>Youngkyu Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00063">2412.00063</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.17616.html">Pretraining a Neural Operator in Lower Dimensions</a></div></td>
-<td>AmirPouya Hemmasian et al.</td>
-<td><a href="http://arxiv.org/abs/2407.17616">2407.17616</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09644.html">Neural Operators Can Play Dynamic Stackelberg Games</a></div></td>
-<td>Guillermo Alvarez et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09644">2411.09644</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.01600.html">Physics-Informed Geometry-Aware Neural Operator</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Weiheng Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2408.01600">2408.01600</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.03261.html">Magnetic Hysteresis Modeling with Neural Operators</a></div></td>
-<td>Abhishek Chandra et al.</td>
-<td><a href="http://arxiv.org/abs/2407.03261">2407.03261</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06529.html">Thermodynamically-Informed Iterative Neural Operators for Heterogeneous Elastic Localization</a></div></td>
-<td>Conlain Kelly et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06529">2411.06529</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06587.html">Variational Physics-informed Neural Operator (VINO) for Solving Partial Differential Equations</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Mohammad Sadegh Eshaghi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06587">2411.06587</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04461.html">Intelligent acceleration adaptive control of linear $2\times2$ hyperbolic PDE systems</a></div><div class="paper-tags"><a href="deeponet-all.html">deeponet</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Xianhe Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04461">2411.04461</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05866.html">Mitigating Stop-and-Go Traffic Congestion with Operator Learning</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Yihuai Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05866">2411.05866</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03527.html">PACE: Pacing Operator Learning to Accurate Optical Field Simulation for Complicated Photonic Devices</a></div></td>
-<td>Hanqing Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03527">2411.03527</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01763.html">How Analysis Can Teach Us the Optimal Way to Design Neural Operators</a></div></td>
-<td>Vu-Anh Le et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01763">2411.01763</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01885.html">Prediction of three-dimensional chemically reacting compressible turbulence based on implicit U-Net enhanced Fourier neural operator</a></div><div class="paper-tags"><a href="les-all.html">les</a></div></td>
-<td>Zhiyao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01885">2411.01885</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11858.html">Assessing AI-Enhanced Single-Sweep Approximations for Problems with Forward-Peaked Scattering in Slab Geometry</a></div></td>
-<td>Japan K. Patel et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11858">2411.11858</a></td>
 </tr>
 </tbody></table>

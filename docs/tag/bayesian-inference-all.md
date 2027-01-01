@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>bayesian-inference — all</h1>
-  <span class="paper-count">739 papers</span>
+  <span class="paper-count">724 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <a href="bayesian-inference-30d.html">30d</a> <a href="bayesian-inference-90d.html">90d</a> <a href="bayesian-inference-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4358,95 +4358,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01055.html">Extension of compressive sampling to binary vector recovery for model-based defect imaging</a></div></td>
 <td>Wei-Chen Li et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01055">2412.01055</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19374.html">Performance Evaluation of Single-step Explicit Exponential Integration Methods on Stiff Ordinary Differential Equations</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Colby Fronk et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19374">2411.19374</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05484.html">Interacting Models of Dark Energy and Dark Matter in Einstein scalar Gauss Bonnet Gravity</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a> · <a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
-<td>Saddam Hussain et al.</td>
-<td><a href="http://arxiv.org/abs/2408.05484">2408.05484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.06050.html">Use Model Averaging instead of Model Selection in Pulsar Timing</a></div><div class="paper-tags"><a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
-<td>Rutger van Haasteren</td>
-<td><a href="http://arxiv.org/abs/2409.06050">2409.06050</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.05309.html">The Information Theory of Self-Organization Phenomena in Thermal Systems</a></div></td>
-<td>Hongzheng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2412.05309">2412.05309</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18464.html">A comparison of Bayesian sampling algorithms for high-dimensional particle physics and cosmology applications</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a> · <a href="cosmology-all.html">cosmology</a> · <a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Joshua Albert et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18464">2409.18464</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.14711.html">The impact of dark matter on tidal signatures in neutron star mergers with Einstein Telescope</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a></div></td>
-<td>Hauke Koehn et al.</td>
-<td><a href="http://arxiv.org/abs/2408.14711">2408.14711</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02910.html">Systematics in tests of general relativity using LISA massive black hole binaries</a></div></td>
-<td>Mudit Garg et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02910">2410.02910</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.19282.html">Reliable Interval Estimation for the Fidelity of Entangled States in Scenarios with General Noise</a></div></td>
-<td>Liangzhong Ruan et al.</td>
-<td><a href="http://arxiv.org/abs/2409.19282">2409.19282</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14615.html">CompactObject: An open-source Python package for full-scope neutron star equation of state inference</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a></div></td>
-<td>Chun Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14615">2411.14615</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08440.html">Bayesian evaluation of hadron-quark phase transition models through neutron star observables in light of nuclear and astrophysics data</a></div><div class="paper-tags"><a href="ligo-all.html">ligo</a></div></td>
-<td>Debanjan Guha Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08440">2411.08440</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.02785.html">Event-horizon-scale Imaging of M87* under Different Assumptions via Deep Generative Image Priors</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a></div></td>
-<td>Berthy T. Feng et al.</td>
-<td><a href="http://arxiv.org/abs/2406.02785">2406.02785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.02715.html">Gravitational-Wave Data Analysis with High-Precision Numerical Relativity Simulations of Boson Star mergers</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a> · <a href="ligo-all.html">ligo</a></div></td>
-<td>Tamara Evstafyeva et al.</td>
-<td><a href="http://arxiv.org/abs/2406.02715">2406.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06390.html">Reconstructing the Genealogy of LIGO-Virgo Black Holes</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a> · <a href="ligo-all.html">ligo</a></div></td>
-<td>Parthapratim Mahapatra et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06390">2406.06390</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04556.html">Uncertainty Prediction Neural Network (UpNet): Embedding Artificial Neural Network in Bayesian Inversion Framework to Quantify the Uncertainty of Remote Sensing Retrieval</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a> · <a href="remote-sensing-all.html">remote-sensing</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Dasheng Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04556">2411.04556</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02324.html">Non-parametric Inference for Diffusion Processes: A Computational Approach via Bayesian Inversion for PDEs</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Maximilian Kruse et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02324">2411.02324</a></td>
 </tr>
 </tbody></table>

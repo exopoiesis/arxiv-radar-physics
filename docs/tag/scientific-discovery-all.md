@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>scientific-discovery — all</h1>
-  <span class="paper-count">846 papers</span>
+  <span class="paper-count">835 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <a href="scientific-discovery-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5024,71 +5024,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01491.html">Understanding complex crowd dynamics with generative neural simulators</a></div></td>
 <td>Koen Minartz et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01491">2412.01491</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11910.html">AIGS: Generating Science from AI-Powered Automated Falsification</a></div></td>
-<td>Zijun Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11910">2411.11910</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11801.html">KAN/MultKAN with Physics-Informed Spline fitting (KAN-PISF) for ordinary/partial differential equation discovery of nonlinear dynamic systems</a></div><div class="paper-tags"><a href="equation-discovery-all.html">equation-discovery</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Ashish Pal et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11801">2411.11801</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10637.html">Exascale Workflow Applications and Middleware: An ExaWorks Retrospective</a></div></td>
-<td>Aymen Alsaadi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10637">2411.10637</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.01603.html">A Review of Large Language Models and Autonomous Agents in Chemistry</a></div></td>
-<td>Mayk Caldas Ramos et al.</td>
-<td><a href="http://arxiv.org/abs/2407.01603">2407.01603</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09507.html">Toward a Cohesive AI and Simulation Software Ecosystem for Scientific Innovation</a></div></td>
-<td>Michael A. Heroux et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09507">2411.09507</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18412.html">SciDFM: A Large Language Model with Mixture-of-Experts for Science</a></div></td>
-<td>Liangtai Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18412">2409.18412</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06590.html">CriticAL: Critic Automation with Language Models</a></div></td>
-<td>Michael Y. Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06590">2411.06590</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06029.html">Validation of an LLM-based Multi-Agent Framework for Protein Engineering in Dry Lab and Wet Lab</a></div></td>
-<td>Zan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06029">2411.06029</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03743.html">Automating Exploratory Proteomics Research via Language Models</a></div></td>
-<td>Ning Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03743">2411.03743</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03891.html">Calibrating for the Future:Enhancing Calorimeter Longevity with Deep Learning</a></div><div class="paper-tags"><a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>S. Ali et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03891">2411.03891</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00444.html">Expert-level protocol translation for self-driving labs</a></div></td>
-<td>Yu-Zhe Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00444">2411.00444</a></td>
 </tr>
 </tbody></table>

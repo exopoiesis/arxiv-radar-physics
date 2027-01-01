@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>phase-transitions — all</h1>
-  <span class="paper-count">290 papers</span>
+  <span class="paper-count">284 papers</span>
   <nav class="window-nav"><a href="phase-transitions-7d.html">7d</a> <a href="phase-transitions-30d.html">30d</a> <a href="phase-transitions-90d.html">90d</a> <a href="phase-transitions-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1718,41 +1718,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00819.html">Formation Energy Prediction of Material Crystal Structures using Deep Learning</a></div></td>
 <td>V. Torlao et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00819">2412.00819</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10973.html">Quantitative evaluation of nuclear quantum effects on the phase transitions in BaTiO3 using large-scale molecular dynamics simulations based on machine learning potentials</a></div></td>
-<td>Kansei Kanayama et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10973">2411.10973</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.14000.html">Magnetocaloric effect for a $Q$-clock type system</a></div></td>
-<td>Michel Aguilera et al.</td>
-<td><a href="http://arxiv.org/abs/2405.14000">2405.14000</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09784.html">Reinforced Disentanglers on Random Unitary Circuits</a></div></td>
-<td>Ning Bao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09784">2411.09784</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07701.html">Generating and analyzing small-size datasets to explore physical observables in quantum Ising systems</a></div></td>
-<td>Rodrigo Carmo Terin</td>
-<td><a href="http://arxiv.org/abs/2411.07701">2411.07701</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07960.html">Predicting Ti-Al Binary Phase Diagram with an Artificial Neural Network Potential</a></div></td>
-<td>Micah Nichols et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07960">2411.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04537.html">The tricritical point of tricritical directed percolation is determined based on neural network</a></div></td>
-<td>Feng Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04537">2411.04537</a></td>
 </tr>
 </tbody></table>

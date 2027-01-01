@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>force-fields — all</h1>
-  <span class="paper-count">190 papers</span>
+  <span class="paper-count">187 papers</span>
   <nav class="window-nav"><a href="force-fields-7d.html">7d</a> <a href="force-fields-30d.html">30d</a> <a href="force-fields-90d.html">90d</a> <a href="force-fields-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1136,23 +1136,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01642.html">Electrostatic interactions in atomistic and machine-learned potentials for polar materials</a></div></td>
 <td>Lorenzo Monacelli et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01642">2412.01642</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00522.html">Extending the atomic decomposition and many-body representation, a chemistry-motivated monomer-centered approach for machine learning potentials</a></div></td>
-<td>Qi Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00522">2412.00522</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.12112.html">Thermodynamic Transferability in Coarse-Grained Force Fields using Graph Neural Networks</a></div></td>
-<td>Emily Shinkle et al.</td>
-<td><a href="http://arxiv.org/abs/2406.12112">2406.12112</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04807.html">Diabatic states of charge transfer with constrained charge equilibration</a></div></td>
-<td>Sohang Kundu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04807">2411.04807</a></td>
 </tr>
 </tbody></table>

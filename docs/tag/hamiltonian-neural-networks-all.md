@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hamiltonian-neural-networks — all</h1>
-  <span class="paper-count">41 papers</span>
+  <span class="paper-count">39 papers</span>
   <nav class="window-nav"><a href="hamiltonian-neural-networks-7d.html">7d</a> <a href="hamiltonian-neural-networks-30d.html">30d</a> <a href="hamiltonian-neural-networks-90d.html">90d</a> <a href="hamiltonian-neural-networks-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -248,17 +248,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03018.html">Hamiltonian-based neural networks for systems under nonholonomic constraints</a></div></td>
 <td>Ignacio Puiggros T. et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03018">2412.03018</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17511.html">Training Hamiltonian neural networks without backpropagation</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
-<td>Atamert Rahma et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17511">2411.17511</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05730.html">Learning Subsystem Dynamics in Nonlinear Systems via Port-Hamiltonian Neural Networks</a></div></td>
-<td>G. J. E. van Otterdijk et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05730">2411.05730</a></td>
 </tr>
 </tbody></table>

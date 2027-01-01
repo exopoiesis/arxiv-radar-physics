@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>qml — all</h1>
-  <span class="paper-count">349 papers</span>
+  <span class="paper-count">336 papers</span>
   <nav class="window-nav"><a href="qml-7d.html">7d</a> <a href="qml-30d.html">30d</a> <a href="qml-90d.html">90d</a> <a href="qml-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2030,83 +2030,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.07698.html">Quantum vs. Classical Machine Learning Algorithms for Software Defect Prediction: Challenges and Opportunities</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
 <td>Md Nadim et al.</td>
 <td><a href="http://arxiv.org/abs/2412.07698">2412.07698</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00504.html">Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$_{11}$</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Maicon Pierre Lourenço et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00504">2412.00504</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00286.html">Optimizing Quantum Embedding using Genetic Algorithm for QML Applications</a></div><div class="paper-tags"><a href="qaoa-all.html">qaoa</a> · <a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Koustubh Phalak et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00286">2412.00286</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19281.html">The role of data-induced randomness in quantum machine learning classification tasks</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Berta Casas et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19281">2411.19281</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18141.html">Predicting Water Quality using Quantum Machine Learning: The Case of the Umgeni Catchment (U20A) Study Region</a></div></td>
-<td>Muhammad Al-Zafar Khan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18141">2411.18141</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.05789.html">Majorana Zero Modes in the Lieb-Kitaev Model with Tunable Quantum Metric</a></div></td>
-<td>Xingyao Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2406.05789">2406.05789</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09403.html">Quantum Machine Learning: An Interplay Between Quantum Computing and Machine Learning</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Jun Qi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09403">2411.09403</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08552.html">Leveraging Pre-Trained Neural Networks to Enhance Machine Learning with Variational Quantum Circuits</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Jun Qi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08552">2411.08552</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09093.html">Extending Quantum Perceptrons: Rydberg Devices, Multi-Class Classification, and Error Tolerance</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Ishita Agarwal et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09093">2411.09093</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06863.html">Computable Model-Independent Bounds for Adversarial Quantum Machine Learning</a></div></td>
-<td>Bacui Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06863">2411.06863</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06919.html">Understanding Generalization in Quantum Machine Learning with Margins</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Tak Hur et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06919">2411.06919</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04217.html">Quantum Diffusion Models for Few-Shot Learning</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Ruhan Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04217">2411.04217</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.09377.html">Strategic Data Re-Uploads: A Pathway to Improved Quantum Classification Data Re-Uploading Strategies for Improved Quantum Classifier Performance</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>S. Aminpour et al.</td>
-<td><a href="http://arxiv.org/abs/2405.09377">2405.09377</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01822.html">Distribution alignment based transfer fusion frameworks on quantum devices for seeking quantum advantages</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Xi He et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01822">2411.01822</a></td>
 </tr>
 </tbody></table>

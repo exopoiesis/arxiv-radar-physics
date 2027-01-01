@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>flow-control — all</h1>
-  <span class="paper-count">51 papers</span>
+  <span class="paper-count">50 papers</span>
   <nav class="window-nav"><a href="flow-control-7d.html">7d</a> <a href="flow-control-30d.html">30d</a> <a href="flow-control-90d.html">90d</a> <a href="flow-control-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -314,11 +314,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.15975.html">Active Flow Control for Bluff Body under High Reynolds Number Turbulent Flow Conditions Using Deep Reinforcement Learning</a></div></td>
 <td>Jingbo Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2412.15975">2412.15975</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05536.html">Towards Active Flow Control Strategies Through Deep Reinforcement Learning</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Ricard Montalà et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05536">2411.05536</a></td>
 </tr>
 </tbody></table>

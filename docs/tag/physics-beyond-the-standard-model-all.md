@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>physics-beyond-the-standard-model — all</h1>
-  <span class="paper-count">45 papers</span>
+  <span class="paper-count">41 papers</span>
   <nav class="window-nav"><a href="physics-beyond-the-standard-model-7d.html">7d</a> <a href="physics-beyond-the-standard-model-30d.html">30d</a> <a href="physics-beyond-the-standard-model-90d.html">90d</a> <a href="physics-beyond-the-standard-model-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -260,29 +260,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.04844.html">Identification of $tqg$ flavor-changing neutral current interactions using machine learning techniques</a></div></td>
 <td>Byeonghak Ko et al.</td>
 <td><a href="http://arxiv.org/abs/2502.04844">2502.04844</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09927.html">Quantum similarity learning for anomaly detection</a></div><div class="paper-tags"><a href="anomaly-detection-all.html">anomaly-detection</a></div></td>
-<td>A. Hammad et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09927">2411.09927</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.15847.html">Constraining the Higgs Potential with Neural Simulation-based Inference for Di-Higgs Production</a></div><div class="paper-tags"><a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Radha Mastandrea et al.</td>
-<td><a href="http://arxiv.org/abs/2405.15847">2405.15847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22421.html">Point cloud-based diffusion models for the Electron-Ion Collider</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Jack Y. Araz et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22421">2410.22421</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00903.html">Zero-bias new particle searches using autoencoders in UPCs and diffractive events</a></div></td>
-<td>Simone Ragoni et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00903">2411.00903</a></td>
 </tr>
 </tbody></table>

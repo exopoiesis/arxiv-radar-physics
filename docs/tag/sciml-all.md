@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>sciml — all</h1>
-  <span class="paper-count">69 papers</span>
+  <span class="paper-count">66 papers</span>
   <nav class="window-nav"><a href="sciml-7d.html">7d</a> <a href="sciml-30d.html">30d</a> <a href="sciml-90d.html">90d</a> <a href="sciml-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -410,23 +410,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.02698.html">Applications of Scientific Machine Learning for the Analysis of Functionally Graded Porous Beams</a></div><div class="paper-tags"><a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
 <td>Mohammad Sadegh Eshaghi et al.</td>
 <td><a href="http://arxiv.org/abs/2408.02698">2408.02698</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15101.html">What You See is Not What You Get: Neural Partial Differential Equations and The Illusion of Learning</a></div><div class="paper-tags"><a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Arvind Mohan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15101">2411.15101</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10483.html">Physics-Informed Neural Networks for Electrical Circuit Analysis: Applications in Dielectric Material Modeling</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Reyhaneh Taj</td>
-<td><a href="http://arxiv.org/abs/2411.10483">2411.10483</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00742.html">Modern, Efficient, and Differentiable Transport Equation Models using JAX: Applications to Population Balance Equations</a></div><div class="paper-tags"><a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Mohammed Alsubeihi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00742">2411.00742</a></td>
 </tr>
 </tbody></table>

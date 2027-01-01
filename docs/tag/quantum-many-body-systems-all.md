@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>quantum-many-body-systems — all</h1>
-  <span class="paper-count">81 papers</span>
+  <span class="paper-count">79 papers</span>
   <nav class="window-nav"><a href="quantum-many-body-systems-7d.html">7d</a> <a href="quantum-many-body-systems-30d.html">30d</a> <a href="quantum-many-body-systems-90d.html">90d</a> <a href="quantum-many-body-systems-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -488,17 +488,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01513.html">Generative modeling assisted simulation of measurement-altered quantum criticality</a></div></td>
 <td>Yuchen Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01513">2412.01513</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18921.html">Effective temperature in approximate quantum many-body states</a></div><div class="paper-tags"><a href="tensor-networks-all.html">tensor-networks</a></div></td>
-<td>Yu-Qin Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18921">2411.18921</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07886.html">Simulating Quantum Many-Body States with Neural-Network Exponential Ansatz</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a> · <a href="schr-dinger-equation-all.html">schr-dinger-equation</a></div></td>
-<td>Weillei Zeng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07886">2411.07886</a></td>
 </tr>
 </tbody></table>

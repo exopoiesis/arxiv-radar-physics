@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>strong-lensing — all</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">37 papers</span>
   <nav class="window-nav"><a href="strong-lensing-7d.html">7d</a> <a href="strong-lensing-30d.html">30d</a> <a href="strong-lensing-90d.html">90d</a> <a href="strong-lensing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -236,17 +236,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08484.html">Exploiting the diversity of modeling methods to probe systematic biases in strong lensing analyses</a></div></td>
 <td>A. Galan et al.</td>
 <td><a href="http://arxiv.org/abs/2406.08484">2406.08484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18206.html">Leveraging Transfer Learning for Astronomical Image Analysis</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a></div></td>
-<td>Stefano Cavuoti et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18206">2411.18206</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12453.html">Using time series to identify strongly-lensed gravitational waves with deep learning</a></div></td>
-<td>Arthur Offermans et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12453">2411.12453</a></td>
 </tr>
 </tbody></table>

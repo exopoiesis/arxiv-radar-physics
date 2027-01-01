@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>inverse-problems — all</h1>
-  <span class="paper-count">735 papers</span>
+  <span class="paper-count">721 papers</span>
   <nav class="window-nav"><a href="inverse-problems-7d.html">7d</a> <a href="inverse-problems-30d.html">30d</a> <a href="inverse-problems-90d.html">90d</a> <a href="inverse-problems-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4340,89 +4340,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.13199.html">Solving the Inverse Problem of Magnetic Induction Tomography Using Gauss-Newton Iterative Method and Zoning Technique to Reduce Unknown Coefficients</a></div></td>
 <td>Mohammad Reza Yousefi et al.</td>
 <td><a href="http://arxiv.org/abs/2412.13199">2412.13199</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00486.html">Automatic Differentiation-based Full Waveform Inversion with Flexible Workflows</a></div></td>
-<td>Feng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00486">2412.00486</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19125.html">Advancing Generalization in PINNs through Latent-Space Representations</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Honghui Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19125">2411.19125</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.10654.html">Inverse Physics-Informed Neural Networks for transport models in porous materials</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Marco Berardi et al.</td>
-<td><a href="http://arxiv.org/abs/2407.10654">2407.10654</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18100.html">Derivative-free stochastic bilevel optimization for inverse problems</a></div></td>
-<td>Mathias Staudigl et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18100">2411.18100</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18240.html">Physics Informed Neural Networks (PINNs) as intelligent computing technique for solving partial differential equations: Limitation and Future prospects</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Weiwei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18240">2411.18240</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09917.html">Inverse problems for a quasilinear hyperbolic equation with multiple unknowns</a></div></td>
-<td>Yan Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09917">2411.09917</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10483.html">Physics-Informed Neural Networks for Electrical Circuit Analysis: Applications in Dielectric Material Modeling</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a> · <a href="sciml-all.html">sciml</a></div></td>
-<td>Reyhaneh Taj</td>
-<td><a href="http://arxiv.org/abs/2411.10483">2411.10483</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07524.html">KH-PINN: Physics-informed neural networks for Kelvin-Helmholtz instability with spatiotemporal and magnitude multiscale</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Jiahao Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07524">2411.07524</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07532.html">Goal oriented optimal design of infinite-dimensional Bayesian inverse problems using quadratic approximations</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>J. Nicholas Neuberger et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07532">2411.07532</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22193.html">GoRINNs: Godunov-Riemann Informed Neural Networks for Learning Hyperbolic Conservation Laws</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Dimitrios G. Patsatzis et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22193">2410.22193</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06246.html">Feasibility of hybrid inverse problems in limited view</a></div></td>
-<td>Hjørdis Schlüter</td>
-<td><a href="http://arxiv.org/abs/2411.06246">2411.06246</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02411.html">SK-PINN: Accelerated physics-informed deep learning by smoothing kernel gradients</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Cunliang Pan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02411">2411.02411</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05341.html">$γ$-deepDSM for interface reconstruction: operator learning and a Learning-Automated FEM package</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Yangyang Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05341">2411.05341</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.18782.html">Principled Probabilistic Imaging using Diffusion Models as Plug-and-Play Priors</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Zihui Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2405.18782">2405.18782</a></td>
 </tr>
 </tbody></table>

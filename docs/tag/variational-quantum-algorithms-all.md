@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>variational-quantum-algorithms — all</h1>
-  <span class="paper-count">109 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="variational-quantum-algorithms-7d.html">7d</a> <a href="variational-quantum-algorithms-30d.html">30d</a> <a href="variational-quantum-algorithms-90d.html">90d</a> <a href="variational-quantum-algorithms-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -662,11 +662,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00736.html">Bringing Quantum Systems under Control: A Tutorial Invitation to Quantum Computing and Its Relation to Bilinear Control Systems</a></div></td>
 <td>Julian Berberich et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00736">2412.00736</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09226.html">Enhancing Variational Quantum Circuit Training: An Improved Neural Network Approach for Barren Plateau Mitigation</a></div></td>
-<td>Zhehao Yi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09226">2411.09226</a></td>
 </tr>
 </tbody></table>

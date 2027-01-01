@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>pinns — all</h1>
-  <span class="paper-count">1072 papers</span>
+  <span class="paper-count">1056 papers</span>
   <nav class="window-nav"><a href="pinns-7d.html">7d</a> <a href="pinns-30d.html">30d</a> <a href="pinns-90d.html">90d</a> <a href="pinns-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -6350,101 +6350,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.08958.html">PINNfluence: Influence Functions for Physics-Informed Neural Networks</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
 <td>Jonas R. Naujoks et al.</td>
 <td><a href="http://arxiv.org/abs/2409.08958">2409.08958</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19125.html">Advancing Generalization in PINNs through Latent-Space Representations</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="inverse-problems-all.html">inverse-problems</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Honghui Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19125">2411.19125</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19200.html">An unstructured adaptive mesh refinement for steady flows based on physics-informed neural networks</a></div><div class="paper-tags"><a href="computational-fluid-dynamics-all.html">computational-fluid-dynamics</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Yongzheng Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19200">2411.19200</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18240.html">Physics Informed Neural Networks (PINNs) as intelligent computing technique for solving partial differential equations: Limitation and Future prospects</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Weiwei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18240">2411.18240</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17095.html">Finite Volume Physical Informed Neural Network (FV-PINN) with Reduced Derivative Order for Incompressible Flows</a></div><div class="paper-tags"><a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Zijie Su et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17095">2411.17095</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15410.html">Minimizing Nature&#x27;s Cost: Exploring Data-Free Physics-Informed Neural Network Solvers for Fluid Mechanics Applications</a></div><div class="paper-tags"><a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Abdelrahman Elmaradny et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15410">2411.15410</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.08650.html">Capacitive Touch Sensor Modeling With a Physics-informed Neural Network and Maxwell&#x27;s Equations</a></div></td>
-<td>Ganyong Mo et al.</td>
-<td><a href="http://arxiv.org/abs/2412.08650">2412.08650</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13848.html">Exact and approximate error bounds for physics-informed neural networks</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Augusto T. Chantada et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13848">2411.13848</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10048.html">Physics-informed neural networks need a physicist to be accurate: the case of mass and heat transport in Fischer-Tropsch catalyst particles</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Tymofii Nikolaienko et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10048">2411.10048</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09728.html">Physics-informed neural networks (PINNs) for numerical model error approximation and superresolution</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Bozhou Zhuang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09728">2411.09728</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08378.html">Physics Informed Distillation for Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Joshua Tian Jin Tee et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08378">2411.08378</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10483.html">Physics-Informed Neural Networks for Electrical Circuit Analysis: Applications in Dielectric Material Modeling</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a> · <a href="sciml-all.html">sciml</a></div></td>
-<td>Reyhaneh Taj</td>
-<td><a href="http://arxiv.org/abs/2411.10483">2411.10483</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07524.html">KH-PINN: Physics-informed neural networks for Kelvin-Helmholtz instability with spatiotemporal and magnitude multiscale</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Jiahao Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07524">2411.07524</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08122.html">Physics-Informed Neural Networks with Complementary Soft and Hard Constraints for Solving Complex Boundary Navier-Stokes Equations</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="computational-fluid-dynamics-all.html">computational-fluid-dynamics</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Chuyu Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08122">2411.08122</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06286.html">SPIKANs: Separable Physics-Informed Kolmogorov-Arnold Networks</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Bruno Jacob et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06286">2411.06286</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02411.html">SK-PINN: Accelerated physics-informed deep learning by smoothing kernel gradients</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Cunliang Pan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02411">2411.02411</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02375.html">Whack-a-mole Online Learning: Physics-Informed Neural Network for Intraday Implied Volatility Surface</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Kentaro Hoshisashi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02375">2411.02375</a></td>
 </tr>
 </tbody></table>

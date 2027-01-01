@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>weather-forecasting — all</h1>
-  <span class="paper-count">328 papers</span>
+  <span class="paper-count">314 papers</span>
   <nav class="window-nav"><a href="weather-forecasting-7d.html">7d</a> <a href="weather-forecasting-30d.html">30d</a> <a href="weather-forecasting-90d.html">90d</a> <a href="weather-forecasting-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1898,89 +1898,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02498.html">Advancing global aerosol forecasting with artificial intelligence</a></div></td>
 <td>Ke Gui et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02498">2412.02498</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14774.html">Resolution-Agnostic Transformer-based Climate Downscaling</a></div></td>
-<td>Declan Curran et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14774">2411.14774</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17937.html">Spatio-temporal Causal Learning for Streamflow Forecasting</a></div></td>
-<td>Shu Wan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17937">2411.17937</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16807.html">ADAF: An Artificial Intelligence Data Assimilation Framework for Weather Forecasting</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Yanfei Xiang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16807">2411.16807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14677.html">Exploring the Use of Machine Learning Weather Models in Data Assimilation</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Xiaoxu Tian et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14677">2411.14677</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16098.html">Global spatio-temporal downscaling of ERA5 precipitation through generative AI</a></div></td>
-<td>Luca Glawion et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16098">2411.16098</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.13063.html">A Foundation Model for the Earth System</a></div></td>
-<td>Cristian Bodnar et al.</td>
-<td><a href="http://arxiv.org/abs/2405.13063">2405.13063</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11807.html">Regional Ocean Forecasting with Hierarchical Graph Neural Networks</a></div></td>
-<td>Daniel Holmberg et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11807">2410.11807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11073.html">Machine learning-based probabilistic forecasting of solar irradiance in Chile</a></div></td>
-<td>Sándor Baran et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11073">2411.11073</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12640.html">Leadsee-Precip: A Deep Learning Diagnostic Model for Precipitation</a></div></td>
-<td>Weiwen Ji et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12640">2411.12640</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05472.html">FuXi Weather: A data-to-forecast machine learning system for global weather</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Xiuyu Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2408.05472">2408.05472</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10144.html">DaYu: Data-Driven Model for Geostationary Satellite Observed Cloud Images Forecasting</a></div><div class="paper-tags"><a href="remote-sensing-all.html">remote-sensing</a></div></td>
-<td>Xujun Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10144">2411.10144</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.14798.html">Probabilistic Emulation of a Global Climate Model with Spherical DYffusion</a></div><div class="paper-tags"><a href="climate-modeling-all.html">climate-modeling</a></div></td>
-<td>Salva Rühling Cachay et al.</td>
-<td><a href="http://arxiv.org/abs/2406.14798">2406.14798</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01897.html">LE-PDE++: Mamba for accelerating PDEs Simulations</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Aoming Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01897">2411.01897</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04554.html">Peri-midFormer: Periodic Pyramid Transformer for Time Series Analysis</a></div><div class="paper-tags"><a href="anomaly-detection-all.html">anomaly-detection</a></div></td>
-<td>Qiang Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04554">2411.04554</a></td>
 </tr>
 </tbody></table>

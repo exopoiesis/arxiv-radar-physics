@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>inductive-bias — all</h1>
-  <span class="paper-count">264 papers</span>
+  <span class="paper-count">260 papers</span>
   <nav class="window-nav"><a href="inductive-bias-7d.html">7d</a> <a href="inductive-bias-30d.html">30d</a> <a href="inductive-bias-90d.html">90d</a> <a href="inductive-bias-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1574,29 +1574,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.20313.html">Sequence-Augmented SE(3)-Flow Matching For Conditional Protein Backbone Generation</a></div></td>
 <td>Guillaume Huguet et al.</td>
 <td><a href="http://arxiv.org/abs/2405.20313">2405.20313</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.13524.html">Equivariant neural networks for robust $\textit{CP}$ observables</a></div><div class="paper-tags"><a href="equivariant-neural-networks-all.html">equivariant-neural-networks</a></div></td>
-<td>Sergio Sánchez Cruz et al.</td>
-<td><a href="http://arxiv.org/abs/2405.13524">2405.13524</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11954.html">Learning complexity gradually in quantum machine learning models</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a></div></td>
-<td>Erik Recio-Armengol et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11954">2411.11954</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05486.html">Handling geometrical variability in nonlinear reduced order modeling through Continuous Geometry-Aware DL-ROMs</a></div><div class="paper-tags"><a href="navier-stokes-equations-all.html">navier-stokes-equations</a></div></td>
-<td>Simone Brivio et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05486">2411.05486</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.00230.html">Spatially-Aware Diffusion Models with Cross-Attention for Global Field Reconstruction with Sparse Observations</a></div><div class="paper-tags"><a href="diffusion-models-all.html">diffusion-models</a></div></td>
-<td>Yilin Zhuang et al.</td>
-<td><a href="http://arxiv.org/abs/2409.00230">2409.00230</a></td>
 </tr>
 </tbody></table>

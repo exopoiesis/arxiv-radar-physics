@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>particle-physics — all</h1>
-  <span class="paper-count">199 papers</span>
+  <span class="paper-count">191 papers</span>
   <nav class="window-nav"><a href="particle-physics-7d.html">7d</a> <a href="particle-physics-30d.html">30d</a> <a href="particle-physics-90d.html">90d</a> <a href="particle-physics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1160,53 +1160,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03673.html">Interpreting Transformers for Jet Tagging</a></div></td>
 <td>Aaron Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03673">2412.03673</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18464.html">A comparison of Bayesian sampling algorithms for high-dimensional particle physics and cosmology applications</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a> · <a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="cosmology-all.html">cosmology</a></div></td>
-<td>Joshua Albert et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18464">2409.18464</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14942.html">Comparative Study of Neural Network Methods for Solving Topological Solitons</a></div><div class="paper-tags"><a href="cosmology-all.html">cosmology</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Koji Hashimoto et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14942">2411.14942</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13520.html">Quantum Attention for Vision Transformers in High Energy Physics</a></div></td>
-<td>Alessandro Tesi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13520">2411.13520</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.15847.html">Constraining the Higgs Potential with Neural Simulation-based Inference for Di-Higgs Production</a></div><div class="paper-tags"><a href="physics-beyond-the-standard-model-all.html">physics-beyond-the-standard-model</a></div></td>
-<td>Radha Mastandrea et al.</td>
-<td><a href="http://arxiv.org/abs/2405.15847">2405.15847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00838.html">Calibrating Bayesian Generative Machine Learning for Bayesiamplification</a></div><div class="paper-tags"><a href="detector-simulation-all.html">detector-simulation</a></div></td>
-<td>Sebastian Bieringer et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00838">2408.00838</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.12022.html">Lattice physics approaches for neural networks</a></div></td>
-<td>Giampiero Bardella et al.</td>
-<td><a href="http://arxiv.org/abs/2405.12022">2405.12022</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05996.html">Fast multi-geometry calorimeter simulation with conditional self-attention variational autoencoders</a></div></td>
-<td>Dylan Smith et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05996">2411.05996</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03891.html">Calibrating for the Future:Enhancing Calorimeter Longevity with Deep Learning</a></div><div class="paper-tags"><a href="scientific-discovery-all.html">scientific-discovery</a></div></td>
-<td>S. Ali et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03891">2411.03891</a></td>
 </tr>
 </tbody></table>

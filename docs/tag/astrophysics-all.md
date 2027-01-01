@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>astrophysics — all</h1>
-  <span class="paper-count">238 papers</span>
+  <span class="paper-count">226 papers</span>
   <nav class="window-nav"><a href="astrophysics-7d.html">7d</a> <a href="astrophysics-30d.html">30d</a> <a href="astrophysics-90d.html">90d</a> <a href="astrophysics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1370,77 +1370,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03604.html">Picture Perfect: Photometric Transient Classification Using the ParSNIP Model with Roman Hourglass Simulations</a></div><div class="paper-tags"><a href="dark-energy-all.html">dark-energy</a></div></td>
 <td>Belal Abdelhadi et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03604">2412.03604</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19273.html">Examining the brightness variability, accretion disk, and evolutionary stage of the binary OGLE-LMC-ECL-14413</a></div></td>
-<td>R. E. Mennickent et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19273">2411.19273</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18206.html">Leveraging Transfer Learning for Astronomical Image Analysis</a></div><div class="paper-tags"><a href="strong-lensing-all.html">strong-lensing</a></div></td>
-<td>Stefano Cavuoti et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18206">2411.18206</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18464.html">A comparison of Bayesian sampling algorithms for high-dimensional particle physics and cosmology applications</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="cosmology-all.html">cosmology</a> · <a href="particle-physics-all.html">particle-physics</a></div></td>
-<td>Joshua Albert et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18464">2409.18464</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06144.html">Motivations for Early High-Profile FRIB Experiments</a></div><div class="paper-tags"><a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>B. Alex Brown et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06144">2410.06144</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14877.html">Astro-HEP-BERT: A bidirectional language model for studying the meanings of concepts in astrophysics and high energy physics</a></div><div class="paper-tags"><a href="hep-all.html">hep</a></div></td>
-<td>Arno Simons</td>
-<td><a href="http://arxiv.org/abs/2411.14877">2411.14877</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.12789.html">Extracting overlapping gravitational-wave signals of galactic compact binaries: a mini review</a></div><div class="paper-tags"><a href="cosmology-all.html">cosmology</a></div></td>
-<td>Rui Niu et al.</td>
-<td><a href="http://arxiv.org/abs/2406.12789">2406.12789</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14615.html">CompactObject: An open-source Python package for full-scope neutron star equation of state inference</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Chun Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14615">2411.14615</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04750.html">SpectraFM: Tuning into Stellar Foundation Models</a></div></td>
-<td>Nolan Koblischke et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04750">2411.04750</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.05908.html">Multimodal Super-Resolution: Discovering hidden physics and its application to fusion plasmas</a></div></td>
-<td>Azarakhsh Jalalvand et al.</td>
-<td><a href="http://arxiv.org/abs/2405.05908">2405.05908</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02216.html">Separating repeating fast radio bursts using the minimum spanning tree as an unsupervised methodology</a></div></td>
-<td>C. R. García et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02216">2411.02216</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02247.html">La Serena School for Data Science and the Spanish Virtual Observatory Schools: Initiatives Based on Hands on Experience</a></div></td>
-<td>A. Bayo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02247">2411.02247</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00987.html">Identifying Telescope Usage in Astrophysics Publications: A Machine Learning Framework for Institutional Research Management at Observatories</a></div></td>
-<td>Vicente Amado Olivo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00987">2411.00987</a></td>
 </tr>
 </tbody></table>

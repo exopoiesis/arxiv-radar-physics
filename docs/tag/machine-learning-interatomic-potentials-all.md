@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>machine-learning-interatomic-potentials — all</h1>
-  <span class="paper-count">260 papers</span>
+  <span class="paper-count">257 papers</span>
   <nav class="window-nav"><a href="machine-learning-interatomic-potentials-7d.html">7d</a> <a href="machine-learning-interatomic-potentials-30d.html">30d</a> <a href="machine-learning-interatomic-potentials-90d.html">90d</a> <a href="machine-learning-interatomic-potentials-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1556,23 +1556,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.05773.html">Scalable Training of Neural Network Potentials for Complex Interfaces Through Data Augmentation</a></div></td>
 <td>In Won Yeu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.05773">2412.05773</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19629.html">OpenQDC: Open Quantum Data Commons</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a></div></td>
-<td>Cristian Gabellini et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19629">2411.19629</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15351.html">Accelerating CALPHAD-based Phase Diagram Predictions in Complex Alloys Using Universal Machine Learning Potentials: Opportunities and Challenges</a></div></td>
-<td>Siya Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15351">2411.15351</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.05035.html">Is the Future of Materials Amorphous? Challenges and Opportunities in Simulations of Amorphous Materials</a></div></td>
-<td>Ata Madanchi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.05035">2410.05035</a></td>
 </tr>
 </tbody></table>

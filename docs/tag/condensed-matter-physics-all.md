@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>condensed-matter-physics — all</h1>
-  <span class="paper-count">62 papers</span>
+  <span class="paper-count">61 papers</span>
   <nav class="window-nav"><a href="condensed-matter-physics-7d.html">7d</a> <a href="condensed-matter-physics-30d.html">30d</a> <a href="condensed-matter-physics-90d.html">90d</a> <a href="condensed-matter-physics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -380,11 +380,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.09773.html">Predicting nonequilibrium Green&#x27;s function dynamics and photoemission spectra via nonlinear integral operator learning</a></div><div class="paper-tags"><a href="quantum-many-body-systems-all.html">quantum-many-body-systems</a></div></td>
 <td>Yuanran Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2407.09773">2407.09773</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02604.html">Computing critical exponents in 3D Ising model via pattern recognition/deep learning approach</a></div></td>
-<td>Timothy A. Burt</td>
-<td><a href="http://arxiv.org/abs/2411.02604">2411.02604</a></td>
 </tr>
 </tbody></table>

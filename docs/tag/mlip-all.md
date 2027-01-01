@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mlip — all</h1>
-  <span class="paper-count">250 papers</span>
+  <span class="paper-count">248 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1502,17 +1502,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02191.html">Exploring the energy landscape of aluminas through machine learning interatomic potential</a></div></td>
 <td>Lei Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02191">2412.02191</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19629.html">OpenQDC: Open Quantum Data Commons</a></div><div class="paper-tags"><a href="machine-learning-interatomic-potentials-all.html">machine-learning-interatomic-potentials</a></div></td>
-<td>Cristian Gabellini et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19629">2411.19629</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10605.html">Effects of Four-Phonon Scattering and Wave-like Phonon Tunneling Effects on Thermoelectric Properties of Mg2GeSe4 using Machine Learning</a></div><div class="paper-tags"><a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Hao-Jen You et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10605">2411.10605</a></td>
 </tr>
 </tbody></table>

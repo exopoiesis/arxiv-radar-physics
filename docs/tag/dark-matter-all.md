@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dark-matter — all</h1>
-  <span class="paper-count">392 papers</span>
+  <span class="paper-count">382 papers</span>
   <nav class="window-nav"><a href="dark-matter-7d.html">7d</a> <a href="dark-matter-30d.html">30d</a> <a href="dark-matter-90d.html">90d</a> <a href="dark-matter-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2306,65 +2306,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02749.html">On the detection of stellar wakes in the Milky Way: a deep learning approach</a></div></td>
 <td>Sven Põder et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02749">2412.02749</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05484.html">Interacting Models of Dark Energy and Dark Matter in Einstein scalar Gauss Bonnet Gravity</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="gravitational-waves-all.html">gravitational-waves</a></div></td>
-<td>Saddam Hussain et al.</td>
-<td><a href="http://arxiv.org/abs/2408.05484">2408.05484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14392.html">Convolutional Vision Transformer for Cosmology Parameter Inference</a></div><div class="paper-tags"><a href="cosmology-all.html">cosmology</a></div></td>
-<td>Yash Gondhalekar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14392">2411.14392</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15140.html">Emulating Recombination with Neural Networks using Universal Differential Equations</a></div><div class="paper-tags"><a href="cosmology-all.html">cosmology</a></div></td>
-<td>Ben Pennell et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15140">2411.15140</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17853.html">Signatures of warm dark matter in the cosmological density fields extracted using Machine Learning</a></div></td>
-<td>Ander Artola et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17853">2411.17853</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.14711.html">The impact of dark matter on tidal signatures in neutron star mergers with Einstein Telescope</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Hauke Koehn et al.</td>
-<td><a href="http://arxiv.org/abs/2408.14711">2408.14711</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12629.html">Estimating Dark Matter Halo Masses in Simulated Galaxy Clusters with Graph Neural Networks</a></div></td>
-<td>Nikhil Garuda et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12629">2411.12629</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04058.html">Distinguishing Coupled Dark Energy Models with Neural Networks</a></div><div class="paper-tags"><a href="dark-energy-all.html">dark-energy</a></div></td>
-<td>L. W. K. Goh et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04058">2411.04058</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.18642.html">$\overline{\text{D}}$arkRayNet: Emulation of cosmic-ray antideuteron fluxes from dark matter</a></div></td>
-<td>Jan Heisig et al.</td>
-<td><a href="http://arxiv.org/abs/2406.18642">2406.18642</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02496.html">Reconstruction of Continuous Cosmological Fields from Discrete Tracers with Graph Neural Networks</a></div><div class="paper-tags"><a href="cosmological-simulations-all.html">cosmological-simulations</a></div></td>
-<td>Yurii Kvasiuk et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02496">2411.02496</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00743.html">Decoding Dark Matter: Specialized Sparse Autoencoders for Interpreting Rare Concepts in Foundation Models</a></div></td>
-<td>Aashiq Muhamed et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00743">2411.00743</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>oceanography — all</h1>
-  <span class="paper-count">21 papers</span>
+  <span class="paper-count">20 papers</span>
   <nav class="window-nav"><a href="oceanography-7d.html">7d</a> <a href="oceanography-30d.html">30d</a> <a href="oceanography-90d.html">90d</a> <a href="oceanography-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -134,11 +134,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.04369.html">State-dependent preconditioning for the inner-loop in Variational Data Assimilation using Machine Learning</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
 <td>Victor Trappler et al.</td>
 <td><a href="http://arxiv.org/abs/2501.04369">2501.04369</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04140.html">Bayesian inference for geophysical fluid dynamics using generative models</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Alexander Lobbe et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04140">2411.04140</a></td>
 </tr>
 </tbody></table>

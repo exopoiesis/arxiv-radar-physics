@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>symbolic-regression — all</h1>
-  <span class="paper-count">348 papers</span>
+  <span class="paper-count">342 papers</span>
   <nav class="window-nav"><a href="symbolic-regression-7d.html">7d</a> <a href="symbolic-regression-30d.html">30d</a> <a href="symbolic-regression-90d.html">90d</a> <a href="symbolic-regression-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2066,41 +2066,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.20397.html">Explainable Data-driven Modeling of Adsorption Energy in Heterogeneous Catalysis</a></div></td>
 <td>Tirtha Vinchurkar et al.</td>
 <td><a href="http://arxiv.org/abs/2405.20397">2405.20397</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15919.html">Enhancing Symbolic Regression and Universal Physics-Informed Neural Networks with Dimensional Analysis</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Lena Podina et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15919">2411.15919</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03580.html">Reinforced Symbolic Learning with Logical Constraints for Predicting Turbine Blade Fatigue Life</a></div></td>
-<td>Pei Li et al.</td>
-<td><a href="http://arxiv.org/abs/2412.03580">2412.03580</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.07369.html">Constraining Genetic Symbolic Regression via Semantic Backpropagation</a></div></td>
-<td>Maximilian Reissmann et al.</td>
-<td><a href="http://arxiv.org/abs/2409.07369">2409.07369</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06833.html">Learning Interpretable Network Dynamics via Universal Neural Symbolic Regression</a></div></td>
-<td>Jiao Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06833">2411.06833</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04759.html">Fast Generation of Weak Lensing Maps with Analytical Point Transformation Functions</a></div></td>
-<td>Kunhao Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04759">2411.04759</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03358.html">SPINEX_ Symbolic Regression: Similarity-based Symbolic Regression with Explainable Neighbors Exploration</a></div></td>
-<td>MZ Naser et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03358">2411.03358</a></td>
 </tr>
 </tbody></table>

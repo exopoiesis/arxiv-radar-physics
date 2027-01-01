@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>schr-dinger-equation — all</h1>
-  <span class="paper-count">106 papers</span>
+  <span class="paper-count">104 papers</span>
   <nav class="window-nav"><a href="schr-dinger-equation-7d.html">7d</a> <a href="schr-dinger-equation-30d.html">30d</a> <a href="schr-dinger-equation-90d.html">90d</a> <a href="schr-dinger-equation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -638,17 +638,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03672.html">Nonlinear Optimal Control of Electron Dynamics within Hartree-Fock Theory</a></div></td>
 <td>Harish S. Bhat et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03672">2412.03672</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09444.html">Learning efficient and provably convergent splitting methods</a></div></td>
-<td>L. M. Kreusser et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09444">2411.09444</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07886.html">Simulating Quantum Many-Body States with Neural-Network Exponential Ansatz</a></div><div class="paper-tags"><a href="operator-learning-all.html">operator-learning</a> · <a href="quantum-many-body-systems-all.html">quantum-many-body-systems</a></div></td>
-<td>Weillei Zeng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07886">2411.07886</a></td>
 </tr>
 </tbody></table>

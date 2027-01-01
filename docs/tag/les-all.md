@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>les — all</h1>
-  <span class="paper-count">103 papers</span>
+  <span class="paper-count">101 papers</span>
   <nav class="window-nav"><a href="les-7d.html">7d</a> <a href="les-30d.html">30d</a> <a href="les-90d.html">90d</a> <a href="les-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -620,17 +620,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.20044.html">A Point-Neighborhood Learning Framework for Nasal Endoscope Image Segmentation</a></div></td>
 <td>Pengyu Jie et al.</td>
 <td><a href="http://arxiv.org/abs/2405.20044">2405.20044</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01719.html">LES-SINDy: Laplace-Enhanced Sparse Identification of Nonlinear Dynamical Systems</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Haoyang Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01719">2411.01719</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01885.html">Prediction of three-dimensional chemically reacting compressible turbulence based on implicit U-Net enhanced Fourier neural operator</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a></div></td>
-<td>Zhiyao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01885">2411.01885</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>navier-stokes-equations — all</h1>
-  <span class="paper-count">159 papers</span>
+  <span class="paper-count">151 papers</span>
   <nav class="window-nav"><a href="navier-stokes-equations-7d.html">7d</a> <a href="navier-stokes-equations-30d.html">30d</a> <a href="navier-stokes-equations-90d.html">90d</a> <a href="navier-stokes-equations-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -920,53 +920,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01954.html">Geometry-aware PINNs for Turbulent Flow Prediction</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="computational-fluid-dynamics-all.html">computational-fluid-dynamics</a> · <a href="rans-all.html">rans</a></div></td>
 <td>Shinjan Ghosh et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01954">2412.01954</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.10534.html">Finite-difference-informed graph network for solving steady-state incompressible flows on block-structured grids</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="computational-fluid-dynamics-all.html">computational-fluid-dynamics</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Yiye Zou et al.</td>
-<td><a href="http://arxiv.org/abs/2406.10534">2406.10534</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19125.html">Advancing Generalization in PINNs through Latent-Space Representations</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a> · <a href="inverse-problems-all.html">inverse-problems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Honghui Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19125">2411.19125</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17095.html">Finite Volume Physical Informed Neural Network (FV-PINN) with Reduced Derivative Order for Incompressible Flows</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Zijie Su et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17095">2411.17095</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15410.html">Minimizing Nature&#x27;s Cost: Exploring Data-Free Physics-Informed Neural Network Solvers for Fluid Mechanics Applications</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Abdelrahman Elmaradny et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15410">2411.15410</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14617.html">Data assimilation in 2D incompressible Navier-Stokes equations, using a stabilized explicit $O(Δt)^2$ leapfrog finite difference scheme run backward in time</a></div><div class="paper-tags"><a href="data-assimilation-all.html">data-assimilation</a></div></td>
-<td>Alfred S. Carasso</td>
-<td><a href="http://arxiv.org/abs/2411.14617">2411.14617</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08122.html">Physics-Informed Neural Networks with Complementary Soft and Hard Constraints for Solving Complex Boundary Navier-Stokes Equations</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="computational-fluid-dynamics-all.html">computational-fluid-dynamics</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Chuyu Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08122">2411.08122</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05486.html">Handling geometrical variability in nonlinear reduced order modeling through Continuous Geometry-Aware DL-ROMs</a></div><div class="paper-tags"><a href="inductive-bias-all.html">inductive-bias</a></div></td>
-<td>Simone Brivio et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05486">2411.05486</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04098.html">Interpretable and Efficient Data-driven Discovery and Control of Distributed Systems</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Florian Wolf et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04098">2411.04098</a></td>
 </tr>
 </tbody></table>

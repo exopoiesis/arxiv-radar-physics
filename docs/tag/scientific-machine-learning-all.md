@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>scientific-machine-learning — all</h1>
-  <span class="paper-count">345 papers</span>
+  <span class="paper-count">338 papers</span>
   <nav class="window-nav"><a href="scientific-machine-learning-7d.html">7d</a> <a href="scientific-machine-learning-30d.html">30d</a> <a href="scientific-machine-learning-90d.html">90d</a> <a href="scientific-machine-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2042,47 +2042,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03497.html">Soft Checksums to Flag Untrustworthy Machine Learning Surrogate Predictions and Application to Atomic Physics Simulations</a></div></td>
 <td>Casey Lauer et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03497">2412.03497</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16560.html">Quantum Circuit Training with Growth-Based Architectures</a></div></td>
-<td>Callum Duffy et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16560">2411.16560</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15101.html">What You See is Not What You Get: Neural Partial Differential Equations and The Illusion of Learning</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Arvind Mohan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15101">2411.15101</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14259.html">Addressing the Readout Problem in Quantum Differential Equation Algorithms with Quantum Scientific Machine Learning</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a> · <a href="turbulence-modeling-all.html">turbulence-modeling</a></div></td>
-<td>Chelsea A. Williams et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14259">2411.14259</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12136.html">Visualizing Loss Functions as Topological Landscape Profiles</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Caleb Geniesse et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12136">2411.12136</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10483.html">Physics-Informed Neural Networks for Electrical Circuit Analysis: Applications in Dielectric Material Modeling</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a> · <a href="sciml-all.html">sciml</a></div></td>
-<td>Reyhaneh Taj</td>
-<td><a href="http://arxiv.org/abs/2411.10483">2411.10483</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06858.html">Scientific machine learning in ecological systems: A study on the predator-prey dynamics</a></div></td>
-<td>Ranabir Devgupta et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06858">2411.06858</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00742.html">Modern, Efficient, and Differentiable Transport Equation Models using JAX: Applications to Population Balance Equations</a></div><div class="paper-tags"><a href="sciml-all.html">sciml</a></div></td>
-<td>Mohammed Alsubeihi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00742">2411.00742</a></td>
 </tr>
 </tbody></table>

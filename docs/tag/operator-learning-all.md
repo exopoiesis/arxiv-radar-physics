@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>operator-learning — all</h1>
-  <span class="paper-count">461 papers</span>
+  <span class="paper-count">450 papers</span>
   <nav class="window-nav"><a href="operator-learning-7d.html">7d</a> <a href="operator-learning-30d.html">30d</a> <a href="operator-learning-90d.html">90d</a> <a href="operator-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2714,71 +2714,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.04578.html">Loss Terms and Operator Forms of Koopman Autoencoders</a></div></td>
 <td>Dustin Enyeart et al.</td>
 <td><a href="http://arxiv.org/abs/2412.04578">2412.04578</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20100.html">Latent Neural Operator Pretraining for Solving Time-Dependent PDEs</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a></div></td>
-<td>Tian Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20100">2410.20100</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16890.html">U-WNO:U-Net-enhanced Wavelet Neural Operator for fetal head segmentation</a></div></td>
-<td>Pranava Seth et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16890">2411.16890</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10910.html">Data-Driven Model Identification Using Time Delayed Nonlinear Maps for Systems with Multiple Attractors</a></div></td>
-<td>Athanasios P. lliopoulos et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10910">2411.10910</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09511.html">Structure-informed operator learning for parabolic Partial Differential Equations</a></div></td>
-<td>Fred Espen Benth et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09511">2411.09511</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00171.html">Basis-to-Basis Operator Learning Using Function Encoders</a></div></td>
-<td>Tyler Ingebrand et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00171">2410.00171</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07886.html">Simulating Quantum Many-Body States with Neural-Network Exponential Ansatz</a></div><div class="paper-tags"><a href="quantum-many-body-systems-all.html">quantum-many-body-systems</a> · <a href="schr-dinger-equation-all.html">schr-dinger-equation</a></div></td>
-<td>Weillei Zeng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07886">2411.07886</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07239.html">DeepONet as a Multi-Operator Extrapolation Model: Distributed Pretraining with Physics-Informed Fine-Tuning</a></div></td>
-<td>Zecheng Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07239">2411.07239</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05341.html">$γ$-deepDSM for interface reconstruction: operator learning and a Learning-Automated FEM package</a></div><div class="paper-tags"><a href="inverse-problems-all.html">inverse-problems</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Yangyang Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05341">2411.05341</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05866.html">Mitigating Stop-and-Go Traffic Congestion with Operator Learning</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Yihuai Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05866">2411.05866</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03698.html">High-Dimensional Operator Learning for Molecular Density Functional Theory</a></div></td>
-<td>Jinni Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03698">2411.03698</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.14558.html">FUSE: Fast Unified Simulation and Estimation for PDEs</a></div></td>
-<td>Levi E. Lingsch et al.</td>
-<td><a href="http://arxiv.org/abs/2405.14558">2405.14558</a></td>
 </tr>
 </tbody></table>

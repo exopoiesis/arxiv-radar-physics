@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dark-energy — all</h1>
-  <span class="paper-count">212 papers</span>
+  <span class="paper-count">208 papers</span>
   <nav class="window-nav"><a href="dark-energy-7d.html">7d</a> <a href="dark-energy-30d.html">30d</a> <a href="dark-energy-90d.html">90d</a> <a href="dark-energy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1262,29 +1262,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03604.html">Picture Perfect: Photometric Transient Classification Using the ParSNIP Model with Roman Hourglass Simulations</a></div><div class="paper-tags"><a href="astrophysics-all.html">astrophysics</a></div></td>
 <td>Belal Abdelhadi et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03604">2412.03604</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03162.html">Constraining Galaxy-Halo Connection Using Machine Learning</a></div></td>
-<td>Abhishek Jana et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03162">2410.03162</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04058.html">Distinguishing Coupled Dark Energy Models with Neural Networks</a></div><div class="paper-tags"><a href="dark-matter-all.html">dark-matter</a></div></td>
-<td>L. W. K. Goh et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04058">2411.04058</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.19178.html">Model-independent cosmological inference post DESI DR1 BAO measurements</a></div></td>
-<td>Purba Mukherjee et al.</td>
-<td><a href="http://arxiv.org/abs/2405.19178">2405.19178</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02490.html">Model-independent cosmology with joint observations of gravitational waves and $γ$-ray bursts</a></div></td>
-<td>Andrea Cozzumbo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02490">2411.02490</a></td>
 </tr>
 </tbody></table>

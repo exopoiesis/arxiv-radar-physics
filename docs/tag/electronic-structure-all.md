@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electronic-structure — all</h1>
-  <span class="paper-count">229 papers</span>
+  <span class="paper-count">224 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <a href="electronic-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1358,35 +1358,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.07607.html">Quantum Chemical Density Matrix Renormalization Group Method Boosted by Machine Learning</a></div></td>
 <td>Pavlo Golub et al.</td>
 <td><a href="http://arxiv.org/abs/2412.07607">2412.07607</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19617.html">Materials Learning Algorithms (MALA): Scalable Machine Learning for Electronic Structure Calculations in Large-Scale Atomistic Simulations</a></div></td>
-<td>Attila Cangi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19617">2411.19617</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19780.html">Machine learning force-field model for kinetic Monte Carlo simulations of itinerant Ising magnets</a></div></td>
-<td>Alexa Tyberg et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19780">2411.19780</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14732.html">Constant-Potential Machine Learning Molecular Dynamics Simulations Reveal Potential-Regulated Cu Cluster Formation on MoS$_{2}$</a></div></td>
-<td>Jingwen Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14732">2411.14732</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13850.html">ALKPU: an active learning method for the DeePMD model with Kalman filter</a></div></td>
-<td>Haibo Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13850">2411.13850</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03002.html">Adaptive-precision potentials for large-scale atomistic simulations</a></div></td>
-<td>David Immel et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03002">2411.03002</a></td>
 </tr>
 </tbody></table>

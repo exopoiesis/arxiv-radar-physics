@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>computational-fluid-dynamics — all</h1>
-  <span class="paper-count">325 papers</span>
+  <span class="paper-count">315 papers</span>
   <nav class="window-nav"><a href="computational-fluid-dynamics-7d.html">7d</a> <a href="computational-fluid-dynamics-30d.html">30d</a> <a href="computational-fluid-dynamics-90d.html">90d</a> <a href="computational-fluid-dynamics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1904,65 +1904,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01954.html">Geometry-aware PINNs for Turbulent Flow Prediction</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="rans-all.html">rans</a></div></td>
 <td>Shinjan Ghosh et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01954">2412.01954</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.10534.html">Finite-difference-informed graph network for solving steady-state incompressible flows on block-structured grids</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
-<td>Yiye Zou et al.</td>
-<td><a href="http://arxiv.org/abs/2406.10534">2406.10534</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19200.html">An unstructured adaptive mesh refinement for steady flows based on physics-informed neural networks</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Yongzheng Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19200">2411.19200</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17059.html">A generalised novel loss function for computational fluid dynamics</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Zachary Cooper-Baldock et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17059">2411.17059</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09632.html">Leveraging Convolutional Neural Networks for 3D Quantitative Angiography Reconstructions from Sparse Cone Beam CT Projections Utilizing CFD Data</a></div></td>
-<td>Ahmad Rahmatpour et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09632">2411.09632</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05284.html">Intra-operative Optimal Flow Diverter Selection for Intracranial aneurysm treatment</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Parmita Mondal et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05284">2411.05284</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11348.html">Modeling Multivariable High-resolution 3D Urban Microclimate Using Localized Fourier Neural Operator</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Shaoxiang Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11348">2411.11348</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11441.html">Review on vortex dynamics in the left ventricle as an early diagnosis marker for heart diseases and its treatment outcomes</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Mahesh S. Nagargoje et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11441">2411.11441</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11723.html">Using LSTM Predictions for RANS Simulations</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="rans-all.html">rans</a> · <a href="turbulence-modeling-all.html">turbulence-modeling</a></div></td>
-<td>Hugo D. Pasinato</td>
-<td><a href="http://arxiv.org/abs/2411.11723">2411.11723</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02702.html">Fine Tuning Swimming Locomotion Learned from Mosquito Larvae</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Pranav Rajbhandari et al.</td>
-<td><a href="http://arxiv.org/abs/2412.02702">2412.02702</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08122.html">Physics-Informed Neural Networks with Complementary Soft and Hard Constraints for Solving Complex Boundary Navier-Stokes Equations</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a> · <a href="navier-stokes-equations-all.html">navier-stokes-equations</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a> · <a href="pinns-all.html">pinns</a></div></td>
-<td>Chuyu Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08122">2411.08122</a></td>
 </tr>
 </tbody></table>

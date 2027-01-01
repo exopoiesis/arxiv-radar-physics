@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>gravitational-waves — all</h1>
-  <span class="paper-count">142 papers</span>
+  <span class="paper-count">138 papers</span>
   <nav class="window-nav"><a href="gravitational-waves-7d.html">7d</a> <a href="gravitational-waves-30d.html">30d</a> <a href="gravitational-waves-90d.html">90d</a> <a href="gravitational-waves-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -842,29 +842,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01173.html">Programming Variational Quantum Circuits with Quantum-Train Agent</a></div><div class="paper-tags"><a href="quantum-machine-learning-all.html">quantum-machine-learning</a> · <a href="time-series-prediction-all.html">time-series-prediction</a></div></td>
 <td>Chen-Yu Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01173">2412.01173</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05484.html">Interacting Models of Dark Energy and Dark Matter in Einstein scalar Gauss Bonnet Gravity</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="dark-matter-all.html">dark-matter</a></div></td>
-<td>Saddam Hussain et al.</td>
-<td><a href="http://arxiv.org/abs/2408.05484">2408.05484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.06050.html">Use Model Averaging instead of Model Selection in Pulsar Timing</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Rutger van Haasteren</td>
-<td><a href="http://arxiv.org/abs/2409.06050">2409.06050</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14893.html">Rapid eccentric spin-aligned binary black hole waveform generation based on deep learning</a></div><div class="paper-tags"><a href="black-holes-all.html">black-holes</a></div></td>
-<td>Ruijun Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14893">2411.14893</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.04775.html">The first catalog of candidate white dwarf-main sequence binaries in open star clusters: A new window into common envelope evolution</a></div></td>
-<td>Steffani M. Grondin et al.</td>
-<td><a href="http://arxiv.org/abs/2407.04775">2407.04775</a></td>
 </tr>
 </tbody></table>

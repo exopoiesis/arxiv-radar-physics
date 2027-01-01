@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>data-assimilation — all</h1>
-  <span class="paper-count">286 papers</span>
+  <span class="paper-count">280 papers</span>
   <nav class="window-nav"><a href="data-assimilation-7d.html">7d</a> <a href="data-assimilation-30d.html">30d</a> <a href="data-assimilation-90d.html">90d</a> <a href="data-assimilation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1694,41 +1694,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01013.html">Jacobian-Enforced Neural Networks (JENN) for Improved Data Assimilation Consistency in Dynamical Models</a></div><div class="paper-tags"><a href="dynamical-systems-all.html">dynamical-systems</a></div></td>
 <td>Xiaoxu Tian</td>
 <td><a href="http://arxiv.org/abs/2412.01013">2412.01013</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16807.html">ADAF: An Artificial Intelligence Data Assimilation Framework for Weather Forecasting</a></div><div class="paper-tags"><a href="weather-forecasting-all.html">weather-forecasting</a></div></td>
-<td>Yanfei Xiang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16807">2411.16807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14677.html">Exploring the Use of Machine Learning Weather Models in Data Assimilation</a></div><div class="paper-tags"><a href="weather-forecasting-all.html">weather-forecasting</a></div></td>
-<td>Xiaoxu Tian et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14677">2411.14677</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14617.html">Data assimilation in 2D incompressible Navier-Stokes equations, using a stabilized explicit $O(Δt)^2$ leapfrog finite difference scheme run backward in time</a></div><div class="paper-tags"><a href="navier-stokes-equations-all.html">navier-stokes-equations</a></div></td>
-<td>Alfred S. Carasso</td>
-<td><a href="http://arxiv.org/abs/2411.14617">2411.14617</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05472.html">FuXi Weather: A data-to-forecast machine learning system for global weather</a></div><div class="paper-tags"><a href="weather-forecasting-all.html">weather-forecasting</a></div></td>
-<td>Xiuyu Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2408.05472">2408.05472</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04556.html">Uncertainty Prediction Neural Network (UpNet): Embedding Artificial Neural Network in Bayesian Inversion Framework to Quantify the Uncertainty of Remote Sensing Retrieval</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="remote-sensing-all.html">remote-sensing</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Dasheng Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04556">2411.04556</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04140.html">Bayesian inference for geophysical fluid dynamics using generative models</a></div><div class="paper-tags"><a href="oceanography-all.html">oceanography</a></div></td>
-<td>Alexander Lobbe et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04140">2411.04140</a></td>
 </tr>
 </tbody></table>

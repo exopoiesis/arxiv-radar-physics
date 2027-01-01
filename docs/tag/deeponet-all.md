@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>deeponet — all</h1>
-  <span class="paper-count">279 papers</span>
+  <span class="paper-count">271 papers</span>
   <nav class="window-nav"><a href="deeponet-7d.html">7d</a> <a href="deeponet-30d.html">30d</a> <a href="deeponet-90d.html">90d</a> <a href="deeponet-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1640,53 +1640,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00747.html">High-Fidelity Description of Platelet Deformation Using a Neural Operator</a></div></td>
 <td>Marco Laudato et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00747">2412.00747</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13762.html">Virtual Sensing-Enabled Digital Twin Framework for Real-Time Monitoring of Nuclear Systems Leveraging Deep Neural Operators</a></div><div class="paper-tags"><a href="cfd-all.html">cfd</a></div></td>
-<td>Raisa Bentay Hossain et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13762">2410.13762</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18459.html">What do physics-informed DeepONets learn? Understanding and improving training for scientific computing applications</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Emily Williams et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18459">2411.18459</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00063.html">Automatic discovery of optimal meta-solvers via multi-objective optimization</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a></div></td>
-<td>Youngkyu Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00063">2412.00063</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14555.html">Deep operator network models for predicting post-burn contraction</a></div></td>
-<td>Selma Husanovic et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14555">2411.14555</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13341.html">Attention-based hybrid solvers for linear equations that are geometry aware</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Idan Versano et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13341">2411.13341</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.15887.html">Separable DeepONet: Breaking the Curse of Dimensionality in Physics-Informed Machine Learning</a></div><div class="paper-tags"><a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Luis Mandl et al.</td>
-<td><a href="http://arxiv.org/abs/2407.15887">2407.15887</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04461.html">Intelligent acceleration adaptive control of linear $2\times2$ hyperbolic PDE systems</a></div><div class="paper-tags"><a href="neural-operators-all.html">neural-operators</a> · <a href="partial-differential-equations-all.html">partial-differential-equations</a></div></td>
-<td>Xianhe Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04461">2411.04461</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02653.html">Deep operator neural network applied to efficient computation of asteroid surface temperature and the Yarkovsky effect</a></div></td>
-<td>Shunjing Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02653">2411.02653</a></td>
 </tr>
 </tbody></table>

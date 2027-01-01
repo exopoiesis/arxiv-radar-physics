@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mhd — all</h1>
-  <span class="paper-count">76 papers</span>
+  <span class="paper-count">75 papers</span>
   <nav class="window-nav"><a href="mhd-7d.html">7d</a> <a href="mhd-30d.html">30d</a> <a href="mhd-90d.html">90d</a> <a href="mhd-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -464,11 +464,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03423.html">A Novel and Simple Invariant-Domain-Preserving Framework for PAMPA Scheme: 1D Case</a></div></td>
 <td>Rémi Abgrall et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03423">2412.03423</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05528.html">Prediction of Mode Structure Using A Novel Physics-Embedded Neural ODE Method</a></div></td>
-<td>Bowen Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05528">2411.05528</a></td>
 </tr>
 </tbody></table>

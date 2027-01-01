@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>surrogate-modeling — all</h1>
-  <span class="paper-count">260 papers</span>
+  <span class="paper-count">258 papers</span>
   <nav class="window-nav"><a href="surrogate-modeling-7d.html">7d</a> <a href="surrogate-modeling-30d.html">30d</a> <a href="surrogate-modeling-90d.html">90d</a> <a href="surrogate-modeling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1562,17 +1562,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.07126.html">FE-PINNs: finite-element-based physics-informed neural networks for surrogate modeling</a></div><div class="paper-tags"><a href="physics-informed-neural-networks-all.html">physics-informed-neural-networks</a></div></td>
 <td>Pranav Sunil et al.</td>
 <td><a href="http://arxiv.org/abs/2412.07126">2412.07126</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.08006.html">Physics-based linear regression for high-dimensional forward uncertainty quantification</a></div></td>
-<td>Ziqi Wang</td>
-<td><a href="http://arxiv.org/abs/2405.08006">2405.08006</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03598.html">Open-Source High-Speed Flight Surrogate Modeling Framework</a></div></td>
-<td>Tyler E. Korenyi-Both et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03598">2411.03598</a></td>
 </tr>
 </tbody></table>

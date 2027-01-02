@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electronic-structure — 360d</h1>
-  <span class="paper-count">131 papers</span>
+  <span class="paper-count">130 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <strong>360d</strong> <a href="electronic-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -794,11 +794,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.17418.html">A universal machine learning model for the electronic density of states</a></div></td>
 <td>Wei Bin How et al.</td>
 <td><a href="http://arxiv.org/abs/2508.17418">2508.17418</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02938.html">DeepH-pack: A general-purpose neural network package for deep-learning electronic structure calculations</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Yang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02938">2601.02938</a></td>
 </tr>
 </tbody></table>

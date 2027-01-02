@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-models — 360d</h1>
-  <span class="paper-count">525 papers</span>
+  <span class="paper-count">522 papers</span>
   <nav class="window-nav"><a href="diffusion-models-7d.html">7d</a> <a href="diffusion-models-30d.html">30d</a> <a href="diffusion-models-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-models-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3146,23 +3146,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.06212.html">Akasha 2: Hamiltonian State Space Duality and Visual-Language Joint Embedding Predictive Architectur</a></div></td>
 <td>Yani Meziani</td>
 <td><a href="http://arxiv.org/abs/2601.06212">2601.06212</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.19500.html">RobotDiffuse: Diffusion-Based Motion Planning for Redundant Manipulators with the ROP Obstacle Avoidance Dataset</a></div></td>
-<td>Xudong Mou et al.</td>
-<td><a href="http://arxiv.org/abs/2412.19500">2412.19500</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20604.html">MoE-DiffuSeq: Enhancing Long-Document Diffusion Models with Sparse Attention and Mixture of Experts</a></div></td>
-<td>Alexandros Christoforos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20604">2512.20604</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.06156.html">Channel Knowledge Map Construction via Guided Flow Matching</a></div></td>
-<td>Ziyu Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.06156">2601.06156</a></td>
 </tr>
 </tbody></table>

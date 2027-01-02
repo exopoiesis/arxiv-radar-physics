@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-machine-learning — 360d</h1>
-  <span class="paper-count">444 papers</span>
+  <span class="paper-count">443 papers</span>
   <nav class="window-nav"><a href="quantum-machine-learning-7d.html">7d</a> <a href="quantum-machine-learning-30d.html">30d</a> <a href="quantum-machine-learning-90d.html">90d</a> <strong>360d</strong> <a href="quantum-machine-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2672,11 +2672,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23991.html">Towards Quantum Machine Learning of Lattice Boltzmann Collision Operators for Fluid Dynamic Simulations</a></div></td>
 <td>Wael Itani et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23991">2512.23991</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03235.html">Shallow-circuit Supervised Learning on a Quantum Processor</a></div></td>
-<td>Luca Candelori et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03235">2601.03235</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>scientific-discovery — 360d</h1>
-  <span class="paper-count">513 papers</span>
+  <span class="paper-count">510 papers</span>
   <nav class="window-nav"><a href="scientific-discovery-7d.html">7d</a> <a href="scientific-discovery-30d.html">30d</a> <a href="scientific-discovery-90d.html">90d</a> <strong>360d</strong> <a href="scientific-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3074,23 +3074,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04920.html">Conversational AI for Rapid Scientific Prototyping: A Case Study on ESA&#x27;s ELOPE Competition</a></div></td>
 <td>Nils Einecke</td>
 <td><a href="http://arxiv.org/abs/2601.04920">2601.04920</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.17286.html">Offline Model-Based Optimization: Comprehensive Review</a></div><div class="paper-tags"><a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
-<td>Minsu Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2503.17286">2503.17286</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03315.html">Why LLMs Aren&#x27;t Scientists Yet: Lessons from Four Autonomous Research Attempts</a></div></td>
-<td>Dhruv Trehan et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03315">2601.03315</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03325.html">On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies</a></div><div class="paper-tags"><a href="dynamical-systems-360d.html">dynamical-systems</a></div></td>
-<td>Carles Balsells-Rodas et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03325">2601.03325</a></td>
 </tr>
 </tbody></table>

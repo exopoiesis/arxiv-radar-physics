@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>remote-sensing — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="remote-sensing-30d.html">30d</a> <a href="remote-sensing-90d.html">90d</a> <a href="remote-sensing-360d.html">360d</a> <a href="remote-sensing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43013.html">Spatio-Temporal Transformers For Long Term NDVI Prediction</a></div></td>
 <td>Ido Faran et al.</td>
 <td><a href="http://arxiv.org/abs/2612.43013">2612.43013</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39758.html">Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference</a></div></td>
-<td>Jiawei Shan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39758">2612.39758</a></td>
 </tr>
 </tbody></table>

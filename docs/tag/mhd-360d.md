@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mhd — 360d</h1>
-  <span class="paper-count">42 papers</span>
+  <span class="paper-count">41 papers</span>
   <nav class="window-nav"><a href="mhd-7d.html">7d</a> <a href="mhd-30d.html">30d</a> <a href="mhd-90d.html">90d</a> <strong>360d</strong> <a href="mhd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -260,11 +260,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.04119.html">Machine-Learning Estimation of Energy Fractions in MHD Turbulence Modes</a></div></td>
 <td>Jiyao Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2511.04119">2511.04119</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.27024.html">When Magnetic Field Lines Stretch, Snap, and Expand: A New Look at Solar Flares with L-maps</a></div></td>
-<td>Maria D. Kazachenko et al.</td>
-<td><a href="http://arxiv.org/abs/2510.27024">2510.27024</a></td>
 </tr>
 </tbody></table>
